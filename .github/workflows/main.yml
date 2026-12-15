@@ -1,0 +1,39 @@
+name: RSS News Bot
+
+on:
+  schedule:
+    - cron: "*/30 * * * *" # 30분마다 실행 (1시간마다는 "0 * * * *")
+  workflow_dispatch: # 수동 테스트 실행 버튼 활성화
+
+permissions:
+  contents: write # sent_links.json 저장 권한
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run news bot
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+        run: python news_bot.py
+
+      - name: Save state
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add sent_links.json
+          git diff --staged --quiet || git commit -m "Update sent_links.json"
+          git push

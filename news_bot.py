@@ -6,8 +6,8 @@ import requests
 
 # ================= 설정 =================
 RSS_URLS = [
-    # Make.com에서 쓰던 RSS 주소를 여기에 넣으세요 (여러 개 추가 가능)
-    "https://news.google.com/rss/search?q=%EC%BD%94%EC%8A%A4%ED%94%BC+OR+%EC%A6%9D%EC%8B%9C&hl=ko&gl=KR&ceid=KR:ko",
+    # 비트코인 / 암호화폐 / 가상자산 구글 뉴스 RSS
+    "https://news.google.com/rss/search?q=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8+OR+%EC%95%94%ED%98%B8%ED%99%94%ED%8F%90+OR+%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&hl=ko&gl=KR&ceid=KR:ko",
 ]
 MAX_POSTS_PER_RUN = 2  # 한 번 실행 시 최대 발송 기사 수
 STATE_FILE = "sent_links.json"

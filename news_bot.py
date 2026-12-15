@@ -1,6 +1,7 @@
 import os
 import json
 import html
+import time
 import feedparser
 import requests
 
@@ -15,6 +16,10 @@ STATE_FILE = "sent_links.json"
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
 TELEGRAM_TOKEN = os.environ["TELEGRAM_TOKEN"]
 CHAT_ID = os.environ["CHAT_ID"]
+
+# 스레드 API 정보 (미등록 시 텔레그램만 발송)
+THREADS_USER_ID = os.environ.get("THREADS_USER_ID")
+THREADS_ACCESS_TOKEN = os.environ.get("THREADS_ACCESS_TOKEN")
 # ========================================
 
 
@@ -26,7 +31,6 @@ def load_sent_links():
 
 
 def save_sent_links(links):
-    # 최근 200개 링크만 유지 (파일 비대화 방지)
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(links[-200:], f, ensure_ascii=False, indent=2)
 
@@ -59,6 +63,43 @@ def send_telegram(message):
     res.raise_for_status()
 
 
+def send_threads(text):
+    if not THREADS_USER_ID or not THREADS_ACCESS_TOKEN:
+        print("⚠️ 스레드 시크릿이 없어 스레드 업로드를 건너뜁니다.")
+        return
+
+    # 스레드 500자 제한 방어
+    text = text[:495]
+
+    # 1단계: 게시물 컨테이너 생성
+    create_url = f"https://graph.threads.net/v1.0/{THREADS_USER_ID}/threads"
+    create_res = requests.post(
+        create_url,
+        data={
+            "media_type": "TEXT",
+            "text": text,
+            "access_token": THREADS_ACCESS_TOKEN,
+        },
+        timeout=20,
+    )
+    create_res.raise_for_status()
+    creation_id = create_res.json()["id"]
+
+    time.sleep(2)  # 서버 처리 대기
+
+    # 2단계: 게시물 발행
+    publish_url = f"https://graph.threads.net/v1.0/{THREADS_USER_ID}/threads_publish"
+    publish_res = requests.post(
+        publish_url,
+        data={
+            "creation_id": creation_id,
+            "access_token": THREADS_ACCESS_TOKEN,
+        },
+        timeout=20,
+    )
+    publish_res.raise_for_status()
+
+
 def main():
     sent_links = load_sent_links()
     sent_count = 0
@@ -78,18 +119,33 @@ def main():
 
             try:
                 ai_summary = summarize_with_gemini(title, summary)
+
+                # 1) 텔레그램 전송 (기사 원문 링크 포함)
                 safe_title = html.escape(title)
                 safe_summary = html.escape(ai_summary)
-
-                msg = (
+                tg_msg = (
                     f"<b>📰 {safe_title}</b>\n\n"
                     f"{safe_summary}\n\n"
                     f"🔗 <a href='{link}'>기사 원문 보기</a>"
                 )
-                send_telegram(msg)
+                send_telegram(tg_msg)
+                print(f"✅ 텔레그램 전송 완료: {title}")
+
+                # 2) 스레드 업로드 (외부 링크 제외, 프로필 링크 유도)
+                threads_msg = (
+                    f"📰 {title}\n\n"
+                    f"{ai_summary}\n\n"
+                    f"⚡ 실시간 속보 · 업비트/바이낸스 상장 알림은 프로필 링크 텔레그램에서 무료로 확인하세요.\n"
+                    f"#암호화폐"
+                )
+                try:
+                    send_threads(threads_msg)
+                    print(f"✅ 스레드 업로드 완료: {title}")
+                except Exception as te:
+                    print(f"❌ 스레드 업로드 실패 ({title}): {te}")
+
                 sent_links.append(link)
                 sent_count += 1
-                print(f"✅ 전송 완료: {title}")
             except Exception as e:
                 print(f"❌ 오류 발생 ({title}): {e}")
 

@@ -78,4 +78,4 @@ def get_working_models():
         return _CACHED_MODELS
 
     list_url = f"https://generativelanguage.googleapis.com/v1beta/models?key={GEMINI_API_KEY}"
-    res = requests.get(list_url
+    res = requests.get(list_url, timeout=20)

@@ -32,6 +32,8 @@ THREADS_FOOTERS = [
 ]
 # ========================================
 
+_CACHED_MODEL = None
+
 
 def load_sent_links():
     if os.path.exists(STATE_FILE):
@@ -45,8 +47,35 @@ def save_sent_links(links):
         json.dump(links[-200:], f, ensure_ascii=False, indent=2)
 
 
+def get_working_model():
+    global _CACHED_MODEL
+    if _CACHED_MODEL:
+        return _CACHED_MODEL
+
+    list_url = f"https://generativelanguage.googleapis.com/v1beta/models?key={GEMINI_API_KEY}"
+    res = requests.get(list_url, timeout=20)
+    res.raise_for_status()
+    models = res.json().get("models", [])
+
+    # generateContent를 지원하는 flash 모델 우선 탐색
+    flash_models = [
+        m["name"] for m in models
+        if "generateContent" in m.get("supportedGenerationMethods", [])
+        and "flash" in m["name"].lower()
+        and "tts" not in m["name"].lower()
+        and "image" not in m["name"].lower()
+    ]
+    if flash_models:
+        _CACHED_MODEL = flash_models[0]
+        print(f"🤖 선택된 Gemini 모델: {_CACHED_MODEL}")
+        return _CACHED_MODEL
+
+    raise RuntimeError("사용 가능한 Gemini Flash 모델을 찾을 수 없습니다.")
+
+
 def summarize_with_gemini(title, summary_text):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+    model_name = get_working_model()
+    url = f"https://generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={GEMINI_API_KEY}"
     prompt = f"""
     아래 뉴스 기사를 투자자 관점에서 핵심만 3줄로 간결하게 요약해 줘.
     - 마크다운 기호(*, #, _)는 절대 쓰지 말고, 각 줄은 '- '로 시작해 줘.

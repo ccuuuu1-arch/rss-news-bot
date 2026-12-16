@@ -102,17 +102,17 @@ def get_gemini_model():
 
 
 def generate_script_with_gemini(btc_data, eth_data, headlines):
-    """실시간 BTC/ETH 시세 + 뉴스 헤드라인으로 4슬라이드 대본/자막/뉴스카드 JSON 자동 생성"""
+    """실시간 BTC/ETH 시세 + 뉴스 헤드라인으로 4슬라이드 대본/자막/업로드 문구 JSON 자동 생성"""
     if not GEMINI_API_KEY:
         raise RuntimeError("GEMINI_API_KEY 환경변수가 설정되지 않았습니다.")
 
-    print("🤖 Gemini로 오늘의 코인 숏폼 대본 및 자막 생성 중...")
+    print("🤖 Gemini로 오늘의 코인 숏폼 대본 및 업로드 문구 생성 중...")
     model_name = get_gemini_model()
     url = f"https://generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={GEMINI_API_KEY}"
 
     news_text = "\n".join(f"- {h}" for h in headlines)
     prompt = f"""
-    너는 암호화폐 숏폼 전문 PD야. 아래 오늘의 실제 코인 시세와 최신 뉴스를 바탕으로 40초 내외 숏폼 대본을 JSON으로 작성해 줘.
+    너는 암호화폐 숏폼 전문 PD야. 아래 오늘의 실제 코인 시세와 최신 뉴스를 바탕으로 40초 내외 숏폼 대본과 SNS 업로드용 문구를 JSON으로 작성해 줘.
     반드시 순수 JSON만 출력하고 마크다운 코드블록(```)은 쓰지 마.
 
     [실시간 시세]
@@ -140,7 +140,10 @@ def generate_script_with_gemini(btc_data, eth_data, headlines):
         {{"badge": "4글자이내", "title": "22자 이내 뉴스 제목", "desc": "25자 이내 1줄 요약"}}
       ],
       "news_narration": "오늘 코인 핵심 뉴스 3가지를 빠르게 짚고 마지막에 '실시간 코인 속보와 상장 알림은 프로필 링크 텔레그램에서 확인하세요.'로 마무리",
-      "news_subtitles": ["짧은 자막1", "짧은 자막2", "실시간 속보·상장 알림은 프로필 링크 텔레그램!"]
+      "news_subtitles": ["짧은 자막1", "짧은 자막2", "실시간 속보·상장 알림은 프로필 링크 텔레그램!"],
+      "upload_title": "네이버 클립/유튜브 쇼츠용 클릭을 부르는 후킹 제목 (35자 이내, 이모지 1개 포함)",
+      "upload_desc": "오늘 시황 2줄 핵심 요약 + '⚡ 실시간 코인 속보·상장 알림은 프로필 링크 텔레그램에서 확인하세요!'",
+      "upload_hashtags": "#비트코인 #이더리움 #코인뉴스 #가상자산 #암호화폐 #코인시황"
     }}
     """
     res = requests.post(url, json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=45)
@@ -301,19 +304,30 @@ def add_bottom_subtitle(base_rgba, subtitle_text):
     return Image.alpha_composite(base_rgba, overlay).convert("RGB")
 
 
-def send_video_to_telegram(video_path):
+def send_video_to_telegram(video_path, script):
     if not (TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID):
         print("ℹ️ 텔레그램 토큰/채팅ID 미설정 — 로컬 저장만 완료했습니다.")
         return
 
-    print("📤 텔레그램으로 영상 전송 중...")
-    url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendVideo"
+    title = script.get("upload_title", f"[{TODAY_STR}] 오늘의 코인 시황 요약")
+    desc = script.get("upload_desc", "오늘 비트코인·이더리움 흐름과 핵심 뉴스 3가지를 40초 만에 확인하세요.")
+    tags = script.get("upload_hashtags", "#비트코인 #이더리움 #코인뉴스 #가상자산 #코인시황")
+
+    caption = (
+        f"🎬 [{TODAY_STR}] 코인 숏폼 도착!\n\n"
+        f"📌 복붙용 제목\n{title}\n\n"
+        f"📝 복붙용 설명\n{desc}\n\n"
+        f"🏷️ 복붙용 해시태그\n{tags}"
+    )[:1000]
+
+    print("📤 텔레그램으로 영상 및 복붙용 문구 전송 중...")
+    url = f"[https://api.telegram.org/bot](https://api.telegram.org/bot){TELEGRAM_BOT_TOKEN}/sendVideo"
     with open(video_path, "rb") as video_file:
         res = requests.post(
             url,
             data={
                 "chat_id": TELEGRAM_CHAT_ID,
-                "caption": f"🎬 [{TODAY_STR}] 오늘의 코인 숏폼 완성!\n유튜브 쇼츠 · 네이버 클립 · 릴스에 바로 업로드하세요.",
+                "caption": caption,
             },
             files={"video": video_file},
             timeout=120,
@@ -328,7 +342,7 @@ def main():
     eth_data = fetch_coin_data("ETH-USD", "Ethereum")
     headlines = fetch_latest_headlines(limit=6)
 
-    # 2) Gemini로 대본·자막·뉴스카드 자동 생성
+    # 2) Gemini로 대본·자막·업로드 문구 자동 생성
     script = generate_script_with_gemini(btc_data, eth_data, headlines)
 
     # 3) 실제 캔들차트 렌더링
@@ -405,8 +419,8 @@ def main():
     final_video.close()
     print(f"✅ 오늘의 코인 자동화 숏폼 완성: {OUTPUT_VIDEO}")
 
-    # 4) 텔레그램으로 MP4 전송
-    send_video_to_telegram(OUTPUT_VIDEO)
+    # 4) 텔레그램으로 MP4 + 복붙용 캡션 전송
+    send_video_to_telegram(OUTPUT_VIDEO, script)
 
 
 if __name__ == "__main__":

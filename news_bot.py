@@ -41,7 +41,6 @@ def load_state():
     if os.path.exists(STATE_FILE):
         with open(STATE_FILE, "r", encoding="utf-8") as f:
             data = json.load(f)
-            # 기존 리스트 형식 호환 처리
             if isinstance(data, list):
                 return {"links": data, "upbit_markets": []}
             return {
@@ -99,11 +98,31 @@ def get_working_models():
     return _CACHED_MODELS
 
 
+def parse_gemini_output(raw_text, fallback_title):
+    lines = [line.strip() for line in raw_text.splitlines() if line.strip()]
+    ko_title = fallback_title
+    summary_lines = []
+
+    for line in lines:
+        if line.startswith("제목:"):
+            extracted = line.replace("제목:", "", 1).strip()
+            if extracted:
+                ko_title = extracted
+        else:
+            summary_lines.append(line)
+
+    ai_summary = "\n".join(summary_lines).strip() or raw_text.strip()
+    return ko_title, ai_summary
+
+
 def summarize_with_gemini(title, summary_text):
     prompt = f"""
-    아래 뉴스 기사를 투자자 관점에서 핵심만 3줄로 간결하게 요약해 줘.
-    - 마크다운 기호(*, #, _)는 절대 쓰지 말고, 각 줄은 '- '로 시작해 줘.
-    - 불필요한 인사말이나 서론 없이 요약 3줄만 출력해 줘.
+    아래 뉴스 기사(영문일 경우 한국어로 번역)를 투자자 관점에서 핵심만 정리해 줘.
+    - 반드시 자연스러운 한국어로만 작성해 줘.
+    - 마크다운 기호(*, #, _)는 절대 쓰지 마.
+    - 첫 줄은 '제목: '으로 시작해서 기사 제목을 자연스러운 한국어로 적어 줘. (이미 한국어면 그대로 깔끔하게 유지)
+    - 그다음 3줄은 '- '로 시작하는 핵심 요약 3줄만 출력해 줘.
+    - 불필요한 인사말이나 서론 없이 지정된 형식만 출력해 줘.
 
     제목: {title}
     내용: {summary_text}
@@ -116,7 +135,8 @@ def summarize_with_gemini(title, summary_text):
         try:
             res = requests.post(url, json=payload, timeout=45)
             res.raise_for_status()
-            return res.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+            raw_text = res.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+            return parse_gemini_output(raw_text, title)
         except Exception as e:
             last_err = e
             print(f"⚠️ {model_name} 실패, 다음 모델 시도: {e}")
@@ -225,7 +245,6 @@ def check_upbit_listings(state):
     current_codes = [m["market"] for m in markets]
     known_codes = set(state.get("upbit_markets", []))
 
-    # 최초 실행 시 기존 목록만 저장하고 알림 스팸 방지
     if not known_codes:
         state["upbit_markets"] = current_codes
         print(f"📌 업비트 마켓 초기 목록 저장 완료 ({len(current_codes)}개). 다음 실행부터 신규 상장 알림이 작동합니다.")
@@ -252,7 +271,7 @@ def check_upbit_listings(state):
 
 
 def check_listing_news(state):
-    """업비트/빗썸/바이낸스 상장 속보 뉴스 수집 (텔레그램 전용)"""
+    """업비트/빗썸/바이낸스 상장 속보 뉴스 수집 (텔레그램 전용, 영문 자동 한글 번역)"""
     sent_links = state["links"]
     rss_url = f"https://news.google.com/rss/search?q={quote(LISTING_RSS_QUERY)}&hl=ko&gl=KR&ceid=KR:ko"
     feed = feedparser.parse(rss_url)
@@ -270,8 +289,8 @@ def check_listing_news(state):
             continue
 
         try:
-            ai_summary = summarize_with_gemini(title, summary)
-            safe_title = html.escape(title)
+            ko_title, ai_summary = summarize_with_gemini(title, summary)
+            safe_title = html.escape(ko_title)
             safe_summary = html.escape(ai_summary)
             tg_msg = (
                 f"<b>🚨 [상장 속보] {safe_title}</b>\n\n"
@@ -281,7 +300,7 @@ def check_listing_news(state):
             send_telegram(tg_msg)
             sent_links.append(link)
             count += 1
-            print(f"🚨 텔레그램 상장 속보 전송 완료: {title}")
+            print(f"🚨 텔레그램 상장 속보 전송 완료: {ko_title}")
             time.sleep(5)
         except Exception as e:
             print(f"❌ 상장 속보 처리 오류 ({title}): {e}")
@@ -318,10 +337,10 @@ def main():
 
             attempts += 1
             try:
-                ai_summary = summarize_with_gemini(title, summary)
+                ko_title, ai_summary = summarize_with_gemini(title, summary)
 
                 # 텔레그램 전송
-                safe_title = html.escape(title)
+                safe_title = html.escape(ko_title)
                 safe_summary = html.escape(ai_summary)
                 tg_msg = (
                     f"<b>📰 {safe_title}</b>\n\n"
@@ -330,13 +349,13 @@ def main():
                 )
                 send_telegram(tg_msg)
                 tg_count += 1
-                print(f"✅ 텔레그램 전송 완료: {title}")
+                print(f"✅ 텔레그램 전송 완료: {ko_title}")
 
                 # 스레드 업로드 (본문 + 첫 댓글 단축 원문 링크)
                 if threads_count < MAX_THREADS_POSTS:
                     footer = random.choice(THREADS_FOOTERS)
                     threads_msg = (
-                        f"📰 {title}\n\n"
+                        f"📰 {ko_title}\n\n"
                         f"{ai_summary}\n\n"
                         f"{footer}\n"
                         f"#암호화폐"
@@ -346,9 +365,9 @@ def main():
                     try:
                         if send_threads(threads_msg, reply_text=reply_msg):
                             threads_count += 1
-                            print(f"✅ 스레드 업로드 완료: {title}")
+                            print(f"✅ 스레드 업로드 완료: {ko_title}")
                     except Exception as te:
-                        print(f"❌ 스레드 업로드 실패 ({title}): {te}")
+                        print(f"❌ 스레드 업로드 실패 ({ko_title}): {te}")
 
                 sent_links.append(link)
                 time.sleep(5)

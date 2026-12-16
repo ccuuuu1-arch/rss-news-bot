@@ -321,7 +321,7 @@ def send_video_to_telegram(video_path, script):
     )[:1000]
 
     print("📤 텔레그램으로 영상 및 복붙용 문구 전송 중...")
-    url = f"[https://api.telegram.org/bot](https://api.telegram.org/bot){TELEGRAM_BOT_TOKEN}/sendVideo"
+    url = "https://" + f"api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendVideo"
     with open(video_path, "rb") as video_file:
         res = requests.post(
             url,

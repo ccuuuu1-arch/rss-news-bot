@@ -13,15 +13,14 @@ RSS_URLS = [
 ]
 MAX_TELEGRAM_POSTS = 2   # 한 번 실행 시 텔레그램 최대 발송 수
 MAX_THREADS_POSTS = 1    # 한 번 실행 시 스레드 최대 업로드 수
-MAX_ATTEMPTS = 5         # 오류 시 최대 시도 횟수 (429 폭주 방지)
+MAX_ATTEMPTS = 5         # 오류 시 최대 시도 횟수
 STATE_FILE = "sent_links.json"
 
-GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
-TELEGRAM_TOKEN = os.environ["TELEGRAM_TOKEN"]
-CHAT_ID = os.environ["CHAT_ID"]
+GEMINI_API_KEY = os.environ["GEMINI_API_KEY"].strip()
+TELEGRAM_TOKEN = os.environ["TELEGRAM_TOKEN"].strip()
+CHAT_ID = os.environ["CHAT_ID"].strip()
 
-THREADS_USER_ID = os.environ.get("THREADS_USER_ID")
-THREADS_ACCESS_TOKEN = os.environ.get("THREADS_ACCESS_TOKEN")
+THREADS_ACCESS_TOKEN = os.environ.get("THREADS_ACCESS_TOKEN", "").strip()
 
 THREADS_FOOTERS = [
     "⚡ 실시간 속보 · 업비트/바이낸스 상장 알림은 프로필 링크 텔레그램에서 무료로 확인하세요.",
@@ -64,8 +63,7 @@ def get_working_models():
         and "image" not in m["name"].lower()
         and "thinking" not in m["name"].lower()
     ]
-    # 응답 빠르고 한도가 넉넉한 lite 모델 우선 정렬
-    candidates.sort(key=lambda x: (0 if "lite" in x.lower() else 1, x))
+    candidates.sort(key=lambda x: (0 if "3.1-flash-lite" in x.lower() else 1, x))
     if not candidates:
         raise RuntimeError("사용 가능한 Gemini Flash 모델을 찾을 수 없습니다.")
 
@@ -113,37 +111,42 @@ def send_telegram(message):
 
 
 def send_threads(text):
-    if not THREADS_USER_ID or not THREADS_ACCESS_TOKEN:
-        print("⚠️ 스레드 시크릿이 없어 스레드 업로드를 건너뜁니다.")
+    if not THREADS_ACCESS_TOKEN:
+        print("⚠️ 스레드 토큰이 없어 스레드 업로드를 건너뜁니다.")
         return False
 
     text = text[:495]
 
-    create_url = f"https://graph.threads.net/v1.0/{THREADS_USER_ID}/threads"
+    # 1단계: 컨테이너 생성 (me 경로 사용으로 USER_ID 오류 원천 차단)
+    create_url = "https://graph.threads.net/v1.0/me/threads"
     create_res = requests.post(
         create_url,
-        data={
+        params={
             "media_type": "TEXT",
             "text": text,
             "access_token": THREADS_ACCESS_TOKEN,
         },
         timeout=20,
     )
-    create_res.raise_for_status()
-    creation_id = create_res.json()["id"]
+    if not create_res.ok:
+        raise RuntimeError(f"컨테이너 생성 실패 ({create_res.status_code}): {create_res.text}")
 
+    creation_id = create_res.json()["id"]
     time.sleep(2)
 
-    publish_url = f"https://graph.threads.net/v1.0/{THREADS_USER_ID}/threads_publish"
+    # 2단계: 게시물 발행
+    publish_url = "https://graph.threads.net/v1.0/me/threads_publish"
     publish_res = requests.post(
         publish_url,
-        data={
+        params={
             "creation_id": creation_id,
             "access_token": THREADS_ACCESS_TOKEN,
         },
         timeout=20,
     )
-    publish_res.raise_for_status()
+    if not publish_res.ok:
+        raise RuntimeError(f"게시 발행 실패 ({publish_res.status_code}): {publish_res.text}")
+
     return True
 
 
@@ -199,7 +202,7 @@ def main():
                         print(f"❌ 스레드 업로드 실패 ({title}): {te}")
 
                 sent_links.append(link)
-                time.sleep(5)  # 다음 기사 요청 전 5초 대기
+                time.sleep(5)
             except Exception as e:
                 print(f"❌ 오류 발생 ({title}): {e}")
                 time.sleep(5)

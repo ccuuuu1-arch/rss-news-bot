@@ -2,7 +2,7 @@ name: RSS News Bot
 
 on:
   schedule:
-    - cron: "*/30 * * * *" # 30분마다 실행 (1시간마다는 "0 * * * *")
+    - cron: "0 * * * *" # 1시간마다 정각에 실행
   workflow_dispatch: # 수동 테스트 실행 버튼 활성화
 
 permissions:
@@ -28,6 +28,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
         run: python news_bot.py
 
       - name: Save state
@@ -37,11 +39,3 @@ jobs:
           git add sent_links.json
           git diff --staged --quiet || git commit -m "Update sent_links.json"
           git push
-- name: Run news bot
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          CHAT_ID: ${{ secrets.CHAT_ID }}
-          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
-          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
-        run: python news_bot.py

@@ -313,11 +313,10 @@ def send_video_to_telegram(video_path, script):
     desc = script.get("upload_desc", "오늘 비트코인·이더리움 흐름과 핵심 뉴스 3가지를 40초 만에 확인하세요.")
     tags = script.get("upload_hashtags", "#비트코인 #이더리움 #코인뉴스 #가상자산 #코인시황")
 
-    caption = (
-        f"🎬 [{TODAY_STR}] 코인 숏폼 도착!\n\n"
-        f"📌 복붙용 제목\n{title}\n\n"
-        f"📝 복붙용 설명\n{desc}\n\n"
-        f"🏷️ 복붙용 해시태그\n{tags}"
+caption = (
+        f"🎬 {title}\n\n"
+        f"{desc}\n\n"
+        f"{tags}"
     )[:1000]
 
     print("📤 텔레그램으로 영상 및 복붙용 문구 전송 중...")

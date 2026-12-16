@@ -33,7 +33,7 @@ VOICE = "ko-KR-InJoonNeural"  # 남성: InJoonNeural / 여성: SunHiNeural
 TODAY_STR = datetime.datetime.now().strftime("%Y%m%d")
 OUTPUT_VIDEO = f"coin_shorts_{TODAY_STR}.mp4"
 
-RSS_URL = "https://news.google.com/rss/search?q=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8+OR+%EC%95%94%ED%98%B8%ED%99%94%ED%8F%90+OR+%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&hl=ko&gl=KR&ceid=KR:ko"
+RSS_URL = "https://" + "news.google.com/rss/search?q=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8+OR+%EC%95%94%ED%98%B8%ED%99%94%ED%8F%90+OR+%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&hl=ko&gl=KR&ceid=KR:ko"
 # ==========================================================
 
 W, H = 1080, 1920
@@ -86,7 +86,7 @@ def fetch_latest_headlines(limit=6):
 
 
 def get_gemini_model():
-    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={GEMINI_API_KEY}"
+    url = "https://" + f"generativelanguage.googleapis.com/v1beta/models?key={GEMINI_API_KEY}"
     res = requests.get(url, timeout=20)
     res.raise_for_status()
     models = [
@@ -108,7 +108,7 @@ def generate_script_with_gemini(btc_data, eth_data, headlines):
 
     print("🤖 Gemini로 오늘의 코인 숏폼 대본 및 업로드 문구 생성 중...")
     model_name = get_gemini_model()
-    url = f"https://generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={GEMINI_API_KEY}"
+    url = "https://" + f"generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={GEMINI_API_KEY}"
 
     news_text = "\n".join(f"- {h}" for h in headlines)
     prompt = f"""
@@ -313,13 +313,13 @@ def send_video_to_telegram(video_path, script):
     desc = script.get("upload_desc", "오늘 비트코인·이더리움 흐름과 핵심 뉴스 3가지를 40초 만에 확인하세요.")
     tags = script.get("upload_hashtags", "#비트코인 #이더리움 #코인뉴스 #가상자산 #코인시황")
 
-caption = (
+    caption = (
         f"🎬 {title}\n\n"
         f"{desc}\n\n"
         f"{tags}"
     )[:1000]
 
-    print("📤 텔레그램으로 영상 및 복붙용 문구 전송 중...")
+    print("📤 텔레그램으로 영상 전송 중...")
     url = "https://" + f"api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendVideo"
     with open(video_path, "rb") as video_file:
         res = requests.post(
@@ -418,7 +418,7 @@ def main():
     final_video.close()
     print(f"✅ 오늘의 코인 자동화 숏폼 완성: {OUTPUT_VIDEO}")
 
-    # 4) 텔레그램으로 MP4 + 복붙용 캡션 전송
+    # 4) 텔레그램으로 MP4 + 깔끔한 캡션 전송
     send_video_to_telegram(OUTPUT_VIDEO, script)
 
 

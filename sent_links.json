@@ -128,7 +128,9 @@
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1VKVXJtYWFBSjUwdllvNGNXNmc1cXFvYy1FUnZkckM0SERyOUFKcU5fanNCWGJYenduVG5YTHcxeFpaRFJxc01XcklCOGhtNkhPaXZMLXc0WDRlNVg4SzBSVjhJQ2wtM3k0ZmJ3TGpuekFFY0tEUDc0UXFJWU56ZGZWTnREYjJkZmhVaFJRSUJiYmJUR21ISjRGV2hId2xYNzV3QQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBody1fWFVHdGI4OTFtTlRial9nenMtZmN3MHVOQXBxQXNNSDVzZEU0eXZkNHg2a21zRGhNYnJGQWdaZklxZi1iYlNzU0NRLXRSbEtKand3RUZkekdDRU44WTZGMHpRdw?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01QU1oYVNZZ2lvVnhqcm91OExlRHdqdHJXblVfZlR0T19tLTRjb040RWhfdGxSUTdrcHNabzZFOWxfY3YzYmlkU2RmZk8tWmNI?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UR1FWaEtjdDVPLXFiTExQRWRSOHc5Ql9RTkhidEFBdmNOaHdsVS0zUXdfUjdMT2c0d1pqdmtXWlAyRmxWNWY0UkVObnl0NWlrM0ZxVnMzS3F1UDRsZWNTY2MyZ0Q4M1U?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UR1FWaEtjdDVPLXFiTExQRWRSOHc5Ql9RTkhidEFBdmNOaHdsVS0zUXdfUjdMT2c0d1pqdmtXWlAyRmxWNWY0UkVObnl0NWlrM0ZxVnMzS3F1UDRsZWNTY2MyZ0Q4M1U?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Vng0aHdnam9tNWptakdnb0VrUWExcjBBYmFnZUpLSkpMa3A5OVVwTEw5NmJlbG5EaXUtQk9ERE5CbW1RMW5NNFdNdUtPODYzcWJvQ2NITEliRDRLM19tb1prbUIwRkRxUXhiTA?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EdTVOTnNSTFEzVi01c0N2MlZuLVZ5QVJlSXZ1OHpTZmlVYnZPaXBraDhlYzFwenhVN2Vmb1EwQS1SU2Y5MGFfSUtDSUppdVdtOEM2OFpZUVVxV0NualkwRtIBeEFVX3lxTFBEdFg4VEFfWVE1djl3cXMtV0hFVjByX0kycmxEMlJIZUNWbE9LVGt5VVhPdF9DNE5VYm9CMlJkNWdUdnVoeUs0MTQzV3BzNnJzN0JTLVp1ZUN3MWNEMHlnd2xzdGgwLVJ5dHhrUGFSaTZyb09mc1pIeg?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1106,6 +1108,10 @@
     {
       "title": "비트코인 4만 5천 달러선 공방과 양자컴퓨터 보안 변수에 따른 시장 흐름 분석",
       "summary": "- 비트코인이 4만 5천 달러 부근에서 가격 회복과 조정을 반복하며 치열한 심리적 공방을 이어가고 있습니다.\n- 양자컴퓨터 발달이 기존 블록체인 보안체계에 미칠 영향이 시장의 새로운 화두로 부상하며 투자 변수로 작용하고 있습니다.\n- 보안 기술 대응력과 생태계 특성에 따라 이더리움과 리플 등 주요 알트코인들이 비트코인과 차별화된 움직임을 나타냅니다."
+    },
+    {
+      "title": "비트코인 네트워크 소멸 가능성에 대한 전문가 경고와 투자 시사점",
+      "summary": "- 비트코인 현물 ETF가 지나치게 성공하여 기관들이 물량을 독점하고 거래가 줄어들면 네트워크 유지 자체가 어려워질 수 있다는 분석이 제기되었습니다.\n- 블록 보상이 줄어드는 상황에서 거래 수수료마저 발생하지 않으면 채굴자들이 이탈하게 되어 보안과 생태계가 붕괴될 수 있다는 지적입니다.\n- 장기 투자자는 자산 가격의 흐름뿐만 아니라 비트코인이 실제 전송과 이용에 활발히 쓰이는지 여부를 핵심적인 가치 지표로 살펴야 합니다."
     }
   ],
   "last_briefing_slot": "2026-12-17-20"

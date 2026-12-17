@@ -114,7 +114,10 @@
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LNjlpOUtGYVl5VjNKakZSQ3NZOXROak1TNlJYeHI2UGZsbGZUVUwySnZQMjBGM1RiWldBYWhndWRJQ2pHUUFhUEN5MERQTmxsakFSVQ?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5QNEUwOFZUVjdpQk9ZcmtMX0ktN1o1WmFheXhYNnJ4eGt3czktbC1iLTRja2pxSzJrZlE4NDEwWUgwZmYydGFjSHpR?oc=5",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00S1dvWjJrZFdaalM2d1FQbDJuUjdvS2c2dk1uTlNvS1RGRldCQVNtVUpIN0YzYzZIeE9XS2JHVW1RRVoxekluSXN2LUMwNG5MYTVteTQ2ZWU5ZTVF?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mLTVYbk9XNmFGU3JZdG1NOGNXQVc0M2UxM3NTSFdoanl0YzJLMk1hWFM3eExYX25ybFkxRzVjeWxnTVpHVEdNemx4Q0xJS1pCOWRzaTRfcUVCVE45WHl2OUFkeDk?oc=5"
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mLTVYbk9XNmFGU3JZdG1NOGNXQVc0M2UxM3NTSFdoanl0YzJLMk1hWFM3eExYX25ybFkxRzVjeWxnTVpHVEdNemx4Q0xJS1pCOWRzaTRfcUVCVE45WHl2OUFkeDk?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Pbl9WZlhBS1dONkVzaEhvcmVxdEtjWFpzR0dablowMVVwTW02c2JDak1Qa0ZCNnM5d3hRUUhXQ2ZibmxjbGhDSEhn?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxObTFKcWc3UjNlNmlNNGVqZGtjZ2tSVVhJYWtDUjQzNXBGdlV5NDE3RjFLZG1icE9yRkhiSjRISHczdGt2a3YzeWVfMkpwdVRLTDhQYkVJd01HVGFVYXNXNktCdWJoRmtSYmd1dFRxd0VvSHBjX2dOTWs5VzVTcXRjcWp5T005UHhMd19ycUdYS1ZXcHkzNTlXbEtCV3dxR0NTVDd6eUhPUnFqcGRJZ0hGX2Fn?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2pwam1zbk9zTjEwal81Y0o4QUN1MDlnMjRhTWkteVlIRmJCNFFCakhtV1dmVjR2X3dDQkpKbEJGaHgybFZWQ1pRWEwzLXkzVmt2XzQyWWl5WlRva2E0N3ExNUI4d1BNYjJUUDlFckVGTjlZdFNWRlNSeEE4cVEtb0RFU1BST0JwYXlZeDBkRlV2QjZZZzlKUGdIV2RyRGZUMGJuZDkxQTNEc0pwUGtuamZKbVFaQjhINDVBOGNmcU4?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1052,6 +1055,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인 공포의 신호 등장에도 과거 사례는 강세 전환 암시",
+      "summary": "- 비트코인 시장에 단기 이동평균선이 장기 이동평균선을 하향 돌파하는 데드크로스가 발생하며 투자자들 사이에서 추가 하락에 대한 우려가 확산되고 있습니다.\n- 하지만 과거 통계에 따르면 이러한 부정적인 신호는 종종 시장의 바닥권을 형성하는 신호로 작용했으며 이후 오히려 강력한 가격 반등과 강세장으로 이어진 사례가 많습니다.\n- 투자자는 현재의 하락 신호를 단순한 위기로 보기보다 역발상적 관점에서 저점 매수 기회로 활용할 수 있으며 거시적 흐름을 살피며 장기적인 접근이 필요한 시점입니다."
+    },
+    {
+      "title": "비트코인 하락세, 3년 만에 알트코인 시장보다 더 큰 폭으로 기록",
+      "summary": "- 비트코인 가격이 최근 하락장에서 다른 가상자산들보다 더 가파르게 떨어지며 3년 만에 처음으로 시장 전체 평균보다 낮은 수익률을 보였습니다.\n- 과거 하락장에서는 비트코인이 상대적으로 안전자산 역할을 하며 버텼으나, 이번에는 대규모 매도 물량 출회 등으로 인해 방어력이 약화된 모습입니다.\n- 투자자들은 비트코인의 시장 지배력이 일시적으로 흔들리는 현상에 주목하며, 이를 시장의 구조적 변화나 추가 하락의 신호로 해석하며 주의를 기울이고 있습니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-17-20"
 }

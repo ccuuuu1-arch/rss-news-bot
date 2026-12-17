@@ -93,7 +93,10 @@
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zSTRfVjBKRHVzQ09KOXhJZDNIeE5pdzBtczhBblMxcU5FdHNka3gyZzlSdVdjMm01eWlNRUpVQVU2MWxCRTVqMWxjOWJKNFZlcVdTbzhwT1VZdUt1QlRWcEFSckVBSUV4N05xOXk4MUtYR28?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBbEE3NXBFcFNITUFkSXozMFlpUUxMRVd5dC0wTEtyMHFsdndjNGFDV1FVeWRtUmktZkFPQzFkTlJ0dWl0eDJiRTVGYk1JX2pR?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoMk5vZ2xxTXFYLXdYU2lKN21PUkpfMHphSEpEX1ZLdkdNWXZzeGFIUE02Y1k2eHRIMzkydGktY3MyWGF6SWQzMnZhMjFZemYzQVdycG9mQTl4N2ZPOFBaMWd0S2o?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5zd2YzUVJVUjlibUJpX080aWJocHBwanVjMjBOTE9pQU1uc2xfYkR4aTgtdHRPNTRyNXUtOUdRSnhjTkdXVm1jNWw5b19DczNYb3JpWFhPNGpmNHdWTlh2MEZpdzZXb2hMdU1yN1FtdXZVZw?oc=5"
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5zd2YzUVJVUjlibUJpX080aWJocHBwanVjMjBOTE9pQU1uc2xfYkR4aTgtdHRPNTRyNXUtOUdRSnhjTkdXVm1jNWw5b19DczNYb3JpWFhPNGpmNHdWTlh2MEZpdzZXb2hMdU1yN1FtdXZVZw?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBtZ3psT3c1Y2ZQLWsxMEg3bGJpOFBFWlN4YTgwUGpRN1VWSF9UM29mNzVySkNwTmd2NXJhcFJPN0hmTUoyRmZXaDltQzRVMV9XcEo4Q2JHbkx6d0pNeXNaV2thWEZOcFhQYmxYNkhnRXdGZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13STFkejBUbV9Ob1BWOXdNZ2xaVThQeUp6RmpjNExLRUJGeV9oLUZaS2xQSG5uUVBFM0pFMVpRZG9pMHdwQ0ROR1pvU1dxOG9ZRzh5UjRFX0YzaDjSAWBBVV95cUxORXNOLU1nZ2xBSGx5bzd0blNkcTVBdk0zV0dVbGFhS2Iyem43Y1FCc3Y3Z19aelJ3M1dWbXlJSFNJYjQyMzBVWjNORXVqdVludzhoNC1JRG9FZGd3RGd1LVM?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RRUNZSGt3ZHhVSXFRaTlJOXJSSnlvaWpWOXhGZXJLUXFab3lJOWN1QlJhSVB1TXFYVUFtYkd3X0lTNVM4QnhFVE5fT3V4VmJDUnZ4dHNabnc5SzFISm4yQWkxNA?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1030,5 +1033,16 @@
     "USDT-SOMI",
     "KRW-POLYX",
     "USDT-BREV"
-  ]
+  ],
+  "recent_news": [
+    {
+      "title": "중국 수학자, OpenAI 모델 활용해 비트코인 보안 알고리즘 공략법 제시",
+      "summary": "- 비트코인의 핵심 보안 기반인 타원곡선 암호 기술이 인공지능 발달로 인해 무력화될 수 있다는 취약성이 제기되면서 가상자산 전반의 보안 우려가 커지고 있습니다.\n- 중국 연구진이 오픈AI의 모델을 활용해 복잡한 수학적 난제를 해결하는 방식으로 기존 암호화 체계를 공략할 수 있는 이론적 근거를 제시했습니다.\n- 당장 실현될 가능성은 낮지만 AI가 블록체인 보안을 위협할 수 있다는 점이 확인된 만큼 향후 보안 기술 업데이트와 양자 내성 암호 도입 여부가 장기적 투자 핵심 변수가 될 전망입니다."
+    },
+    {
+      "title": "투자 심리 급랭하며 최악의 수익률 기록 중인 비트코인 현황",
+      "summary": "- 최근 비트코인이 주요 자산 중 가장 낮은 수익률을 보이며 투자자들 사이에서 기피 자산으로 인식될 만큼 가치가 급격히 하락했습니다.\n- 경기 침체에 대한 공포와 글로벌 거시 경제의 불확실성이 더해지면서 가상자산을 포함한 위험 자산에서 자금이 대거 유출되고 있는 상황입니다.\n- 단기간 내에 반등을 이끌만한 강력한 호재가 보이지 않아 투자자들의 불안감이 확산되고 있으며 신중한 시장 접근이 요구되는 시점입니다."
+    }
+  ],
+  "last_briefing_slot": ""
 }

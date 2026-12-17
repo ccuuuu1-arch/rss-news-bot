@@ -120,7 +120,9 @@
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2pwam1zbk9zTjEwal81Y0o4QUN1MDlnMjRhTWkteVlIRmJCNFFCakhtV1dmVjR2X3dDQkpKbEJGaHgybFZWQ1pRWEwzLXkzVmt2XzQyWWl5WlRva2E0N3ExNUI4d1BNYjJUUDlFckVGTjlZdFNWRlNSeEE4cVEtb0RFU1BST0JwYXlZeDBkRlV2QjZZZzlKUGdIV2RyRGZUMGJuZDkxQTNEc0pwUGtuamZKbVFaQjhINDVBOGNmcU4?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LaV9OYmUxX2JSaHlFYzZ4ckM2THdPSDZRc25LNEhyaWJXaUdrMXNObENhNkNQdHM0Y0tzT3FVSlR3ZDI0eGZPcE9jekhvUmQt?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ldnpya0phU1YwdjRhV3NXWm1UMjY0VmMxanJDM3F5dVBQV19IcmtGMkh0QzAxZi1uSHFVdHNnWS0zUXVRS3lPWm13?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE85ckhYallnUFh2Ti02SmtIMU1ia1VfMDRPLU9oMVlmRnZxa0s2WHhpNGRMaThYcW93Wm5hbWpDc19kZVJlaHV3TGQ0M0liQmRaU0Y3NVFiX0JVd0JDXzNOWFRULUYtakRUZkd1MlFIZ2w?oc=5"
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE85ckhYallnUFh2Ti02SmtIMU1ia1VfMDRPLU9oMVlmRnZxa0s2WHhpNGRMaThYcW93Wm5hbWpDc19kZVJlaHV3TGQ0M0liQmRaU0Y3NVFiX0JVd0JDXzNOWFRULUYtakRUZkd1MlFIZ2w?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03RkxheUdDNHdKLTdWRzBFNnJnOXdOVHlubWU3MENXQkFHWERrZ2prcG1DT1JUWDlPR3JwTzF5LTVILXo0R0dWRmRuVXBieFlxZFJ5Zkg3MlpOdENURW55YzFNN0VqRUE?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqdWthekR0ODhZQmp6RVR6bXhBYXozVUtyT0V6WVdDNGhSSXg1emloU2xGOUFiMjB3NU1LTzZrekExTEVKelpfWUtjR2dRWW5ldTUzaTRGTGF1UkU0NF8zSHd3aU1aZ0RnTWZiSDJIa2hEUmJMbG5sRUNwMA?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1074,6 +1076,14 @@
     {
       "title": "비트코인 신규 수요 진짜일까…데이터 내 숨은 경고",
       "summary": "- 비트코인 실현 시가총액이 상승하며 신규 자금 유입 신호가 나타나고 있으나 이는 주로 단기 투자자의 투기성 자산으로 분석되어 가격 변동성 위험이 큽니다.\n- 온체인 데이터상 신규 고래 지갑의 활동 증가는 순수한 신규 수요라기보다 기존 투자자의 자금 재배치나 ETF 관련 물량일 가능성이 있어 시장의 착시 현상을 주의해야 합니다.\n- 장기 보유자의 수익 실현 물량을 단기 투자자가 받아내는 과정에서 시장 과열 징후가 포착되고 있으며 이는 향후 급격한 가격 조정의 원인이 될 수 있습니다."
+    },
+    {
+      "title": "트럼프 관련 비트코인 기업 급락으로 투자자 29억 달러 손실 및 담보대출 리스크 확대",
+      "summary": "- 비트코인 관련 기업의 주가 급락으로 투자자들이 약 29억 달러 규모의 막대한 손실을 입었으며 시장 내 변동성 우려가 심화되고 있습니다.\n- 가상자산을 담보로 한 대출의 상환 부담이 급격히 늘어남에 따라 추가적인 자산 매각이나 강제 청산으로 이어질 수 있는 위험이 커진 상황입니다.\n- 정치적 이슈와 연계된 가상자산 관련주는 높은 불확실성을 동반하므로 투자자들은 담보 가치 하락에 따른 리스크 관리에 집중해야 합니다."
+    },
+    {
+      "title": "이번 비트코인 하락세, 2018년과 다른 인플레이션 변수가 핵심",
+      "summary": "- 유명 분석가 벤자민 카웬은 현재 비트코인 시장이 2018년 하락장과 달리 인플레이션이라는 강력한 거시 경제적 변수에 가로막혀 있다고 분석했습니다.\n- 과거에는 물가가 안정적이라 중앙은행의 유동성 공급을 기대할 수 있었으나 현재는 고물가로 인해 긴축 기조가 유지되면서 시장의 빠른 회복이 어려운 구조입니다.\n- 투자자는 단순한 과거 차트 비교보다는 인플레이션 수치와 금리 정책이 암호화폐 시장의 유동성에 미치는 영향을 우선적으로 고려하여 신중하게 접근해야 합니다."
     }
   ],
   "last_briefing_slot": "2026-12-17-20"

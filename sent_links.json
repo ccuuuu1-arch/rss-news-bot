@@ -125,7 +125,10 @@
     "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqdWthekR0ODhZQmp6RVR6bXhBYXozVUtyT0V6WVdDNGhSSXg1emloU2xGOUFiMjB3NU1LTzZrekExTEVKelpfWUtjR2dRWW5ldTUzaTRGTGF1UkU0NF8zSHd3aU1aZ0RnTWZiSDJIa2hEUmJMbG5sRUNwMA?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxUHU1dzVMbDRnd2Y2SDJoRXh5MTB0NnZRTEhkWGhnTDJiZEpsN1JyNllCWC1EZkpFcXFNeDhYVVRYWHpjUWJnT1NlN1kxbjd4QWRMczVYWG1UX1F2RVFNdi04UU12QQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kWFRVWG4tUGdzVHB0Y0c1cEd4Q1dWTnVzdDZvZmxTWHlUTmZQdm54bUc2QUp1N05IamRNQjdnTFRBUFFUbWhPUTR6cTVVajAxLWN1SWdYMkNaUkZFQWxzbm83MjlqUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1VKVXJtYWFBSjUwdllvNGNXNmc1cXFvYy1FUnZkckM0SERyOUFKcU5fanNCWGJYenduVG5YTHcxeFpaRFJxc01XcklCOGhtNkhPaXZMLXc0WDRlNVg4SzBSVjhJQ2wtM3k0ZmJ3TGpuekFFY0tEUDc0UXFJWU56ZGZWTnREYjJkZmhVaFJRSUJiYmJUR21ISjRGV2hId2xYNzV3QQ?oc=5"
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1VKVXJtYWFBSjUwdllvNGNXNmc1cXFvYy1FUnZkckM0SERyOUFKcU5fanNCWGJYenduVG5YTHcxeFpaRFJxc01XcklCOGhtNkhPaXZMLXc0WDRlNVg4SzBSVjhJQ2wtM3k0ZmJ3TGpuekFFY0tEUDc0UXFJWU56ZGZWTnREYjJkZmhVaFJRSUJiYmJUR21ISjRGV2hId2xYNzV3QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBody1fWFVHdGI4OTFtTlRial9nenMtZmN3MHVOQXBxQXNNSDVzZEU0eXZkNHg2a21zRGhNYnJGQWdaZklxZi1iYlNzU0NRLXRSbEtKand3RUZkekdDRU44WTZGMHpRdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01QU1oYVNZZ2lvVnhqcm91OExlRHdqdHJXblVfZlR0T19tLTRjb040RWhfdGxSUTdrcHNabzZFOWxfY3YzYmlkU2RmZk8tWmNI?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UR1FWaEtjdDVPLXFiTExQRWRSOHc5Ql9RTkhidEFBdmNOaHdsVS0zUXdfUjdMT2c0d1pqdmtXWlAyRmxWNWY0UkVObnl0NWlrM0ZxVnMzS3F1UDRsZWNTY2MyZ0Q4M1U?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1095,6 +1098,14 @@
     {
       "title": "비트코인 4만 5천 달러선 공방 및 양자컴퓨터 보안 변수에 따른 주요 가상자산 차별화",
       "summary": "- 비트코인이 4만 5천 달러 부근에서 가격 회복과 조정을 반복하는 가운데 시장의 심리적 저항선이 강하게 형성되고 있습니다.\n- 양자컴퓨터 기술 발전이 블록체인 보안에 미칠 영향이 새로운 투자 변수로 떠오르며 각 자산별 보안 기술력이 재조명받고 있습니다.\n- 이더리움과 리플은 비트코인과 다른 독자적인 가격 흐름을 보이고 있으며 기술적 신뢰도에 따른 자산 간 차별화 장세가 뚜렷해지고 있습니다."
+    },
+    {
+      "title": "비트코인 급락에도 미결제약정 사상 최고치 기록",
+      "summary": "- 비트코인 가격이 하락세를 보이는 상황에서도 선물 시장의 미결제약정 규모가 역대 최고 수준을 경신하며 시장의 높은 관심과 투기적 수요가 유지되고 있습니다.\n- 미결제약정의 증가는 시장 내 레버리지 비중이 상당히 높음을 의미하며 이는 작은 가격 변화에도 대규모 강제 청산을 유발해 변동성을 급격히 키울 수 있는 위험 요소입니다.\n- 투자자는 현재의 과열된 선물 시장 상황이 추가적인 가격 변동성을 초래할 수 있음을 인지하고 자산 보호를 위한 리스크 관리에 각별히 유의해야 합니다."
+    },
+    {
+      "title": "비트코인 4만 5천 달러선 공방과 양자컴퓨터 보안 변수에 따른 시장 흐름 분석",
+      "summary": "- 비트코인이 4만 5천 달러 부근에서 가격 회복과 조정을 반복하며 치열한 심리적 공방을 이어가고 있습니다.\n- 양자컴퓨터 발달이 기존 블록체인 보안체계에 미칠 영향이 시장의 새로운 화두로 부상하며 투자 변수로 작용하고 있습니다.\n- 보안 기술 대응력과 생태계 특성에 따라 이더리움과 리플 등 주요 알트코인들이 비트코인과 차별화된 움직임을 나타냅니다."
     }
   ],
   "last_briefing_slot": "2026-12-17-20"

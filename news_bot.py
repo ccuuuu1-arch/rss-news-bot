@@ -85,7 +85,18 @@ def get_working_models():
         and "image" not in m["name"].lower()
         and "thinking" not in m["name"].lower()
     ]
-    candidates.sort(key=lambda x: (0 if "2.5-flash" in x.lower() else 1, x))
+
+    def model_priority(name):
+        n = name.lower()
+        if "3.1-flash-lite" in n:
+            return (0, n)
+        if "3-flash" in n:
+            return (1, n)
+        if "2.5-flash" in n:
+            return (9, n)  # 404가 나는 2.5 계열은 맨 뒤로
+        return (2, n)
+
+    candidates.sort(key=model_priority)
     if not candidates:
         raise RuntimeError("사용 가능한 Gemini Flash 모델을 찾을 수 없습니다.")
 
@@ -102,14 +113,20 @@ def call_gemini(prompt, json_mode=False):
     last_err = None
     for model_name in get_working_models():
         url = f"https://generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={GEMINI_API_KEY}"
-        try:
-            res = requests.post(url, json=payload, timeout=45)
-            res.raise_for_status()
-            return res.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
-        except Exception as e:
-            last_err = e
-            print(f"⚠️ {model_name} 실패, 다음 모델 시도: {e}")
-            time.sleep(3)
+        for attempt in range(2):  # 429 발생 시 1회 대기 후 재시도
+            try:
+                res = requests.post(url, json=payload, timeout=45)
+                if res.status_code == 429:
+                    print(f"⏳ {model_name} 요청 한도(429) 초과, 20초 대기 후 재시도...")
+                    time.sleep(20)
+                    continue
+                res.raise_for_status()
+                return res.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+            except Exception as e:
+                last_err = e
+                print(f"⚠️ {model_name} 실패, 다음 모델 시도: {e}")
+                time.sleep(3)
+                break
     raise last_err
 
 

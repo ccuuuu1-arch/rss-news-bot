@@ -131,7 +131,9 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UR1FWaEtjdDVPLXFiTExQRWRSOHc5Ql9RTkhidEFBdmNOaHdsVS0zUXdfUjdMT2c0d1pqdmtXWlAyRmxWNWY0UkVObnl0NWlrM0ZxVnMzS3F1UDRsZWNTY2MyZ0Q4M1U?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Vng0aHdnam9tNWptakdnb0VrUWExcjBBYmFnZUpLSkpMa3A5OVVwTEw5NmJlbG5EaXUtQk9ERE5CbW1RMW5NNFdNdUtPODYzcWJvQ2NITEliRDRLM19tb1prbUIwRkRxUXhiTA?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EdTVOTnNSTFEzVi01c0N2MlZuLVZ5QVJlSXZ1OHpTZmlVYnZPaXBraDhlYzFwenhVN2Vmb1EwQS1SU2Y5MGFfSUtDSUppdVdtOEM2OFpZUVVxV0NualkwRtIBeEFVX3lxTFBEdFg4VEFfWVE1djl3cXMtV0hFVjByX0kycmxEMlJIZUNWbE9LVGt5VVhPdF9DNE5VYm9CMlJkNWdUdnVoeUs0MTQzV3BzNnJzN0JTLVp1ZUN3MWNEMHlnd2xzdGgwLVJ5dHhrUGFSaTZyb09mc1pIeg?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYzlyX0pBWU1WeU9hYlpNeGdOelZuSzFWSjczVFdaMEVZVHhVemVSc2ZZbWtRRk9ucmJmX0lQNTlOdHNXOFBqbEhzMmJZeXZjTU1JcHJPRThmNHFMVmx0RHRPWWJvX040a3dLOGdXQVJERlVlbFFTMm9rdGRYNHhmNQ?oc=5"
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYzlyX0pBWU1WeU9hYlpNeGdOelZuSzFWSjczVFdaMEVZVHhVemVSc2ZZbWtRRk9ucmJmX0lQNTlOdHNXOFBqbEhzMmJZeXZjTU1JcHJPRThmNHFMVmx0RHRPWWJvX040a3dLOGdXQVJERlVlbFFTMm9rdGRYNHhmNQ?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QNklsWGJIaWVCc0VnODNRYXZycFQ1QXNPT2pSYzhZVlJxVWJtclhzX24wNkt0ZHZwa3g2ZVZrZHNlSHA3eHV2LTZZRWd5U18zQzUxUzJJaVVrWVdkWTJiTmt3eWZRdVBHTF85MkNzTVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5vaVdzSE1sQ0ZOaloyY3EtVVZlNDVlS1RySDgzU01tUjJmTHlZREJNSUlhTFFKVV9sZ3h4R24tbE42R0VzcENVcTB3?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1113,6 +1115,14 @@
     {
       "title": "비트코인 네트워크 소멸 가능성에 대한 전문가 경고와 투자 시사점",
       "summary": "- 비트코인 현물 ETF가 지나치게 성공하여 기관들이 물량을 독점하고 거래가 줄어들면 네트워크 유지 자체가 어려워질 수 있다는 분석이 제기되었습니다.\n- 블록 보상이 줄어드는 상황에서 거래 수수료마저 발생하지 않으면 채굴자들이 이탈하게 되어 보안과 생태계가 붕괴될 수 있다는 지적입니다.\n- 장기 투자자는 자산 가격의 흐름뿐만 아니라 비트코인이 실제 전송과 이용에 활발히 쓰이는지 여부를 핵심적인 가치 지표로 살펴야 합니다."
+    },
+    {
+      "title": "비트코인, 미국 기술주 강세와 달러 약세 영향으로 2%대 반등 성공",
+      "summary": "- 미국 나스닥 중심의 기술주 상승이 위험자산 투자 심리를 개선하며 비트코인 가격 반등의 핵심 동력으로 작용했습니다.\n- 달러 인덱스 하락에 따른 달러 약세가 가상자산의 상대적인 가치를 높이며 가격 상승에 긍정적인 영향을 미쳤습니다.\n- 거시 경제 환경과 미 증시 흐름에 민감하게 반응하는 장세가 이어지고 있어 기술주와의 동조화 현상을 예의주시해야 합니다."
+    },
+    {
+      "title": "비트코인 6,212만 원 기록 및 가상자산 업계의 양자내성 보안 전환 가속화",
+      "summary": "- 비트코인이 6,200만 원대 가격을 유지하며 시장의 견조한 흐름을 지속하고 있어 투자자들의 주목을 받고 있습니다.\n- 양자 컴퓨터의 위협에 선제적으로 대응하기 위해 가상자산 업계 전반에서 양자내성 보안 체계로의 기술적 전환이 활발히 추진되고 있습니다.\n- 보안 기술의 진보는 디지털 자산의 장기적 안정성과 신뢰도를 높이는 요소로 작용하여 향후 투자 환경에 긍정적인 영향을 줄 것으로 기대됩니다."
     }
   ],
   "last_briefing_slot": "2026-12-17-20"

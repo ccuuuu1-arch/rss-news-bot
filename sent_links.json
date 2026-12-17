@@ -96,7 +96,10 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5zd2YzUVJVUjlibUJpX080aWJocHBwanVjMjBOTE9pQU1uc2xfYkR4aTgtdHRPNTRyNXUtOUdRSnhjTkdXVm1jNWw5b19DczNYb3JpWFhPNGpmNHdWTlh2MEZpdzZXb2hMdU1yN1FtdXZVZw?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBtZ3psT3c1Y2ZQLWsxMEg3bGJpOFBFWlN4YTgwUGpRN1VWSF9UM29mNzVySkNwTmd2NXJhcFJPN0hmTUoyRmZXaDltQzRVMV9XcEo4Q2JHbkx6d0pNeXNaV2thWEZOcFhQYmxYNkhnRXdGZw?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13STFkejBUbV9Ob1BWOXdNZ2xaVThQeUp6RmpjNExLRUJGeV9oLUZaS2xQSG5uUVBFM0pFMVpRZG9pMHdwQ0ROR1pvU1dxOG9ZRzh5UjRFX0YzaDjSAWBBVV95cUxORXNOLU1nZ2xBSGx5bzd0blNkcTVBdk0zV0dVbGFhS2Iyem43Y1FCc3Y3Z19aelJ3M1dWbXlJSFNJYjQyMzBVWjNORXVqdVludzhoNC1JRG9FZGd3RGd1LVM?oc=5",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RRUNZSGt3ZHhVSXFRaTlJOXJSSnlvaWpWOXhGZXJLUXFab3lJOWN1QlJhSVB1TXFYVUFtYkd3X0lTNVM4QnhFVE5fT3V4VmJDUnZ4dHNabnc5SzFISm4yQWkxNA?oc=5"
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RRUNZSGt3ZHhVSXFRaTlJOXJSSnlvaWpWOXhGZXJLUXFab3lJOWN1QlJhSVB1TXFYVUFtYkd3X0lTNVM4QnhFVE5fT3V4VmJDUnZ4dHNabnc5SzFISm4yQWkxNA?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XeXRyaEpIRVFhQXhmTHZQb0ttNXFzWDFZclc2R01MQ1BLTUY2MElvNkh1UHhzUXU2OXFub2pJUUNmRGwwY2x3S0NEVUVOc1ZFa2EzLXNsV3d6XzBQSTNIV2tPbDNMdw?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNkoxakpmT3ZjelhVZ3lCbUY2Rm9CTUNxbkZnWHk1eTI4TmM3YzJoTlItQXF2ZGgzb3UzTzJWOHpJT0RXbUF6NHBzakhVd2EwTVd1cE9iU3NUTFR1S0NDbW1hMVpWbXJPTFhDbHlSdGkybGtlUDdmd2dmM3NBUVh5SnlkdG5iaktoRkQ1Vg?oc=5",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTeEJIOXNCRzUxZVFrSGl0cEljRkNzeGFPYlJscUdzb0E5dVo4T3RwXzlHc0JjMWdTYnZn?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1042,6 +1045,14 @@
     {
       "title": "투자 심리 급랭하며 최악의 수익률 기록 중인 비트코인 현황",
       "summary": "- 최근 비트코인이 주요 자산 중 가장 낮은 수익률을 보이며 투자자들 사이에서 기피 자산으로 인식될 만큼 가치가 급격히 하락했습니다.\n- 경기 침체에 대한 공포와 글로벌 거시 경제의 불확실성이 더해지면서 가상자산을 포함한 위험 자산에서 자금이 대거 유출되고 있는 상황입니다.\n- 단기간 내에 반등을 이끌만한 강력한 호재가 보이지 않아 투자자들의 불안감이 확산되고 있으며 신중한 시장 접근이 요구되는 시점입니다."
+    },
+    {
+      "title": "비트코인 연초 대비 50퍼센트 급락하며 주요 자산 중 최악의 수익률 기록",
+      "summary": "- 비트코인 가격이 올해 초와 비교해 반토막 수준으로 폭락하면서 주식과 채권 그리고 금 등 주요 투자 자산군 가운데 가장 저조한 수익률을 보였습니다.\n- 글로벌 금리 인상과 긴축 재정 등 대외 경제 여건의 변화로 인해 위험 자산에 대한 투자 심리가 급격히 위축된 것이 주요 원인으로 분석됩니다.\n- 변동성이 극심해진 상황에서 가상화폐의 자산 가치에 대한 불확실성이 커진 만큼 투자자들은 리스크 관리와 포트폴리오 재점검에 유의해야 합니다."
+    },
+    {
+      "title": "비트코인 급락 현상의 원인 분석과 향후 투자 시장 전망",
+      "summary": "- 비트코인 가격이 예상치 못한 급락세를 보이면서 가상자산 시장 전반의 투자 심리가 크게 위축되고 변동성이 극대화되었습니다.\n- 미 연준의 금리 정책 변화와 같은 거시 경제의 불확실성과 대규모 청산 물량 발생이 이번 하락의 주요 배경으로 지목됩니다.\n- 추가 하락 가능성에 대비해 무리한 추격 매수보다는 리스크 관리에 집중하며 시장의 지지 구간 형성을 확인하는 신중한 접근이 필요합니다."
     }
   ],
   "last_briefing_slot": ""

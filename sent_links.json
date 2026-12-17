@@ -111,7 +111,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JX0ptbjhRbmx5MzNrQUxfY1haWVMxTkh4R2ppLWJwdFBuMjUwdUI5M1gtRmI3R0tZX2F4VHh1VlZJU1hicmRpVktHZ3RsV21w?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeXlGSHo0VmcxWFdIeFp2SXFNa1VxUkM5WDc3ODlrQ0FrV3VHcXJPdWd1NUtCRFpIQUdPWjE1X25FVl9wQWI3ZllPN1dOR0czeUxEbFhvRVZIRWVENkZQblFSYjFMUkNWNm82TllDWVRWYWZZNVFMSGV1eEVkaWxidw?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OTGZuWHU4aVcyYlU2RjYycDVCWnk3eXdTTG02TXB3U0hiUHVuRW5QeDluTWhhOWg4SmhaWm5kaWQxcXZFNzJQVjZ4U1JEbDZQamowZWx1ZGdVdVM1X1B4ZzROZTUzN1NOdFNjUTJOZ2U?oc=5",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LNjlpOUtGYVl5VjNKakZSQ3NZOXROak1TNlJYeHI2UGZsbGZUVUwySnZQMjBGM1RiWldBYWhndWRJQ2pHUUFhUEN5MERQTmxsakFSVQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LNjlpOUtGYVl5VjNKakZSQ3NZOXROak1TNlJYeHI2UGZsbGZUVUwySnZQMjBGM1RiWldBYWhndWRJQ2pHUUFhUEN5MERQTmxsakFSVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5QNEUwOFZUVjdpQk9ZcmtMX0ktN1o1WmFheXhYNnJ4eGt3czktbC1iLTRja2pxSzJrZlE4NDEwWUgwZmYydGFjSHpR?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00S1dvWjJrZFdaalM2d1FQbDJuUjdvS2c2dk1uTlNvS1RGRldCQVNtVUpIN0YzYzZIeE9XS2JHVW1RRVoxekluSXN2LUMwNG5MYTVteTQ2ZWU5ZTVF?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mLTVYbk9XNmFGU3JZdG1NOGNXQVc0M2UxM3NTSFdoanl0YzJLMk1hWFM3eExYX25ybFkxRzVjeWxnTVpHVEdNemx4Q0xJS1pCOWRzaTRfcUVCVE45WHl2OUFkeDk?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1049,31 +1052,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "비트코인 시장 극단적 공포 단계 진입 및 인공지능 기술 결합에 대한 주목",
-      "summary": "- 가상자산 시장의 심리 지표가 극단적 공포 수준을 기록하고 있으나 전문가들은 이를 일시적인 현상으로 보고 시장의 과잉 반응을 경계하고 있습니다.\n- 보안을 위협하는 양자컴퓨팅 기술보다는 현재 블록체인 생태계의 효율성을 높이고 새로운 가치를 창출하는 AI와의 융합에 더 큰 투자 가치가 있습니다.\n- 투자자는 단기적인 시장 공포에 휩쓸리기보다는 AI 기술을 활용한 네트워크 고도화와 실질적인 사용성 확대라는 본질적인 성장 동력에 집중해야 합니다."
-    },
-    {
-      "title": "금리 전망에 민감해진 비트코인과 새로운 거시 변수 AI의 영향",
-      "summary": "- 비트코인이 금리 인하 기대감 등 거시경제 지표에 민감하게 반응하며 위험자산으로서의 성격이 더욱 뚜렷해지고 있습니다.\n- 인공지능(AI) 산업의 급격한 성장이 전력 수요와 인프라 경쟁을 유발하며 비트코인 채굴 환경 및 시장 흐름의 새로운 변수로 부상했습니다.\n- 투자자는 단순한 수급 상황을 넘어 금리 정책과 기술 혁신이라는 거시적 관점에서 가상자산 시장의 변동성을 분석해야 합니다."
-    },
-    {
-      "title": "비트코인과 이더리움 일주일간 5~7퍼센트 하락 및 미국 현물 ETF 순유출 발생",
-      "summary": "- 비트코인과 이더리움 가격이 지난 한 주 동안 5에서 7퍼센트가량 하락하며 가상자산 시장 전반의 조정세가 뚜렷하게 나타나고 있습니다.\n- 미국 내 비트코인 및 이더리움 현물 ETF에서 동반 자금 순유출이 발생하며 기관 투자자들의 수요 둔화와 심리 위축이 확인되었습니다.\n- 주요 가상자산의 가격 하락과 ETF 자금 이탈이 동시에 진행됨에 따라 투자자들은 단기적인 추가 하락 가능성을 염두에 둔 신중한 접근이 필요합니다."
-    },
-    {
-      "title": "비트코인 시장 극단적 공포 단계 진입, 양자컴퓨터보다 AI 융합에 주목할 시점",
-      "summary": "- 현재 비트코인 투자 심리가 급격히 위축되며 극단적 공포를 나타내고 있으나 이는 시장의 과매도 상태를 시사할 수 있습니다.\n- 장기적 위협인 양자 컴퓨팅에 대한 막연한 우려보다는 블록체인 생태계를 실질적으로 확장할 인공지능 기술과의 결합에 더 집중해야 합니다.\n- 인공지능 기술이 가상자산 산업의 새로운 성장 동력으로 자리 잡으면서 관련 프로젝트들이 투자자들의 핵심 관심사로 부상하고 있습니다."
-    },
-    {
-      "title": "비트코인 2주 만에 26퍼센트 급락하며 3년 만에 알트코인보다 큰 하락폭 기록",
-      "summary": "- 비트코인 가격이 최근 2주 동안 26퍼센트나 하락하며 암호화폐 시장에 큰 충격을 주고 있습니다.\n- 통상 하락장에서 알트코인보다 높은 방어력을 보이던 비트코인이 이번에는 3년 만에 처음으로 알트코인보다 더 많이 하락하는 이례적인 현상이 나타났습니다.\n- 시장 대장주인 비트코인의 급락은 암호화폐 시장 전반의 투자 심리 위축과 불확실성을 가중시키고 있어 투자자들의 신중한 접근이 필요합니다."
-    },
-    {
-      "title": "인기 검색 코인 톱15 비트코인 소폭 상승과 낫코인 젠레이어 급등",
-      "summary": "- 비트코인이 소폭 상승하며 가격 안정세를 유지하는 가운데 특정 알트코인을 중심으로 한 순환매 장세가 나타나고 있습니다.\n- 낫코인이 69%, 젠레이어가 58% 이상 폭등하며 검색 상위권에 올랐으며 이는 단기 수익을 노리는 투자자들의 높은 관심을 반영합니다.\n- 대장주인 비트코인의 완만한 흐름 속에서 개별 호재나 테마를 가진 코인들의 변동성이 극대화되고 있으므로 주의 깊은 시장 모니터링이 필요합니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-17-17"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-17-20"
 }

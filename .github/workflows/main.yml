@@ -6,7 +6,7 @@ on:
   workflow_dispatch: # 수동 테스트 실행 버튼 활성화
 
 permissions:
-  contents: write # sent_links.json 저장 권한
+  contents: write # sent_links.json 및 브리핑 이미지 저장 권한
 
 jobs:
   run-bot:
@@ -21,7 +21,9 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: |
+          sudo apt-get update && sudo apt-get install -y fonts-nanum
+          pip install -r requirements.txt pillow
 
       - name: Run news bot
         env:
@@ -30,6 +32,8 @@ jobs:
           CHAT_ID: ${{ secrets.CHAT_ID }}
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: python news_bot.py
 
       - name: Save state
@@ -37,5 +41,8 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add sent_links.json
-          git diff --staged --quiet || git commit -m "Update sent_links.json"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "Update sent_links.json"
+            git pull --rebase origin main
+            git push
+          fi

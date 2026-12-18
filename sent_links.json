@@ -136,7 +136,10 @@
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5vaVdzSE1sQ0ZOaloyY3EtVVZlNDVlS1RySDgzU01tUjJmTHlZREJNSUlhTFFKVV9sZ3h4R24tbE42R0VzcENVcTB3?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaV9Mb3lYRW9reWRDaVlaVEVUd0hMa2JJamh5MWhyaWxhZk5qa3VNbzFId0ItZHBnVkZ0M0tQOXJ0eHo3dTF5ZXBmeVh4dnhVMFVQQnptR2V0V09FZUdPeVN6LVJQY2REMldWSUR0b3B0c2JqeGY4WFVxQ2RXWFJxMtIBlAFBVV95cUxQdDRLX05HQXBOd2czRjVublg2ZzVnUGo4NUdfN2g5TG1oT29hUDBLdXlsNUJhX0h2RWNLcFkyZUFfUVFlaVBPOVZkTmlBdTNfVldJdDFTb1BUWkNlVVZvNmNQOE4wX3E4ZlllQWdRR1BoUFF6UVc4ZHBuTHVIMWNNMHA2YlpIdF9fV1JxN2RKSlZzVHZa?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ham1hX1Vja0VKQmlwZHY2MU80U1NHRE5DOUowWDQ3Ni1XaTIyNk1iMUI5Z0JJQzhFbDhUSlhhbDlvNDl3Nlc3eXZNdFgxQnIw?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0JzaGtVYlJGMTJqay00cnE2bnUtY3VrallmRGRnQlRpM2FicGlSU01ORHpRV2YzQ2VXc2NDRmVpcGl4dHFieVNXU2ttRWpBVnBNZlVJT2oxYTlVeXVYZlZWeGNlbFVyMGo5dndiVXNfY1JMeDMwS1pORVY3NjdfVNIBlAFBVV95cUxNV21YUG1ZeHU0LXpyVTlyYk4tTmg2a3pqQnZMcjJPbTZDMnc3ZGRBRGF1Wkc3VnhjY0o5emRKZDNLNmd4NlNMeDNWSldHNTVJSHhQVDloclQ2VXZRTDRUdGNBdjZGQXRJak14QldrSXZHQlFlZFI0WXY1aTBmUTJGZ09jZEkxYlI4Y0NKem1ueld2UFB6?oc=5"
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0JzaGtVYlJGMTJqay00cnE2bnUtY3VrallmRGRnQlRpM2FicGlSU01ORHpRV2YzQ2VXc2NDRmVpcGl4dHFieVNXU2ttRWpBVnBNZlVJT2oxYTlVeXVYZlZWeGNlbFVyMGo5dndiVXNfY1JMeDMwS1pORVY3NjdfVNIBlAFBVV95cUxNV21YUG1ZeHU0LXpyVTlyYk4tTmg2a3pqQnZMcjJPbTZDMnc3ZGRBRGF1Wkc3VnhjY0o5emRKZDNLNmd4NlNMeDNWSldHNTVJSHhQVDloclQ2VXZRTDRUdGNBdjZGQXRJak14QldrSXZHQlFlZFI0WXY1aTBmUTJGZ09jZEkxYlI4Y0NKem1ueld2UFB6?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZWNXMEhGSXdDb0pCZjQ2LS11NzdoRDdnOVh6LWp6Y1ZRcFJobmNtYjJUcTY4X1dQZDVON1RFaW5tOEVITkQ1N3BiOGFIM2FhZjNGSlM0dDVTMVUtX2hmOUUwQzBHZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5idHVyTHM1NVRlazJiX1VrQmdfcDVZczRMVDJUd09aekw1bjRvSndDNll2RnJHTkpYTWJiTGtkeHhSOHlybXZRQU9yQ1ljeVRBcnV2Q1FiQS1DRXVrNnRLNndaRnYtSDdy?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9mRFVFeXpaZE1GblBrYVhBQVhPZ08yUFJPWjY0VnM5anhGbXlJYXFGUE9JZG1Cb2xuYVlWRU41SUJTYmNZQzJWX0NQVnBEb0dfVzhXWV9WN00xSTB5b21SSWV6aVVqTFRZcHdremxQMDMxUQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1074,6 +1077,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인 4.10% 상승하여 4만 6천 달러 돌파",
+      "summary": "- 비트코인 가격이 4% 이상 급등하며 4만 6천 달러 선을 넘어섰습니다.\n- 주요 가상자산 시장의 매수세가 강해지면서 단기적인 상승 모멘텀이 강화되는 모습입니다.\n- 투자자들은 이번 돌파를 기점으로 추가적인 시장 상승 여력을 확인하며 대응 전략을 검토할 필요가 있습니다."
+    },
+    {
+      "title": "비트코인 개발자 10인, 암호 해독 우려에 521비트 전환 제안",
+      "summary": "- 비트코인 핵심 개발자 10명이 양자 컴퓨터의 암호 해독 가능성에 대비해 기존 256비트 암호 체계를 521비트로 업그레이드할 것을 제안했습니다.\n- 이번 제안은 미래의 보안 위협으로부터 비트코인 네트워크의 자산 안전성을 선제적으로 확보하려는 기술적 대응의 일환입니다.\n- 암호 체계 변경은 비트코인의 보안성을 한 단계 높이는 조치로, 향후 장기적인 네트워크 신뢰도와 투자 가치 유지에 긍정적인 영향을 줄 것으로 기대됩니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-18-08"
 }

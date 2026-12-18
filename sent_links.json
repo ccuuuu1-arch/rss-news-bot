@@ -146,7 +146,10 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRRVhuQlpIQ190THlCSEp1bDR0akRqOXpsR0IycWVYRjVNSzgyaldjdFNXMjc1S1Zac1JnY2lGOFJidVBXZHhFdEtZenhKR1lUZFHSAVNBVV95cUxPZlJvX0pWdnZFZklPcC1Ucks2Q0VqelhBYUNENTd2V0RNQS11Yzl6ekdPNXFzSkRrUmxjWFBZdDdrSm9vX24zTVlPeU9sem1LbzY4dw?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GYnA4MjlhZlowTmNWR2ZoTEtZWF9BbzEwU28tdE5UVUhkaUpTNkdSY1VSQ3BVSEFMWXE4SWo2MkpkQjVoTHozXzNXYndJaU5MSG03eHlyY3JfQS1yLWVwdklzTlJlYTM5bzlFUg?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rYTFlT2tpVGJJZ3R5WjZtZm9oMzYtbnR4Vjh4Wk1GWUZfdFoybE9vYjBDSGhGWTVsa0FJOEY4VUFrbk1Tem1WTlBhM2RjTV96eGpWcEwtRjFWaW4ybmZPVjBTQ3JuS1hZRGl0RnI0ZjDSAXRBVV95cUxNNVFzX0xYS2pqZGlRNDdWUElEYW1mVlVjd0oyUnlOcEV0ZjRoWkhTR2NKbG1pM2s2LUk4U0RpVG9weERzMkVGQThESzBGTWN4UDE5OVU0T2hoY3lmSFBUNy1hN3owZ0c1NDlXZVdINFlPSzhaeg?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE16d2NWbmE0TGd6MzJrWnpUQmNTdmZlQkpVZ0U5cTg0TENZSnBXZUIxanhlYXNSTVJDSzY4bllNd0szd185TV9XRF8tT1Npa010eDhpZWs0OXdKVmdTVk83UDNXQ01xLVJqSkpkdHcxRXJ1Zw?oc=5"
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE16d2NWbmE0TGd6MzJrWnpUQmNTdmZlQkpVZ0U5cTg0TENZSnBXZUIxanhlYXNSTVJDSzY4bllNd0szd185TV9XRF8tT1Npa010eDhpZWs0OXdKVmdTVk83UDNXQ01xLVJqSkpkdHcxRXJ1Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcUZRckNFdXVvaVllbWctOHo1VExETG9zd25aTnFuaTdTRVBPejg0VXR2UHRxYktDWFVyX2ZPTXFFNzZqdmRlLTkzdHNZQTZra19ORV9zaEFhUEZYTjJtcV9abklkR0hURmNWcnpGd2NyVHBqaUM2R1Y0MlptTFRvc29oZw?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvUDJwQkV6Z0pDbUxtRDRnRTRmOUdhMGhJVGhIeXlWOTlsNEZ2UDRUZzNoSGZWRFFtdzZnZVNyemlTMUFDOHJVUUItVEc0WDR0ZUtyaklMZEgxTW1ZWXhEckw3ZjdncDU0V0VLcF96Y21kU00?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BN2gxQVRxUHZneTRzTWt0WlphaUtmU0Jzd1dhemRFblJmY29ydEo1aThRRE9vYXBjWTlsbFZEdHdjaGRHMU5OcXdZUl9uYUN3X1RFS0ZUbExzYmxBZU9NWmkzaE9PUmNZMUJOSQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1084,6 +1087,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인 4만 5,000달러 하회…위험자산 투자 심리 위축으로 주간 하락세 예상",
+      "summary": "- 비트코인 가격이 4만 5,000달러 선을 회복하지 못하고 횡보하며 약세를 보이고 있습니다.\n- 시장 전반의 위험자산 선호 심리가 약화되면서 투자자들의 관망세가 짙어지고 있습니다.\n- 단기적인 상승 모멘텀 부재로 인해 이번 주는 전반적인 하락 흐름이 지속될 가능성이 높습니다."
+    },
+    {
+      "title": "북한 해커, 올해 80억 달러 규모 디지털 자산 탈취로 역대 최대 피해 기록",
+      "summary": "- 북한 연계 해킹 조직이 올해 탈취한 디지털 자산 규모가 80억 달러에 달하며 사상 최대치를 경신했습니다.\n- 가상자산 거래소와 관련 인프라에 대한 보안 위협이 급증함에 따라 관련 분야의 보안 투자가 불가피한 상황입니다.\n- 이번 사태로 디지털 자산의 안정성과 규제 강화에 대한 목소리가 높아지면서 업계 전반의 리스크 관리 비용이 증가할 전망입니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-18-11"
 }

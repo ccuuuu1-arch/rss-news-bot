@@ -153,7 +153,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zZEdZVHc1Vi1qY0FzdFZJb2pnV092QlJzM29WR01tcm5mbnljbFBZUU1WU0l1NXJRaUlCYzhObFVfTEEyd19fMExmRG9DSE8yenk1RXkwVDJzeGZaS0pnWTZ4M183eDA?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veDJCb3lkZ0NrYWFlZ2JYa1ZyUDg4VmdGVl9ybXNhcU9ZOG9tOU9EUnVxdmZtdVJtbmtsaGRxWGtpNmFIYWQ4Slg2bWxnaWFSTTdPSFhWZkR5Vk3SAWBBVV95cUxPOWhxb0dheF9vdUJ4dHBTRzFqeWRudGRoV2lkSGpWUUN0dldzOE53bzJ3dktsLW5IOW1wdUViY08zX0h0ajNsSlBGaFVXaDNIR0ZUVE9PVWFDbVBkZ01kOXg?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkV3FsVldxQWktejVOb0VFenpxQ3dtY1hEMXVHMzhnaENwV1lRaG02S3VMcC1VeGx2QXFlTlBQekt2RzRMcE02UXBLd2JZakdZWUx0dENsb0l2R1BQeXNqLUZibkFWWFU?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdng5R3R5Ql94M0dkUHlWZXdiRTNUckdrYjA0YmRBMGtocmUzWkRoWlUwZWtGY3VuQVVhbHFpZGhyS3lCVi1LdkZtNV9LdDR6WWxjZGFRN2tCVkdWMFNIcmNLM2IxTzM0NEhKWnVVSTJUcUVxdW1CNHJ3QXl6cFl4QndZQUpHRy1WTzV4b1Z3?oc=5"
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdng5R3R5Ql94M0dkUHlWZXdiRTNUckdrYjA0YmRBMGtocmUzWkRoWlUwZWtGY3VuQVVhbHFpZGhyS3lCVi1LdkZtNV9LdDR6WWxjZGFRN2tCVkdWMFNIcmNLM2IxTzM0NEhKWnVVSTJUcUVxdW1CNHJ3QXl6cFl4QndZQUpHRy1WTzV4b1Z3?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UR3R1RUVzUTlxSmtjVGtGQ2YwYnhMZWkyQTZxUjJhZlNFOVNPS1MyRzFPU2NfbXRjbWhCUmJ1UjFzdTA3N2dWdFFaSHJybFM3?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMGdtWjBwRlFFS2t4enA3c250V2NjcVBickJmdThxSXNPTUdCTEFmemM0dGoySmVOYnJrTU9oY2ExU3lLQmxjajI0MW5ua1FDMlZ3bEg1ajJ5blR1Tlp4YUpJTkVRRmJzeXFCYzZ3d9IBZkFVX3lxTE5hc1ZZdWxwY0Jqdzh1LTljRW40eWxLckFsOFphVkJiNVZMcmh0MDhET2NvSHE4ZFphc3NjczlxNGEzbjROOVNySmdNSlV5S283SktPN0JOX3BNQ3FONVhjMkowSnZrdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zSnl6S1FCRUVCSmt5M0pXampBb0hWQV83LUxLSHREbHFodUdXb0ZaYWxZdGRtWWZqQy1wQmZSdHBtMVM4X1dxMk1oQklkSkNOZG54alpxS1NzdGRuazhsbQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1091,6 +1094,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "올해 디지털자산 해킹 피해 역대 최대 외",
+      "summary": "- 올해 가상자산 시장에서 발생한 해킹 피해액이 사상 최대치를 기록하며 투자자 보호와 보안 시스템 강화가 시급한 과제로 떠올랐습니다.\n- 반복되는 사이버 공격은 디지털 자산의 신뢰도를 저해하는 주요 요인이 되고 있어 관련 프로젝트의 보안 역량 확인이 필수적입니다.\n- 시장 변동성이 큰 상황에서 보안 사고 리스크가 투자 수익률에 직접적인 영향을 미칠 수 있으므로 투자 시 각별한 주의가 요구됩니다."
+    },
+    {
+      "title": "알트코인보다 큰 하락세 보이는 비트코인, 향후 전망 불투명",
+      "summary": "- 최근 비트코인이 주요 알트코인들보다 더 가파른 하락세를 보이며 투자 심리가 크게 위축되고 있습니다.\n- 시장 변동성이 확대되면서 비트코인의 단기적인 가격 흐름에 대한 불확실성이 커지고 있습니다.\n- 투자자들은 현재의 하락세가 일시적인 조정일지, 혹은 본격적인 약세장의 시작일지를 두고 신중한 대응이 필요한 상황입니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-18-14"
 }

@@ -159,7 +159,10 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zSnl6S1FCRUVCSmt5M0pXampBb0hWQV83LUxLSHREbHFodUdXb0ZaYWxZdGRtWWZqQy1wQmZSdHBtMVM4X1dxMk1oQklkSkNOZG54alpxS1NzdGRuazhsbQ?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lQVlmSVhVaXFyN1FNbTBWdzNmcE80WGgyUzU0aXJocHVwcW4xdTJWd0dWZ19OaDQybmNJSFZrcXpvYzFoVmY0bS1R?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9zakNpX0JXeGFfMEZJNmhsa3pZS0Z1QjZIVEFaRHVMTnJ5MC05RjlYLXB6WF8wWGttUklyTGVqMzdsLXdTaTZUamRaTEpoRXFBX01TY2xrSDVhY004dHZHNXFPam9MdlBPdDB0c3lSWm5Ndw?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wVXV0R1hPNmdKSjRfOV8zeG1nSnlQMFc2UFN4U0hRclBUOWlGZjV2SzUtb0JZY3NrNWF4ZHlVZm1BQkI0WnRJWjdvTU40bW1vSWE3ZnlqMG0xWDNNU3JSY2pMZWc1TFpf0gFuQVVfeXFMTWlfYW94Zl94Nk54MEVkM0ZkN3ZYU294Tm52WDBCZm5rNlhUN040RUJ5WGlOV3RVNXVST2o1NHR5QTJKcXVybDN4SGNvbGlXZHJoNDhBeWJPUWZSdkg1RjdZTE5CdFI4Yi15eUNLNnc?oc=5"
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wVXV0R1hPNmdKSjRfOV8zeG1nSnlQMFc2UFN4U0hRclBUOWlGZjV2SzUtb0JZY3NrNWF4ZHlVZm1BQkI0WnRJWjdvTU40bW1vSWE3ZnlqMG0xWDNNU3JSY2pMZWc1TFpf0gFuQVVfeXFMTWlfYW94Zl94Nk54MEVkM0ZkN3ZYU294Tm52WDBCZm5rNlhUN040RUJ5WGlOV3RVNXVST2o1NHR5QTJKcXVybDN4SGNvbGlXZHJoNDhBeWJPUWZSdkg1RjdZTE5CdFI4Yi15eUNLNnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50dFFCZnlzXzBiNHpmR19WNzNpU0RrUXZZcnVEQ1NQU2RjRkdocFhta0w4bnVnbHc1Qnhkenc5c2RaWVowVUlRLU9tVmJ3Vm5hNWdaQUwwLUlhc0R2WFpVaE92V21wcDQ?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMi1vOEcySFlOT1Bjd0w0WHJZUXdMQVMySi1iQ2ZjYXpaZ1p4S2VKSk1iVDFLQ0FLaGF4Z3NPVmxkSUhWQmhNSzNFaTNZcmN3RlFsc2tYZjA4aXZVdWJjQmpGNkpfXzg3UHNTdTlHV2dkVUhUUTJlTkV2cldCQUEtVXgxNFJncHk2V0R0UHJXQk01cnh2amVIMWNRY3A2VVlSZ1Rkb1ByOWx0NVlrS2xOWkxn?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tbWwzMlFSZDFxeDhjT3ZrZUFqYUJVU1JlNnJwV0Q3VUlickYxNVJTRWVBZG5qaGY4LTFISDNIS3ZxNDNFTXIzTi1kZlJhM3J1bGVmb3V3X0FYX185LWRxeC1tbTZPSzg1cFk5Ug?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1097,6 +1100,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인 개발자들, 양자컴퓨터 보안 위협 대비를 위한 웨이스톤 제안",
+      "summary": "- 비트코인 네트워크가 미래의 양자컴퓨터 공격에 따른 암호화 해독 위험을 방지하기 위해 새로운 보안 프로토콜인 웨이스톤을 도입하고자 합니다.\n- 이번 제안은 비트코인 주소의 보안을 강화하고 양자 내성 암호 기술을 적용하여 장기적인 네트워크 안전성을 확보하는 것이 핵심입니다.\n- 기술적 업데이트를 통해 비트코인의 자산 가치를 보호하고 시스템 신뢰도를 높임으로써 자산의 지속 가능성을 강화하려는 움직임으로 풀이됩니다."
+    },
+    {
+      "title": "북한 해커의 가상자산 탈취액 80억 달러 달성, 전 세계 피해의 86% 차지",
+      "summary": "- 북한 해커 조직이 전 세계 가상자산 해킹 피해액의 86%에 해당하는 80억 달러를 탈취하며 가상자산 시장의 최대 보안 위협으로 부상함.\n- 해킹을 통한 불법 자금 확보가 북한의 주요 자금원 역할을 하고 있어, 관련 프로젝트와 거래소 이용 시 보안 리스크가 매우 높은 상황임.\n- 투자자들은 가상자산 보관 플랫폼의 보안 체계를 철저히 검증해야 하며, 북한발 해킹 리스크가 시장 변동성을 유발할 가능성에 대비해야 함."
+    }
+  ],
   "last_briefing_slot": "2026-12-18-17"
 }

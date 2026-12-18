@@ -162,7 +162,10 @@
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wVXV0R1hPNmdKSjRfOV8zeG1nSnlQMFc2UFN4U0hRclBUOWlGZjV2SzUtb0JZY3NrNWF4ZHlVZm1BQkI0WnRJWjdvTU40bW1vSWE3ZnlqMG0xWDNNU3JSY2pMZWc1TFpf0gFuQVVfeXFMTWlfYW94Zl94Nk54MEVkM0ZkN3ZYU294Tm52WDBCZm5rNlhUN040RUJ5WGlOV3RVNXVST2o1NHR5QTJKcXVybDN4SGNvbGlXZHJoNDhBeWJPUWZSdkg1RjdZTE5CdFI4Yi15eUNLNnc?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50dFFCZnlzXzBiNHpmR19WNzNpU0RrUXZZcnVEQ1NQU2RjRkdocFhta0w4bnVnbHc1Qnhkenc5c2RaWVowVUlRLU9tVmJ3Vm5hNWdaQUwwLUlhc0R2WFpVaE92V21wcDQ?oc=5",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMi1vOEcySFlOT1Bjd0w0WHJZUXdMQVMySi1iQ2ZjYXpaZ1p4S2VKSk1iVDFLQ0FLaGF4Z3NPVmxkSUhWQmhNSzNFaTNZcmN3RlFsc2tYZjA4aXZVdWJjQmpGNkpfXzg3UHNTdTlHV2dkVUhUUTJlTkV2cldCQUEtVXgxNFJncHk2V0R0UHJXQk01cnh2amVIMWNRY3A2VVlSZ1Rkb1ByOWx0NVlrS2xOWkxn?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tbWwzMlFSZDFxeDhjT3ZrZUFqYUJVU1JlNnJwV0Q3VUlickYxNVJTRWVBZG5qaGY4LTFISDNIS3ZxNDNFTXIzTi1kZlJhM3J1bGVmb3V3X0FYX185LWRxeC1tbTZPSzg1cFk5Ug?oc=5"
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tbWwzMlFSZDFxeDhjT3ZrZUFqYUJVU1JlNnJwV0Q3VUlickYxNVJTRWVBZG5qaGY4LTFISDNIS3ZxNDNFTXIzTi1kZlJhM3J1bGVmb3V3X0FYX185LWRxeC1tbTZPSzg1cFk5Ug?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iWjJjRl9BTHY3M0Y3YmRBX3FZMjBUUF82dnRiZ0dzQy1UVVVOTFdkMUxHY3BXNFIwcjE1dUxMeGhJSkZLbmc5N1lB?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54aWVtVkR2R3NiMXVna25fN1J6cno3Q0xmemtvVXFRdkk0SzA1RVlQSUMzbmcwRnFtc0JKUEtYQUJNbEZKWEFRVzNCZ3N1akJ1blNVcGtiOWM0QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16bFRlNS1DbU9fUHJ0d0hCMHdWcUVxbG1uX1g0RTk3NmtRQkpVaFZ4SXhZOUdnQjVxS2FHMTdEckJLTGRUQm1iOXQ2S2tEUDl5MTU4WllIX0pfNFpl?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1108,6 +1111,14 @@
     {
       "title": "북한 해커의 가상자산 탈취액 80억 달러 달성, 전 세계 피해의 86% 차지",
       "summary": "- 북한 해커 조직이 전 세계 가상자산 해킹 피해액의 86%에 해당하는 80억 달러를 탈취하며 가상자산 시장의 최대 보안 위협으로 부상함.\n- 해킹을 통한 불법 자금 확보가 북한의 주요 자금원 역할을 하고 있어, 관련 프로젝트와 거래소 이용 시 보안 리스크가 매우 높은 상황임.\n- 투자자들은 가상자산 보관 플랫폼의 보안 체계를 철저히 검증해야 하며, 북한발 해킹 리스크가 시장 변동성을 유발할 가능성에 대비해야 함."
+    },
+    {
+      "title": "올해 가상자산 해킹 피해액 13조 원으로 사상 최대 기록",
+      "summary": "- 올해 가상자산 해킹으로 인한 피해 규모가 13조 원을 넘어서며 역대 최고치를 경신했습니다.\n- 전체 피해액의 약 86%가 북한 연계 해킹 그룹의 소행으로 추정되어 보안 리스크가 극대화되었습니다.\n- 투자자들은 가상자산 보관의 안전성에 대한 경각심을 높이고 자산 보호를 위한 보안 조치를 강화해야 합니다."
+    },
+    {
+      "title": "일본 금리 31년 만에 최고치 기록, 글로벌 긴축 우려로 비트코인 상승세 주춤",
+      "summary": "- 일본의 기록적인 금리 인상이 글로벌 유동성 축소에 대한 우려를 키우며 위험 자산인 비트코인의 가격 상승을 억제하고 있습니다.\n- 엔캐리 트레이드 청산 가능성이 커지면서 시장 전반의 투자 심리가 위축되고 자금 이탈 압력이 높아지고 있습니다.\n- 글로벌 거시 경제의 불확실성이 지속됨에 따라 당분간 비트코인의 본격적인 반등보다는 변동성 장세가 이어질 가능성이 높습니다."
     }
   ],
   "last_briefing_slot": "2026-12-18-17"

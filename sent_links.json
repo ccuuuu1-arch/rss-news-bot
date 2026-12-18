@@ -168,7 +168,9 @@
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16bFRlNS1DbU9fUHJ0d0hCMHdWcUVxbG1uX1g0RTk3NmtRQkpVaFZ4SXhZOUdnQjVxS2FHMTdEckJLTGRUQm1iOXQ2S2tEUDl5MTU4WllIX0pfNFpl?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zTTM4VGVzRWR3RHJsWUZuR3F1T1RuOUVFZU9MNGdpWGtLYk9hdUd0SmVYWEx5V3BLZGhGenI1WXc1ZTZhWGgwa1VpVEJ6WHQy?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mOTQ1dHZleFBlQXQ0bXRGaXdCS2R3bWw3dDlsLWw0X3ZSV1BNWFJFZ3YwQW9zVkRBbGpXVll6bnBTdnk3X25kNzV3OFo5aGc3SWhsTEpldlpQdXBoWFJhLXZXZmk2WUJlSkIxdFpB?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41R21QSGczSU1TNE8tSUt1WHNjclZVbHh6OE5aV21XdGNsMkNTTG9tdDBzekhrX3cxQW1rV1NMM1cwcVF2ZlIwUG1GV1o0MmRxbVR1d2hmSWZVV3ZMUTdBUdIBeEFVX3lxTE5KY3RrMXdMcWpQWldvSXZwSUtIRlRVd3Y0bXlQTFg1LXdzMjRCdFRGX1lGWGN4UWRXVGpmUXpWM2ViTVNRdFJ1R2pPTDU2RkxISF90bmpmXy14S0JlSTBIS0R3TkdnblZkbUtfeW93QU5LcE0yTmMwbQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41R21QSGczSU1TNE8tSUt1WHNjclZVbHh6OE5aV21XdGNsMkNTTG9tdDBzekhrX3cxQW1rV1NMM1cwcVF2ZlIwUG1GV1o0MmRxbVR1d2hmSWZVV3ZMUTdBUdIBeEFVX3lxTE5KY3RrMXdMcWpQWldvSXZwSUtIRlRVd3Y0bXlQTFg1LXdzMjRCdFRGX1lGWGN4UWRXVGpmUXpWM2ViTVNRdFJ1R2pPTDU2RkxISF90bmpmXy14S0JlSTBIS0R3TkdnblZkbUtfeW93QU5LcE0yTmMwbQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKUnM0R21YRmstTW1DTWk4VGhGYVUtUVhNQVI3cm1zNWI4bk83dC1jdGZFanFlRTBxNm00bTB2QlNPdzlLTVV1Qmx1R0l0WkJQ?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yRFV6QXZ6emIyQjZTS1labUNFTURwYmYydVE5YVJoWE1aS01RbVUtYUVGSTNOZ1Q1NTNHM2Rwd2JheUJ0M29TY0xzR3pDbVpoV1I2dTBoVWp4MWhHY19EU3UyZmo0bTlDZDl2TXNHT2NoUXNWb0FR?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1106,6 +1108,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트고 \"비트코인 옵션시장, 12월 폭락 전부터 AI·양자컴퓨터 위협 반영\"",
+      "summary": "- 비트코인 옵션 데이터는 12월 가격 급락 이전부터 인공지능과 양자컴퓨터 발전에 따른 잠재적 보안 위험을 선제적으로 반영하고 있었다는 분석이 나왔습니다.\n- 금융 시장 내에서 기술적 진보가 암호화폐의 암호 체계에 미칠 장기적인 위협을 경계하는 투자자들의 심리가 옵션 가격에 투영된 것으로 풀이됩니다.\n- 투자자들은 차세대 기술이 초래할 불확실성을 리스크 요인으로 인식하기 시작했으며, 이는 향후 가상자산 시장의 변동성을 결정짓는 핵심 변수가 될 전망입니다."
+    },
+    {
+      "title": "2026년 51주차 암호화폐 주간 상승률 1위 ‘라이터(Lighter)’ 기록",
+      "summary": "- 2026년 51주차 암호화폐 시장에서 라이터(Lighter) 코인이 가장 높은 가격 상승률을 기록하며 시장의 주목을 받았습니다.\n- 이번 상승은 특정 프로젝트의 단기적 성과가 반영된 결과로 보이며, 투자자들 사이에서 해당 자산에 대한 관심이 급증하고 있습니다.\n- 다만 암호화폐 시장의 높은 변동성을 고려할 때, 급등한 종목에 대한 투자 시에는 면밀한 분석과 리스크 관리가 반드시 필요합니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-18-20"
 }

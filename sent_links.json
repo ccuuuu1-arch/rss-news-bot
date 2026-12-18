@@ -185,7 +185,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IazV6ZlNydXJ5dC1KYWRxNklpOFkwbjBLdWhRM0ZCWDI5dnRyM3ROUDZxMXVCSXZVWjVZajV2cjBNZEZuSUs2MHlITHZwdDdJ?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBURUFyNVJwLWlzbmpVdG1MMHQ0bV94R1JvTUh1aW8tQ3gzVlR0WWx5VGs5NVQ0WDVNN1lMdTIwanpYRHYtWE1QZTF3bFVScjR3a3ZaQ3NVSGQwdkHSAWBBVV95cUxQcTRHc1BsUEx2T3JiaTVIWl9UaWU0QXpMbWxHUHBZa1YxR2cwZWY4dkw1eWRtRGNWeFB2MElYa2pFUlZNNDdFTWtaYUQtTGZNNm14amxhazhxbFJEQW9SOE4?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE82eXhMZXVhejB3TXhSSVV6NGtDM3hGOW9RY2ZPNVdLNzlMTXd2MFZDV19kZ2JPcXZFT2I2R25xVDVWRENzdkpxZFdxVm5fNk03Q2p2LUN6WkctajdxXy0wekR1RVJFeGhTQnEyWElyWXJFeEU?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LRzhUUDVaUWVLR0NBcU9vZnBGczc0X04xVzRFZklZV0FFMzhKbEYtbHZOdDFkZkZuUHU4TzJnSFR2WkNpSmdhSjM1MXdZQU1lakVfMXRHNEVqeDlzTmszeWVaMllZR3l3OFRzeHpQWmFyNjVZTmfSAWZBVV95cUxOVlQxVG9YTUZoWFE0b21YTmlmSXd6LVZHUENTWUx4azhQd3FWZERRRkpzSFRrTzlMbC0yeTBOWmdlRnBQSGRneVRBTWlFd1hMM2RIQ2VfVHNuVnNIUi1OWkJzM0pqd1E?oc=5"
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LRzhUUDVaUWVLR0NBcU9vZnBGczc0X04xVzRFZklZV0FFMzhKbEYtbHZOdDFkZkZuUHU4TzJnSFR2WkNpSmdhSjM1MXdZQU1lakVfMXRHNEVqeDlzTmszeWVaMllZR3l3OFRzeHpQWmFyNjVZTmfSAWZBVV95cUxOVlQxVG9YTUZoWFE0b21YTmlmSXd6LVZHUENTWUx4azhQd3FWZERRRkpzSFRrTzlMbC0yeTBOWmdlRnBQSGRneVRBTWlFd1hMM2RIQ2VfVHNuVnNIUi1OWkJzM0pqd1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxRHBDaGRLc2l5bWhOOEEtODNQNGtlbmd2OF9xcFhsWFhDR1JnWXF1Szg2RjJlbS1PT2lCbHV0ZU1NYkpNYldQVTdoUzZUWTM3ZkVIREtrMWlVZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zR2x5NDBiSGZxSndhalZJdk44dnV1ckZrdUhXcGhtVUZCUmE0NlhZbnR6bV92ZThzVHFCLWt6MU9wZGhPVDJNa2l6Y3JwQUdv?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZzE0SmdsdEVWTXo1SkJqbWQxeU1oc0RtN3hfLXR1dFNSOHF4QUN6NVItLTQyN25RMFYzQVpSYnZiLU5pS3NvenVZZmVKMUlhd0dWcmxhXzdNWmlnM0lFekdKWWpfUVRkQTVuNHlVb0Vkc0FoTzBpdXc5cnR5TFdzaQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1147,6 +1150,14 @@
     {
       "title": "금, 은, 비트코인도 하락하는데 전 세계 자금이 몰린 곳은",
       "summary": "- 최근 금과 비트코인 등 주요 대체 자산이 조정을 받는 가운데 투자 자금이 미국 달러화와 미국 단기 국채로 집중되고 있습니다.\n- 인플레이션 둔화세가 예상보다 더디게 진행되면서 미국 연방준비제도의 금리 인하 기대감이 후퇴한 것이 강달러 현상을 부추기고 있습니다.\n- 지정학적 리스크 심화로 안전자산 선호 심리가 강해지면서 고금리 기조가 유지되는 미국 시장이 유일한 투자처로 부상하는 모습입니다."
+    },
+    {
+      "title": "트레저, 비트코인 양자 내성 서명 도입 준비 착수",
+      "summary": "- 암호화폐 지갑 업체 트레저가 향후 발생할 수 있는 양자 컴퓨터의 위협으로부터 비트코인을 보호하기 위한 기술적 준비를 시작했습니다.\n- 이번 기술 도입은 비트코인 네트워크 자체의 프로토콜 업데이트가 선행되어야만 실제 서비스로 구현될 수 있습니다.\n- 비트코인 보안 강화를 위한 장기적 기술 대응이 본격화됨에 따라 향후 네트워크 업그레이드 여부가 주요 투자 변수가 될 전망입니다."
+    },
+    {
+      "title": "오픈AI 최신 모델로 비트코인 암호화 체계 돌파 가능성 제기",
+      "summary": "- 오픈AI의 최신 인공지능 모델이 비트코인 등 가상자산의 보안 근간인 타원곡선 암호 알고리즘을 해독할 이론적 가능성을 제시했다는 주장이 나왔습니다.\n- 암호학계는 이번 연구가 실제 해킹으로 이어질지 여부를 두고 논쟁 중이며, 이는 향후 블록체인 보안 수준을 재평가하게 만드는 중대한 변수가 될 것으로 보입니다.\n- 암호화 기술의 취약성이 현실화할 경우 비트코인의 자산 가치와 블록체인 생태계 전반의 신뢰성에 치명적인 타격이 발생할 위험이 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-18-23"

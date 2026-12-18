@@ -150,7 +150,10 @@
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcUZRckNFdXVvaVllbWctOHo1VExETG9zd25aTnFuaTdTRVBPejg0VXR2UHRxYktDWFVyX2ZPTXFFNzZqdmRlLTkzdHNZQTZra19ORV9zaEFhUEZYTjJtcV9abklkR0hURmNWcnpGd2NyVHBqaUM2R1Y0MlptTFRvc29oZw?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvUDJwQkV6Z0pDbUxtRDRnRTRmOUdhMGhJVGhIeXlWOTlsNEZ2UDRUZzNoSGZWRFFtdzZnZVNyemlTMUFDOHJVUUItVEc0WDR0ZUtyaklMZEgxTW1ZWXhEckw3ZjdncDU0V0VLcF96Y21kU00?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BN2gxQVRxUHZneTRzTWt0WlphaUtmU0Jzd1dhemRFblJmY29ydEo1aThRRE9vYXBjWTlsbFZEdHdjaGRHMU5OcXdZUl9uYUN3X1RFS0ZUbExzYmxBZU9NWmkzaE9PUmNZMUJOSQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zZEdZVHc1Vi1qY0FzdFZJb2pnV092QlJzM29WR01tcm5mbnljbFBZUU1WU0l1NXJRaUlCYzhObFVfTEEyd19fMExmRG9DSE8yenk1RXkwVDJzeGZaS0pnWTZ4M183eDA?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zZEdZVHc1Vi1qY0FzdFZJb2pnV092QlJzM29WR01tcm5mbnljbFBZUU1WU0l1NXJRaUlCYzhObFVfTEEyd19fMExmRG9DSE8yenk1RXkwVDJzeGZaS0pnWTZ4M183eDA?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veDJCb3lkZ0NrYWFlZ2JYa1ZyUDg4VmdGVl9ybXNhcU9ZOG9tOU9EUnVxdmZtdVJtbmtsaGRxWGtpNmFIYWQ4Slg2bWxnaWFSTTdPSFhWZkR5Vk3SAWBBVV95cUxPOWhxb0dheF9vdUJ4dHBTRzFqeWRudGRoV2lkSGpWUUN0dldzOE53bzJ3dktsLW5IOW1wdUViY08zX0h0ajNsSlBGaFVXaDNIR0ZUVE9PVWFDbVBkZ01kOXg?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkV3FsVldxQWktejVOb0VFenpxQ3dtY1hEMXVHMzhnaENwV1lRaG02S3VMcC1VeGx2QXFlTlBQekt2RzRMcE02UXBLd2JZakdZWUx0dENsb0l2R1BQeXNqLUZibkFWWFU?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdng5R3R5Ql94M0dkUHlWZXdiRTNUckdrYjA0YmRBMGtocmUzWkRoWlUwZWtGY3VuQVVhbHFpZGhyS3lCVi1LdkZtNV9LdDR6WWxjZGFRN2tCVkdWMFNIcmNLM2IxTzM0NEhKWnVVSTJUcUVxdW1CNHJ3QXl6cFl4QndZQUpHRy1WTzV4b1Z3?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1088,15 +1091,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "비트코인 4만 5,000달러 하회…위험자산 투자 심리 위축으로 주간 하락세 예상",
-      "summary": "- 비트코인 가격이 4만 5,000달러 선을 회복하지 못하고 횡보하며 약세를 보이고 있습니다.\n- 시장 전반의 위험자산 선호 심리가 약화되면서 투자자들의 관망세가 짙어지고 있습니다.\n- 단기적인 상승 모멘텀 부재로 인해 이번 주는 전반적인 하락 흐름이 지속될 가능성이 높습니다."
-    },
-    {
-      "title": "북한 해커, 올해 80억 달러 규모 디지털 자산 탈취로 역대 최대 피해 기록",
-      "summary": "- 북한 연계 해킹 조직이 올해 탈취한 디지털 자산 규모가 80억 달러에 달하며 사상 최대치를 경신했습니다.\n- 가상자산 거래소와 관련 인프라에 대한 보안 위협이 급증함에 따라 관련 분야의 보안 투자가 불가피한 상황입니다.\n- 이번 사태로 디지털 자산의 안정성과 규제 강화에 대한 목소리가 높아지면서 업계 전반의 리스크 관리 비용이 증가할 전망입니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-18-11"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-18-14"
 }

@@ -22,8 +22,10 @@ MAX_LISTING_NEWS = 1     # 상장 뉴스 텔레그램 최대 발송 수
 MAX_ATTEMPTS = 5         # 오류 시 최대 시도 횟수
 STATE_FILE = "sent_links.json"
 
-# 3시간 통합 브리핑 발행 시각 (한국 시간 기준, 새벽 제외 하루 6회)
+# 텔레그램 3시간 브리핑 발행 시각 (한국 시간 기준, 하루 6회)
 BRIEFING_HOURS_KST = [8, 11, 14, 17, 20, 23]
+# 스레드 브리핑 발행 시각 (피로도 방지 및 핵심 트래픽 시간대 집중, 하루 3회)
+THREADS_BRIEFING_HOURS_KST = [8, 17, 23]
 
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"].strip()
 TELEGRAM_TOKEN = os.environ["TELEGRAM_TOKEN"].strip()
@@ -34,10 +36,10 @@ GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 GITHUB_REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "").strip()
 
 THREADS_FOOTERS = [
-    "⚡ 실시간 속보 · 업비트/바이낸스 상장 알림은 프로필 링크 텔레그램에서 무료로 확인하세요.",
-    "📌 더 빠른 코인 속보와 거래소 상장 알림은 프로필 링크 무료 텔레그램에 올라옵니다.",
-    "🔔 주요 가상자산 뉴스와 상장 소식을 놓치고 싶지 않다면 프로필 링크 텔레그램을 확인해 보세요.",
-    "💡 실시간 시장 브리핑과 긴급 상장 알림은 프로필 링크 텔레그램에서 바로 받아보실 수 있습니다.",
+    "🚨 기사 뜨기 전에 업비트 API로 신규 상장 바로 쏴주는 무료 텔레그램 → 프로필 링크",
+    "⚡ 업비트 신규 상장 1분 컷 자동 감지 + 실시간 코인 속보는 프로필 링크 무료 텔레그램에서 확인하세요.",
+    "📌 거래소 상장 직후 급등 놓치기 싫다면? 업비트 공식 API 연동 상장 알림 봇은 프로필 링크에 있습니다.",
+    "🔔 실시간 가상자산 속보와 업비트·바이낸스 상장 알림은 프로필 링크 무료 텔레그램에 가장 먼저 올라옵니다.",
 ]
 # ========================================
 
@@ -166,23 +168,33 @@ def summarize_with_gemini(title, summary_text):
 def generate_3h_briefing(recent_news):
     news_text = "\n".join([f"- {n['title']}: {n['summary']}" for n in recent_news])
     prompt = f"""
-    너는 증권사 장기 근무 애널리스트이자 COIN NEWS 에디터야.
+    너는 SNS 바이럴에 능통한 가상자산 애널리스트이자 COIN NEWS 에디터야.
     아래는 최근 3시간 동안 수집된 가상자산 뉴스 목록이야.
     중복 내용은 합치고 가장 중요한 핵심 이슈 3가지만 추려서 반드시 아래 JSON 형식으로만 답해 줘. 마크다운 기호(*, # 등)는 쓰지 마.
+
+    [작성 규칙]
+    1. card_title: "비트코인 약보합세" 같은 밋밋한 신문 제목은 절대 금지. 스크롤을 멈추게 만드는 질문형·숫자형·대비형 훅(Hook)으로 16자 이내 작성.
+       (좋은 예: "비트코인 반등, 찐반등일까?", "해킹 96억 달러, 코인 괜찮나?", "4.7만 달러 공방, 지금 살까?")
+    2. card_points: 각 항목 30자 이내로 핵심 수치나 키워드가 드러나게 한 줄 정리.
+    3. thread_body:
+       - 1~3번 번호로 핵심 이슈를 간결하게 정리
+       - 맨 마지막 줄에는 팔로워들이 찬반이나 본인 포지션을 댓글로 남기고 싶게 만드는 구체적인 양자택일형 질문 1줄 추가 (예: "지금 자리, 분할 매수 vs 추가 하락 대기 여러분의 선택은?")
+       - 공백 포함 350자 이내
+    4. analyst_comment: 본문의 흥미를 신뢰도로 연결하는 증권사 애널리스트 시선의 차분하고 객관적인 시장 총평 (2~3문장, 250자 이내)
 
     [뉴스 목록]
     {news_text}
 
     [JSON 형식]
     {{
-      "card_title": "이미지에 들어갈 16자 이내 강렬한 핵심 제목",
+      "card_title": "16자 이내 시선을 끄는 훅 제목",
       "card_points": [
         "핵심 이슈 1 (30자 이내 한 줄)",
         "핵심 이슈 2 (30자 이내 한 줄)",
         "핵심 이슈 3 (30자 이내 한 줄)"
       ],
-      "thread_body": "스레드 본문 (핵심 3가지 번호 요약 + 마지막에 팔로워 의견 묻는 질문 1줄, 공백 포함 350자 이내)",
-      "analyst_comment": "증권사 애널리스트 시선의 차분하고 객관적인 시장 총평 (2~3문장, 250자 이내)"
+      "thread_body": "번호 요약 3줄 + 찬반/선택 유도 질문 1줄",
+      "analyst_comment": "차분하고 객관적인 애널리스트 총평"
     }}
     """
     raw_json = call_gemini(prompt, json_mode=True)
@@ -427,7 +439,7 @@ def check_listing_news(state):
 
 
 def run_3h_briefing(state):
-    """3시간마다 누적된 뉴스를 통합 요약해 카드 이미지 + 코멘트 동시 발행"""
+    """3시간마다 누적된 뉴스를 통합 요약해 발행 (텔레그램 6회 / 스레드 3회 분리)"""
     now_kst = datetime.now(KST)
     slot_key = now_kst.strftime("%Y-%m-%d-%H")
 
@@ -449,7 +461,7 @@ def run_3h_briefing(state):
         time_label = now_kst.strftime("%m.%d %H:00 KST")
         img_path = create_briefing_card(briefing["card_title"], briefing["card_points"], time_label)
 
-        # 1) 텔레그램에 카드 이미지 + 브리핑 전송
+        # 1) 텔레그램에 카드 이미지 + 브리핑 전송 (하루 6회)
         tg_caption = (
             f"<b>📊 [3시간 핵심 브리핑] {html.escape(briefing['card_title'])}</b>\n\n"
             f"{html.escape(briefing['thread_body'])}\n\n"
@@ -458,14 +470,17 @@ def run_3h_briefing(state):
         send_telegram_photo(img_path, tg_caption)
         print("✅ 텔레그램 3시간 브리핑 전송 완료")
 
-        # 2) 깃허브 이미지 업로드 → 스레드 발행 (본문 + 첫 댓글 애널리스트 코멘트)
-        image_url = upload_image_to_github(img_path)
-        footer = random.choice(THREADS_FOOTERS)
-        threads_body = f"📊 {briefing['card_title']}\n\n{briefing['thread_body']}\n\n#암호화폐 #비트코인"
-        first_comment = f"💬 {briefing['analyst_comment']}\n\n{footer}"
+        # 2) 스레드 발행은 지정된 핵심 시간대(8, 17, 23시)에만 실행 (하루 3회)
+        if now_kst.hour in THREADS_BRIEFING_HOURS_KST:
+            image_url = upload_image_to_github(img_path)
+            footer = random.choice(THREADS_FOOTERS)
+            threads_body = f"📊 {briefing['card_title']}\n\n{briefing['thread_body']}\n\n#암호화폐"
+            first_comment = f"💬 {briefing['analyst_comment']}\n\n{footer}"
 
-        if send_threads_with_image(image_url, threads_body, reply_text=first_comment):
-            print("✅ 스레드 3시간 브리핑(이미지+댓글) 업로드 완료")
+            if send_threads_with_image(image_url, threads_body, reply_text=first_comment):
+                print("✅ 스레드 3시간 브리핑(이미지+댓글) 업로드 완료")
+        else:
+            print(f"⏭️ 현재 {now_kst.hour}시(KST): 텔레그램만 발행 완료 (스레드 발행 시각: {THREADS_BRIEFING_HOURS_KST})")
 
         # 발행 완료 후 누적 리스트 초기화
         state["recent_news"] = []
@@ -525,7 +540,7 @@ def main():
                 print(f"❌ 오류 발생 ({title}): {e}")
                 time.sleep(5)
 
-    # 4) 3시간 간격 통합 브리핑 (스레드 + 텔레그램 동시 발행)
+    # 4) 3시간 간격 통합 브리핑 (텔레그램 6회 / 스레드 3회 분리 발행)
     run_3h_briefing(state)
 
     save_state(state)

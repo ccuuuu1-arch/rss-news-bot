@@ -176,7 +176,10 @@
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2ZaZ3BtOGRER3lRUnRzVmxLeVR4TWt3dlhDWFk5TW84ckVsLUp1TGFqazFzVlVTUjVqOEpmMXVUbkZZd0Yxek9KS09kekJuaFh5SHg3M1kzMXdoZXBhR2pnMnhOWkQwQzdxZFk5b25rX2J3WW5WNnhBLXc2MGZLTWMxVlVfZnlFRWc?oc=5",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yN0J6aDI1eG9Nd0JQOGdaazdrWXNiQUZfZkJzc1VJVGxsa3A5VU5pbFJEWGE5emNSeDFmTmw2MTdJMTV5el9lU3BWV2VMZnd1alVfeFRrMnB4alRoVXhXd1l0aVRYRlBVQ1l0T0JKbzB0bWhSWVdJ0gF3QVVfeXFMTWFxbkJSV2V3RHptS25ZdWkxZnZsMTllSEUyVmJfMG5ZcjJjWTVUM1VIMW9hREotSENkUDZvNFpmclpKYy1PQllkNDJJcldnU21SR3NmeDJ2bEs5ZXR4NzJram1DUmZ3U1ptZnozem5pM2JEdEhkTlU?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE50aF82dU93ZnZUd0d2OHhXXy0ydk1HT2JhR24zWnZhTFpqdGNWcU5MdDBPQ0ktb1lfU21YSzJ1amlPOGI3azdqMTZGNldlQmFLcGpyYVBtR3F2UEdwM29SUi0yRlVqOVNQYm05VE0xb2ltOHc?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE45bEhSRm5JelU0NURCd0xIOTdqdWkyVFFyWklDd082bnpsN3FMWHhaN2NMaGdOUnZ5NW4xbG5Rd2FiNDl3cVhwOUNJMXViNVI0NWFjOW9tcWFob05zQlVtQ184SnRiaFg2a1Q4TXAzSjN2YUpSNTYw?oc=5"
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE45bEhSRm5JelU0NURCd0xIOTdqdWkyVFFyWklDd082bnpsN3FMWHhaN2NMaGdOUnZ5NW4xbG5Rd2FiNDl3cVhwOUNJMXViNVI0NWFjOW9tcWFob05zQlVtQ184SnRiaFg2a1Q4TXAzSjN2YUpSNTYw?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03WkhoeUpFVUFyblpVR01IcXV1M283ZUxtTVNxTV9TNnZqNlBaU29MLUZFVjVHcHdQN0hMU3hWQWgwY0xIaDlnY0lHNWduWFZLV1V6dmNoakjSAV5BVV95cUxQdDRCMFFNTUpwX2t2MHQwUDU1NGxVVGtvYWg2YUlBUjNMMlUzTl9HSnE0eHVueldiVlJ4WVJxUGJhY3NEa2dHYS1udGh3SExjem00a203YzB2RkYzVlZB?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE42M3JmX0JJellHZ3hoOU9ud3Nfc3pIZURKcGh1aUROcC1rdlU5MWJNX0twVU5qVDI4cDlQZV9oU0U0WU84TVBxaWVxSHRoWWtua1dTYWxqSVlUNnR2VDQtd3RJTU13aEtJR1l0VDc4VzNYMnc?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YQ0VPM2RhRGZpX25zNmVxSURsS3A4Z0NQRUhfcERXV1UxZHVKSGhGWVg3OFJwT2tSdEZSOVd4cW1oM25jalhOS05qNlZqWEV6aWtCNzc3NzBmUUJtb0ZoN3N4cUFLbVFSME5nc3dyR2M?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1114,6 +1117,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인 개발자, 암호 업데이트 웨이스톤 수정…도입 편의성 강화",
+      "summary": "- 비트코인 개발자들이 보안 강화를 위한 새로운 암호화 방식인 웨이스톤의 도입 문턱을 낮추기 위해 관련 기술 사양을 수정했다.\n- 이번 업데이트는 복잡한 암호화 적용 과정을 단순화하여 네트워크 내 전반적인 기술 호환성과 사용 편의성을 높이는 데 초점을 맞췄다.\n- 기술적 진입 장벽이 완화됨에 따라 향후 비트코인 생태계 내 보안 표준 기술의 실제 적용 속도가 빨라질 것으로 예상된다."
+    },
+    {
+      "title": "마이크론 테크놀로지·나이키·암호화폐 관련주 장전 하락하고 액센츄어는 상승",
+      "summary": "- 마이크론 테크놀로지와 나이키를 비롯한 암호화폐 관련 종목들이 장전 거래에서 약세를 보이고 있습니다.\n- 반면 기업용 IT 서비스 기업인 액센츄어는 긍정적인 시장 반응을 얻으며 상승세를 나타내고 있습니다.\n- 주요 종목별 실적과 시장 전망에 따라 투자 심리가 엇갈리며 장 초반 변동성이 확대되는 모습입니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-18-23"
 }

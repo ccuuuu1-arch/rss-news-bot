@@ -173,7 +173,10 @@
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yRFV6QXZ6emIyQjZTS1labUNFTURwYmYydVE5YVJoWE1aS01RbVUtYUVGSTNOZ1Q1NTNHM2Rwd2JheUJ0M29TY0xzR3pDbVpoV1I2dTBoVWp4MWhHY19EU3UyZmo0bTlDZDl2TXNHT2NoUXNWb0FR?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yWklSRk9QUTBnckk4OE55RlV3RWhfa3E1cW02SFliRFFPV21wLVV1NHVRNzJaOHl0c3pXOWRZeEhfUXV2T2tEaXlOVlRDZFdaWm4wWkpDRlN5eGhrSU1sVm1SR3NxdEdOMHc?oc=5",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wcC1EY1ozMERoMVNUWTRHeWpQLXZPS2tCbG5yc0llNVAtanFZSzUweXV5b2NpQUsyTTNkX2JMLXYyN3Z6NUl3SVppamtUSzJWVUhWcw?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2ZaZ3BtOGRER3lRUnRzVmxLeVR4TWt3dlhDWFk5TW84ckVsLUp1TGFqazFzVlVTUjVqOEpmMXVUbkZZd0Yxek9KS09kekJuaFh5SHg3M1kzMXdoZXBhR2pnMnhOWkQwQzdxZFk5b25rX2J3WW5WNnhBLXc2MGZLTWMxVlVfZnlFRWc?oc=5"
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2ZaZ3BtOGRER3lRUnRzVmxLeVR4TWt3dlhDWFk5TW84ckVsLUp1TGFqazFzVlVTUjVqOEpmMXVUbkZZd0Yxek9KS09kekJuaFh5SHg3M1kzMXdoZXBhR2pnMnhOWkQwQzdxZFk5b25rX2J3WW5WNnhBLXc2MGZLTWMxVlVfZnlFRWc?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yN0J6aDI1eG9Nd0JQOGdaazdrWXNiQUZfZkJzc1VJVGxsa3A5VU5pbFJEWGE5emNSeDFmTmw2MTdJMTV5el9lU3BWV2VMZnd1alVfeFRrMnB4alRoVXhXd1l0aVRYRlBVQ1l0T0JKbzB0bWhSWVdJ0gF3QVVfeXFMTWFxbkJSV2V3RHptS25ZdWkxZnZsMTllSEUyVmJfMG5ZcjJjWTVUM1VIMW9hREotSENkUDZvNFpmclpKYy1PQllkNDJJcldnU21SR3NmeDJ2bEs5ZXR4NzJram1DUmZ3U1ptZnozem5pM2JEdEhkTlU?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE50aF82dU93ZnZUd0d2OHhXXy0ydk1HT2JhR24zWnZhTFpqdGNWcU5MdDBPQ0ktb1lfU21YSzJ1amlPOGI3azdqMTZGNldlQmFLcGpyYVBtR3F2UEdwM29SUi0yRlVqOVNQYm05VE0xb2ltOHc?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE45bEhSRm5JelU0NURCd0xIOTdqdWkyVFFyWklDd082bnpsN3FMWHhaN2NMaGdOUnZ5NW4xbG5Rd2FiNDl3cVhwOUNJMXViNVI0NWFjOW9tcWFob05zQlVtQ184SnRiaFg2a1Q4TXAzSjN2YUpSNTYw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1111,23 +1114,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "비트고 \"비트코인 옵션시장, 12월 폭락 전부터 AI·양자컴퓨터 위협 반영\"",
-      "summary": "- 비트코인 옵션 데이터는 12월 가격 급락 이전부터 인공지능과 양자컴퓨터 발전에 따른 잠재적 보안 위험을 선제적으로 반영하고 있었다는 분석이 나왔습니다.\n- 금융 시장 내에서 기술적 진보가 암호화폐의 암호 체계에 미칠 장기적인 위협을 경계하는 투자자들의 심리가 옵션 가격에 투영된 것으로 풀이됩니다.\n- 투자자들은 차세대 기술이 초래할 불확실성을 리스크 요인으로 인식하기 시작했으며, 이는 향후 가상자산 시장의 변동성을 결정짓는 핵심 변수가 될 전망입니다."
-    },
-    {
-      "title": "2026년 51주차 암호화폐 주간 상승률 1위 ‘라이터(Lighter)’ 기록",
-      "summary": "- 2026년 51주차 암호화폐 시장에서 라이터(Lighter) 코인이 가장 높은 가격 상승률을 기록하며 시장의 주목을 받았습니다.\n- 이번 상승은 특정 프로젝트의 단기적 성과가 반영된 결과로 보이며, 투자자들 사이에서 해당 자산에 대한 관심이 급증하고 있습니다.\n- 다만 암호화폐 시장의 높은 변동성을 고려할 때, 급등한 종목에 대한 투자 시에는 면밀한 분석과 리스크 관리가 반드시 필요합니다."
-    },
-    {
-      "title": "인기 검색 가상화폐 현황: 비트코인과 이더리움의 엇갈린 행보 속 알트코인 급등",
-      "summary": "- 비트코인과 이더리움이 서로 다른 가격 흐름을 보이며 시장의 변동성이 지속되고 있습니다.\n- 이니시아가 27% 급등하고 모나드가 15% 상승하는 등 특정 알트코인에 투자자들의 관심이 집중되고 있습니다.\n- 시장 내 검색량 상위권을 차지한 코인들을 중심으로 투자 심리가 쏠리며 개별 종목별 수익률 차이가 크게 나타나고 있습니다."
-    },
-    {
-      "title": "가상자산 과세 관련 국세청 사칭 해킹메일 주의보",
-      "summary": "- 최근 가상자산 과세를 빌미로 투자자들의 개인정보를 탈취하려는 국세청 사칭 피싱 메일이 유포되고 있습니다.\n- 악성 메일에 포함된 링크나 첨부파일을 실행할 경우 계정 정보가 유출될 위험이 크므로 각별한 주의가 필요합니다.\n- 국세청은 이메일로 가상자산 과세 안내나 개인정보 입력을 요구하지 않으므로, 의심스러운 메일은 즉시 삭제해야 합니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-18-20"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-18-23"
 }

@@ -179,7 +179,10 @@
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE45bEhSRm5JelU0NURCd0xIOTdqdWkyVFFyWklDd082bnpsN3FMWHhaN2NMaGdOUnZ5NW4xbG5Rd2FiNDl3cVhwOUNJMXViNVI0NWFjOW9tcWFob05zQlVtQ184SnRiaFg2a1Q4TXAzSjN2YUpSNTYw?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03WkhoeUpFVUFyblpVR01IcXV1M283ZUxtTVNxTV9TNnZqNlBaU29MLUZFVjVHcHdQN0hMU3hWQWgwY0xIaDlnY0lHNWduWFZLV1V6dmNoakjSAV5BVV95cUxQdDRCMFFNTUpwX2t2MHQwUDU1NGxVVGtvYWg2YUlBUjNMMlUzTl9HSnE0eHVueldiVlJ4WVJxUGJhY3NEa2dHYS1udGh3SExjem00a203YzB2RkYzVlZB?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE42M3JmX0JJellHZ3hoOU9ud3Nfc3pIZURKcGh1aUROcC1rdlU5MWJNX0twVU5qVDI4cDlQZV9oU0U0WU84TVBxaWVxSHRoWWtua1dTYWxqSVlUNnR2VDQtd3RJTU13aEtJR1l0VDc4VzNYMnc?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YQ0VPM2RhRGZpX25zNmVxSURsS3A4Z0NQRUhfcERXV1UxZHVKSGhGWVg3OFJwT2tSdEZSOVd4cW1oM25jalhOS05qNlZqWEV6aWtCNzc3NzBmUUJtb0ZoN3N4cUFLbVFSME5nc3dyR2M?oc=5"
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YQ0VPM2RhRGZpX25zNmVxSURsS3A4Z0NQRUhfcERXV1UxZHVKSGhGWVg3OFJwT2tSdEZSOVd4cW1oM25jalhOS05qNlZqWEV6aWtCNzc3NzBmUUJtb0ZoN3N4cUFLbVFSME5nc3dyR2M?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mc2RFNzVKLWEtbDV5WlEtT0VqOU53cmFoclIzNmM5aVUzT3VUcFc2cWhHVXJQWW1VaktXNmRPRFlyNU83N21JcWg4bHdfMWd0?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FeE5HSHBiVk4wUzlGb0NXekV2NWkxOExQRm1sdGR0UXgwWmJWOFBaVVNZdjRldTQxSWhnYlJZeVNYNGFUNkNDQ2g3TkstMnB10gFTQVVfeXFMUDVhQ2xkQllOcmVTdXhkTVB0WWlXN0NmRWZCX2dLNHA0NFB5VXZsdVFJQjgwQmhNU3F1TTZyaEYyX0JLRjRocy1rQmlWN0hEWDc0Q1U?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IazV6ZlNydXJ5dC1KYWRxNklpOFkwbjBLdWhRM0ZCWDI5dnRyM3ROUDZxMXVCSXZVWjVZajV2cjBNZEZuSUs2MHlITHZwdDdJ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1125,6 +1128,14 @@
     {
       "title": "마이크론 테크놀로지·나이키·암호화폐 관련주 장전 하락하고 액센츄어는 상승",
       "summary": "- 마이크론 테크놀로지와 나이키를 비롯한 암호화폐 관련 종목들이 장전 거래에서 약세를 보이고 있습니다.\n- 반면 기업용 IT 서비스 기업인 액센츄어는 긍정적인 시장 반응을 얻으며 상승세를 나타내고 있습니다.\n- 주요 종목별 실적과 시장 전망에 따라 투자 심리가 엇갈리며 장 초반 변동성이 확대되는 모습입니다."
+    },
+    {
+      "title": "FBI, 북한 해커들의 가짜 기업을 이용한 암호화폐 탈취 시도 경고",
+      "summary": "- 북한 해커들이 IT 인력으로 위장해 가짜 회사를 설립하고 암호화폐 탈취를 시도하고 있어 주의가 요구됩니다.\n- 공격자들은 신뢰성을 높이기 위해 허위 기업 웹사이트를 운영하며 기업 내부에 침투하려는 정교한 전략을 구사하고 있습니다.\n- 투자자와 관련 기업은 채용이나 투자 과정에서 상대방의 신원을 철저히 검증하여 보안 리스크를 최소화해야 합니다."
+    },
+    {
+      "title": "비트코인 해킹, 비용 엄청날 것…시장 지나치게 비관적",
+      "summary": "- 비트코인 네트워크는 해킹에 막대한 비용이 소요되는 구조로 설계되어 보안성이 매우 강력하다.\n- 최근 시장이 비트코인 보안 문제를 과도하게 우려하며 지나치게 비관적인 태도를 보이고 있다.\n- 기술적 펀더멘털을 고려할 때 현재의 시장 공포는 실제 위험 대비 과도한 수준으로 해석된다."
     }
   ],
   "last_briefing_slot": "2026-12-18-23"

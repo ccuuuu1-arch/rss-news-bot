@@ -200,7 +200,10 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE85MF83bV80Y0lKRk9jVjJ0MXlBa25xQkN6WndtVTkxaXNwb2gzaTZGM1EzNmhQY25BYVhIV1JKTzJMZWk3N2VXbHJReGRhb0R2ZjRSWHBUZHFGd2JwaC03Mi0tMFhYN1pEX1RrLXA4NGHSAXRBVV95cUxQam5mSUgtandNdHpMaXg5eUVEU0VXTnJmUzZwLS1OSkRmWGJVV3QyOW1qMldSQjdLUVpnMG53SHRaZ0tDTVhUb1V3YUI1Y2dtXzVySWVSUmlXQTIyV0t3X0dFSEN5eW9DQlgtR1VpNHB3bDhJYg?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNWmo0VU1OZTZDaWNXTWRBSm1seWxfVDVlZDZLdmkyVGpCYWhFazZXUG03aGEzX0UxdTEtYVc2QlM1OEI3RXU1VTZCdEZ0R1R3c0Q1ekVaNmfSAV5BVV95cUxQMzhYR3Z2Nm1WUkw3VWYzQXB1MVN1S2pkLTRpcDdaX0RGd2dWVDE3enRrSy14bWswNGFsM0dsZDNtWUJGVlhxWXl5LW5fdWMzNjFJby1qYUJRUFFNcDBn?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtMFZsZ1NlT2pZMGZKeGVXYnUyLUtwdzBuTUE4NGtHVnY5ckNyaEpwdDNudVNRa1dpRmcwYXV2TUhqNUZORktJUEU4d0lPbjRhVjFMaXVqWnN6VkE2RThvZnhRZnhPQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91SXA4N1U5Z2lYZ181UkkwaVRnaHd4cHd0eVdhdXZ1TWc0NExjdlVsV19DNWxrYlM3czdmNFg0ZVhfQ0l4Q0xlNm1jbm4xaXF4TjRqTWRVeDZaN21ISHAwZlZ2OTMzTW8?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91SXA4N1U5Z2lYZ181UkkwaVRnaHd4cHd0eVdhdXZ1TWc0NExjdlVsV19DNWxrYlM3czdmNFg0ZVhfQ0l4Q0xlNm1jbm4xaXF4TjRqTWRVeDZaN21ISHAwZlZ2OTMzTW8?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZW1ZRFN6dlhUdFYxbzhMeU1BbGNXdUFOYUFfZGg2NTc3LS1VU0x3Z2dNWl9kT2dWYlhsT2w5UlRLOVNZTmJ3RmZaUnlOSzBEbEpVa3hGNDloOFJNWlQ0WlpOSFoxQUptUzlXYXJPZTBtNTBjT0NPclYtSllyREkxd9IBlAFBVV95cUxObTJGYjRpV2dFNDNqeG1lZmx6OXV5UjhDQ00wdko1ZG1hVEVwd19NSF9KVUpBdjc2OVYtUWRQbDdTOWJsYXdIUHVZMWEyd3Azd0djZE03empQLW9ock9rUDZtV1JveVBCdHliN3BLRWVKTTctbzJETUZTQVFrVFRNNVdvMzV6dE1Id0ZRVEJPdlhuMmhQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6d2V1WVRrTlpISlFHQ1hPMmRKOC1XNERuUGxidWRtbnoybzVhY0J6ZXJoTjlRUnRaSHd6eDQ0NFotMElYWEY2TG14SDExXzMxeXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KRmNTcmJnMGNqYUNEU3NlX1l6eW1sRVpZLTlwWkU2Qm93YUhVc3YwNHNkQ1VmVHVlTkVzMzdvTWFPNnE5Mk9zel91dUxZVjk3?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1138,71 +1141,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "비트코인 개발자, 암호 업데이트 웨이스톤 수정…도입 편의성 강화",
-      "summary": "- 비트코인 개발자들이 보안 강화를 위한 새로운 암호화 방식인 웨이스톤의 도입 문턱을 낮추기 위해 관련 기술 사양을 수정했다.\n- 이번 업데이트는 복잡한 암호화 적용 과정을 단순화하여 네트워크 내 전반적인 기술 호환성과 사용 편의성을 높이는 데 초점을 맞췄다.\n- 기술적 진입 장벽이 완화됨에 따라 향후 비트코인 생태계 내 보안 표준 기술의 실제 적용 속도가 빨라질 것으로 예상된다."
-    },
-    {
-      "title": "마이크론 테크놀로지·나이키·암호화폐 관련주 장전 하락하고 액센츄어는 상승",
-      "summary": "- 마이크론 테크놀로지와 나이키를 비롯한 암호화폐 관련 종목들이 장전 거래에서 약세를 보이고 있습니다.\n- 반면 기업용 IT 서비스 기업인 액센츄어는 긍정적인 시장 반응을 얻으며 상승세를 나타내고 있습니다.\n- 주요 종목별 실적과 시장 전망에 따라 투자 심리가 엇갈리며 장 초반 변동성이 확대되는 모습입니다."
-    },
-    {
-      "title": "FBI, 북한 해커들의 가짜 기업을 이용한 암호화폐 탈취 시도 경고",
-      "summary": "- 북한 해커들이 IT 인력으로 위장해 가짜 회사를 설립하고 암호화폐 탈취를 시도하고 있어 주의가 요구됩니다.\n- 공격자들은 신뢰성을 높이기 위해 허위 기업 웹사이트를 운영하며 기업 내부에 침투하려는 정교한 전략을 구사하고 있습니다.\n- 투자자와 관련 기업은 채용이나 투자 과정에서 상대방의 신원을 철저히 검증하여 보안 리스크를 최소화해야 합니다."
-    },
-    {
-      "title": "비트코인 해킹, 비용 엄청날 것…시장 지나치게 비관적",
-      "summary": "- 비트코인 네트워크는 해킹에 막대한 비용이 소요되는 구조로 설계되어 보안성이 매우 강력하다.\n- 최근 시장이 비트코인 보안 문제를 과도하게 우려하며 지나치게 비관적인 태도를 보이고 있다.\n- 기술적 펀더멘털을 고려할 때 현재의 시장 공포는 실제 위험 대비 과도한 수준으로 해석된다."
-    },
-    {
-      "title": "시티그룹, 스트래티지(마이크로스트래티지) 목표가 하향…비트코인 보안 우려 및 기관 자금 유입 둔화",
-      "summary": "- 비트코인 네트워크의 보안 관련 잠재적 우려와 함께 기관 투자자들의 자금 유입 속도가 둔화되고 있습니다.\n- 시장 환경 변화에 따라 시티그룹은 마이크로스트래티지의 향후 실적과 성장성에 대해 신중한 입장을 취하며 목표 주가를 낮췄습니다.\n- 비트코인 보유 전략에 의존하는 기업 특성상 가상자산 시장의 변동성과 자본 흐름 변화가 주가에 미치는 영향력이 커질 것으로 전망됩니다."
-    },
-    {
-      "title": "금, 은, 비트코인도 하락하는데 전 세계 자금이 몰린 곳은",
-      "summary": "- 최근 금과 비트코인 등 주요 대체 자산이 조정을 받는 가운데 투자 자금이 미국 달러화와 미국 단기 국채로 집중되고 있습니다.\n- 인플레이션 둔화세가 예상보다 더디게 진행되면서 미국 연방준비제도의 금리 인하 기대감이 후퇴한 것이 강달러 현상을 부추기고 있습니다.\n- 지정학적 리스크 심화로 안전자산 선호 심리가 강해지면서 고금리 기조가 유지되는 미국 시장이 유일한 투자처로 부상하는 모습입니다."
-    },
-    {
-      "title": "트레저, 비트코인 양자 내성 서명 도입 준비 착수",
-      "summary": "- 암호화폐 지갑 업체 트레저가 향후 발생할 수 있는 양자 컴퓨터의 위협으로부터 비트코인을 보호하기 위한 기술적 준비를 시작했습니다.\n- 이번 기술 도입은 비트코인 네트워크 자체의 프로토콜 업데이트가 선행되어야만 실제 서비스로 구현될 수 있습니다.\n- 비트코인 보안 강화를 위한 장기적 기술 대응이 본격화됨에 따라 향후 네트워크 업그레이드 여부가 주요 투자 변수가 될 전망입니다."
-    },
-    {
-      "title": "오픈AI 최신 모델로 비트코인 암호화 체계 돌파 가능성 제기",
-      "summary": "- 오픈AI의 최신 인공지능 모델이 비트코인 등 가상자산의 보안 근간인 타원곡선 암호 알고리즘을 해독할 이론적 가능성을 제시했다는 주장이 나왔습니다.\n- 암호학계는 이번 연구가 실제 해킹으로 이어질지 여부를 두고 논쟁 중이며, 이는 향후 블록체인 보안 수준을 재평가하게 만드는 중대한 변수가 될 것으로 보입니다.\n- 암호화 기술의 취약성이 현실화할 경우 비트코인의 자산 가치와 블록체인 생태계 전반의 신뢰성에 치명적인 타격이 발생할 위험이 있습니다."
-    },
-    {
-      "title": "시티그룹, 스트래티지 항목 비트코인 보안 우려와 기관 자금 유입 둔화로 목표가 하향",
-      "summary": "- 비트코인 네트워크의 잠재적 보안 위험과 기관 투자자들의 자금 유입 속도가 둔화함에 따라 향후 성장 전망이 다소 불투명해졌습니다.\n- 금융 시장 전문가들은 이러한 거시적 불확실성을 반영하여 관련 기업인 스트래티지 항목에 대한 기존의 투자 의견과 목표 주가를 하향 조정했습니다.\n- 투자자들은 암호화폐 시장의 변동성과 주요 기관들의 자금 흐름 변화가 주가에 미칠 추가적인 하방 압력을 예의주시해야 합니다."
-    },
-    {
-      "title": "비트코인 2026년 46% 하락 전망, 월가에서는 2027년까지 약세 이어질 것으로 분석",
-      "summary": "- 비트코인 가격이 2026년에 46%가량 급락할 수 있다는 비관적인 시장 전망이 제기되었습니다.\n- 월가 전문가들은 시장의 거시경제적 불확실성과 변동성을 근거로 2027년까지는 투자 환경이 순탄치 않을 것으로 내다봤습니다.\n- 급격한 가격 조정 가능성이 거론되는 만큼 비트코인 투자자들은 향후 수년간의 장기적인 변동성에 대비한 리스크 관리가 필요한 시점입니다."
-    },
-    {
-      "title": "증권사의 비트코인 보유에 관한 법적 검토",
-      "summary": "- 현행 자본시장법상 증권사가 비트코인을 직접 보유하거나 고객 자산으로 관리할 수 있는 명확한 법적 근거가 부족해 제도적 정비가 시급하다.\n- 가상자산을 금융투자상품으로 포함할지 여부에 따라 증권사의 비즈니스 모델이 크게 달라질 수 있으며, 이에 따른 투자자 보호 장치 마련이 선행되어야 한다.\n- 향후 규제 샌드박스 도입이나 법령 개정을 통해 증권사가 가상자산 시장에 진입할 경우, 시장의 신뢰도 제고와 함께 자본시장 활성화의 새로운 동력이 될 전망이다."
-    },
-    {
-      "title": "비트코인 2024년 결산: 변동성 확대와 기대 이하의 수익률",
-      "summary": "- 비트코인은 올해 거시경제 불확실성과 시장 변동성으로 인해 투자자들에게 높은 심리적 고통을 안겨주며 기대보다 낮은 수익률을 기록했습니다.\n- 기관 투자자의 유입과 현물 상장지수펀드 출시에도 불구하고, 지속적인 매도 압력과 시장의 기대치가 조정되면서 가격 상승세가 제한되었습니다.\n- 투자자들은 연말 시장의 흐름을 통해 향후 금리 정책과 규제 환경 변화가 비트코인의 장기적 자산 가치에 미칠 영향력을 예의주시해야 합니다."
-    },
-    {
-      "title": "금, 은, 비트코인마저 하락세… 전 세계 자금이 집중된 곳은",
-      "summary": "- 최근 금과 은, 비트코인 등 주요 안전 및 위험 자산이 동반 하락하며 글로벌 시장에 불확실성이 커지고 있습니다.\n- 투자자들은 현재 주식이나 가상화폐 대신 수익률이 높고 안정적인 달러 예금이나 단기 국채 등 현금성 자산으로 자금을 옮기는 추세입니다.\n- 연준의 고금리 장기화 기조가 지속됨에 따라 시장은 당분간 위험 자산 회피 심리가 강해지며 달러 강세가 유지될 것으로 전망됩니다."
-    },
-    {
-      "title": "비트코인 6천만 원 선 위태로운 상황, 글로벌 긴축 기조 영향",
-      "summary": "- 글로벌 중앙은행들의 고강도 긴축 정책이 이어지면서 위험 자산인 비트코인에 대한 투자 심리가 크게 위축되었습니다.\n- 비트코인 가격이 주요 심리적 지지선인 6천만 원 선을 위협받는 등 하락세가 지속되며 시장 불안감이 고조되고 있습니다.\n- 거시 경제의 불확실성이 해소되지 않는 한 당분간 암호화폐 시장의 변동성은 계속될 것으로 전망됩니다."
-    },
-    {
-      "title": "텍사스주, 비트코인 채굴 및 AI 데이터센터 대상 전력망 사용료 및 15년 최소 납부 의무화",
-      "summary": "- 텍사스주가 전력망 안정성을 위해 비트코인 채굴 및 AI 데이터센터 등 대규모 전력 소비 시설에 월별 전력망 사용료를 부과하기로 결정했습니다.\n- 해당 시설들은 향후 15년간 일정 수준 이상의 전력망 사용료를 최소 납부해야 하는 의무가 생겨 고정 운영 비용이 증가할 전망입니다.\n- 이번 조치는 급증하는 전력 수요에 대응하고 안정적인 인프라 유지를 위한 비용을 대형 IT 및 채굴 기업들이 분담하게 하려는 정책적 의도로 풀이됩니다."
-    },
-    {
-      "title": "15년 7개월 만에 움직인 고대 비트코인, 대규모 이동 발생",
-      "summary": "- 약 15년 7개월 동안 거래가 없던 500개의 비트코인이 포함된 총 2,037개의 물량이 휴면 주소 4곳에서 이동했습니다.\n- 초기 채굴된 비트코인이 대량으로 시장에 유입될 가능성이 생기면서 투자자들 사이에서 매도 압력에 대한 우려가 제기되고 있습니다.\n- 장기 휴면 자산의 갑작스러운 움직임은 향후 암호화폐 시장의 변동성을 키울 수 있는 변수로 작용할 전망입니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-18-23"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-19-08"
 }

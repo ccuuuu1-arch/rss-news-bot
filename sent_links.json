@@ -221,7 +221,10 @@
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mMktEQkFkZFV3RExKMWI3X3pBRnNScG5jYlAtNy1wN19xZFpOVmxrcXBRQkxjQVZ3by1aWVdZYW1hQXNVLWc3UjhTVHdaMXRmWnpYeXNRSVg1ZWZ6bUdYVlI4MFRSdw?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kY1lHZVdObG5oOVI1U1Nsb3htMThHODREenpwSENGdVpjZ281Z3dBUzJraktmTEtCOHVqQm1FUWVoRDJ3S3BEOGc1NjhKOXRGNHBCQWJ0TUMzdklXZjBsNjZ6RzlNRDI5Tjl30gFwQVVfeXFMTi1QXzJyeU9zLWt6clFTTG1UT3EtSmotWW5yQTQxNmVPdnV6UWlFaXI4MXV2RDI4c21Sc2ZjRG9kenZhQmxFdENSR0NNaWtjNGlmdHE3OWlTeVdHaDdqX2VuOHEwVkdlYnYzMU05N1pOVA?oc=5",
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53Nkc5d2hzWHVURVZHUFRQVmZXWXJ2V3huZXdiSDJHc1U3UUxWS3BkRVdLVl9scUptRnJVWkJjUnk4TnZ4cl9NODlVY3JJdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFN2tjOEx4dnZWNm1pR202XzkydFplSFBDSk1EQWlUblVRQTE3U0lDZ0hnNVhmaHk2YU5XcU14OXJFMGZIWU9GMzh5MXA5VkpPYVpYQ3dleXB5bmxfcUVTY2pR?oc=5"
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFN2tjOEx4dnZWNm1pR202XzkydFplSFBDSk1EQWlUblVRQTE3U0lDZ0hnNVhmaHk2YU5XcU14OXJFMGZIWU9GMzh5MXA5VkpPYVpYQ3dleXB5bmxfcUVTY2pR?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iQzN4NTM3SVRGeGd1c3NZLUhWRGtsMGxDenpYTHZmTmU1VVFOMVBlNThQN0t0cDU5cmw2cmMxRGJrUHZaaDZHbUVVQ3VhSXhudExnbmZlRlctZTFTNkg0bkx4VjlXMzZyeVFZcUlVSF8?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UWmpwN2d2c1o3ZkZWNEtxMlBfZ01rRG1IcGFEd3ZHeU9hR2VScUdxT2ZVRS0wdFJJN2R2OXlKNEhCbjhZQVlVRUpGLUo2OGh1R3gtZVVDT3ZreE5qTTV3NUhIckFnMDkydjBHNF9nUl8yQ2s?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94NzR0TFNOQTg2b0h6WXAtb2RtN3NveEpIMjNJNUlMZ2pUcWNSSjAtaGtiNmxUM2RWeWJ6YXpGckVzWXVTVXRPWEVhbHkwTlNZcDFoVDlTT3FxSXRaLUpuX01zZkE?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1159,6 +1162,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인 4만7,000달러 돌파와 가상자산 보관 리스크 부각",
+      "summary": "- 비트코인 가격이 4만7,000달러 선을 넘어서며 시장의 투자 심리가 개선되는 흐름을 보이고 있습니다.\n- 가격 상승에도 불구하고 거래소 해킹이나 자산 탈취 등 가상자산 보관에 대한 보안 우려가 여전히 핵심 리스크로 지목됩니다.\n- 투자자들은 자산 가치 상승뿐만 아니라 안전한 자산 관리 및 보안 체계 마련이 필수적인 투자 환경임을 유의해야 합니다."
+    },
+    {
+      "title": "2026 가상자산 결산: 시장 침체에도 금융과 빅테크의 주도권 경쟁 심화",
+      "summary": "- 가상자산 시장이 혹한기를 겪는 상황에서도 금융권과 빅테크 기업들은 디지털 자산 시장 선점을 위해 치열한 영토 확장에 나서고 있습니다.\n- 전통 금융 기관들은 디지털 자산을 새로운 성장 동력으로 판단하고 서비스 고도화 및 인프라 구축에 투자를 집중하고 있습니다.\n- 빅테크 또한 플랫폼 경쟁력을 기반으로 가상자산 시장에 진입하며 디지털 자산 생태계의 주도권을 확보하기 위한 경쟁이 더욱 격화되는 추세입니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-19-14"
 }

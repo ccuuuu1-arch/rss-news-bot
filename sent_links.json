@@ -254,7 +254,10 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91d1pkLWVFWnpzay1GdEdhZ0VELWFOTUJHQXVYZEZ6cjZjX0hfeUxhRUVaZkRyMTBpTDlPT0RxZG01d3l5d29RRDlBNHROVnlJTmpSVXNnZHJYLVnSAWBBVV95cUxQQ2JsMWJFWXI1MHBmaFFhbGF5WWJXQ0ExTkwtLUVGOF8wUzUzVFRCNXVxMnQyTjVCN1FoSUtOeEx3eXVybjVCZXlZQ1dVMXA1LWNjUVhhdEV5UTZSbmhZbGI?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjeUJWdXRveXRlaDVJOUFKd2ZHNUpqc3ZMUGh0eE9zQXJPYl9tZ3hjaUZOUkF4M2J0Vk9GOUhkSVI1R1RZdC1OblFHczNXZmcwdlRubnR3bWpNZw?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFA3UHNPYXowMGpXTWRHbzgxR2hlRTN3MkFKUmc1UXVmZlFMajQyeUUwdlJQenVoMTR1RjdnYWRUd3RXRzZORmZwZ3ZyOGcxU0lfSkpoOWpuSkJDSXlYdWsxdlpwUm4wVHRfLWdfUktBMkNzQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZT1dXa3RXV1g0T0V4a2VjWE56QWJQb3JUQWpSR1ZWcURYVTAtQ3R5VXY5b3ZnRkNsYmlNQV9qbmg2Nkg1NnRELXZ0OUxPcXBz?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZT1dXa3RXV1g0T0V4a2VjWE56QWJQb3JUQWpSR1ZWcURYVTAtQ3R5VXY5b3ZnRkNsYmlNQV9qbmg2Nkg1NnRELXZ0OUxPcXBz?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wYUlmc1ZqMHgwMW5hRTVTdGU1QXhkZGg2NGN4TDFsTGdZV3lxWnFBN2MxTGJnekJvU0dmcV9zenZOajhZOVJzcUVOSDZvM3d6?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fTVVIVXJCbkhnOEdHR2VodkxPdy15MVpFaEJwNzktSGo1QlNPWV85N1ZYd0owU1E4dG54c1JTdERqRmNXTlhwR09jVWFLRklXSEdnc3NWR0w?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JLUwwSmZoODA1MldieVNvMUwxQi1vZHVfMkFwS3RHWFVsaFlraVhYZDlxaFpHT1lSTWpuVk9FSk9JS29faEVRZjNzeGl3THNNT2VqOGZ6Vm53eGh4bUJRTWQ2MUlyNnNJSkVEaXdBbEFOZWc?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1208,6 +1211,14 @@
     {
       "title": "미국 비트코인 현물 ETF, 이번 주 9억 달러 순유출 기록",
       "summary": "- 미국 비트코인 현물 ETF 시장에서 이번 주에만 총 9억 달러 규모의 자금이 이탈하며 투자 심리가 위축되었습니다.\n- 최근 가상자산 시장의 변동성 확대로 인해 투자자들의 차익 실현 및 위험 회피 성향이 강해진 것으로 풀이됩니다.\n- 기관 자금의 유출 흐름이 지속될 경우 단기적으로 비트코인 가격에 하방 압력으로 작용할 가능성이 큽니다."
+    },
+    {
+      "title": "천정희 교수, AI 기반 암호 공격 대비를 위한 금융권 보안 강화 시급",
+      "summary": "- 인공지능 기술의 발전으로 기존 암호 체계가 위협받고 있어 금융권과 가상자산 업계의 선제적인 보안 대응이 필요하다.\n- 양자 컴퓨터와 AI 공격에 대비해 내성을 가진 암호 기술을 도입하는 등 기술적 방패를 미리 준비해야 한다.\n- 암호 공격 발생 시 피해를 최소화하기 위해 신속하게 대응할 수 있는 시스템과 기술적 역량 확보가 핵심이다."
+    },
+    {
+      "title": "아이겐레이어 개발사, 암호화폐 사업 축소 및 인공지능 사업 집중 전환",
+      "summary": "- 아이겐레이어 개발사인 아이겐랩스가 암호화폐 관련 사업 비중을 줄이고 인공지능 분야로의 전면적인 사업 전환을 모색하고 있다.\n- 기존 암호화폐 프로젝트의 토큰 신규 발행 및 배포를 중단하는 방안을 추진하며 사업 구조 개편에 나섰다.\n- 이번 결정은 암호화폐 생태계의 성장 둔화와 인공지능 시장의 폭발적인 기회를 고려한 전략적 선택으로 풀이된다."
     }
   ],
   "last_briefing_slot": "2026-12-19-23"

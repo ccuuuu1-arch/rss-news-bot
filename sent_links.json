@@ -272,7 +272,10 @@
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPNnVZSXlXVVBHcmh1alZvRERKSnR1WnpsNG5JQ1NBXzE2QU5zLWRoV3ZDTUZNNW15QmhjcWk4bHI3STQwR3BpT1l3?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbU11Q3NlZXpJR3prcjM5N09FbDlVWFh3TEdEbEVMbmF1eEI4SGNkOExxWDdka2VvVDB5MXB2MjFjX0VVVVY2NXdSMHZHNEtzVWxCSDhhNTNteXlPQVAwM0t4WmI4Q1EydGp5UFEyb1kzVHIzMURSVlBKSHVZMGFrZ2szWGYycklm0gGcAUFVX3lxTE1xcXRodV9qNVdSNFNIM3ZOMEp5NEI3WW5nUEMwanI4dHlrX3pnLTNIRWlwN1lIODBtZGFYbzY2Z3FHX19paWJXSFh5NFNWODNoMXNkSDhTdkhMWDJlLVlZTTZ3cUVfVHo1TC1GdS1UU0xObExzUzdsS1ltUGNVWkdqWEN1dFd3UFNWUjN0aUdzTEJmYVIwQnRmRzJ4SA?oc=5",
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNclQ3U0w2Ni1OVG9JNlV5WUNab0F5ZmgtbkcxdlZhckhMMjV1WU9NbE5DNmNGajZQOUlsLUpLbG00WGpnRERvWTY2WTdOdWFUWTVZbENlbjNVRm93c3czRFFETi02S3dBbWxONWx5b1diZFctbkZMZ3R0Qkkxa3cyb092MzUxLWx2azQyUTkyMHo0UWRfRGZTQUxHSzJvaVFPNGwzR3JEa1NhVFlyWGQwMHphSGlYZXUyV29KSlVrZUVhdVlXbUtOLXhGcmxBalZmQ1FFZjNn?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MVnBJSlpVOWg4SFZmbDZ4QkMyWHNvMkZ6WTUtNDRNWW9zd3hTOExHbEdPYkVIdGdHMHpxYzJUTW5lM1RPYVQ0ZmhfYWpBWTFV?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MVnBJSlpVOWg4SFZmbDZ4QkMyWHNvMkZ6WTUtNDRNWW9zd3hTOExHbEdPYkVIdGdHMHpxYzJUTW5lM1RPYVQ0ZmhfYWpBWTFV?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4X3RSMDQ2V3RQSUVRYkdVby1XaERDSmtSeGROcncwNDlnY3ZabzRNN0ZBUXRDTjc3c094MXh5azF5NGhjT0JoOTA0TkZCWGI1QmY3UFJ0OTR3TEJVeUxpenFnM0tzZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zWE5BNjZtVVpoX252LTdpdXhvMzJ5VEFwMDRJTUJHZ2N2U2p6MHFvSkJZQ0JSM053MTJaZVh3WEtrRllnSERmMG5wTFRXMmhxMUJteHlGVlRqVWlDdl8wbDVLR3ZucEE?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xaVhmUFlwVjE3X3pHUVVGOGxpbkR5ejMxdGVzTnR6RUZOQVoza1ladDFONk1aWmlZVDdGMW5ldlVnSGtaRDdpeUZn?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1210,71 +1213,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "비트코인 레이어2 네트워크 밥(BOB), 3월 메인넷 운영 종료",
-      "summary": "- 비트코인 레이어2 프로젝트인 밥(BOB)이 오는 3월 자체 블록체인 네트워크 운영을 공식 종료한다.\n- 이번 결정으로 기존 사용자들은 자산 보호를 위해 정해진 기간 내에 자산을 출금하고 마이그레이션 절차를 밟아야 한다.\n- 프로젝트 중단에 따른 유동성 이탈과 생태계 변화가 예상되므로 관련 투자자들은 보유 자산의 안전한 이동 등 대응 전략 마련이 필요하다."
-    },
-    {
-      "title": "가상자산 시장, 주식형 위탁매매 도입으로 중개 시장 활성화 기대",
-      "summary": "- 가상자산 시장이 주식 거래와 유사한 위탁매매 방식을 도입하며 제도권 금융 환경을 갖추고 있다.\n- 투자자가 직접 거래소에 자산을 보관하지 않고 금융기관을 통해 중개 거래를 함으로써 자산 안전성과 편의성이 강화될 전망이다.\n- 이러한 중개 시장의 성장은 가상자산의 기관 투자 유입을 가속화하고 시장 신뢰도를 높이는 중요한 계기가 될 것이다."
-    },
-    {
-      "title": "국내 4대 거래소 비트코인 김치 프리미엄 평균 1.21% 기록",
-      "summary": "- 국내 주요 4개 가상자산 거래소에서 비트코인 가격이 해외보다 평균 1.21% 높게 형성되는 김치 프리미엄 현상이 나타났습니다.\n- 국내 투자 심리가 해외 시장 대비 상대적으로 강세를 보이거나 수급 불균형이 발생하고 있음을 시사합니다.\n- 투자자는 해외와 국내의 가격 차이가 발생하는 시점에 자산의 고평가 여부를 고려하여 신중하게 진입 시점을 결정해야 합니다."
-    },
-    {
-      "title": "미국 비트코인 현물 ETF, 이번 주 9억 달러 순유출 기록",
-      "summary": "- 미국 비트코인 현물 ETF 시장에서 이번 주에만 총 9억 달러 규모의 자금이 이탈하며 투자 심리가 위축되었습니다.\n- 최근 가상자산 시장의 변동성 확대로 인해 투자자들의 차익 실현 및 위험 회피 성향이 강해진 것으로 풀이됩니다.\n- 기관 자금의 유출 흐름이 지속될 경우 단기적으로 비트코인 가격에 하방 압력으로 작용할 가능성이 큽니다."
-    },
-    {
-      "title": "천정희 교수, AI 기반 암호 공격 대비를 위한 금융권 보안 강화 시급",
-      "summary": "- 인공지능 기술의 발전으로 기존 암호 체계가 위협받고 있어 금융권과 가상자산 업계의 선제적인 보안 대응이 필요하다.\n- 양자 컴퓨터와 AI 공격에 대비해 내성을 가진 암호 기술을 도입하는 등 기술적 방패를 미리 준비해야 한다.\n- 암호 공격 발생 시 피해를 최소화하기 위해 신속하게 대응할 수 있는 시스템과 기술적 역량 확보가 핵심이다."
-    },
-    {
-      "title": "아이겐레이어 개발사, 암호화폐 사업 축소 및 인공지능 사업 집중 전환",
-      "summary": "- 아이겐레이어 개발사인 아이겐랩스가 암호화폐 관련 사업 비중을 줄이고 인공지능 분야로의 전면적인 사업 전환을 모색하고 있다.\n- 기존 암호화폐 프로젝트의 토큰 신규 발행 및 배포를 중단하는 방안을 추진하며 사업 구조 개편에 나섰다.\n- 이번 결정은 암호화폐 생태계의 성장 둔화와 인공지능 시장의 폭발적인 기회를 고려한 전략적 선택으로 풀이된다."
-    },
-    {
-      "title": "비트코인 4만 7,000달러 돌파…산타클로스 랠리 기대 속 5만 달러 주목",
-      "summary": "- 비트코인 가격이 4만 7,000달러선을 넘어서며 연말 산타클로스 랠리에 대한 투자자들의 기대감이 커지고 있습니다.\n- 시장에서는 현재의 상승 흐름이 지속될 경우 비트코인이 심리적 저항선인 5만 달러를 돌파할 수 있을지에 주목하고 있습니다.\n- 연말 암호화폐 시장의 낙관적 분위기가 이어지면서 주요 자산에 대한 매수 심리가 강화되는 양상을 보입니다."
-    },
-    {
-      "title": "미국 비트코인 현물 ETF, 1255만 달러 순유입 기록",
-      "summary": "- 미국 비트코인 현물 ETF 시장이 최근 1255만 달러 규모의 순유입을 기록하며 다시 자금 유입세로 돌아섰습니다.\n- 투자 심리가 점진적으로 회복되면서 기관 투자자들의 자금 흐름이 안정화되는 신호로 해석됩니다.\n- 향후 비트코인 시장의 변동성을 결정짓는 주요 지표로서 ETF 자금 유출입 추이를 지속적으로 주시해야 합니다."
-    },
-    {
-      "title": "코인마켓캡 데이터 기준 PIEVERSE 14.08% 하락, 비트코인 흐름과 대조",
-      "summary": "- PIEVERSE가 코인마켓캡 데이터상 일일 기준 14.08%의 급격한 하락세를 보였습니다.\n- 비트코인이 보여주는 시장의 전반적인 움직임과는 반대 방향으로 독자적인 하락 흐름을 나타내고 있습니다.\n- 특정 알트코인의 변동성이 시장 평균과 다르게 나타나고 있어 투자자들은 해당 종목의 개별 리스크와 변동성 요인을 면밀히 주시해야 합니다."
-    },
-    {
-      "title": "비트코인 5% 반등으로 대규모 숏 포지션 청산 발생",
-      "summary": "- 비트코인 가격이 5% 급등하며 3억 1,300만 달러 규모의 매도 베팅 물량이 강제 청산되었습니다.\n- 단기적인 가격 반등은 나타났으나 현물 ETF와 온체인 데이터상으로는 뚜렷한 추세 전환 신호가 확인되지 않고 있습니다.\n- 시장의 변동성이 극심한 상황인 만큼 투자자들은 기술적 반등인지 하락 추세의 끝인지 여부를 신중하게 판단해야 합니다."
-    },
-    {
-      "title": "비트코인 크리스마스 옵션 25일 만기, 5만달러 하회 가능성 높아",
-      "summary": "- 오는 25일 만기를 앞둔 비트코인 옵션 시장에서 가격이 5만달러 아래에서 결정될 확률이 80퍼센트 수준으로 관측됩니다.\n- 연말 시장의 변동성 확대와 더불어 투자자들의 보수적인 가격 전망이 옵션 포지션에 반영되고 있습니다.\n- 비트코인 가격 하락을 예상하는 매도 포지션이 우세한 만큼 단기적인 가격 조정 가능성에 대비한 리스크 관리가 필요합니다."
-    },
-    {
-      "title": "아담 백 비트코인 매수 지속 및 1분기 양자 내성 대응책 도입 전망",
-      "summary": "- 블록스트림 CEO 아담 백이 현재 비트코인을 꾸준히 매수하며 자산 가치에 대한 강한 신뢰를 드러내고 있습니다.\n- 비트코인 네트워크의 보안 강화를 위한 양자 내성 대응책이 이르면 올해 1분기부터 본격적으로 가동될 예정입니다.\n- 이번 조치는 향후 양자 컴퓨터의 발전에 따른 보안 위협을 선제적으로 차단하여 비트코인의 장기적인 안정성을 높일 것으로 기대됩니다."
-    },
-    {
-      "title": "비트코인 6% 급등해 4만 7000달러 돌파, 가상자산 랠리에 숏 포지션 대규모 청산",
-      "summary": "- 비트코인 가격이 6% 이상 급등하며 4만 7000달러 선을 회복하는 강한 상승세를 보였습니다.\n- 가상자산 시장의 갑작스러운 랠리로 인해 비트코인과 이더리움의 숏 포지션 3억 1300만 달러가 강제 청산되었습니다.\n- 이번 청산 규모는 시장 변동성이 커짐에 따라 하락에 베팅했던 투자자들의 손실이 집중되었음을 시사합니다."
-    },
-    {
-      "title": "비트코인 6,412만원 거래 및 코인베이스 고객 정보 유출 사고 발생",
-      "summary": "- 비트코인 가격이 6,412만원 수준에서 거래되며 시장 흐름을 유지하고 있습니다.\n- 대형 암호화폐 거래소인 코인베이스에서 고객 정보가 노출되는 보안 사고가 발생했습니다.\n- 정보 유출에 따른 거래소 신뢰도 하락과 향후 보안 강화 요구가 투자 심리에 변수로 작용할 전망입니다."
-    },
-    {
-      "title": "테더의 비트코인 및 금 투자로 60억 달러 평가 손실 발생하며 준비금 안정성 논란 재점화",
-      "summary": "- 스테이블코인 발행사 테더가 보유한 비트코인과 금 투자 자산에서 약 60억 달러 규모의 평가 손실이 발생하면서 재무 건전성에 대한 시장의 우려가 커지고 있습니다.\n- 이번 손실은 테더의 준비금 구성이 자산 가치 변동성에 크게 노출되어 있다는 점을 시사하며, USDT의 가치 유지와 1:1 페깅 시스템에 대한 투자자들의 불안감을 자극하고 있습니다.\n- 시장 분석가들은 테더의 불투명한 준비금 운영과 이번 평가 손실이 향후 암호화폐 시장 전반의 리스크로 확산할 가능성을 경계하고 있습니다."
-    },
-    {
-      "title": "비트코인, 14일 연속 평균 매입가 밑돌며 조정 국면 지속",
-      "summary": "- 비트코인 가격이 14일째 평균 매입가 이하에서 머물며 시장의 하방 압력이 계속되고 있습니다.\n- 단기 투자자들의 수익성이 악화되면서 심리적 위축과 함께 매도 물량이 출회될 가능성이 커진 상태입니다.\n- 전문가들은 기술적 지표와 시장 상황을 고려할 때 당분간 조정 국면이 이어질 것으로 전망하고 있습니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-19-23"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-20-08"
 }

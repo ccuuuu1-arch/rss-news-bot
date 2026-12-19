@@ -230,7 +230,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnTVBweFFYS09vRjUtaWRqQVZURVdWR2luN09LR1pfbTBGQWZWakFRZ0JWODFqTUFHaXFUam1weGFGbEtJdHBidkR0N0l0NWxSM2Y5UXBYVUdzTlJyNTNacWJEaldqOFk?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRFBEVFV0SnppNFhYVXY4V1dBRlJKdzU0enpXMmhHRktIZHA1ekRQWFFhb3BuNFo4RktOWlVHQ0QxejVTNnZfYndQVnFDWFVIR2QyazhybldmWTN2VkdRVlNaZDdMeVotbVl1NUhRejNwSVdnU0RFMjhPMml5NHc1bdIBlAFBVV95cUxPMHVJbGNka2xyUzR5V3JMUnE1YTQwUTM2VXBXdDFQUWdveWhCNWttT1NjVzNweHlnX1VhS0pINVVvZlZIaGtabnpfaEM5NnNPS1YxVFF3ZlRhejJVVFZVdF8yT2c3c0I4bjQ5dmhtRW42aHlaZlhKNnN1TTFtS1pZZXp5c19PZ1VjSTlBSVA3VFQtdTJG?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtbEduQk1QQmZGaW1LRVhMVWY0RGFVaEszQ1JMbDgyQkRUU0tQTjlsRkhiOUZRaDctbjIxcWx2U2tiS0NsaDR4MUlYR1FGWDRkbDBtTWJCaDJKTW5FSFlTMDhYS0VvczJI0gFsQVVfeXFMT3JEQ19QTHBaWEJwWHhTN01iSXRpVGwza1poMDBodnU1anE5d0VlUVpYODVRSDItcTRjRlc4YnFnWFZqNVludEpDRlgxeGJTTDRxMUo1T2p5MHQ1alVndjJLSnVfbU5JMVpWUHpV?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJWGF5WFlpM0ZXSjdTOEtDc0NOelpoYnpSeTZFVzFpTVBNVV9XVXZ1YUFoU20wbkxBS2hjZnZxUWFfbWJ3WkpLQjVEZTlHUEkxLVVhV3dhSDhnQ3dEaXdwV0hUdUxCUTNvaVAybA?oc=5"
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJWGF5WFlpM0ZXSjdTOEtDc0NOelpoYnpSeTZFVzFpTVBNVV9XVXZ1YUFoU20wbkxBS2hjZnZxUWFfbWJ3WkpLQjVEZTlHUEkxLVVhV3dhSDhnQ3dEaXdwV0hUdUxCUTNvaVAybA?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE95b1RRNXhMYlFDcDZjel9JRi1reW5QeE9td0htc3pYZzd2R3hEOHBiaVAtMDkxeWdaZU81TGFDYXRqZkRVTktGVGNqaGRhc3E3YUJfNGVBS1QxQlRNWmo4VmRZNkVFenE1OTBGNWlpOUJ2QVNHYUJzaGJWcmE3RVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEd2hPRmRmczNyd1Y4ZGxaMWpQdG5mMEQxSjR4a1JhWFZXRGJFWDA4SXM3bno2cTZlUTVLdEsyRW1lR0F0Q0N6NkxwMmJoeHNfLTJVVXIxUDUxZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaYVg0ZUNvVEhlVnhVZzZjUFV0aEdSUjl6OVplWktuaTExQ0tZeU5sTjNVd2RBMXhma3ZHSk4tXzdCZndrVWgxc0EzQWN4QjJqZTgwdTY5MnJuSVlTVlhoVg?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1168,6 +1171,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인 급락으로 인한 투자자 손실 538조 원 돌파",
+      "summary": "- 비트코인 가격이 급격하게 하락하면서 전 세계 투자자들이 막대한 규모의 평가 손실을 기록하고 있습니다.\n- 시장 변동성이 커지면서 손실 규모가 538조 원을 넘어섰고, 이에 따라 투자자들의 공포 심리가 확산하는 상황입니다.\n- 전문가들은 가상자산 시장의 불안정성이 지속될 수 있다고 경고하며 투자 시 각별한 주의가 필요하다고 강조합니다."
+    },
+    {
+      "title": "비트코인 투자자 손실액 538조원 돌파",
+      "summary": "- 비트코인 가격 하락으로 인해 전 세계 투자자들이 입은 미실현 손실 규모가 538조원을 넘어선 것으로 나타났습니다.\n- 고점에 매수한 투자자들이 손절매 대신 보유를 선택하며 막대한 평가 손실을 기록하고 있어 심리적 압박이 가중되고 있습니다.\n- 시장 변동성이 커지는 상황에서 투자자들의 자금 회수가 지연되며 시장 전반의 유동성과 투자 심리가 크게 위축된 상태입니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-19-17"
 }

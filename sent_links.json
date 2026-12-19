@@ -248,7 +248,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WRmhHU01DX21qNW1ySWVPRlZzSDNzV05qZFh4azc1WTJuQTBOUWlySWZJQ283ZnZxYmtrQUZDNU90Q1NnZ1laVXpTWEVMYjlx?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DTWMxaW9hMFhpZTFQUkFkeFo3MGxPaVlTZjBiaVdmV2xkVFJNVWpIUFI3cXUxMjJadjI1TGtHa2Rla29nVEg3Wl9qU3IwandsMnc3WVd0bw?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6Q3FQWVBWbjJjV1lHeER2YnFlaTB1Sjk1TEIzY2VTUngwQ1g1dnlual9fOEZETEZOVzRfdFRkX2pBZjRlSFo2cjlWLXA5Y0FS?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YSDdxNXl1V1lyRS1vNXZJb1Z4OENMX2x2bjNwQVRLSXZlclpSZlgxSVJCVVpfZ3ZZN1BHbmNxdjV4Vm80QjBaeFR3T2FRVTI1S1pXLVlmbWRodldveExQdNIBYEFVX3lxTE9YSDdxNXl1V1lyRS1vNXZJb1Z4OENMX2x2bjNwQVRLSXZlclpSZlgxSVJCVVpfZ3ZZN1BHbmNxdjV4Vm80QjBaeFR3T2FRVTI1S1pXLVlmbWRodldveExQdA?oc=5"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YSDdxNXl1V1lyRS1vNXZJb1Z4OENMX2x2bjNwQVRLSXZlclpSZlgxSVJCVVpfZ3ZZN1BHbmNxdjV4Vm80QjBaeFR3T2FRVTI1S1pXLVlmbWRodldveExQdNIBYEFVX3lxTE9YSDdxNXl1V1lyRS1vNXZJb1Z4OENMX2x2bjNwQVRLSXZlclpSZlgxSVJCVVpfZ3ZZN1BHbmNxdjV4Vm80QjBaeFR3T2FRVTI1S1pXLVlmbWRodldveExQdA?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54RFNvdlVPVlpwbG9pcFFNUHNVcEtma2NXc3NEcWJHTmpqbDR5cWFUNXo1U0o0QVotZ1ludmFidk5nR2FRR3BROXN2NUdXc2xo?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzRGVtVXRJVE9OaWkzRFhxWUp5QkFGNjVqRXZJMFZvMnd1VzM0UmJCOFNlZkUxbktJWXI1S01GWlRRbXBYV2ZiVk8yWk1RS3B2?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91d1pkLWVFWnpzay1GdEdhZ0VELWFOTUJHQXVYZEZ6cjZjX0hfeUxhRUVaZkRyMTBpTDlPT0RxZG01d3l5d29RRDlBNHROVnlJTmpSVXNnZHJYLVnSAWBBVV95cUxQQ2JsMWJFWXI1MHBmaFFhbGF5WWJXQ0ExTkwtLUVGOF8wUzUzVFRCNXVxMnQyTjVCN1FoSUtOeEx3eXVybjVCZXlZQ1dVMXA1LWNjUVhhdEV5UTZSbmhZbGI?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1186,6 +1189,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인 레이어2 네트워크 밥(BOB), 3월 메인넷 운영 종료",
+      "summary": "- 비트코인 레이어2 프로젝트인 밥(BOB)이 오는 3월 자체 블록체인 네트워크 운영을 공식 종료한다.\n- 이번 결정으로 기존 사용자들은 자산 보호를 위해 정해진 기간 내에 자산을 출금하고 마이그레이션 절차를 밟아야 한다.\n- 프로젝트 중단에 따른 유동성 이탈과 생태계 변화가 예상되므로 관련 투자자들은 보유 자산의 안전한 이동 등 대응 전략 마련이 필요하다."
+    },
+    {
+      "title": "가상자산 시장, 주식형 위탁매매 도입으로 중개 시장 활성화 기대",
+      "summary": "- 가상자산 시장이 주식 거래와 유사한 위탁매매 방식을 도입하며 제도권 금융 환경을 갖추고 있다.\n- 투자자가 직접 거래소에 자산을 보관하지 않고 금융기관을 통해 중개 거래를 함으로써 자산 안전성과 편의성이 강화될 전망이다.\n- 이러한 중개 시장의 성장은 가상자산의 기관 투자 유입을 가속화하고 시장 신뢰도를 높이는 중요한 계기가 될 것이다."
+    }
+  ],
   "last_briefing_slot": "2026-12-19-23"
 }

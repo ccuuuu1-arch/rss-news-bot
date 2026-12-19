@@ -260,7 +260,10 @@
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JLUwwSmZoODA1MldieVNvMUwxQi1vZHVfMkFwS3RHWFVsaFlraVhYZDlxaFpHT1lSTWpuVk9FSk9JS29faEVRZjNzeGl3THNNT2VqOGZ6Vm53eGh4bUJRTWQ2MUlyNnNJSkVEaXdBbEFOZWc?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LN0RvWkF3Z0d0RzJOZkY2RW9CY1JFWVpnU1NwRm5LRkVYYTVsNGt1ZjJMOUstRWVFVWh2MFBqQWlWdGwtR3RmMXVYYmRBdU5WdGFwVjF1aTZIdzjSAWBBVV95cUxOR0xVS0xDNnpNRm9EeXFzaGg5dGNaSlpwNjE3V3lUbGdsOE9EVTRFeWZYX1hqeGhqeVc2QmZMeExlNkJNYUM5R3JNUWJiVFY1eFNmRFpySkdhemFIejMwa00?oc=5",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcTU3VlY3QjZvNTRfWVZOYVpBRFVYel9TOGotZVlMc3FuUjE2YUJHN3VmLURHa0RDLUFKaVFETF93cUo0dG1TbGlwX0MzZ3lhWUh3SjRPa2pxQ2pNcHFFMWhCSnlHR1c0VHNTZTZGZFNWSExxeDNmRGlUOS1oU0dLdnpuazZReW8?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54ZVlndXRheWZZRi16MjRUUTl1NFhGV0lRY2VEWlVraVdwUWNIOHRZVFRGcUt3VnlqcTlKd2xyeTVSQ0hXSDBUOGJLZnczTGRv?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54ZVlndXRheWZZRi16MjRUUTl1NFhGV0lRY2VEWlVraVdwUWNIOHRZVFRGcUt3VnlqcTlKd2xyeTVSQ0hXSDBUOGJLZnczTGRv?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4TFNoQVJ3dmY3Wktwc0pPZzhUcmxhY0hRMjMxTmgzTEZRanVBVndPUmVTTU0yNE9TdmNReThLZlBCcXlHRGUwaFh6Zl82YnBYTDFqVWlydVM4VWZteDM3QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wbFhjd2FScEpVWmpiOGVZMmRvV1pkd09WNkF6YU5xbmE3V3Y3dmJZRTNSQzRGUFdxVmV5eVpmYVlqNVROdzRBYTd0VEp5Zlo2V0NLQUtTZnFMXzJHcG1OajRieUI0SXhEREZ2emNTN2p4MlBx?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKcFNlOTNKVmNINXJ3clhGWVk4dG5ab1lrVVZiLUk0Q0ZpWHBtNWxLSEhteXJiamprZE4zYm9LcGN5Z3dOSjh5Zm5Dc2RYdEtQbUxIRmdB?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1230,6 +1233,14 @@
     {
       "title": "미국 비트코인 현물 ETF, 1255만 달러 순유입 기록",
       "summary": "- 미국 비트코인 현물 ETF 시장이 최근 1255만 달러 규모의 순유입을 기록하며 다시 자금 유입세로 돌아섰습니다.\n- 투자 심리가 점진적으로 회복되면서 기관 투자자들의 자금 흐름이 안정화되는 신호로 해석됩니다.\n- 향후 비트코인 시장의 변동성을 결정짓는 주요 지표로서 ETF 자금 유출입 추이를 지속적으로 주시해야 합니다."
+    },
+    {
+      "title": "코인마켓캡 데이터 기준 PIEVERSE 14.08% 하락, 비트코인 흐름과 대조",
+      "summary": "- PIEVERSE가 코인마켓캡 데이터상 일일 기준 14.08%의 급격한 하락세를 보였습니다.\n- 비트코인이 보여주는 시장의 전반적인 움직임과는 반대 방향으로 독자적인 하락 흐름을 나타내고 있습니다.\n- 특정 알트코인의 변동성이 시장 평균과 다르게 나타나고 있어 투자자들은 해당 종목의 개별 리스크와 변동성 요인을 면밀히 주시해야 합니다."
+    },
+    {
+      "title": "비트코인 5% 반등으로 대규모 숏 포지션 청산 발생",
+      "summary": "- 비트코인 가격이 5% 급등하며 3억 1,300만 달러 규모의 매도 베팅 물량이 강제 청산되었습니다.\n- 단기적인 가격 반등은 나타났으나 현물 ETF와 온체인 데이터상으로는 뚜렷한 추세 전환 신호가 확인되지 않고 있습니다.\n- 시장의 변동성이 극심한 상황인 만큼 투자자들은 기술적 반등인지 하락 추세의 끝인지 여부를 신중하게 판단해야 합니다."
     }
   ],
   "last_briefing_slot": "2026-12-19-23"

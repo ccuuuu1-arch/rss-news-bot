@@ -203,7 +203,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91SXA4N1U5Z2lYZ181UkkwaVRnaHd4cHd0eVdhdXZ1TWc0NExjdlVsV19DNWxrYlM3czdmNFg0ZVhfQ0l4Q0xlNm1jbm4xaXF4TjRqTWRVeDZaN21ISHAwZlZ2OTMzTW8?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZW1ZRFN6dlhUdFYxbzhMeU1BbGNXdUFOYUFfZGg2NTc3LS1VU0x3Z2dNWl9kT2dWYlhsT2w5UlRLOVNZTmJ3RmZaUnlOSzBEbEpVa3hGNDloOFJNWlQ0WlpOSFoxQUptUzlXYXJPZTBtNTBjT0NPclYtSllyREkxd9IBlAFBVV95cUxObTJGYjRpV2dFNDNqeG1lZmx6OXV5UjhDQ00wdko1ZG1hVEVwd19NSF9KVUpBdjc2OVYtUWRQbDdTOWJsYXdIUHVZMWEyd3Azd0djZE03empQLW9ock9rUDZtV1JveVBCdHliN3BLRWVKTTctbzJETUZTQVFrVFRNNVdvMzV6dE1Id0ZRVEJPdlhuMmhQ?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6d2V1WVRrTlpISlFHQ1hPMmRKOC1XNERuUGxidWRtbnoybzVhY0J6ZXJoTjlRUnRaSHd6eDQ0NFotMElYWEY2TG14SDExXzMxeXc?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KRmNTcmJnMGNqYUNEU3NlX1l6eW1sRVpZLTlwWkU2Qm93YUhVc3YwNHNkQ1VmVHVlTkVzMzdvTWFPNnE5Mk9zel91dUxZVjk3?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KRmNTcmJnMGNqYUNEU3NlX1l6eW1sRVpZLTlwWkU2Qm93YUhVc3YwNHNkQ1VmVHVlTkVzMzdvTWFPNnE5Mk9zel91dUxZVjk3?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE56djVVdFo5aENRU1J6WndLYzBZSmFNRmxILUo4RE0tTnc1UlgwQzA5LWN2eVVKaWFxemVYRmhmQjFRVGR6OVpEalRkYXFZNkpsT2EtMXBTVUVtUDZ5dmtjdHZYVTc5a041Mnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94SzlsNTY4eWRKQWMySDVfMlJ0VlQyaV9OVzNRbFFBc1o3YzdGb3V0WGJ6bmxCSnhyX1RoNy1VNTh4cHVZTTdlYnVENGUxNUVzZjg5Ul9tdW15ZHg0aWVJdmFTWTE?oc=5",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00VjRfQUlmZlIyRTIyNE5ZNTFZb1poTHNRNDdWdWxXb0Q5NnYxU1UxWmVGMWFzam9FV1d5WGZpd1dHU2FIV0pWRW5CUENMT09FVlRGejF1OWhpdjM5V3J1Q2N3?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1141,6 +1144,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인 평가손실 538조원 돌파, 투자자 투항 매도 우려 확산",
+      "summary": "- 비트코인 가격 하락으로 인해 전체 시장의 평가손실 규모가 538조 원을 넘어섰습니다.\n- 대규모 손실이 지속되면서 투자 심리가 급격히 악화되어 공포에 질린 투항 매도가 발생할 가능성이 커지고 있습니다.\n- 시장 불안 심리가 고조됨에 따라 향후 매도세가 심화될 수 있어 투자자의 각별한 주의가 요구됩니다."
+    },
+    {
+      "title": "2026 가상자산 시장 결산: 혹한기 속 금융 및 빅테크 기업의 시장 주도권 경쟁 심화",
+      "summary": "- 가상자산 시장이 가격 변동성과 규제 환경 등 어려운 여건 속에서도 산업 규모는 오히려 확장되는 추세를 보였습니다.\n- 기존 금융권과 빅테크 기업들이 새로운 수익원 확보를 위해 디지털 자산 인프라 및 서비스 경쟁에 본격적으로 뛰어들었습니다.\n- 단순 거래소를 넘어 자산 관리와 금융 결합 등 가상자산의 활용 범위가 넓어지면서 관련 산업의 제도권 편입이 가속화되고 있습니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-19-08"
 }

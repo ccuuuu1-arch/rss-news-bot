@@ -251,7 +251,10 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YSDdxNXl1V1lyRS1vNXZJb1Z4OENMX2x2bjNwQVRLSXZlclpSZlgxSVJCVVpfZ3ZZN1BHbmNxdjV4Vm80QjBaeFR3T2FRVTI1S1pXLVlmbWRodldveExQdNIBYEFVX3lxTE9YSDdxNXl1V1lyRS1vNXZJb1Z4OENMX2x2bjNwQVRLSXZlclpSZlgxSVJCVVpfZ3ZZN1BHbmNxdjV4Vm80QjBaeFR3T2FRVTI1S1pXLVlmbWRodldveExQdA?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54RFNvdlVPVlpwbG9pcFFNUHNVcEtma2NXc3NEcWJHTmpqbDR5cWFUNXo1U0o0QVotZ1ludmFidk5nR2FRR3BROXN2NUdXc2xo?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzRGVtVXRJVE9OaWkzRFhxWUp5QkFGNjVqRXZJMFZvMnd1VzM0UmJCOFNlZkUxbktJWXI1S01GWlRRbXBYV2ZiVk8yWk1RS3B2?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91d1pkLWVFWnpzay1GdEdhZ0VELWFOTUJHQXVYZEZ6cjZjX0hfeUxhRUVaZkRyMTBpTDlPT0RxZG01d3l5d29RRDlBNHROVnlJTmpSVXNnZHJYLVnSAWBBVV95cUxQQ2JsMWJFWXI1MHBmaFFhbGF5WWJXQ0ExTkwtLUVGOF8wUzUzVFRCNXVxMnQyTjVCN1FoSUtOeEx3eXVybjVCZXlZQ1dVMXA1LWNjUVhhdEV5UTZSbmhZbGI?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91d1pkLWVFWnpzay1GdEdhZ0VELWFOTUJHQXVYZEZ6cjZjX0hfeUxhRUVaZkRyMTBpTDlPT0RxZG01d3l5d29RRDlBNHROVnlJTmpSVXNnZHJYLVnSAWBBVV95cUxQQ2JsMWJFWXI1MHBmaFFhbGF5WWJXQ0ExTkwtLUVGOF8wUzUzVFRCNXVxMnQyTjVCN1FoSUtOeEx3eXVybjVCZXlZQ1dVMXA1LWNjUVhhdEV5UTZSbmhZbGI?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjeUJWdXRveXRlaDVJOUFKd2ZHNUpqc3ZMUGh0eE9zQXJPYl9tZ3hjaUZOUkF4M2J0Vk9GOUhkSVI1R1RZdC1OblFHczNXZmcwdlRubnR3bWpNZw?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFA3UHNPYXowMGpXTWRHbzgxR2hlRTN3MkFKUmc1UXVmZlFMajQyeUUwdlJQenVoMTR1RjdnYWRUd3RXRzZORmZwZ3ZyOGcxU0lfSkpoOWpuSkJDSXlYdWsxdlpwUm4wVHRfLWdfUktBMkNzQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZT1dXa3RXV1g0T0V4a2VjWE56QWJQb3JUQWpSR1ZWcURYVTAtQ3R5VXY5b3ZnRkNsYmlNQV9qbmg2Nkg1NnRELXZ0OUxPcXBz?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1197,6 +1200,14 @@
     {
       "title": "가상자산 시장, 주식형 위탁매매 도입으로 중개 시장 활성화 기대",
       "summary": "- 가상자산 시장이 주식 거래와 유사한 위탁매매 방식을 도입하며 제도권 금융 환경을 갖추고 있다.\n- 투자자가 직접 거래소에 자산을 보관하지 않고 금융기관을 통해 중개 거래를 함으로써 자산 안전성과 편의성이 강화될 전망이다.\n- 이러한 중개 시장의 성장은 가상자산의 기관 투자 유입을 가속화하고 시장 신뢰도를 높이는 중요한 계기가 될 것이다."
+    },
+    {
+      "title": "국내 4대 거래소 비트코인 김치 프리미엄 평균 1.21% 기록",
+      "summary": "- 국내 주요 4개 가상자산 거래소에서 비트코인 가격이 해외보다 평균 1.21% 높게 형성되는 김치 프리미엄 현상이 나타났습니다.\n- 국내 투자 심리가 해외 시장 대비 상대적으로 강세를 보이거나 수급 불균형이 발생하고 있음을 시사합니다.\n- 투자자는 해외와 국내의 가격 차이가 발생하는 시점에 자산의 고평가 여부를 고려하여 신중하게 진입 시점을 결정해야 합니다."
+    },
+    {
+      "title": "미국 비트코인 현물 ETF, 이번 주 9억 달러 순유출 기록",
+      "summary": "- 미국 비트코인 현물 ETF 시장에서 이번 주에만 총 9억 달러 규모의 자금이 이탈하며 투자 심리가 위축되었습니다.\n- 최근 가상자산 시장의 변동성 확대로 인해 투자자들의 차익 실현 및 위험 회피 성향이 강해진 것으로 풀이됩니다.\n- 기관 자금의 유출 흐름이 지속될 경우 단기적으로 비트코인 가격에 하방 압력으로 작용할 가능성이 큽니다."
     }
   ],
   "last_briefing_slot": "2026-12-19-23"

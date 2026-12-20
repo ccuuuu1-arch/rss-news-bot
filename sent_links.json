@@ -275,7 +275,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MVnBJSlpVOWg4SFZmbDZ4QkMyWHNvMkZ6WTUtNDRNWW9zd3hTOExHbEdPYkVIdGdHMHpxYzJUTW5lM1RPYVQ0ZmhfYWpBWTFV?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4X3RSMDQ2V3RQSUVRYkdVby1XaERDSmtSeGROcncwNDlnY3ZabzRNN0ZBUXRDTjc3c094MXh5azF5NGhjT0JoOTA0TkZCWGI1QmY3UFJ0OTR3TEJVeUxpenFnM0tzZw?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zWE5BNjZtVVpoX252LTdpdXhvMzJ5VEFwMDRJTUJHZ2N2U2p6MHFvSkJZQ0JSM053MTJaZVh3WEtrRllnSERmMG5wTFRXMmhxMUJteHlGVlRqVWlDdl8wbDVLR3ZucEE?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xaVhmUFlwVjE3X3pHUVVGOGxpbkR5ejMxdGVzTnR6RUZOQVoza1ladDFONk1aWmlZVDdGMW5ldlVnSGtaRDdpeUZn?oc=5"
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xaVhmUFlwVjE3X3pHUVVGOGxpbkR5ejMxdGVzTnR6RUZOQVoza1ladDFONk1aWmlZVDdGMW5ldlVnSGtaRDdpeUZn?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xdkxkSk1JRUR5clQ5eURvOVcxaUphR0N4RV84VnFvX3JGWW5QNkFKbGg5alZnRmNQSFRZUERqaUhNR3luMFVBZWJiWG5ldkZUblFubkc4eWtfQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVlpINXZraDhKTTB2V2ItazF5cGZfaTJJMFJNU2V1VmZ0NFVoMmVZSmptZUExZDYzY3NJTFBFRk5ZRmpTZHlRZGhoT1lWaWE1eGctcEZCajZ1ZmFVQUVucldUUm5KWnZOVmFVaXkwNHlvS2lxZW5DVGgyTk1jcHNzcg?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRVEYtWjVENUoteUNBTFMxZGRGdU9yN3VpWmtOZ3RQY2RyZXBNMC1sVFJ2N1h1MGNYdzNLdWJNMU1wN2txcjZBX1M0V080bElzTWV2SHlSSjNEUFEwaHlueHFreXFlN3c?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1213,6 +1216,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인, 달러 가치와 상관관계…약달러 전환 시기 주목",
+      "summary": "- 비트코인 가격은 과거 2018년, 2020년, 2022년 사례와 같이 달러 인덱스가 하락세로 돌아설 때 바닥을 형성하고 반등하는 경향이 뚜렷합니다.\n- 달러 가치가 약세로 전환되는 시점은 위험 자산에 대한 투자 심리가 개선되는 신호로 해석되며 비트코인 가격 상승을 뒷받침하는 핵심 지표가 됩니다.\n- 투자자는 미 연준의 통화 정책 변화와 이에 따른 달러화의 향방을 면밀히 관찰함으로써 비트코인의 추세 전환 시점을 가늠할 필요가 있습니다."
+    },
+    {
+      "title": "업비트 오전 거래 동향, 비트코인·이더리움·리플 합산 거래액 36억 5천만 원 기록",
+      "summary": "- 업비트에서 오전 8시 기준 비트코인과 이더리움, 리플의 총 거래 규모가 36억 5,000만 원으로 집계되었습니다.\n- 해당 거래액 중 비트코인이 가장 높은 비중을 차지하며 투자자들의 주요 관심 종목으로 확인되었습니다.\n- 단기 거래량 추이를 통해 주요 암호화폐에 대한 시장의 유동성과 투자 심리를 파악할 수 있습니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-20-08"
 }

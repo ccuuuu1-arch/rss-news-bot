@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2UTF3T0xFWmhobkkyS3E5R2hKRUJfeDVyVEluMkFKNDQ5N3ZVMDZNdkZ0UFhqeU5ma1RJZ2prbGpJd2lsRHVEbmNwUjlFSUJGS01pS0NhckI0ZXBEWjNQUWJDbVg?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10RUVCU0ljcDZEU2JMWjdHVndvY09OY3pLSVBzdTBKTEg1U01vTUg1Q2lvY0ZBLVRSSGRVWnFOUExROUdZYXEtX2ZJcjdtVmJS?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tT2hZZkJvejNTMXFlSldDOUlUVWpNNkhobmJDRDJ6ck5pbUpBMWlSTEZUQ1ppSkgyVFVDaFZRNFBBZ0VBdmNzV1IxMGxuM25EeGM1UWRBZk9YWEc3bHpYQWJEUVRveThxMHNzVms1cWtRcTA?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Leko5cFJEVjV2RnVsU1ZjU0hSWFlQRldnWmV6VzYtY1k1U2lJZ1kzTUpFY1hSaWpScWZCb29fM1A0a3lVaXhZMkNGeW1UQVVwbWlQaHh6WS11WGhGcE1UWU1uRXhlVzNMSVpfNFZvbDlEMXM?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoNU5NV0tZcGRIMUZVdjB1cU04NW1IN293Vm9temtEcjI0akc5Rzc4NXRNZ25QcEdwVENOTm1NcV9YMTJXbjZHNHEtZ2twVVFMTy1BRTc4NDVTNUtyZEpJVEFFUjJKd9IBakFVX3lxTFBZWTVrMzczVldDc2IxMExpbndfYVBoRzRNMVhSeDc0OHBHZ3YzMHk0S3hLdllKMW5ET0xZWl9WTEloRHNQZnU0RGEweWJ1bzNNVUdDQXFpdkhIN1h4elhsdTNQODFsSlMtcFE?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TWVBJRERROXliMm55anN6eWFxa2tWMlZ1WGw5NEc2T09IZ21nODU0M3JlWGxzYVFMSUdKci1OVUZKZDdIU2VIQW5ZTzBBT2l4OUt3ZGhxeGFtUnp5OTVocnNGUDhyTzRWNlpJ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxNVNjWDh2ME1aZGt5QTF3cXc2Yml2VGhLbVdHN0ZuX1NTZ3RZOWRyRXE4NUgxYXJrS09QUFVEdl9uZVNFc1R3VTZiVWlnZ21CRGExempn?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mUGdjTmQ2bDhWTUotdk51M3dUNGZSSi13bm9nblh5V1RnbnhOOU9mUV9mbjhMa2hWMGIxOV9nZ21sWFc2Uk5LcFNZTklHZ1ZaYUM3aWhNSmFxejFldG43anBKbWktdk1k?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1cGdEMjlNZE5uaHd5NkQ1d0FpOW1MWDNqSzVUN2ZuWjJ2YWxTSVpwVEtkcjFXQlh2NkZHQUUyclBRemhmdVhmMkwtUGF0RTVFWU15S0JTaTIxd2t2Uk1LTnk3VGtKVXBMckFnVlZwY2dydWM?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjTk16N2xhVWlUd05VOHdZX0gzT2U1eXh1VllfdGd0aFJVcVF2bnBIcUM0VWZIZjl4ZVo5M0RDd1lLWC13WldMNmN3?oc=5"
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjTk16N2xhVWlUd05VOHdZX0gzT2U1eXh1VllfdGd0aFJVcVF2bnBIcUM0VWZIZjl4ZVo5M0RDd1lLWC13WldMNmN3?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPXzZjMzBSUkVDSVJyVTFsdGhiLUhuUEpyOENVc2JpOW5nV1lyOVFCcHJFcU5XdUs3NmRzemRMMlQ5YVpjTV9YcDdRYXhIWk8xclJWTFRhM3hfc2JYd2k4Wmh3a1NZN2FQVVp4MGZZRzZ3VE5UckttelkycVIwVUtVdtIBlAFBVV95cUxNTWQ5UjN2OXRiUGNHU0JUdDdqWGl5MmxEOTBNSWg5U3hGVl9yVy1hN0o4NFo2TjF1SjFlZy14cnpSSUtlOWlwQnZ3SjBmMWh0UzRQc1lxMENVQ2xKckpzTnY4RG44SXZaaHNfcTZYdjVRRUZiaTluWkxfWWYydi1MZkZCWHJTbHFUTVJrdjhQeURybzZH?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Lb3V4NmV0MEtFcHZfaDYzNUJnckpsb1BnVnAyX0tfMXp1YV9mWkNBNjdvWk5WUmEtNW45TDdPT09ZTVZjeFlSZzNralFReXFHX3BmUkl3?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lV2xRQ0UxSXhVaTQyWHFRTTZ5OVpEbjF6Y1NJV3hGeDh4NXAyMHI2RmlyZzhBUzZSYkVvU24xN2RIRm40LWo4bVFCaDhhaWpXMG8yREVR?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1269,6 +1269,14 @@
     {
       "title": "금리 인상과 AI 보안 우려에 비트코인 및 알트코인 동반 급락",
       "summary": "- 미국 연준의 고금리 장기화 기조가 시장의 투자 심리를 크게 위축시키며 위험 자산인 가상자산 전반의 매도세를 부추기고 있습니다.\n- 인공지능 관련 보안 위협에 대한 공포가 확산하면서 디지털 자산에 대한 투자 불안감이 증폭되어 비트코인을 비롯한 주요 코인들이 하락 압력을 받고 있습니다.\n- 비트코인의 가격 하락이 시장 전반의 투심 악화로 이어지면서 알트코인들까지 연쇄적인 가격 급락을 겪으며 변동성이 확대되는 상황입니다."
+    },
+    {
+      "title": "주말 동안 비트코인 4만 7,000달러선 붕괴…거래소 간 매수세와 매도세 격돌",
+      "summary": "- 비트코인이 주요 지지선인 4만 7,000달러를 유지하지 못하며 주말 하락세를 보였습니다.\n- 바이낸스 거래소에서는 매수세가 강하게 나타났으나 타 거래소의 매도 물량이 이를 상쇄하며 가격 상승을 제한했습니다.\n- 시장 내 매수와 매도 공방이 치열한 가운데 주요 가격 방어선 이탈에 따른 투자자들의 관망세와 경계감이 커지고 있습니다."
+    },
+    {
+      "title": "100억 달러 규모 비트코인 옵션 만기 앞두고 내재변동성 급락",
+      "summary": "- 크리스마스를 맞아 100억 달러 규모의 비트코인 옵션 만기가 도래하는 가운데 시장의 기대 심리를 반영하는 내재변동성이 기존 106%에서 60% 수준으로 크게 떨어졌습니다.\n- 변동성의 급격한 하락은 시장 내 과도한 투기 심리가 진정되고 투자자들의 관망세가 짙어지며 가격 변동 위험이 다소 완화되었음을 의미합니다.\n- 대규모 만기 물량 해소에 따른 시장의 불확실성이 줄어들고 있으나, 연말 거래량 변화에 따른 단기적 수급 영향은 여전히 주시할 필요가 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-20-23"

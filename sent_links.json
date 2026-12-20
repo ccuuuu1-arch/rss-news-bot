@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Leko5cFJEVjV2RnVsU1ZjU0hSWFlQRldnWmV6VzYtY1k1U2lJZ1kzTUpFY1hSaWpScWZCb29fM1A0a3lVaXhZMkNGeW1UQVVwbWlQaHh6WS11WGhGcE1UWU1uRXhlVzNMSVpfNFZvbDlEMXM?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoNU5NV0tZcGRIMUZVdjB1cU04NW1IN293Vm9temtEcjI0akc5Rzc4NXRNZ25QcEdwVENOTm1NcV9YMTJXbjZHNHEtZ2twVVFMTy1BRTc4NDVTNUtyZEpJVEFFUjJKd9IBakFVX3lxTFBZWTVrMzczVldDc2IxMExpbndfYVBoRzRNMVhSeDc0OHBHZ3YzMHk0S3hLdllKMW5ET0xZWl9WTEloRHNQZnU0RGEweWJ1bzNNVUdDQXFpdkhIN1h4elhsdTNQODFsSlMtcFE?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TWVBJRERROXliMm55anN6eWFxa2tWMlZ1WGw5NEc2T09IZ21nODU0M3JlWGxzYVFMSUdKci1OVUZKZDdIU2VIQW5ZTzBBT2l4OUt3ZGhxeGFtUnp5OTVocnNGUDhyTzRWNlpJ?oc=5",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aMjBJaDYzaVEzTlN5TDVHLTVMa1dZYkVIcnU0QVR1M0hNTlF1T2E2YmNyMnJNY2xGNkE0d29feEsxeXpPRk9fb3JCS1lScXN5WHhmdnN0Qnkxb29B?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBudzlicUdwSkRNbk1ZLUxzM0xBQVc5NDVfZDdieDhfWFV6MkZnUDRVOHh0UUgyVVdhOXVsa0lSbHRlczFuUGtOZGYzSTZvY1U2ZlFnMUFXOWRESVNfV3R0Q3BTd2pfa3AzaWx6UHZKWnFoZThJNmNySXM2YVFXN0E?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uQUVnaHVxRXZZeXVCc3I2ei1nTE5qQU1ma25NbnBGd2FiektYOXFtU0JTQmhxMkVCZnQwMWhVRkpVT3RjSVM1NFNrRDh6UUdUcHRLRWlxQWRranBfbUZhM0dXLWU?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjTk16N2xhVWlUd05VOHdZX0gzT2U1eXh1VllfdGd0aFJVcVF2bnBIcUM0VWZIZjl4ZVo5M0RDd1lLWC13WldMNmN3?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPXzZjMzBSUkVDSVJyVTFsdGhiLUhuUEpyOENVc2JpOW5nV1lyOVFCcHJFcU5XdUs3NmRzemRMMlQ5YVpjTV9YcDdRYXhIWk8xclJWTFRhM3hfc2JYd2k4Wmh3a1NZN2FQVVp4MGZZRzZ3VE5UckttelkycVIwVUtVdtIBlAFBVV95cUxNTWQ5UjN2OXRiUGNHU0JUdDdqWGl5MmxEOTBNSWg5U3hGVl9yVy1hN0o4NFo2TjF1SjFlZy14cnpSSUtlOWlwQnZ3SjBmMWh0UzRQc1lxMENVQ2xKckpzTnY4RG44SXZaaHNfcTZYdjVRRUZiaTluWkxfWWYydi1MZkZCWHJTbHFUTVJrdjhQeURybzZH?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Lb3V4NmV0MEtFcHZfaDYzNUJnckpsb1BnVnAyX0tfMXp1YV9mWkNBNjdvWk5WUmEtNW45TDdPT09ZTVZjeFlSZzNralFReXFHX3BmUkl3?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lV2xRQ0UxSXhVaTQyWHFRTTZ5OVpEbjF6Y1NJV3hGeDh4NXAyMHI2RmlyZzhBUzZSYkVvU24xN2RIRm40LWo4bVFCaDhhaWpXMG8yREVR?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lV2xRQ0UxSXhVaTQyWHFRTTZ5OVpEbjF6Y1NJV3hGeDh4NXAyMHI2RmlyZzhBUzZSYkVvU24xN2RIRm40LWo4bVFCaDhhaWpXMG8yREVR?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE00RDFkRW9yejdTelVaUEdhcTFQNmRrMjV5NTZsb1VYTTM3TWpZbEpocTViU1dOSnFwNVp4YmxJY1p4el82R3JVZGtFbXQ1RF9HOXhzVEpHWTQ1c0FZVFlwTjR0R3FSUEVwejdpag?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qWEd2OUI5ejhSYVFwSEdEcDNaelB3ZGZVNTFZdElYYzdXMElIMTNUaXVabjdkWjgzLWxkTXNad2o4ZUtLXy1PTHdNU1BSLUd6c2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeXI5V1hOalV6NnFVQVRoSHprbDhBZi1CYUhWV19SdXRpNFI5dWlPU3B2T1lzZjVlRDlGRGZsTXVHUGd2OWk5a1o2a1RkX0U5MUpMU0tIcmoxMUpCNExQdk1oLU8wRzZURzlMOUI4MHFRZm9xeHhJaUVzODI1OWw0cU9n?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1277,6 +1277,14 @@
     {
       "title": "100억 달러 규모 비트코인 옵션 만기 앞두고 내재변동성 급락",
       "summary": "- 크리스마스를 맞아 100억 달러 규모의 비트코인 옵션 만기가 도래하는 가운데 시장의 기대 심리를 반영하는 내재변동성이 기존 106%에서 60% 수준으로 크게 떨어졌습니다.\n- 변동성의 급격한 하락은 시장 내 과도한 투기 심리가 진정되고 투자자들의 관망세가 짙어지며 가격 변동 위험이 다소 완화되었음을 의미합니다.\n- 대규모 만기 물량 해소에 따른 시장의 불확실성이 줄어들고 있으나, 연말 거래량 변화에 따른 단기적 수급 영향은 여전히 주시할 필요가 있습니다."
+    },
+    {
+      "title": "비트코인의 보안 위협으로 떠오른 양자컴퓨터 공격의 실체",
+      "summary": "- 양자컴퓨터의 발전이 기존 암호화 체계를 무력화할 수 있다는 우려가 비트코인 시장의 잠재적 리스크로 부상하고 있습니다.\n- 현재 기술 수준에서는 즉각적인 위협이 되기 어렵다는 분석이 지배적이나 향후 보안 취약점 가능성은 투자 심리에 영향을 미칠 수 있습니다.\n- 장기적인 관점에서 비트코인은 양자 내성 암호 도입 등 기술적 대응책 마련이 자산 가치 유지를 위한 필수 과제가 될 전망입니다."
+    },
+    {
+      "title": "2026년 12월 21일 월요일 비트코인 시황",
+      "summary": "- 2026년 12월 말 비트코인 시장의 주요 가격 변동성과 기술적 분석 지표를 확인해야 합니다.\n- 연말 투자 심리와 거시 경제 환경 변화가 비트코인 자산 가치에 미치는 영향을 점검해야 합니다.\n- 투자자는 현재 시점의 시장 매물대와 향후 단기적 방향성에 따른 리스크 관리에 집중할 필요가 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-20-23"

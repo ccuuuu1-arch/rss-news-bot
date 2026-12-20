@@ -284,7 +284,10 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zU2RMUklwU1o5RXJFTk81RTFHdkxsRWw3NS0zeTFCb185TGcwLVY1d2tNblVSd1dUTnBlRXluSERHalBqSEtkWnZZNjBhZEdjYWo2VGN3?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lb2R1U1lLM1F3VnFGQUVXOHRHWkJYWmxMNWJ3SlJUNUt5dW51alo0N3k2TVoxTERkXzNSb0M4NXhsME1VZXhEOHNjZjFsQTQ4TElnT2ZaS3g2RXZ1YzJiT3AxZWhxdw?oc=5",
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HUFUtdXlvODhTZmRSakJYNkxFQ1E4NzQ5cjBxRmhxeTdSSlktS05DSVA2ZTJPTnVrTVIzQ05ybV9Yb0tEem1GdldEMElVQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wSDFrZ3NKRjRBOElzOUtSM3FhM2JiN3g3RGZNV05TNzJKbk9jX1lOc05PRXBRVTNVV0UtS0sxWXpWbkhXdWZrbkVicHNpNERROFRTbDc1Vm50NkNxVndpckF4YlFLeDBja21lOVZrTmQzVVU?oc=5"
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wSDFrZ3NKRjRBOElzOUtSM3FhM2JiN3g3RGZNV05TNzJKbk9jX1lOc05PRXBRVTNVV0UtS0sxWXpWbkhXdWZrbkVicHNpNERROFRTbDc1Vm50NkNxVndpckF4YlFLeDBja21lOVZrTmQzVVU?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rVm9vQktZbV9mS19WUUlNby1oZVJ3emp4Vzk4bGZBVGNQZVZ6RUtZQ0tDQmRmSnh6N0M2dFZrTmQ3QjQxSHFfcjY5ZVlTT21NbW1nRi1BTXlYYWhla3ktVDI3emcybVhidTFJV1pjTUZ4dHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42XzdnWGppYTdtV3UtTlhjNm14X0FSQlUycllGVGFLUU5yUnYtMlI1T2Q2ZUo4MVEzc3VJaFhIdGtDemFOR2ROY2VlRFFIM2FReFZRMkFVZUJYUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tU3c0SFRDR0VNQ1ZHenRucWI1WWpybFVLdU13UG1mSmFQYUxFV01qMG5WRlFjT25BU3o3R1lzVU5RU0xjRzEtcmQwOHp2SFJZZ1hwNlVKWGFfTFVKajZYcll3YkF2M1k?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1222,6 +1225,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "미국 증권거래위원회(SEC), 디파이 규제 완화 움직임… 디지털 자산 시장의 승리",
+      "summary": "- 미국 SEC가 그동안 강경했던 탈중앙화 금융(DeFi) 규제 기조를 완화할 가능성을 내비치며 업계에 긍정적인 신호가 나타나고 있습니다.\n- 이번 변화는 디지털 자산 생태계의 성장을 억누르던 법적 불확실성이 해소될 수 있다는 기대감을 높여 투자 심리에 큰 힘을 실어주고 있습니다.\n- 규제 당국의 태도 변화는 향후 디파이 관련 프로젝트들의 혁신과 제도권 진입을 가속화하여 시장 전반의 활성화를 이끌 것으로 전망됩니다."
+    },
+    {
+      "title": "마이클 세일러, 비트코인 기반 신용 활용한 가상자산 중앙은행 설립 제안",
+      "summary": "- 마이클 세일러 스트래티지 대표는 비트코인을 담보로 신용을 창출하여 가상자산 시장의 중앙은행 역할을 수행하는 구조를 제안했다.\n- 비트코인의 희소성과 가치를 기반으로 금융 시스템을 구축함으로써 자본 효율성을 높이고 시장의 유동성을 확보하려는 전략이다.\n- 이번 구상은 비트코인을 단순한 자산 보유 수단을 넘어 금융 경제의 근간이 되는 화폐적 기반으로 격상시키려는 의도로 풀이된다."
+    }
+  ],
   "last_briefing_slot": "2026-12-20-11"
 }

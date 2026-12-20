@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE95QWdPOVMwV1MydWw3RmJ2cU54UW00Ym0xZXA2YzVuU25ySHFWdkhsMTAwdkgzN3NyZ0QwVkR5aXlOdW9QUGM4VmIwcTI4UmEw?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VU1BSUXpSdnY2cEhNTHNlWWVVSC05bnI3eXd4ZkI4aXM3UHdFVk10cVFFd0ROU2RyNFY2c3BLcjFweVgyaVJpNHYtR0cyTkJweEE?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE91LTFJNGQwZGpNVjREb0JkQk9Fc2poY1NzVnBLSGhaZk9TWnVWMXVhQy1ZUG5ZV19EdWg3OHBiYmVEazdWTWpWWWJpTEtCckhrQ2JicHJWYmwtQlE5dEJfUGFWOXV2ZzZIRzEwa1VTSlBMZw?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFcUdPTG00VFV4WlFfYmtwc1V3UzdaVXVpa2pFWnNZRkJHenduS1ZPVTlNN1MxR0E1b0sxUC00RWgwaHZWTVozc0lCVWRxbnJ3TUs1bGQxYlBYVWUtWXZ5VHJTSG1aM2l6Y0xFUQ?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oMW5CaDUyTW9OTkprdG05bTJpMkFESmJrWVZ3cTR0VFdLMXpNNUx3emtDb09iVENsVFBXWEhjWkVoY0M4ZW9pYnNIczBIbUpOMW04bFVSRlBOS3RvMWduc0pXaHZRdUYtYnRxTzRqcUXSAXRBVV95cUxOQnU0dl9RNXdwUTNENGY5dDdEN2g4OTJVRHlkNU1obDJBT1FGeWYwU2E3VEN4dDBJclMyb2Q4RFVldVd4NW5sdlp3UjRoMlkzbDNWS2dHWG5sUlNpYTJMbUl2X0xXR3BRTmxmNW9raklJQ01SQg?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUcmdzUHFRS0NsRFBOS2dQYm5lTTlMSlBIY1JDLXhyQzRaOVUyVk9TLTRTOHJrd1JRR3dFOFVITzYzcUdseDY5QXBRTzZldk1xNWc?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RSGpwZHphdkxWaEx2WU1pVTV1dmV5NExmZjQ1SGpQcmR3ZnVuYldXbW5PZ0pCWVNsNUdVLWRsRUI4UGc4cGVWWm1XMFh2NHhYSHlzS2hwRVRRQnNRN3VmMnJhSTlLd00?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zYklXNjNwR0FmZWpuV1JQRUhnZE50aG9pdnRjZDgwSGsycUo4Tms3R3B4SXZCS1BDRnFCUkN3aDUyNl9kUkN2RDloLW9jNnNKQUczTndxMWxQaHl2SHVQNDBqalg?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBtYVc0NGJGRTQ3MUNpZEZ0WEpBYmdXUlRmTlIwbXE2MDhTLWxhTm1ra2ZOazZ0SDBKbTJ4ZmNyVG1IeU91LW5jLVBZQm9EODVuakZBT3ZEcG45VFRlTGtoVDdHWGNWM3JTREtHMGFBTnhSdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ucFV5WkJNUkZtNktzSElJbTRoQXBVQkxnVjdrZXpPODVtdXRXNGdvTGM5M3VKZGRQTm1RdHZaN0kxQi12T0FFa1FRVGNwcjM3ZkloREZB?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ucFV5WkJNUkZtNktzSElJbTRoQXBVQkxnVjdrZXpPODVtdXRXNGdvTGM5M3VKZGRQTm1RdHZaN0kxQi12T0FFa1FRVGNwcjM3ZkloREZB?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXRzdqMUdpMHVFMENEaUsxNEVxbmx4QW5KalFrNW5oVUpOTi1adV83MjlXUGFLV0xlNmFHRFlDNzdCc2FmVE1nRXNWRE02RFRDalNvN1NfR3oxclZ3cEJEbmoxb1F2ZEE?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mRm1wTXNMQzJkeWp5TFBUSVpEeDFNSlJrRVEzZmVOR0l2SXcteXZmTjVuWkwydmllcDF5YjJLbVVRMFZGUDhCRm40SlF1VXZrbUEzajAtRVR4TzVTeGVKNnA5ejhRYV9kZk9DTWQxOHJQTDA?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16UjRySXVfUGdoR2dPTmoydG9reUYzOEJ1ZXc4NGNRVUprdENXTUlTNG1kSDVNTXQxbGxMaU9pN2N3VDA4aHVKNkJ6NXk3V2lsSVZrNVpCQTdUQW8?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1237,23 +1237,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "블랙록 비트코인 ETF 공매도 5,130만 주 돌파…한 달 새 123% 급증",
-      "summary": "- 블랙록의 비트코인 현물 ETF에 대한 공매도 물량이 한 달 만에 123% 급증하며 투자자들의 하락 베팅이 크게 늘었습니다.\n- 현재 공매도 잔고는 5,130만 주를 넘어섰으며 이는 비트코인 가격 변동성에 대한 시장의 경계심이 고조되고 있음을 시사합니다.\n- 기관 투자자들 사이에서 비트코인 관련 상품의 헤지 수요나 차익 실현을 위한 매도 전략이 강화되고 있는 것으로 분석됩니다."
-    },
-    {
-      "title": "비트코인 업비트 일요일 오후 2시간 거래대금 70억 원으로 감소",
-      "summary": "- 업비트 내 비트코인 거래대금이 일요일 오후 2시간 동안 70억 원을 기록하며 전일 대비 15.6% 감소했습니다.\n- 주말 동안 투자 심리 위축 및 거래량 감소가 나타나며 시장의 관망세가 짙어진 것으로 풀이됩니다.\n- 단기적인 거래 감소는 시장의 활력이 일시적으로 저하되었음을 의미하므로 변동성 추이를 지켜볼 필요가 있습니다."
-    },
-    {
-      "title": "주간 가상자산 시장 동향: 양자컴퓨터 위협 지속 속 비트코인과 솔라나 주목",
-      "summary": "- 양자컴퓨터 기술 발전이 암호화폐 보안을 위협할 것이라는 시장의 우려가 여전히 투자 심리에 영향을 미치고 있습니다.\n- 비트코인과 솔라나가 투자자들의 높은 관심을 받으며 포털 검색량 순위에서 각각 1위와 2위를 차지했습니다.\n- 시장 내 불확실성이 상존하는 가운데 주요 자산인 비트코인과 솔라나를 중심으로 투자자들의 탐색적 거래가 활발하게 이어지고 있습니다."
-    },
-    {
-      "title": "유럽연합, 러시아 비트코인 채굴 인프라 제재 강화…관련 기업 거래 금지",
-      "summary": "- 유럽연합이 러시아의 가상자산 채굴 산업을 겨냥해 GIS마이닝 등 7개 기업을 제재 명단에 올리고 직간접 거래를 전면 금지했습니다.\n- 이번 조치는 러시아가 암호화폐를 활용해 서방의 경제 제재를 우회하고 전쟁 자금을 조달하는 경로를 차단하려는 목적이 큽니다.\n- 가상자산 채굴 인프라 관련 기업에 대한 직접적인 규제가 강화됨에 따라 러시아 연관 비트코인 네트워크의 불확실성과 리스크가 확대될 전망입니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-20-20"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-20-23"
 }

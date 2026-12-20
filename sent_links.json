@@ -1,7 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mUGdjTmQ2bDhWTUotdk51M3dUNGZSSi13bm9nblh5V1RnbnhOOU9mUV9mbjhMa2hWMGIxOV9nZ21sWFc2Uk5LcFNZTklHZ1ZaYUM3aWhNSmFxejFldG43anBKbWktdk1k?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFA3OTItQ0lyLTE5U01oODl5SDIyZUlyWkNxdXNIaTBiMGN0MHVJYXplS2pPSy1ZUGFiNWhySzJjVFNxNTUtZ2ZWb0NYN3MycUFyUUxkTUw1VE1WTWhmSlpUSWJCb1hkYjNhSlFNaUtCVmpTd9IBdkFVX3lxTE5MN3BmSmhYNEtzU0ExVGxHZUc1eWNyb2ppdDhMeHJGNWNlT3hNR1ItTndjWUhwMHJTTW9BbTNveGR3SE9ab25QeDB2NlZWelhJR3R6OWIyVHBUenVDa00tcHZaT2dNOTRDbXdJX3VRTW5mend2c1E?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VaU1aTjd6WWJhTllBcDRKcm5EMGNDTmhRODR2dk9xSWs4VUtUNEJ3RW5wRVRUXzRzZU02dzA1SU9HQlN6bkdRX2huRUhIbEpjOU5pWXR3?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPXzZjMzBSUkVDSVJyVTFsdGhiLUhuUEpyOENVc2JpOW5nV1lyOVFCcHJFcU5XdUs3NmRzemRMMlQ5YVpjTV9YcDdRYXhIWk8xclJWTFRhM3hfc2JYd2k4Wmh3a1NZN2FQVVp4MGZZRzZ3VE5UckttelkycVIwVUtVdtIBlAFBVV95cUxNTWQ5UjN2OXRiUGNHU0JUdDdqWGl5MmxEOTBNSWg5U3hGVl9yVy1hN0o4NFo2TjF1SjFlZy14cnpSSUtlOWlwQnZ3SjBmMWh0UzRQc1lxMENVQ2xKckpzTnY4RG44SXZaaHNfcTZYdjVRRUZiaTluWkxfWWYydi1MZkZCWHJTbHFUTVJrdjhQeURybzZH?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YYnJfYTc3MUVtS1RpQXJOdHM5ajFZVkZ4ekw4VnBwTVFfOHd3QnUtNktqUW5KZWtjMzhmZnNVS0tZSzlUSmhmWW9GaGJxZHZCQkE?oc=5",
@@ -299,7 +297,9 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzOEp2UUZlVC1IaU9CeGtKUVdOQXpvWTlNTmg4OGtXNnNEQ0pMVHZoOE9ZbkxOUk50NGZfQS1hdmhQRmVFblVfamdUaGFhRk56?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oT3hRMXJQTXpjMF9YcGc0OGFoQXlpVUQ4a2ZMOE1laWVoQk9MbDFYTDJYZ3BGX3pnb20wUGJ5UW1Md3E4MVJINU5QUVVlQ0JoZ0dnakRyZEVjRWFjb3FLMXdscjZwZGV2cUdvZ1VJWGFKLVVnOUE?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QNnBNTHVGcTUxV1ExWWRQVzNhV0lHU3RBdWg5UU45MXhIblozV05UWlFHVnYyMG5tTk5uN1BESnlZOEpDN3NCR21SMXY1YTQxOE1KQWpIUlUwQTZ1bUkwUXJLRmt1NTVqZHJYMThWbHJlTzdEWGRfTFJjZGw?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBuNWVfQXVaOW9IR3FEc0VFWFo0YkloOUZvY3FSVHhQbEludzFsd091eFo4UWgzMzIweTVVeUJUYlk1blBwdWFlQ213?oc=5"
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBuNWVfQXVaOW9IR3FEc0VFWFo0YkloOUZvY3FSVHhQbEludzFsd091eFo4UWgzMzIweTVVeUJUYlk1blBwdWFlQ213?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1qZ1VnaEJvR3N6eGhISG5XYzlrQnNKYlY4SktxbE1VSmxOZi0xMUFaRE9uZngwdERQamN3VF9ud0MyaS1BOXRyVEMtNWE0dUxVQUxsMmgxZzJ0Z05NZmZIRE9SdTNfQVBqc2pmZTEzbUJqUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxNVNjWDh2ME1aZGt5QTF3cXc2Yml2VGhLbVdHN0ZuX1NTZ3RZOWRyRXE4NUgxYXJrS09QUFVEdl9uZVNFc1R3VTZiVWlnZ21CRGExempn?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1253,6 +1253,14 @@
     {
       "title": "비트코인의 구원자에서 시장의 뇌관으로? 스트래티지에 불거진 지급불능 위험",
       "summary": "- 비트코인 투자로 시장의 주목을 받았던 스트래티지가 최근 재무 건전성 악화로 인한 지급불능 위험에 직면했습니다.\n- 회사 측의 자산 운용 방식과 유동성 관리에 대한 의구심이 커지며 투자자들의 불안감이 가중되는 상황입니다.\n- 이번 사태가 가상자산 시장 전반의 신뢰도 하락과 추가적인 매도세로 이어질 가능성이 있어 주의가 요구됩니다."
+    },
+    {
+      "title": "국내 4대 거래소 비트코인 김치 프리미엄 평균 1.39% 기록",
+      "summary": "- 국내 주요 4개 가상자산 거래소의 비트코인 가격이 해외보다 약 1.39% 높게 형성되는 김치 프리미엄 현상이 나타나고 있습니다.\n- 김치 프리미엄은 국내 투자 심리를 반영하는 지표로, 현재 투자자들 사이에서 비트코인 매수세가 일정 수준 유지되고 있음을 시사합니다.\n- 투자자는 해외 시장과의 가격 괴리율이 벌어질수록 향후 차익 실현 매물 출회에 따른 변동성 확대 가능성을 유의해야 합니다."
+    },
+    {
+      "title": "모건스탠리, 비트코인 현물 ETF에 추가 투자했으나 비중은 여전히 미미",
+      "summary": "- 모건스탠리가 최근 비트코인 현물 ETF에 57 BTC를 추가 매수하며 보유량을 늘렸습니다.\n- 추가 매수에도 불구하고 전체 자산에서 비트코인이 차지하는 비중은 0.5% 미만으로 매우 제한적입니다.\n- 보수적인 운용 기조를 유지하고 있어 기관의 공격적인 암호화폐 투자 확대 단계로 보기는 어렵습니다."
     }
   ],
   "last_briefing_slot": "2026-12-20-23"

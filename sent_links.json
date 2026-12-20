@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFcUdPTG00VFV4WlFfYmtwc1V3UzdaVXVpa2pFWnNZRkJHenduS1ZPVTlNN1MxR0E1b0sxUC00RWgwaHZWTVozc0lCVWRxbnJ3TUs1bGQxYlBYVWUtWXZ5VHJTSG1aM2l6Y0xFUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oMW5CaDUyTW9OTkprdG05bTJpMkFESmJrWVZ3cTR0VFdLMXpNNUx3emtDb09iVENsVFBXWEhjWkVoY0M4ZW9pYnNIczBIbUpOMW04bFVSRlBOS3RvMWduc0pXaHZRdUYtYnRxTzRqcUXSAXRBVV95cUxOQnU0dl9RNXdwUTNENGY5dDdEN2g4OTJVRHlkNU1obDJBT1FGeWYwU2E3VEN4dDBJclMyb2Q4RFVldVd4NW5sdlp3UjRoMlkzbDNWS2dHWG5sUlNpYTJMbUl2X0xXR3BRTmxmNW9raklJQ01SQg?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUcmdzUHFRS0NsRFBOS2dQYm5lTTlMSlBIY1JDLXhyQzRaOVUyVk9TLTRTOHJrd1JRR3dFOFVITzYzcUdseDY5QXBRTzZldk1xNWc?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE00RDFkRW9yejdTelVaUEdhcTFQNmRrMjV5NTZsb1VYTTM3TWpZbEpocTViU1dOSnFwNVp4YmxJY1p4el82R3JVZGtFbXQ1RF9HOXhzVEpHWTQ1c0FZVFlwTjR0R3FSUEVwejdpag?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXRHFSbGsxdHhJRE53WGdNVmJ5MjBUNFFRRC16dG9JbGxJSW5FNWd1ZmZGOVlIbHRuRzlPblFxOFhuQVNoTENTWjJya2JNQVVCTkd3UEl2MXZ1SUXSAWBBVV95cUxPWEg3cTV5dVdZckUtbzV2SW9WeDhDTF9sdm4zcEFUS0l2ZXJaUmZYMUlSQlVaX2d2WTdQR25jcXY1eFZvNEIwWnhUd09hUVUyNUtaVy1ZZm1kaHZXb3hMUHQ?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE00NXVZUlBMMnRteVk5MmZMOHhMVVBYQWd5b20wNGhFUmg4ZFk1TjE4M1BIQTBzMER4bmFwVUtQVS1EZDJzMmlrYzUxQTAxTXhEeUdIS0dNSFE0ZEpRVGQ2V3Z2QjNWUmxGS0lkd0E3ZEU?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ucFV5WkJNUkZtNktzSElJbTRoQXBVQkxnVjdrZXpPODVtdXRXNGdvTGM5M3VKZGRQTm1RdHZaN0kxQi12T0FFa1FRVGNwcjM3ZkloREZB?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXRzdqMUdpMHVFMENEaUsxNEVxbmx4QW5KalFrNW5oVUpOTi1adV83MjlXUGFLV0xlNmFHRFlDNzdCc2FmVE1nRXNWRE02RFRDalNvN1NfR3oxclZ3cEJEbmoxb1F2ZEE?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mRm1wTXNMQzJkeWp5TFBUSVpEeDFNSlJrRVEzZmVOR0l2SXcteXZmTjVuWkwydmllcDF5YjJLbVVRMFZGUDhCRm40SlF1VXZrbUEzajAtRVR4TzVTeGVKNnA5ejhRYV9kZk9DTWQxOHJQTDA?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16UjRySXVfUGdoR2dPTmoydG9reUYzOEJ1ZXc4NGNRVUprdENXTUlTNG1kSDVNTXQxbGxMaU9pN2N3VDA4aHVKNkJ6NXk3V2lsSVZrNVpCQTdUQW8?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16UjRySXVfUGdoR2dPTmoydG9reUYzOEJ1ZXc4NGNRVUprdENXTUlTNG1kSDVNTXQxbGxMaU9pN2N3VDA4aHVKNkJ6NXk3V2lsSVZrNVpCQTdUQW8?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ORW9sZHA0a0FHR3lSbGhiSzhQNTl5NnlGaVhSeEEzYWFnQTcyclllVEctZmh6SGxMQkE0YzZaMEFRUlhaOF9ud2F1SlRzRVhqWFg1THdPX25PWjJ0Y2JqWHZudVBzdw?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jTG9ob1RPc0pOQkhTLWpDS2hiV05aTkNGU3hYMFFnajQ0bXd5RG1raWZBZTR3bXVqekdGSDFtOFpKZXU4RFpxeUkzZkhPTkY2NGVFQzRqNjRabW5Tb3hwTXB6WWVQUTVDb3VFVGo4c1lvdUk?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzOEp2UUZlVC1IaU9CeGtKUVdOQXpvWTlNTmg4OGtXNnNEQ0pMVHZoOE9ZbkxOUk50NGZfQS1hdmhQRmVFblVfamdUaGFhRk56?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1237,6 +1237,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "반에크, 2027년 암호화폐 시장 긍정적 전망과 양자 내성 기술의 중요성 강조",
+      "summary": "- 자산운용사 반에크는 암호화폐 시장이 2027년까지 지속적인 성장을 보일 것으로 내다보며 장기적인 시장 확대를 낙관하고 있다.\n- 암호화폐 생태계가 양자 컴퓨팅의 위협으로부터 안전해지기 위해 양자 내성 암호화 기술 도입이 필수적인 과제로 부상했다.\n- 투자자들은 암호화폐의 기술적 고도화와 보안 표준 강화를 시장 가치 상승의 핵심 동력으로 주목해야 한다."
+    },
+    {
+      "title": "이번 주 주요 경제 및 암호화폐 일정: 미국 11월 PCE 물가지수 발표 등",
+      "summary": "- 미국 연방준비제도가 선호하는 경제 지표인 11월 개인소비지출 물가지수가 발표되며 향후 금리 정책 방향에 결정적인 영향을 미칠 전망입니다.\n- 주요 경제 지표 발표 결과에 따라 금융 시장과 암호화폐 시장의 변동성이 확대될 가능성이 높아 투자자들의 주의가 필요합니다.\n- 금주 예정된 경제 지표와 암호화폐 관련 핵심 일정은 시장의 추세를 가늠할 중요한 분기점이 될 것으로 보입니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-20-23"
 }

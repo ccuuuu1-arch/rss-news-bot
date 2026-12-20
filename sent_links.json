@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5Q2VydlhPdV9yLTRLZ1YzQXVEbkFKV185ZXZyMXJsdEliV2thV0l4Y1I3QzR6VHJ2ejBDNlJHQ29QTjN1dEtfcDNXSkNvNEpBZlMyUUdzd1FEeExPXzU4?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oT3hRMXJQTXpjMF9YcGc0OGFoQXlpVUQ4a2ZMOE1laWVoQk9MbDFYTDJYZ3BGX3pnb20wUGJ5UW1Md3E4MVJINU5QUVVlQ0JoZ0dnakRyZEVjRWFjb3FLMXdscjZwZGV2cUdvZ1VJWGFKLVVnOUE?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ubUZoNDBzT3ExM3hLUS1pcjA3TnR1YWZHUWlKcXktb2JhMmI4dFhrSmNadlRKSTE0VnU3NV9WRjR3bjNpc3VobU1iNnQ5eUR6aTNOUzV2Y1E1c2fSAWBBVV95cUxOVUZZSWt4SVl1amRucTgzaFU3alpRci0tcldtWG1vZjVVUzBlZnpTR2kwMjFmMmNkTlJqMVN2QWVYS3EzNkJsazBET1NPbEp4NGZrYzE2SDZScjhTdV9QUkE?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54LWJSODJUZF9wRGtMREp2ZmtQWnJhaHNLU05kWmRCTGpGZTdZTHdzeXFPc1h6YkV3VF9oRWpJeGFBNThhWUJ4cUxHaG9uWGt5dHRPNU9haW9mbjdkMlU1SGNSajM?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYNjA2NzRtemw3a2V3QmVXdnN1aGJMMGt2V0NvTnphWG5yV1ZtdHFYWWk2aWdyQmhWc3lUaHpTWE9rOFNaMmNpSWIzdWk4ZnJrU3p6LTRQLUhXbTdjZy1GQk1fRFRPQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12Y21EdWUtX0htR1gyQ1VPbGs0OWsxUU9lbVZsXzJkYUkxNmVTNHhtMzhUVVFoNC0tdVFHWnhJM2psZWZYd1FPVy1SSXRfQlJTX2c?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTVG5FUlZSSkM1WHVyOWRjUEFYbFM0dHc5aHQ0UElyazNJak45d2RraEZCejBrdXBaU29CXy1qTlMzZWQtMFR4aUw0SUs0X2pCcm1iOWJ4VGIzZVhNaXhkRzI1RGd2XzA0MmQza3JmbUbSAXRBVV95cUxPVkNhRlRTMlpJQWRpcUhJSUFfLTF3bVltTkRJWHNWZHZ4U25RUUNQN0RxdUtCR1dLaUxSUlhQRHRVa3JndXIyZjVUdVY0dDNTT1VnT3ZhdTRNUGNDR1AzTDZFSlVnbGI5MEh1azdMa3o3M3dYdw?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VTHh1X25sOGU0el9ERFY0anpJcEhQZVB0RjhFWGxjclYwWWNPMEVQb25KWXRHaWxqYTRfVEFQa3BjWkhuQ1ZMQmlydWNRQjJ5?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52Nm01WEVuYm9OcW5ITUdIenNnLWFsTjJHRGs5MmVYV1RRYVpVWW0wdGh1QktJakVPXzE2YkJpQnZjRmJqb3NOSXJkc29ETjNDTEliRldvd0lwQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CY3JGOFAxVFJ3QWlMS0J2QWNSN2dVd3J2endsSzBPSnRsRWRXdWxSVTY2NTNnY1BXbExXSjZaNUFaTWJMTWw5WjdxSnlaZ3Njc2tfdVVBU0lrM0ZGWUdlbHN4OGxaa2s?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CY3JGOFAxVFJ3QWlMS0J2QWNSN2dVd3J2endsSzBPSnRsRWRXdWxSVTY2NTNnY1BXbExXSjZaNUFaTWJMTWw5WjdxSnlaZ3Njc2tfdVVBU0lrM0ZGWUdlbHN4OGxaa2s?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBwWl9iUmc3SG4zWjZlYnhIeEtiM285QnZvZnRFaE1hUUlfQUlFb2R5RFZRYjRycmpKNEZiNDZEOWY2NG40aWdHTjlR?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VNnIxQnV1aC14ZjdBNG8xYXVVenFfZGpEcFBPcXpLbWh1NS1QNml0VDNzVFpidlZPMzJxOVhBbU9ncUxIOHdvOWgxdkZTcURKdzFtMUZHRHBtZUtoZ2pHTnhDQXJfV3M?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xRjF2Mmk4bUtROFZFWnlnVjc0ekU1bVNQajdiUkl0ZW9FT2UwMjVKTWE0Ui1RWVd2UVc1LU15YzBMNkIwRHI1LU1hekt0NzlSZkFaLWhjZlNPUQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1237,6 +1237,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "러시아, 비트코인 및 주요 암호화폐 거래 합법화와 개인 지갑 출금 제한",
+      "summary": "- 러시아 정부가 비트코인, 이더리움, 테더의 거래를 공식적으로 허용하며 암호화폐 제도권 편입을 본격화했습니다.\n- 암호화폐 거래소 운영은 가능해졌으나 개인 지갑으로의 출금을 엄격히 제한하여 자산 이동의 자율성은 크게 축소되었습니다.\n- 정부가 거래 과정을 통제하려는 의도가 강해 실질적인 투자 자유도는 낮아졌으며, 향후 러시아 내 암호화폐 시장의 유동성 흐름을 주시할 필요가 있습니다."
+    },
+    {
+      "title": "북한 가상자산 탈취액 80억 달러 육박, 역대 최대 규모 경신",
+      "summary": "- 북한이 사이버 공격을 통해 탈취한 가상자산 규모가 80억 달러에 달하며 사상 최대치를 기록하고 있습니다.\n- 늘어나는 가상자산 탈취 범죄로 인해 전 세계 거래소들의 보안 시스템이 심각한 위협에 노출된 상태입니다.\n- 강화되는 국제 제재에도 불구하고 북한의 자금 확보 수법이 고도화되면서 금융 당국과 거래소의 강력한 방어 대책이 시급해졌습니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-20-17"
 }

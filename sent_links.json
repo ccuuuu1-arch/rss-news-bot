@@ -293,7 +293,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TMHhZM01mYk9MS3RaY0J1UF9rUkxRYl8wMnFROXlRUFFfZ24xMFRwWGsyMnBOeEItc0IwdEtNZmp4VEJoYW1WYXVaSUZsWFlM?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qTndIRy1HZHJ5N2MxRDBiWVp6REc2Z1RyX0ZQN2RDUzdUQUF0QzBqU01UUWE1d1B0d1dtS1VzaHZfVUZZV2tFRzBsWHd3NHhx?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5KZVB0N1c1ZWJCS0NJM2hNNzljem1nb3JLOHZMd0laLUFoc0tMZWJLT2pCM1dud0xKNEthM09RckU4Ml93NjY3OXhISWRjY2lpNld0TnQ4NW5fTmxyNFlZNno0NnRSNFVXWUV5ZTdqcTA3Z9IBdkFVX3lxTE5ETjZnUHo2T3dzcUt2T0gyMlJVaE5jd2dBTjhuVVBUbFMzVDRkeDBtN2FoUU1acEw4bzRaQ1g5VEdOYzM5UmNyenZ4TkFDWkRxUlNBWXFRc3k3UWptSW9tQ0k1U2hySTZKd1FXV2tuUE10dW9UNEE?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMDZCX3NWSm92emxiQ3NYY0o1UW1jSUk1QTBpdENfWGdUbVhWSVBIRUw2ZmttN19mZXJQMFJseExrbEY0dFRUa0kyZlpSUVVxS1IzVWNFR3JrY1RFWVRZSURNRzZ0anFqUG9EdVZaUU9fZEx0ZzNLdE0yS29EZWhyOQ?oc=5"
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMDZCX3NWSm92emxiQ3NYY0o1UW1jSUk1QTBpdENfWGdUbVhWSVBIRUw2ZmttN19mZXJQMFJseExrbEY0dFRUa0kyZlpSUVVxS1IzVWNFR3JrY1RFWVRZSURNRzZ0anFqUG9EdVZaUU9fZEx0ZzNLdE0yS29EZWhyOQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZOUJoZGdna25FZXVtcThYa3RQQTlNSm5wNFVwZFNFVW1pN29iUElkS1NWMDZDZ0Nuc0dCR3F5ZVNDVWl3TEZwbFdsLWNLdXVn?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvSDluUmxWckVYbHAyVU1PdXNvOW1WbEQ0Qk02bVUzQTRJOTQtZ0JnREpQcXVnNzI4X1RJTXg3UFE1QnMyNHR4NTJZbzh6Q1lyUUdrSy1HQ0g3bWVNYzJkSlVvQVBIVjFIMHBlNzZZaVhPY3M?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ELVpydVJiT2J0dS13M1hNZlZ5YTdfT0Y0UUVQRk9PNGgyRzU3U18wTENnN3pwMUplV1F3WldqT1llS2psTFZfQmsyb1paclpZYlk1SFRMMko1LWpvOG9SRHBtaFk4MldnZy1qdQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1231,6 +1234,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인, ETF 자금 유출과 장기 약세 전망에도 4만 6,000달러 선 유지",
+      "summary": "- 비트코인 현물 ETF에서 자금이 유출되는 흐름이 지속되고 있으나 가격은 4만 6,000달러대를 견고하게 지키고 있음.\n- 일각에서는 2027년까지 암호화폐 시장이 약세 국면을 맞이할 수 있다는 비관적인 전망이 제기됨.\n- 시장 내 불확실성과 부정적 예측이 공존하는 상황 속에서 투자자들은 단기적인 변동성과 장기 추세를 동시에 주시해야 함."
+    },
+    {
+      "title": "비트코인 급락으로 인한 평가손실 538조원 돌파, 2022년 약세장 대비 2배 수준",
+      "summary": "- 비트코인 가격 하락이 심화되면서 전체 투자자들의 미실현 평가손실 규모가 538조원을 넘어서며 역대급 손실 구간에 진입했습니다.\n- 이번 평가손실액은 지난 2022년 가상자산 시장 약세장 당시 기록했던 최대 손실액의 2배에 달하는 수치로 시장의 공포 심리가 극대화되고 있습니다.\n- 시장 참여자들의 손실 확대는 매도 압력을 가중할 수 있어 향후 가격 변동성이 더욱 커질 가능성에 대비해야 합니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-20-14"
 }

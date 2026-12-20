@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBraTVJU2NZNUxfZDFCUGtmMk82TFFEbnNCVUVDUmtPd3lrd3F0a2Q5VzNWMjZQWmRMSEpJaXoxM19QcHJkT2dzZ1B1c3NObEJRQkhNaDByVGZsQ28?oc=5",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zNXFEUm5mdnpwUlAzY0RlTmhmejRNdXMyN2ZoTHJ5SVlYMWRZNF9wRjNNQm5YLWR3MWNYVzd5UjJ2RGlYeS1nNVVOS1VRZw?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WTU1faGhjYjJNR3dLUUU2WUYtbUhxYlF4dWRaVVNkd3ZZU1dwU1A4LWkyeF95LWs0akl4WWhTdGVPY081M3ZGZlN2SEpNSUdQTDdPZTlPU3RweHIyZUYyMnNpX0lxTzQxTUgwNFBDRzc?oc=5",
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5Q2VydlhPdV9yLTRLZ1YzQXVEbkFKV185ZXZyMXJsdEliV2thV0l4Y1I3QzR6VHJ2ejBDNlJHQ29QTjN1dEtfcDNXSkNvNEpBZlMyUUdzd1FEeExPXzU4?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oT3hRMXJQTXpjMF9YcGc0OGFoQXlpVUQ4a2ZMOE1laWVoQk9MbDFYTDJYZ3BGX3pnb20wUGJ5UW1Md3E4MVJINU5QUVVlQ0JoZ0dnakRyZEVjRWFjb3FLMXdscjZwZGV2cUdvZ1VJWGFKLVVnOUE?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ubUZoNDBzT3ExM3hLUS1pcjA3TnR1YWZHUWlKcXktb2JhMmI4dFhrSmNadlRKSTE0VnU3NV9WRjR3bjNpc3VobU1iNnQ5eUR6aTNOUzV2Y1E1c2fSAWBBVV95cUxOVUZZSWt4SVl1amRucTgzaFU3alpRci0tcldtWG1vZjVVUzBlZnpTR2kwMjFmMmNkTlJqMVN2QWVYS3EzNkJsazBET1NPbEp4NGZrYzE2SDZScjhTdV9QUkE?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ELVpydVJiT2J0dS13M1hNZlZ5YTdfT0Y0UUVQRk9PNGgyRzU3U18wTENnN3pwMUplV1F3WldqT1llS2psTFZfQmsyb1paclpZYlk1SFRMMko1LWpvOG9SRHBtaFk4MldnZy1qdQ?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtNEVHY1lka3RsWVBDMmNwcnNWNVk5eGY5NnJXM1BxcmN5ckhnOGt5bW1kSkRpLThtMXdfOWp2NnhtT3EzMVBtNlBuSVFxVXRKZ20yamI4QnAwam5EZGROdkdaTHd3aU9pNU5fcEctOXE?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR3NYNE1zSFczVFR5N280N2lWUm5CclllclNyLW8za25mdHFISXR5VFVLemJzRTk2dWJxWDVKbWhaejFoeEhHSVQyUDRHVF9HdDhlWnBHcnk4VlhNSXBmaE9vNmRSVHp0MS1iTEE4VXJzcU5QdXd5NXdmODNmMjkwZWZkWnQ?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTVG5FUlZSSkM1WHVyOWRjUEFYbFM0dHc5aHQ0UElyazNJak45d2RraEZCejBrdXBaU29CXy1qTlMzZWQtMFR4aUw0SUs0X2pCcm1iOWJ4VGIzZVhNaXhkRzI1RGd2XzA0MmQza3JmbUbSAXRBVV95cUxPVkNhRlRTMlpJQWRpcUhJSUFfLTF3bVltTkRJWHNWZHZ4U25RUUNQN0RxdUtCR1dLaUxSUlhQRHRVa3JndXIyZjVUdVY0dDNTT1VnT3ZhdTRNUGNDR1AzTDZFSlVnbGI5MEh1azdMa3o3M3dYdw?oc=5"
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTVG5FUlZSSkM1WHVyOWRjUEFYbFM0dHc5aHQ0UElyazNJak45d2RraEZCejBrdXBaU29CXy1qTlMzZWQtMFR4aUw0SUs0X2pCcm1iOWJ4VGIzZVhNaXhkRzI1RGd2XzA0MmQza3JmbUbSAXRBVV95cUxPVkNhRlRTMlpJQWRpcUhJSUFfLTF3bVltTkRJWHNWZHZ4U25RUUNQN0RxdUtCR1dLaUxSUlhQRHRVa3JndXIyZjVUdVY0dDNTT1VnT3ZhdTRNUGNDR1AzTDZFSlVnbGI5MEh1azdMa3o3M3dYdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VTHh1X25sOGU0el9ERFY0anpJcEhQZVB0RjhFWGxjclYwWWNPMEVQb25KWXRHaWxqYTRfVEFQa3BjWkhuQ1ZMQmlydWNRQjJ5?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52Nm01WEVuYm9OcW5ITUdIenNnLWFsTjJHRGs5MmVYV1RRYVpVWW0wdGh1QktJakVPXzE2YkJpQnZjRmJqb3NOSXJkc29ETjNDTEliRldvd0lwQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CY3JGOFAxVFJ3QWlMS0J2QWNSN2dVd3J2endsSzBPSnRsRWRXdWxSVTY2NTNnY1BXbExXSjZaNUFaTWJMTWw5WjdxSnlaZ3Njc2tfdVVBU0lrM0ZGWUdlbHN4OGxaa2s?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1237,23 +1237,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "비트코인, ETF 자금 유출과 장기 약세 전망에도 4만 6,000달러 선 유지",
-      "summary": "- 비트코인 현물 ETF에서 자금이 유출되는 흐름이 지속되고 있으나 가격은 4만 6,000달러대를 견고하게 지키고 있음.\n- 일각에서는 2027년까지 암호화폐 시장이 약세 국면을 맞이할 수 있다는 비관적인 전망이 제기됨.\n- 시장 내 불확실성과 부정적 예측이 공존하는 상황 속에서 투자자들은 단기적인 변동성과 장기 추세를 동시에 주시해야 함."
-    },
-    {
-      "title": "비트코인 급락으로 인한 평가손실 538조원 돌파, 2022년 약세장 대비 2배 수준",
-      "summary": "- 비트코인 가격 하락이 심화되면서 전체 투자자들의 미실현 평가손실 규모가 538조원을 넘어서며 역대급 손실 구간에 진입했습니다.\n- 이번 평가손실액은 지난 2022년 가상자산 시장 약세장 당시 기록했던 최대 손실액의 2배에 달하는 수치로 시장의 공포 심리가 극대화되고 있습니다.\n- 시장 참여자들의 손실 확대는 매도 압력을 가중할 수 있어 향후 가격 변동성이 더욱 커질 가능성에 대비해야 합니다."
-    },
-    {
-      "title": "비트코인, 파괴적 암호화 공격 경고에 패닉 확산",
-      "summary": "- 비트코인 네트워크에 대한 잠재적인 암호화 공격 가능성이 제기되면서 투자자들 사이에서 불안감이 고조되고 있습니다.\n- 이번 경고는 시장 내 공포 심리를 자극하며 급격한 가격 변동성을 유발하고 투자자들의 매도세를 부추기는 요인이 되고 있습니다.\n- 기술적 취약성 우려가 커짐에 따라 시장의 불확실성이 심화되고 있으며 투자자들은 보안 리스크에 대한 각별한 주의가 요구되는 상황입니다."
-    },
-    {
-      "title": "2027년 비트코인 시장 흐름을 바꿀 거대 자본의 등장",
-      "summary": "- 미국의 국가 전략 비축 자산 도입 가능성과 기관 투자자의 대규모 유입이 2027년 비트코인 가격 상승을 견인할 핵심 동력으로 지목됩니다.\n- 글로벌 유동성 환경이 완화되면서 비트코인이 단순한 투기 자산을 넘어 화폐적 가치를 지닌 대체 자산으로 자리 잡을 것이라는 기대가 커지고 있습니다.\n- 대형 자본의 유입은 시장 변동성을 줄이고 제도권 내 금융 상품과의 결합을 가속화하여 장기적인 가치 상승을 뒷받침할 전망입니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-20-14"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-20-17"
 }

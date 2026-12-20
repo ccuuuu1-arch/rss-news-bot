@@ -290,7 +290,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tU3c0SFRDR0VNQ1ZHenRucWI1WWpybFVLdU13UG1mSmFQYUxFV01qMG5WRlFjT25BU3o3R1lzVU5RU0xjRzEtcmQwOHp2SFJZZ1hwNlVKWGFfTFVKajZYcll3YkF2M1k?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vZ3p1TWlKUzA2WWU2b2RJN2FYanp0UGZiZTJ2MDJHS04yN0wteW42T3lNTnNoaGxpbnpWUmkwU3FRa3ZVMTloalJwTGh4d1NxV0Z6RlVoSXhOekpKcEd6WmpuRU4?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rMDhlWVRDQnRDeHhnWlV1NnI5MjMwdlpzTEFFVzJaNC03aE1pS1F4VHlkVi1JVzd5Q3hha0xCZWJPTTFXTmZoUXdqeS1BRTR6bmN6UXk2RWF1VDA?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TMHhZM01mYk9MS3RaY0J1UF9rUkxRYl8wMnFROXlRUFFfZ24xMFRwWGsyMnBOeEItc0IwdEtNZmp4VEJoYW1WYXVaSUZsWFlM?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TMHhZM01mYk9MS3RaY0J1UF9rUkxRYl8wMnFROXlRUFFfZ24xMFRwWGsyMnBOeEItc0IwdEtNZmp4VEJoYW1WYXVaSUZsWFlM?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qTndIRy1HZHJ5N2MxRDBiWVp6REc2Z1RyX0ZQN2RDUzdUQUF0QzBqU01UUWE1d1B0d1dtS1VzaHZfVUZZV2tFRzBsWHd3NHhx?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5KZVB0N1c1ZWJCS0NJM2hNNzljem1nb3JLOHZMd0laLUFoc0tMZWJLT2pCM1dud0xKNEthM09RckU4Ml93NjY3OXhISWRjY2lpNld0TnQ4NW5fTmxyNFlZNno0NnRSNFVXWUV5ZTdqcTA3Z9IBdkFVX3lxTE5ETjZnUHo2T3dzcUt2T0gyMlJVaE5jd2dBTjhuVVBUbFMzVDRkeDBtN2FoUU1acEw4bzRaQ1g5VEdOYzM5UmNyenZ4TkFDWkRxUlNBWXFRc3k3UWptSW9tQ0k1U2hySTZKd1FXV2tuUE10dW9UNEE?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMDZCX3NWSm92emxiQ3NYY0o1UW1jSUk1QTBpdENfWGdUbVhWSVBIRUw2ZmttN19mZXJQMFJseExrbEY0dFRUa0kyZlpSUVVxS1IzVWNFR3JrY1RFWVRZSURNRzZ0anFqUG9EdVZaUU9fZEx0ZzNLdE0yS29EZWhyOQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1228,23 +1231,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "미국 증권거래위원회(SEC), 디파이 규제 완화 움직임… 디지털 자산 시장의 승리",
-      "summary": "- 미국 SEC가 그동안 강경했던 탈중앙화 금융(DeFi) 규제 기조를 완화할 가능성을 내비치며 업계에 긍정적인 신호가 나타나고 있습니다.\n- 이번 변화는 디지털 자산 생태계의 성장을 억누르던 법적 불확실성이 해소될 수 있다는 기대감을 높여 투자 심리에 큰 힘을 실어주고 있습니다.\n- 규제 당국의 태도 변화는 향후 디파이 관련 프로젝트들의 혁신과 제도권 진입을 가속화하여 시장 전반의 활성화를 이끌 것으로 전망됩니다."
-    },
-    {
-      "title": "마이클 세일러, 비트코인 기반 신용 활용한 가상자산 중앙은행 설립 제안",
-      "summary": "- 마이클 세일러 스트래티지 대표는 비트코인을 담보로 신용을 창출하여 가상자산 시장의 중앙은행 역할을 수행하는 구조를 제안했다.\n- 비트코인의 희소성과 가치를 기반으로 금융 시스템을 구축함으로써 자본 효율성을 높이고 시장의 유동성을 확보하려는 전략이다.\n- 이번 구상은 비트코인을 단순한 자산 보유 수단을 넘어 금융 경제의 근간이 되는 화폐적 기반으로 격상시키려는 의도로 풀이된다."
-    },
-    {
-      "title": "암호화폐 상장 미끼로 28억 원 가로챈 리딩방 사기범 징역 6년 선고",
-      "summary": "- 암호화폐 상장을 빙자해 투자자들로부터 28억 원 상당의 자금을 편취한 리딩방 운영자가 실형을 선고받았습니다.\n- 범행 주범은 존재하지 않는 가상자산의 상장을 허위로 홍보하여 피해자들을 현혹하는 방식으로 대규모 투자 사기를 벌였습니다.\n- 법원은 죄질이 무겁고 피해 규모가 큰 점을 고려하여 주범에게 징역 6년의 엄중한 처벌을 내렸습니다."
-    },
-    {
-      "title": "비트코인 개발자, 새로운 양자 컴퓨팅 대응 기술 해시스톤의 보안성 의문 제기",
-      "summary": "- 비트코인 네트워크의 양자 컴퓨터 공격 대응책으로 제안된 해시스톤 방식에 대해 기술적 허점이 많다는 비판이 제기되었습니다.\n- 개발자들은 해당 제안이 실질적인 보안 강화보다는 오히려 복잡성만 높여 네트워크 안전성을 저해할 수 있다고 지적합니다.\n- 양자 내성 기술 도입을 둘러싼 생태계 내 논쟁이 지속됨에 따라 향후 암호화폐 보안 표준 확립 과정에서의 불확실성이 커지고 있습니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-20-11"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-20-14"
 }

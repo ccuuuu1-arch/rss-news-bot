@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VaU1aTjd6WWJhTllBcDRKcm5EMGNDTmhRODR2dk9xSWs4VUtUNEJ3RW5wRVRUXzRzZU02dzA1SU9HQlN6bkdRX2huRUhIbEpjOU5pWXR3?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPXzZjMzBSUkVDSVJyVTFsdGhiLUhuUEpyOENVc2JpOW5nV1lyOVFCcHJFcU5XdUs3NmRzemRMMlQ5YVpjTV9YcDdRYXhIWk8xclJWTFRhM3hfc2JYd2k4Wmh3a1NZN2FQVVp4MGZZRzZ3VE5UckttelkycVIwVUtVdtIBlAFBVV95cUxNTWQ5UjN2OXRiUGNHU0JUdDdqWGl5MmxEOTBNSWg5U3hGVl9yVy1hN0o4NFo2TjF1SjFlZy14cnpSSUtlOWlwQnZ3SjBmMWh0UzRQc1lxMENVQ2xKckpzTnY4RG44SXZaaHNfcTZYdjVRRUZiaTluWkxfWWYydi1MZkZCWHJTbHFUTVJrdjhQeURybzZH?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YYnJfYTc3MUVtS1RpQXJOdHM5ajFZVkZ4ekw4VnBwTVFfOHd3QnUtNktqUW5KZWtjMzhmZnNVS0tZSzlUSmhmWW9GaGJxZHZCQkE?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2UTF3T0xFWmhobkkyS3E5R2hKRUJfeDVyVEluMkFKNDQ5N3ZVMDZNdkZ0UFhqeU5ma1RJZ2prbGpJd2lsRHVEbmNwUjlFSUJGS01pS0NhckI0ZXBEWjNQUWJDbVg?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10RUVCU0ljcDZEU2JMWjdHVndvY09OY3pLSVBzdTBKTEg1U01vTUg1Q2lvY0ZBLVRSSGRVWnFOUExROUdZYXEtX2ZJcjdtVmJS?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tT2hZZkJvejNTMXFlSldDOUlUVWpNNkhobmJDRDJ6ck5pbUpBMWlSTEZUQ1ppSkgyVFVDaFZRNFBBZ0VBdmNzV1IxMGxuM25EeGM1UWRBZk9YWEc3bHpYQWJEUVRveThxMHNzVms1cWtRcTA?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QNnBNTHVGcTUxV1ExWWRQVzNhV0lHU3RBdWg5UU45MXhIblozV05UWlFHVnYyMG5tTk5uN1BESnlZOEpDN3NCR21SMXY1YTQxOE1KQWpIUlUwQTZ1bUkwUXJLRmt1NTVqZHJYMThWbHJlTzdEWGRfTFJjZGw?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBuNWVfQXVaOW9IR3FEc0VFWFo0YkloOUZvY3FSVHhQbEludzFsd091eFo4UWgzMzIweTVVeUJUYlk1blBwdWFlQ213?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1qZ1VnaEJvR3N6eGhISG5XYzlrQnNKYlY4SktxbE1VSmxOZi0xMUFaRE9uZngwdERQamN3VF9ud0MyaS1BOXRyVEMtNWE0dUxVQUxsMmgxZzJ0Z05NZmZIRE9SdTNfQVBqc2pmZTEzbUJqUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxNVNjWDh2ME1aZGt5QTF3cXc2Yml2VGhLbVdHN0ZuX1NTZ3RZOWRyRXE4NUgxYXJrS09QUFVEdl9uZVNFc1R3VTZiVWlnZ21CRGExempn?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxNVNjWDh2ME1aZGt5QTF3cXc2Yml2VGhLbVdHN0ZuX1NTZ3RZOWRyRXE4NUgxYXJrS09QUFVEdl9uZVNFc1R3VTZiVWlnZ21CRGExempn?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mUGdjTmQ2bDhWTUotdk51M3dUNGZSSi13bm9nblh5V1RnbnhOOU9mUV9mbjhMa2hWMGIxOV9nZ21sWFc2Uk5LcFNZTklHZ1ZaYUM3aWhNSmFxejFldG43anBKbWktdk1k?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1cGdEMjlNZE5uaHd5NkQ1d0FpOW1MWDNqSzVUN2ZuWjJ2YWxTSVpwVEtkcjFXQlh2NkZHQUUyclBRemhmdVhmMkwtUGF0RTVFWU15S0JTaTIxd2t2Uk1LTnk3VGtKVXBMckFnVlZwY2dydWM?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjTk16N2xhVWlUd05VOHdZX0gzT2U1eXh1VllfdGd0aFJVcVF2bnBIcUM0VWZIZjl4ZVo5M0RDd1lLWC13WldMNmN3?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1261,6 +1261,14 @@
     {
       "title": "모건스탠리, 비트코인 현물 ETF에 추가 투자했으나 비중은 여전히 미미",
       "summary": "- 모건스탠리가 최근 비트코인 현물 ETF에 57 BTC를 추가 매수하며 보유량을 늘렸습니다.\n- 추가 매수에도 불구하고 전체 자산에서 비트코인이 차지하는 비중은 0.5% 미만으로 매우 제한적입니다.\n- 보수적인 운용 기조를 유지하고 있어 기관의 공격적인 암호화폐 투자 확대 단계로 보기는 어렵습니다."
+    },
+    {
+      "title": "비트코인 6314만 원대로 하락, 긴축 기조와 보안 우려에 투자심리 위축",
+      "summary": "- 미국 연준의 고금리 장기화 가능성과 긴축 정책에 대한 경계감이 암호화폐 시장 전반의 투자 심리를 압박하고 있습니다.\n- 비트코인 네트워크와 관련한 보안 이슈 및 잠재적 리스크가 부각되면서 투자자들의 위험 회피 성향이 강해지고 있습니다.\n- 거시 경제의 불확실성이 지속되는 가운데 단기적인 가격 변동성이 확대될 가능성이 있어 보수적인 접근이 요구됩니다."
+    },
+    {
+      "title": "금리 인상과 AI 보안 우려에 비트코인 및 알트코인 동반 급락",
+      "summary": "- 미국 연준의 고금리 장기화 기조가 시장의 투자 심리를 크게 위축시키며 위험 자산인 가상자산 전반의 매도세를 부추기고 있습니다.\n- 인공지능 관련 보안 위협에 대한 공포가 확산하면서 디지털 자산에 대한 투자 불안감이 증폭되어 비트코인을 비롯한 주요 코인들이 하락 압력을 받고 있습니다.\n- 비트코인의 가격 하락이 시장 전반의 투심 악화로 이어지면서 알트코인들까지 연쇄적인 가격 급락을 겪으며 변동성이 확대되는 상황입니다."
     }
   ],
   "last_briefing_slot": "2026-12-20-23"

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zYklXNjNwR0FmZWpuV1JQRUhnZE50aG9pdnRjZDgwSGsycUo4Tms3R3B4SXZCS1BDRnFCUkN3aDUyNl9kUkN2RDloLW9jNnNKQUczTndxMWxQaHl2SHVQNDBqalg?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yT21ydkFlVlBhMzBualFTUDFqcHZwVG50dzFBRnBCSEZiTzhIRVd1cV9ITEFLZDBzMlFqS3FXdEFYbFlsWUFtd1hTSzFicDFB?oc=5",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yaEdFNHo0WFFqdHJHQnpyb0ZLVTJjelBzUGhxSUpxODNORmc4Zm8xdjB3ZXNRV1ZLdi1YZktaRDVHN2pFUnZiM2llekRfbnFBeFl5OGU2TUVBWDlV?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXRzdqMUdpMHVFMENEaUsxNEVxbmx4QW5KalFrNW5oVUpOTi1adV83MjlXUGFLV0xlNmFHRFlDNzdCc2FmVE1nRXNWRE02RFRDalNvN1NfR3oxclZ3cEJEbmoxb1F2ZEE?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvdV84RkticTdacWE2cDNHQncxb3BZcXgtYm5VVlZGTFcxQ1o3UVEtQnRMQ09XNlBHN1RWZng5cXlmS0JXMXhnVTlaejhwV1dXemp5ZVV1SXFON2M?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iS1Bja3BWaXNWREVZdFM2a1N0X0ZIOHA1SGN4V0ZlcGZrQ2FpV2dRNzA4SW1CRWZrSmFvTmlDbW0yMkpXcFJIZENwVjBidnJkQWFWUWtSU2N0QkFGVm5VMDFpY0hWTmNF?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXdHF0MG1yUTJ4bmw4aWhTSkVyQWNDVHphdmVQU1pNTUdDZDNFdGg0RnRrLXZtZ0NISzlNU0FwSGJTNWhNbjhfdmpFRHg4YUdsc1E?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqbWpibGt3Qmg2NjJVSXUyT21tQW1jLVlyREhpYkZCVmthZ2h3V0hTVlRLa2tYak5FSzltYTVlR0JmSWdxZkJHcmdua204REpraWNLdmVYaDUzeU16OEtYaFNfSWFnZWc?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiS1U4OXItYmNiNGdVLWVlSTk3T19RdWV3c1FvOHJ3ZnlMZk1PM2JMUTRUTnFKcExHOTB0RDVFTndJT0NZTjNGNWJFOGZyQmVFUDNMWjhPd0lLNXlzWmVWX0hjR0V2TmM?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYNjA2NzRtemw3a2V3QmVXdnN1aGJMMGt2V0NvTnphWG5yV1ZtdHFYWWk2aWdyQmhWc3lUaHpTWE9rOFNaMmNpSWIzdWk4ZnJrU3p6LTRQLUhXbTdjZy1GQk1fRFRPQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYNjA2NzRtemw3a2V3QmVXdnN1aGJMMGt2V0NvTnphWG5yV1ZtdHFYWWk2aWdyQmhWc3lUaHpTWE9rOFNaMmNpSWIzdWk4ZnJrU3p6LTRQLUhXbTdjZy1GQk1fRFRPQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aWkpiM3dlRmhwdVF3LTluLXdLM1lCVHJYeVh5TDNlWXF0c0VsUEdreHZMakg4aXQ3VkdWTVhkUExRYloxTXB1WVBBbDVDVmZXbW5nR2dJQ1RvYzdzc2dtV25iSWhKN25r?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSMk1aalY0SExYOW1mSlNHS0dxcTA4QVdJREpjbHFjbXdydUJzRHBWQkRNbjVZenhkNk1HWFkybTNRTE9FTHZ6U21HOGtBcFNTNFZiZGo0aWswM0l6RVlWbl84a1dQZXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RSGpwZHphdkxWaEx2WU1pVTV1dmV5NExmZjQ1SGpQcmR3ZnVuYldXbW5PZ0pCWVNsNUdVLWRsRUI4UGc4cGVWWm1XMFh2NHhYSHlzS2hwRVRRQnNRN3VmMnJhSTlLd00?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1237,6 +1237,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "블랙록 비트코인 ETF 공매도 5,130만 주 돌파…한 달 새 123% 급증",
+      "summary": "- 블랙록의 비트코인 현물 ETF에 대한 공매도 물량이 한 달 만에 123% 급증하며 투자자들의 하락 베팅이 크게 늘었습니다.\n- 현재 공매도 잔고는 5,130만 주를 넘어섰으며 이는 비트코인 가격 변동성에 대한 시장의 경계심이 고조되고 있음을 시사합니다.\n- 기관 투자자들 사이에서 비트코인 관련 상품의 헤지 수요나 차익 실현을 위한 매도 전략이 강화되고 있는 것으로 분석됩니다."
+    },
+    {
+      "title": "비트코인 업비트 일요일 오후 2시간 거래대금 70억 원으로 감소",
+      "summary": "- 업비트 내 비트코인 거래대금이 일요일 오후 2시간 동안 70억 원을 기록하며 전일 대비 15.6% 감소했습니다.\n- 주말 동안 투자 심리 위축 및 거래량 감소가 나타나며 시장의 관망세가 짙어진 것으로 풀이됩니다.\n- 단기적인 거래 감소는 시장의 활력이 일시적으로 저하되었음을 의미하므로 변동성 추이를 지켜볼 필요가 있습니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-20-20"
 }

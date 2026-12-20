@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeU5tRklkM1F2X3BubnhIaGdFaUF3M1JWelFoQUtBTUZQdkNwUGxNcTRmTXFyaF93bktENm0xLW5IaWp0c1VFUDBBYjJjaGtVM0dBR19BMjFncmxHbzdYWi1oOWY1UGRNRGpzTi1mcTN0U3oyRF9fdFJfMDcyYXF1bNIBlAFBVV95cUxQbDBrYnBVS0p6VjdWYlVhcFdpTlZQd3E0al9oZk92ZVZmNWM4d3dTY3Vtd3hSWFczTmdaZlFzWTlJYjUtZFB4Y1dOQ3pSeWZoQlJMWUhNbTZWVXB4MXE5WkxVNnZja1ZQYUF5TjlJdmI3ZVJMRjVZVlk5UnZIeVVOSXBBLUdZTTRHSVBZaS03TGRlUVpy?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zYklXNjNwR0FmZWpuV1JQRUhnZE50aG9pdnRjZDgwSGsycUo4Tms3R3B4SXZCS1BDRnFCUkN3aDUyNl9kUkN2RDloLW9jNnNKQUczTndxMWxQaHl2SHVQNDBqalg?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yT21ydkFlVlBhMzBualFTUDFqcHZwVG50dzFBRnBCSEZiTzhIRVd1cV9ITEFLZDBzMlFqS3FXdEFYbFlsWUFtd1hTSzFicDFB?oc=5",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yaEdFNHo0WFFqdHJHQnpyb0ZLVTJjelBzUGhxSUpxODNORmc4Zm8xdjB3ZXNRV1ZLdi1YZktaRDVHN2pFUnZiM2llekRfbnFBeFl5OGU2TUVBWDlV?oc=5",
@@ -299,7 +298,8 @@
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xRjF2Mmk4bUtROFZFWnlnVjc0ekU1bVNQajdiUkl0ZW9FT2UwMjVKTWE0Ui1RWVd2UVc1LU15YzBMNkIwRHI1LU1hekt0NzlSZkFaLWhjZlNPUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXdHF0MG1yUTJ4bmw4aWhTSkVyQWNDVHphdmVQU1pNTUdDZDNFdGg0RnRrLXZtZ0NISzlNU0FwSGJTNWhNbjhfdmpFRHg4YUdsc1E?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqbWpibGt3Qmg2NjJVSXUyT21tQW1jLVlyREhpYkZCVmthZ2h3V0hTVlRLa2tYak5FSzltYTVlR0JmSWdxZkJHcmdua204REpraWNLdmVYaDUzeU16OEtYaFNfSWFnZWc?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiS1U4OXItYmNiNGdVLWVlSTk3T19RdWV3c1FvOHJ3ZnlMZk1PM2JMUTRUTnFKcExHOTB0RDVFTndJT0NZTjNGNWJFOGZyQmVFUDNMWjhPd0lLNXlzWmVWX0hjR0V2TmM?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiS1U4OXItYmNiNGdVLWVlSTk3T19RdWV3c1FvOHJ3ZnlMZk1PM2JMUTRUTnFKcExHOTB0RDVFTndJT0NZTjNGNWJFOGZyQmVFUDNMWjhPd0lLNXlzWmVWX0hjR0V2TmM?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYNjA2NzRtemw3a2V3QmVXdnN1aGJMMGt2V0NvTnphWG5yV1ZtdHFYWWk2aWdyQmhWc3lUaHpTWE9rOFNaMmNpSWIzdWk4ZnJrU3p6LTRQLUhXbTdjZy1GQk1fRFRPQQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1237,23 +1237,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "러시아, 비트코인 및 주요 암호화폐 거래 합법화와 개인 지갑 출금 제한",
-      "summary": "- 러시아 정부가 비트코인, 이더리움, 테더의 거래를 공식적으로 허용하며 암호화폐 제도권 편입을 본격화했습니다.\n- 암호화폐 거래소 운영은 가능해졌으나 개인 지갑으로의 출금을 엄격히 제한하여 자산 이동의 자율성은 크게 축소되었습니다.\n- 정부가 거래 과정을 통제하려는 의도가 강해 실질적인 투자 자유도는 낮아졌으며, 향후 러시아 내 암호화폐 시장의 유동성 흐름을 주시할 필요가 있습니다."
-    },
-    {
-      "title": "북한 가상자산 탈취액 80억 달러 육박, 역대 최대 규모 경신",
-      "summary": "- 북한이 사이버 공격을 통해 탈취한 가상자산 규모가 80억 달러에 달하며 사상 최대치를 기록하고 있습니다.\n- 늘어나는 가상자산 탈취 범죄로 인해 전 세계 거래소들의 보안 시스템이 심각한 위협에 노출된 상태입니다.\n- 강화되는 국제 제재에도 불구하고 북한의 자금 확보 수법이 고도화되면서 금융 당국과 거래소의 강력한 방어 대책이 시급해졌습니다."
-    },
-    {
-      "title": "코인베이스, 내년 1월부터 암호화폐 매도액 24% 원천징수 시행",
-      "summary": "- 코인베이스가 내년 1월부터 자사 플랫폼에서 발생하는 암호화폐 매도액에 대해 24%를 원천징수하는 정책을 도입한다.\n- 투자자가 비트코인 등 암호화폐를 매도할 때 손실 여부와 관계없이 해당 금액이 부과되므로 투자자의 자산 운용 전략에 직접적인 영향을 미칠 것으로 보인다.\n- 이번 조치는 세금 신고 누락을 방지하고 관련 규제를 준수하기 위한 목적이며 해당 플랫폼을 이용하는 투자자들의 체감 수익률이 낮아질 가능성이 크다."
-    },
-    {
-      "title": "비트코인 30일간 수요 6일 연속 증가세 유지 속 유통량 과반은 손실 구간",
-      "summary": "- 최근 30일간 비트코인 겉보기 수요가 6일 연속으로 플러스 흐름을 보이며 매수세가 지속적으로 유입되고 있음.\n- 현재 전체 비트코인 유통량의 61.4%가 투자자들의 평균 취득 가격보다 낮은 구간에 머물러 있음.\n- 보유자 다수가 손실을 보고 있는 상황은 매도 압력이 낮아질 가능성을 시사하며 향후 시장 반등 시 탄력적인 상승 동력이 될 수 있음."
-    }
-  ],
-  "last_briefing_slot": "2026-12-20-17"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-20-20"
 }

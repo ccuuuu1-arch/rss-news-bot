@@ -287,7 +287,10 @@
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wSDFrZ3NKRjRBOElzOUtSM3FhM2JiN3g3RGZNV05TNzJKbk9jX1lOc05PRXBRVTNVV0UtS0sxWXpWbkhXdWZrbkVicHNpNERROFRTbDc1Vm50NkNxVndpckF4YlFLeDBja21lOVZrTmQzVVU?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rVm9vQktZbV9mS19WUUlNby1oZVJ3emp4Vzk4bGZBVGNQZVZ6RUtZQ0tDQmRmSnh6N0M2dFZrTmQ3QjQxSHFfcjY5ZVlTT21NbW1nRi1BTXlYYWhla3ktVDI3emcybVhidTFJV1pjTUZ4dHc?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42XzdnWGppYTdtV3UtTlhjNm14X0FSQlUycllGVGFLUU5yUnYtMlI1T2Q2ZUo4MVEzc3VJaFhIdGtDemFOR2ROY2VlRFFIM2FReFZRMkFVZUJYUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tU3c0SFRDR0VNQ1ZHenRucWI1WWpybFVLdU13UG1mSmFQYUxFV01qMG5WRlFjT25BU3o3R1lzVU5RU0xjRzEtcmQwOHp2SFJZZ1hwNlVKWGFfTFVKajZYcll3YkF2M1k?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tU3c0SFRDR0VNQ1ZHenRucWI1WWpybFVLdU13UG1mSmFQYUxFV01qMG5WRlFjT25BU3o3R1lzVU5RU0xjRzEtcmQwOHp2SFJZZ1hwNlVKWGFfTFVKajZYcll3YkF2M1k?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vZ3p1TWlKUzA2WWU2b2RJN2FYanp0UGZiZTJ2MDJHS04yN0wteW42T3lNTnNoaGxpbnpWUmkwU3FRa3ZVMTloalJwTGh4d1NxV0Z6RlVoSXhOekpKcEd6WmpuRU4?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rMDhlWVRDQnRDeHhnWlV1NnI5MjMwdlpzTEFFVzJaNC03aE1pS1F4VHlkVi1JVzd5Q3hha0xCZWJPTTFXTmZoUXdqeS1BRTR6bmN6UXk2RWF1VDA?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TMHhZM01mYk9MS3RaY0J1UF9rUkxRYl8wMnFROXlRUFFfZ24xMFRwWGsyMnBOeEItc0IwdEtNZmp4VEJoYW1WYXVaSUZsWFlM?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1233,6 +1236,14 @@
     {
       "title": "마이클 세일러, 비트코인 기반 신용 활용한 가상자산 중앙은행 설립 제안",
       "summary": "- 마이클 세일러 스트래티지 대표는 비트코인을 담보로 신용을 창출하여 가상자산 시장의 중앙은행 역할을 수행하는 구조를 제안했다.\n- 비트코인의 희소성과 가치를 기반으로 금융 시스템을 구축함으로써 자본 효율성을 높이고 시장의 유동성을 확보하려는 전략이다.\n- 이번 구상은 비트코인을 단순한 자산 보유 수단을 넘어 금융 경제의 근간이 되는 화폐적 기반으로 격상시키려는 의도로 풀이된다."
+    },
+    {
+      "title": "암호화폐 상장 미끼로 28억 원 가로챈 리딩방 사기범 징역 6년 선고",
+      "summary": "- 암호화폐 상장을 빙자해 투자자들로부터 28억 원 상당의 자금을 편취한 리딩방 운영자가 실형을 선고받았습니다.\n- 범행 주범은 존재하지 않는 가상자산의 상장을 허위로 홍보하여 피해자들을 현혹하는 방식으로 대규모 투자 사기를 벌였습니다.\n- 법원은 죄질이 무겁고 피해 규모가 큰 점을 고려하여 주범에게 징역 6년의 엄중한 처벌을 내렸습니다."
+    },
+    {
+      "title": "비트코인 개발자, 새로운 양자 컴퓨팅 대응 기술 해시스톤의 보안성 의문 제기",
+      "summary": "- 비트코인 네트워크의 양자 컴퓨터 공격 대응책으로 제안된 해시스톤 방식에 대해 기술적 허점이 많다는 비판이 제기되었습니다.\n- 개발자들은 해당 제안이 실질적인 보안 강화보다는 오히려 복잡성만 높여 네트워크 안전성을 저해할 수 있다고 지적합니다.\n- 양자 내성 기술 도입을 둘러싼 생태계 내 논쟁이 지속됨에 따라 향후 암호화폐 보안 표준 확립 과정에서의 불확실성이 커지고 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-20-11"

@@ -281,7 +281,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRVEYtWjVENUoteUNBTFMxZGRGdU9yN3VpWmtOZ3RQY2RyZXBNMC1sVFJ2N1h1MGNYdzNLdWJNMU1wN2txcjZBX1M0V080bElzTWV2SHlSSjNEUFEwaHlueHFreXFlN3c?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zYUdCODJKWTdKZTJLelFvZGdIMk56dzdzazNDWkp1YUFvR2FWaDFXdnVCZDBHRzJRWTVSRnpaZ3c2UTNoVUVUX1pKT1FxV0JqN0Zxb0M0empuSjjSAWBBVV95cUxQaU1nTW9BWFRvLTBVdHpVaWQySlJQeF9wTTB0NWgwNWd0cjFWRVJnX09Ib0VGV3pBSjlSdzg5dW9HaWZwN2xFUENtWU5sMnRJWl9PUzNaQ0gtTWpNbTdvU2M?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNMGN5ZUpuLVZ4ZDg2M1Jfbk41NnZrVGNqT0ctYTdxU0RnRzV2ZzZrTXZ1TTNKVTZ2elc4UXdGZk4ydmxsZ3NaVlFtS3h2dlNXbmxPc2VTbXJaZVJOdmVJQg?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zU2RMUklwU1o5RXJFTk81RTFHdkxsRWw3NS0zeTFCb185TGcwLVY1d2tNblVSd1dUTnBlRXluSERHalBqSEtkWnZZNjBhZEdjYWo2VGN3?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zU2RMUklwU1o5RXJFTk81RTFHdkxsRWw3NS0zeTFCb185TGcwLVY1d2tNblVSd1dUTnBlRXluSERHalBqSEtkWnZZNjBhZEdjYWo2VGN3?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lb2R1U1lLM1F3VnFGQUVXOHRHWkJYWmxMNWJ3SlJUNUt5dW51alo0N3k2TVoxTERkXzNSb0M4NXhsME1VZXhEOHNjZjFsQTQ4TElnT2ZaS3g2RXZ1YzJiT3AxZWhxdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HUFUtdXlvODhTZmRSakJYNkxFQ1E4NzQ5cjBxRmhxeTdSSlktS05DSVA2ZTJPTnVrTVIzQ05ybV9Yb0tEem1GdldEMElVQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wSDFrZ3NKRjRBOElzOUtSM3FhM2JiN3g3RGZNV05TNzJKbk9jX1lOc05PRXBRVTNVV0UtS0sxWXpWbkhXdWZrbkVicHNpNERROFRTbDc1Vm50NkNxVndpckF4YlFLeDBja21lOVZrTmQzVVU?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1219,23 +1222,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "비트코인, 달러 가치와 상관관계…약달러 전환 시기 주목",
-      "summary": "- 비트코인 가격은 과거 2018년, 2020년, 2022년 사례와 같이 달러 인덱스가 하락세로 돌아설 때 바닥을 형성하고 반등하는 경향이 뚜렷합니다.\n- 달러 가치가 약세로 전환되는 시점은 위험 자산에 대한 투자 심리가 개선되는 신호로 해석되며 비트코인 가격 상승을 뒷받침하는 핵심 지표가 됩니다.\n- 투자자는 미 연준의 통화 정책 변화와 이에 따른 달러화의 향방을 면밀히 관찰함으로써 비트코인의 추세 전환 시점을 가늠할 필요가 있습니다."
-    },
-    {
-      "title": "업비트 오전 거래 동향, 비트코인·이더리움·리플 합산 거래액 36억 5천만 원 기록",
-      "summary": "- 업비트에서 오전 8시 기준 비트코인과 이더리움, 리플의 총 거래 규모가 36억 5,000만 원으로 집계되었습니다.\n- 해당 거래액 중 비트코인이 가장 높은 비중을 차지하며 투자자들의 주요 관심 종목으로 확인되었습니다.\n- 단기 거래량 추이를 통해 주요 암호화폐에 대한 시장의 유동성과 투자 심리를 파악할 수 있습니다."
-    },
-    {
-      "title": "미국 디지털자산 정책, 1월이 중대한 분수령",
-      "summary": "- 미국 내 차기 행정부 출범과 함께 디지털자산 관련 규제와 정책 방향이 1월을 기점으로 크게 변화할 것으로 전망됩니다.\n- 새로운 정부의 정책 기조에 따라 가상자산 시장의 제도권 편입 속도와 규제 불확실성 해소 여부가 결정될 예정입니다.\n- 투자자들은 규제 완화 기대감과 정책적 변화에 따른 시장의 변동성을 면밀히 주시하며 대응 전략을 수립해야 합니다."
-    },
-    {
-      "title": "비트코인 4만 7천달러 회복…숏 포지션 청산에 상승세",
-      "summary": "- 비트코인 가격이 4만 7천 달러 선을 회복하며 최근 강한 상승 흐름을 보이고 있습니다.\n- 이번 가격 상승은 하락에 베팅한 투자자들의 숏 포지션이 대거 강제 청산되면서 발생한 매수세가 주요 원인으로 분석됩니다.\n- 시장 내 매도 압력이 해소됨에 따라 추가 상승에 대한 투자자들의 기대감이 높아지고 있습니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-20-08"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-20-11"
 }

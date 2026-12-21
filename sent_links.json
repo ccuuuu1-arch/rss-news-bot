@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nZHpZeWhoaW1PWHlZaFVwWjhBcEJITzMzb1djTXNUamw3d3BiSC1qVTFXa1BGNnFiWE5RQ1JEbVhVdFl1YW1yZFRtU3VBd0ZKbmxLUDVRdDVlRkhvMlE?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaSDJENHJPdTlCcldrdXFEZnMyN1ZzTGY4Q3ZKU1JvR1ctTnhuWFZ4ZzhnU3NIUDAyZXFXdlJXc01rc2xPbzhfaTV3SXNnQnFz?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaGVmd2FuLXd3aHU3UVg0ZWhUOFh6STJzZWtvUDFmQkQyamtwYUhtSjA3WW81Z08wc1QtVUc2QUlkVkRDY3kxXzRqMkhZM2tRNFFIeU0wdXRuc3dBMlpZMnotZklucFRyWnpOSDByR0pYZ20wNTk3bFZnMno0RzBYb0VVTQ?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWXhjTVVVRi1FdDYtYUl0Q3dnejV4elFod281S05LdnBuSzdVTURwakcxSGtiZE41MTljbW9MaGo3cUtQMENwSThBWVdzSFVrdXZHajFjdFJwRVpIaVgzb05FTXRuR0NqNlJGNkZMcXBIWUlZa2kxcGNfdlB5MmVjWXE5b3l2cHZTd0dCTHJ1RWR3UHNQeHFYR0d5dEdoNHpfZmc?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zWXdNRVlkdUZFVHFNa053c2VfZ0NQODhHUkMwdm03VW5TN252b0k0bDJ5WHVETElZQTVrckJxSGkyOVlySVpHX0tUYXhIZmRLc1E?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HbmpPT2pzM2twYmx5UExQZm5tNXlWWDFadFJDNENCSTBVRU5ma0RYMFhsRzl0clNaa1BLLVZUVUlvMlJYWHBtaXlQNURkU2xXVFhBczhfbi1YNDB4VTk0enc1RDRMUUZfajI0cGF2dTQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ1hjQVZfbkp6NzR4UERMTGRWRkhSMnk3U1JDZFc3TXVLb25WZEFOVEJpXy01QWtac3h5ckNrODlBb1pvWjMzV0hGTGxzX094Q01YNHo2Q04wSjYwQjNoa0JVYjRoaDhIbkthMHQ2eFh3UDBMWEFDUjJnTC1zODA4bzNOT1duS3FKdjhzcC1rSkhTVkNuNTJ6ZGoxTm1uVGdmVGdSRi1lM21teW92UzNIaFQ0VWtINUpRRmtjTFdlcw?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HaUpvX0VHYk1lWTF6MVdnRkRvbHVtMXY1TEdzZFJnX3FGeHF2cGtwbDhYRXFZWHVOWE9tUWdpWnFuZXNla3hCY0RQY0hlZXJzUENuZ1JiOFJNczJ1bnlGN0dfajdZTjZZcElIOA?oc=5",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CSUFrQVk5RFpyUkljcDNKODhpZW5JejA0dldRQkZNUlp3VXJ4Y3ljMUVHS0pXZXE2TFlRUzdfXy00ckRIblc3dWJsSWZNVEp6NzJ3Z2EtT1N0bTYt?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iNkxVRlRRTi1ibXRyZU5hREw2eXI3d0JJMFYyRDVDQ0VCclNNMUhPSW9HNk9mWkVDYlF4YTRjbEZNR2xTSW1vWDBuc0drZVl1NkNjaHZFWEVTcXBpNUVydjNZaGt2YlJtY1BLdHo0bGR2ZVNz?oc=5"
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iNkxVRlRRTi1ibXRyZU5hREw2eXI3d0JJMFYyRDVDQ0VCclNNMUhPSW9HNk9mWkVDYlF4YTRjbEZNR2xTSW1vWDBuc0drZVl1NkNjaHZFWEVTcXBpNUVydjNZaGt2YlJtY1BLdHo0bGR2ZVNz?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ydm53bVRISktiX2ZLUkx6SXZwdW9vM25qMWRSMlpFckFUZUJYRDFGS2VZbExRdzlyWVJURHoyZVFNeXRZQjJUTnU2eUJrZDlNWjZRZmNndVV1bUdnTnlHSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrQzNnQkx2azVvWVQ1aGhySXUyWHdxdjBhVDd2SE44U0R3enpraHpZSENNVmpsZFB4Yl9ZeUNMWjNROGNnMnpRUGEtY0w0UGJv?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1GbHIteGdTdDhGSVlqa1BBbFQ3dW5ab1NaeFJKb1hrTnhsbkoxQWNLY3drN2V1c0xVYzM2WHR1RHBVY1F4U3pPOFlBT2NnUXpTQ3RRSXlIcXZqeDhyYmZENEYyN3NmZjBVbVRaQmFUcllmZw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1237,39 +1237,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "가상자산 2029년 과세 준비 본격화…민관합동 워킹그룹 출범",
-      "summary": "- 정부가 2029년으로 예정된 가상자산 과세 도입을 앞두고 실무 준비를 위한 민관합동 워킹그룹을 발족했습니다.\n- 과세 체계 마련 과정에서 발생할 수 있는 시장 위축 우려를 해소하고 제도적 안정성을 확보하는 것이 핵심 과제입니다.\n- 투자자들은 향후 논의될 구체적인 과세 기준과 정책 방향에 따라 자산 운용 전략을 선제적으로 재검토할 필요가 있습니다."
-    },
-    {
-      "title": "2029년 가상자산 과세 준비 본격화…민관합동 워킹그룹 출범",
-      "summary": "- 정부가 2029년 가상자산 과세 시행을 앞두고 제도적 기반을 마련하기 위해 민관합동 워킹그룹을 구성해 본격적인 준비에 착수했습니다.\n- 가상자산 거래의 투명성을 높이고 효율적인 과세 체계를 구축하는 과정에서 시장 내 규제 환경이 점진적으로 정교해질 것으로 보입니다.\n- 투자자들은 향후 확정될 구체적인 세법 가이드라인과 제도 변화가 향후 자산 운용 및 수익률에 미칠 영향을 면밀히 모니터링해야 합니다."
-    },
-    {
-      "title": "가상자산 2029년 과세 준비 본격화 및 민관합동 워킹그룹 출범",
-      "summary": "- 가상자산 과세 시행일이 2029년으로 유예됨에 따라 정부는 안정적인 과세 기반을 마련하고 제도를 정비하기 위해 민관합동 워킹그룹을 공식 출범했습니다.\n- 워킹그룹은 거래소마다 다른 취득가액 산정 방식과 자료 제출 체계를 표준화하여 과세 시행 시 발생할 수 있는 혼란을 방지하고 투자자의 납세 편의를 높일 계획입니다.\n- 투자자는 2029년 이전까지 세금 부담 없이 투자가 가능하나 향후 정립될 구체적인 과세 기준과 신고 절차가 수익률에 직결되는 만큼 관련 가이드라인을 지속적으로 확인해야 합니다."
-    },
-    {
-      "title": "2029년 가상자산 과세 시행 대비 워킹그룹 가동",
-      "summary": "- 정부가 2029년 가상자산 과세 시행을 앞두고 구체적인 거래별 과세 기준과 신고 체계 마련을 위한 워킹그룹을 구성했습니다.\n- 과세 대상과 방식, 손실 이월 공제 여부 등 투자자들의 세금 부담과 직결되는 실무적인 쟁점을 체계적으로 논의할 예정입니다.\n- 제도 안착을 위해 거래소 시스템 고도화와 투자자 편의성을 고려한 신고 절차가 주요 검토 대상이 될 전망입니다."
-    },
-    {
-      "title": "보안 우려에 움츠러든 비트코인…양자컴 공격, 기우인가 현실인가",
-      "summary": "- 양자컴퓨터의 발전이 비트코인의 보안 체계를 무력화할 수 있다는 잠재적 위협이 투자자들 사이에서 우려 요인으로 부상하고 있습니다.\n- 현재의 암호화 알고리즘은 양자 컴퓨팅에 취약할 수 있으나, 업계는 이를 방어하기 위한 양자 내성 암호 도입 등 기술적 대응을 모색 중입니다.\n- 단기적인 실질 위협보다는 장기적인 기술 진화에 따른 시장의 경계감이 투자 심리에 반영되고 있는 상황입니다."
-    },
-    {
-      "title": "비트코인 초기 기여자 애덤 백의 사토시 나카모토 정체 관련 추측",
-      "summary": "- 비트코인 초기 개발자이자 블록스트림 CEO인 애덤 백이 비트코인 창시자 사토시 나카모토의 정체와 관련된 견해를 밝혀 시장의 이목을 끌고 있습니다.\n- 이번 발언은 비트코인 커뮤니티 내에서 창시자의 정체성에 대한 논의를 재점화하며 투자자들 사이에서 비트코인의 기원과 기술적 가치에 대한 관심을 다시 높이고 있습니다.\n- 사토시의 정체는 여전히 베일에 싸여 있으나, 이러한 논의가 비트코인의 상징성과 시장 심리에 미칠 잠재적 영향에 대해 투자자들의 면밀한 주시가 필요합니다."
-    },
-    {
-      "title": "비트코인 4만5000달러대로 하락…대외 악재로 반등세 위축",
-      "summary": "- 비트코인이 주요 지지선인 4만5000달러대까지 밀려나며 가격 방어에 어려움을 겪고 있습니다.\n- 스테이블코인 테더의 준비금 투명성 논란이 시장의 불안 요인으로 다시 부각되었습니다.\n- 암호화폐 보안을 위협할 수 있는 양자컴퓨터 기술의 발전이 투자 심리에 부정적인 영향을 주고 있습니다."
-    },
-    {
-      "title": "민관합동 워킹그룹 출범, 가상자산 2029년 과세 본격 준비",
-      "summary": "- 정부와 민간이 협력해 가상자산 과세 시스템 구축을 위한 워킹그룹을 구성하고 실무 준비를 시작했다.\n- 이번 조치는 가상자산 소득에 대한 과세 시행 시기를 2029년으로 유예함에 따라 안정적인 세원 확보와 제도적 기반을 마련하기 위함이다.\n- 투자자들은 향후 확정될 과세 세부 지침과 관련 인프라 구축 과정을 주시하며 장기적인 자산 운용 전략을 재점검할 필요가 있다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-21-14"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-21-20"
 }

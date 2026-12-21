@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTeEJIOXNCRzUxZVFrSGl0cEljRkNzeGFPYlJscUdzb0E5dVo4T3RwXzlHc0JjMWdTYnZn?oc=5",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56V2dFN0NaRC10QzdVUzZzU3BabGVjVFpsZV9yQWhDOWlRakRKY1JJN05CdGpLeFZqMWtwNDZRTVR4RXFyNFJ4YWpnZk5vNFpmajliSTNXbw?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY3NiUHJGOEw1cmVLWWpFNjRhSzhZazZmRnlPeVBuT0JpN1JqMm5JbXBaNjVBNWVTcTFMUU9rTDJ2NVhtYU9kVWprVENBQkZkZG10TXRQbl92d3RFNTlQTW9uSHQ5OEpqNEJqRWc4REhnTkpsVkFUSUJGVFZKWUI1RmN6Ri1yZW0zYlhBVmJaY2xhQVRLQjVUYzBRVkZINjJ5WTJwQVh5RzFXNXh0c2wtODlvQ0w?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBiYkRpNHAxRWpHOTZSdDlaM0lvckE1c3RGUjBCNkMzZnNXeEUzVVRmNUxrUWJ5N0pmSURiMzJBRURLaGx3dng3MEZmZkxYR1RTRExBYy1Cc0JES1hEeGwtRXJXZE4tS0RiTVBZd3ZtazFyQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tQlhkRDFLYkozSjBoelpvX0p2WGNqeWJDUE11aG9WYXlPWUJwTkJSY1ZTLXpiRTFnTklkQ2Zaa3ptX3hSMVlkRi11WHVWNzZSZHZCaHV0cUhhazdqMlZfUXZFdFI5a3pC?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BWUpKLUQ1ZWlWcWxwREtKODktemtPMTRvM1JCeWdQMVJKa3BsTzBWdk9tbjJ4WnFYOWNZWnJoZVRXbFh0aHVhbUJuOWNRWm9XNXhVbW1HMkVqZw?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Yel94R2ltb1F5LUdYeXplQ21JVTJaZUs0TlBCWkhvMER4dm41MmJ3d1Y5VTdaam92VGpfdllkdlBYUnoyQUNlS0JXdUQtTkkwdms1SzdDUTFXQ2p3SDdhS9IBeEFVX3lxTFAxX01hTGF2c09sT1ZwdjFXdEs4NHcyREFuVktXYVRUZ2NRQzdiMWczaWJXZ2VsSnpMcnBpaWhsYUcyanFMSEhvSmVTUHNjMDg4ell0YnFuY0tQSTNDbzFJZGpXVXRzNGNmWldMRU04M1lSZFJ5RXJTbg?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DdjZQR181M1JIU0NtWVdtOS0xcTZMeEcwbE5BcEdSWTdlb09KQmRnejlmRER1T3NQNDl4WWFwV1VWdzRSRm4zRloxbUJ4elF6?oc=5",
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92T2VzSlJseE95T184OTRTY3Q3QUlrcnVGQzNiLUxFUElnejlvZDBGRjVOSjdFX3owVjJiNnBMZE1EMWUwbXZEYWxxLVJFVS01aTNuUGxxaUtQZzVuWjh3?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KQ3hWY0F2VTFuRlZrT18wMWMyZVpEZ0NENDNjNzhRdHhmNHBsMFA3eHE2aEpzVFM2VWlmUGoyQ3RlbjI4TzBMWGxrRGF5bFhD?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KQ3hWY0F2VTFuRlZrT18wMWMyZVpEZ0NENDNjNzhRdHhmNHBsMFA3eHE2aEpzVFM2VWlmUGoyQ3RlbjI4TzBMWGxrRGF5bFhD?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XeXRyaEpIRVFhQXhmTHZQb0ttNXFzWDFZclc2R01MQ1BLTUY2MElvNkh1UHhzUXU2OXFub2pJUUNmRGwwY2x3S0NEVUVOc1ZFa2EzLXNsV3d6XzBQSTNIV2tPbDNMdw?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9nQmowNExRTTQ2bk5Nck00N19oRFBicGlWZXExUFVLQnZiNjAtYUxBczlRQW1DQWd3aERHTUo5SlhtZzZSV1RRZEhVdUxjUkNBa0VZUXczUkJ2Y1JubWJZczdkZHNVOEx1ejd4M2tMVzBZUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYjAzVXRiQjVXazhGZndSeWxzZHFiZkZoUFhzdXdqdkIyMzFYak1HMm90eVBuaVQ2TUI3WGx4MW4tc3A4M1ZMS1pCUXNiSDd1M25mZWc1M1JXUGxwVFRvUnNWT1ZfZGRhcklfei1FamppVzk5ZXFVdGlXTzR0UmJXXw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1293,6 +1293,14 @@
     {
       "title": "아담 백 \"양자 컴퓨팅 위협 현실화되면 사토시가 비트코인을 이동시킬 것\"",
       "summary": "- 아담 백은 양자 컴퓨터가 비트코인 보안을 위협할 수준에 도달할 경우, 사토시 나카모토가 보유한 비트코인을 더 안전한 주소로 옮길 것으로 내다봤습니다.\n- 양자 기술이 발전함에 따라 비트코인 네트워크 역시 이에 대응하는 업그레이드를 진행할 것이며, 이는 네트워크 생존을 위한 필수적인 과정이 될 전망입니다.\n- 사토시의 비트코인 이동 가능성은 양자 공격이 단순히 이론적 위협이 아닌 실제 위험이 되었을 때 일어날 일종의 긴급 대응 체계로 해석됩니다."
+    },
+    {
+      "title": "비트코인, 내년 완만한 회복 전망…AI·양자 보안 위협은 변수",
+      "summary": "- 내년 비트코인 시장은 완만한 회복세를 보일 것으로 예상되나 상승폭은 제한적일 수 있음.\n- 인공지능 기술의 발전이 가상자산 시장에 새로운 기회와 효율성을 제공할 것으로 기대됨.\n- 향후 양자 컴퓨팅 기술이 기존 암호화 체계의 보안을 위협할 가능성이 있어 투자 시 주의가 필요함."
+    },
+    {
+      "title": "양자 위협이 가져올 변화, 이더리움에 기회이자 비트코인의 가치 저장 지위 위협",
+      "summary": "- 양자 컴퓨터의 발전이 암호화폐 보안에 위협이 되는 가운데, 이더리움은 강력한 기술적 대응 능력을 바탕으로 오히려 도약의 계기를 마련하고 있습니다.\n- 비트코인은 보안 취약성 이슈가 부각될 경우 가치 저장 수단으로서의 시장 점유율을 잃을 가능성이 제기되고 있습니다.\n- 투자자들은 향후 양자 내성 암호 기술을 얼마나 빠르게 도입하느냐가 블록체인 자산의 미래 가치를 결정할 핵심 변수가 될 것으로 전망합니다."
     }
   ],
   "last_briefing_slot": "2026-12-21-23"

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sa05ZSDA5QlYzRFRTWG8tVzNxLTY0ZU5Xd3ptcmI0TlZXNWFmTlN6bzJzUGRQaGR1YWlBLTNPV1UyRGhvOVhHUmp0ZDU5VzdqdEpkMFpXa3dZZw?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWcTRtQ1BYRktXRmY1Zk9YeTlDeHVSU3Z0S0dYODJCclFFekhTcVd3R2FKTmtUNEFuV1RRWlVhOUhpUWVsZ0V5VlJqUjJqMTNfZzJvbklWNGoxbXMwVEZkZlhUcWc2djduZ1hvNkszOXdWV00?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MTWdMNi0wZW0zUFdCRzlFeF9haUphRVRtcVFCS1V1V1NWd19XVEw1MXFUcHZBUzZWejNfSmJBRk9JellYbEktX2phQU95QmJDdmhON0RKRDhrUHRMcmpUTQ?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JalNLSHJOVXZ4eHBQQW45R0tyRVJZSjJzajB6a1UwdXNRTWpRbFJ4cVFjTmVhNldVVk93VnJSR2JWYTR6aFZiSmU1VkpUZmJrcm5XNXJWOXB6Z1ZDSk5naHlNalFMdWoxWVBNYzFWNi3SAXRBVV95cUxQSDd3TzRwbWpBTVZsWVBra0pjNTFwUUV6S0V1dlRjNmp0RnRVMXUwTV9JbWJCVVRUR19XMTZVZnpOMGN4LU9iWm9UQlB0NG8yS09wRDB6YVJOVHdCTnhodE9sbkdFR25BUVNtUGNudnhpVlBIcQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CMVFGTGJid3N6UVJqbXZlTS13MEIwal9TVkh3elNfbzRzVjd0UHBkSDFROFk3UE9xN2Z0MDRya0tfT2Izb3ZQbmhUYmUtXzdHSzhZVVdoQndRRTBhMlZqakRDSmM3LXc?oc=5",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vdGF4a0UtSkszN1RBM0dFV2JrZ0ZMejloV01nVmJDTWZTNk1Cb3czZ2l3eGFzUU4xVnAwZGVCY2N1N1hSR1RqYlk3dG1xNHpjc0p5R3VFN1M5U0ht?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LaEFwbTAwajlpaEhuUVdyU0IySU8yUmdjeFF2M29jM2dYQzBnNkhpN3FENVhHejJyWk5XYlZkNEdaTFNTQjIwSGpGRnRGdVFxaUHSAVNBVV95cUxNOGFCaVk1T1Z5UVBya0dwQ3oxTEVLME1CVDBlcG9aRGxYa0N2c2FKbUxVRUh0UnlFSXl5U0NJSmdMaFNZeXpYdFpCa3BNT1FSZURyNA?oc=5",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pa0dMejlXdGVhLWdteEhmbm4zOWt5MXFQOG5fWTJtMFZQUDRuVWNhZF85RV9HaDV1dzd0emxxakRYWVRnT0tiZ0FEVENjT0JPVUZJb1NLdm5nSnduaU90TkZxb2lBNGFPa0h1RW4wcw?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEZGkzeU9RQzRqVGlsYmx5WWtIWmlxbUdEWkoyM2NpM0VzQjg0UlhPWTB3VF9sYUtiRW8tVHFKQk9MMDA0a042RV9YNHFZRkx4UW5YTlN3bFdzdmVGc2VVX2Z0Z1FXc1lLZW9PVV9XTWFzWDg?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2Vm41NkRLR2R0eXRxeXRWWHlldmc4eDQwRjYxVFBqcTlBS2trbjRZVDFvTW1nLVd6QWtLLTNTZ1o1ZUc0YVRWYnBCTUt6S0RxLUZ2c3U4NThTbW9GLS03b0QzSk9uWkk?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2Vm41NkRLR2R0eXRxeXRWWHlldmc4eDQwRjYxVFBqcTlBS2trbjRZVDFvTW1nLVd6QWtLLTNTZ1o1ZUc0YVRWYnBCTUt6S0RxLUZ2c3U4NThTbW9GLS03b0QzSk9uWkk?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBydTdGRmxVTFljYTFkWWU2VTFKc2RONjdBNF9PTUNNWWc1XzFqamE1ZHhMNW0tZkRWQTJvdnNPQndSaGthZTVGWHNlc05JZG9s?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVRQbldLNE54VkVSNDFRY0xTRkdWd2g2SWxPZE91V25pUjAySUJla0Q2NU9Ub0tBeWtkZ25rZDI3ZjlBWmlMa2o3R0lxLUhJYk5iX0RJeUhBcWlJRWpnLWdGRFhsSEREX21ZX2toWVFiRmF4dGt3Z3RGVkdZTm92WXBVVl92Z19IYy13RXEtWU5pMDFjbjgwNVhwQ2ZiR200ME9FX0luVkJtUUJvdnpvdm5QcGxoUFNvMTJXXzBBNW9qZFBPVWp5cQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5SUtMWkdwLXQ1NldKdXowWG4xdTVlVDdiZ2hmYmxyMjdKQmZQOUgxU2FwTEhNM0pqdWFnNU1xLWJ2TWw5WnJhb24yX3NMbmgzXzdGOEpfSUMyOTFaaWtidkR0V3ZtN00?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1253,6 +1253,14 @@
     {
       "title": "마이크로스트래티지, 비트코인 1,500개 추가 매입으로 보유량 확대",
       "summary": "- 마이크로스트래티지가 비트코인 1,500개를 추가로 매입하며 공격적인 자산 확보 전략을 지속하고 있습니다.\n- 이번 매입을 통해 마이크로스트래티지의 총 비트코인 보유량은 85만 5,000개에 도달했습니다.\n- 대규모 추가 매입은 비트코인 가치 상승에 대한 기업의 강력한 신뢰와 장기적인 투자 의지를 다시 한번 확인시켜 줍니다."
+    },
+    {
+      "title": "비트코인 개발진, 양자 컴퓨터 공격 방어 위한 비용 효율적 대책 연구",
+      "summary": "- 양자 컴퓨터의 발전에 따른 보안 위협에 대비해 비트코인 네트워크의 암호 체계를 업그레이드하려는 기술적 논의가 진행 중입니다.\n- 기존의 방어 방식은 데이터 용량이 너무 크다는 단점이 있어, 이를 개선하기 위해 비용과 효율성을 모두 고려한 새로운 기술적 대안을 모색하고 있습니다.\n- 이번 연구는 향후 비트코인의 보안성을 강화하면서도 거래 수수료와 네트워크 부하를 최소화하려는 장기적인 자산 보호 전략의 일환입니다."
+    },
+    {
+      "title": "비트코인 목표가 잇단 하향…월가 최악은 1만 달러",
+      "summary": "- 가상자산 시장의 불확실성이 커지면서 주요 투자기관들이 비트코인 목표 주가를 하향 조정하고 있습니다.\n- 월가 전문가들은 시장 침체가 지속될 경우 비트코인 가격이 1만 달러 선까지 폭락할 수 있다는 비관적인 전망을 내놓았습니다.\n- 가격 변동성 확대와 투자 심리 위축이 맞물리면서 당분간 비트코인에 대한 보수적인 접근이 필요할 것으로 보입니다."
     }
   ],
   "last_briefing_slot": "2026-12-21-23"

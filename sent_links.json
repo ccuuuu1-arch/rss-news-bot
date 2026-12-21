@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JalNLSHJOVXZ4eHBQQW45R0tyRVJZSjJzajB6a1UwdXNRTWpRbFJ4cVFjTmVhNldVVk93VnJSR2JWYTR6aFZiSmU1VkpUZmJrcm5XNXJWOXB6Z1ZDSk5naHlNalFMdWoxWVBNYzFWNi3SAXRBVV95cUxQSDd3TzRwbWpBTVZsWVBra0pjNTFwUUV6S0V1dlRjNmp0RnRVMXUwTV9JbWJCVVRUR19XMTZVZnpOMGN4LU9iWm9UQlB0NG8yS09wRDB6YVJOVHdCTnhodE9sbkdFR25BUVNtUGNudnhpVlBIcQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CMVFGTGJid3N6UVJqbXZlTS13MEIwal9TVkh3elNfbzRzVjd0UHBkSDFROFk3UE9xN2Z0MDRya0tfT2Izb3ZQbmhUYmUtXzdHSzhZVVdoQndRRTBhMlZqakRDSmM3LXc?oc=5",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vdGF4a0UtSkszN1RBM0dFV2JrZ0ZMejloV01nVmJDTWZTNk1Cb3czZ2l3eGFzUU4xVnAwZGVCY2N1N1hSR1RqYlk3dG1xNHpjc0p5R3VFN1M5U0ht?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zSTRfVjBKRHVzQ09KOXhJZDNIeE5pdzBtczhBblMxcU5FdHNka3gyZzlSdVdjMm01eWlNRUpVQVU2MWxCRTVqMWxjOWJKNFZlcVdTbzhwT1VZdUt1QlRWcEFSckVBSUV4N05xOXk4MUtYR28?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBbEE3NXBFcFNITUFkSXozMFlpUUxMRVd5dC0wTEtyMHFsdndjNGFDV1FVeWRtUmktZkFPQzFkTlJ0dWl0eDJiRTVGYk1JX2pR?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoMk5vZ2xxTXFYLXdYU2lKN21PUkpfMHphSEpEX1ZLdkdNWXZzeGFIUE02Y1k2eHRIMzkydGktY3MyWGF6SWQzMnZhMjFZemYzQVdycG9mQTl4N2ZPOFBaMWd0S2o?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2Vm41NkRLR2R0eXRxeXRWWHlldmc4eDQwRjYxVFBqcTlBS2trbjRZVDFvTW1nLVd6QWtLLTNTZ1o1ZUc0YVRWYnBCTUt6S0RxLUZ2c3U4NThTbW9GLS03b0QzSk9uWkk?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBydTdGRmxVTFljYTFkWWU2VTFKc2RONjdBNF9PTUNNWWc1XzFqamE1ZHhMNW0tZkRWQTJvdnNPQndSaGthZTVGWHNlc05JZG9s?oc=5",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVRQbldLNE54VkVSNDFRY0xTRkdWd2g2SWxPZE91V25pUjAySUJla0Q2NU9Ub0tBeWtkZ25rZDI3ZjlBWmlMa2o3R0lxLUhJYk5iX0RJeUhBcWlJRWpnLWdGRFhsSEREX21ZX2toWVFiRmF4dGt3Z3RGVkdZTm92WXBVVl92Z19IYy13RXEtWU5pMDFjbjgwNVhwQ2ZiR200ME9FX0luVkJtUUJvdnpvdm5QcGxoUFNvMTJXXzBBNW9qZFBPVWp5cQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5SUtMWkdwLXQ1NldKdXowWG4xdTVlVDdiZ2hmYmxyMjdKQmZQOUgxU2FwTEhNM0pqdWFnNU1xLWJ2TWw5WnJhb24yX3NMbmgzXzdGOEpfSUMyOTFaaWtidkR0V3ZtN00?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5SUtMWkdwLXQ1NldKdXowWG4xdTVlVDdiZ2hmYmxyMjdKQmZQOUgxU2FwTEhNM0pqdWFnNU1xLWJ2TWw5WnJhb24yX3NMbmgzXzdGOEpfSUMyOTFaaWtidkR0V3ZtN00?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlZWtnTmoyc0J6eGYtb2FHR3EyRnZLM2xTRGNmajludW9UOXViQWtOZmFZX2pRb3VUSnQ0eERxREtEU3Z5eUdyeFBBRDBxcXFkOGlTY3VGUTdBdjJTU1YyNjhSdnhkeGx3TDFuMjdR0gFyQVVfeXFMTXU1ZF9BR1NEcDl2NUc5emJ6Q1pJR01YeUpiZjlZeEI4bmhqTU5BZEVFSTU4Ukc0ZkVJY2VtekhIREZuRTh0U05MNXp1cGt0ckR3RTVlTWYySXZ3VW1uYVV1d2w3TlgzNk9zckJuSEdaOVVn?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OZV92Q0pCX3E5NFUyMGlCUXZkakFOaDhnbjE1MURELUNKMXNiQXhuMUg3SkJvb1N3TFhJMVpQaUlSZmFVcEtQQTR0T2VEeS15aEhUN3loMEJxR0RmS3FneE9TR3dPSE5kMEZ1RjhYUzg?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SnFkSTZlc2J3Znc1Q3BYdjk4YzhrRE9NcDM4ZVkwSkg3aFZBb2kxd0hZMUt2ZVBwb0hkLXdYenFzcms5ME9mdzFlOFNXclRO?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1261,6 +1261,14 @@
     {
       "title": "비트코인 목표가 잇단 하향…월가 최악은 1만 달러",
       "summary": "- 가상자산 시장의 불확실성이 커지면서 주요 투자기관들이 비트코인 목표 주가를 하향 조정하고 있습니다.\n- 월가 전문가들은 시장 침체가 지속될 경우 비트코인 가격이 1만 달러 선까지 폭락할 수 있다는 비관적인 전망을 내놓았습니다.\n- 가격 변동성 확대와 투자 심리 위축이 맞물리면서 당분간 비트코인에 대한 보수적인 접근이 필요할 것으로 보입니다."
+    },
+    {
+      "title": "마이크로스트래티지, 비트코인 1,500개 추가 매입하며 8주 연속 매수세 지속",
+      "summary": "- 마이크로스트래티지가 비트코인 1,500개를 추가로 확보하며 공격적인 자산 매입 기조를 유지하고 있습니다.\n- 이번 매입으로 8주 연속 비트코인을 꾸준히 사들이며 기업 보유량을 지속적으로 늘려가고 있습니다.\n- 대규모 물량 확보를 통해 암호화폐 시장 내 영향력을 강화하려는 전략이 이번 행보에도 반영된 것으로 풀이됩니다."
+    },
+    {
+      "title": "클릭 한 번 없이 가상자산 탈취 가능한 아이폰 해킹 공격 주의보",
+      "summary": "- 사용자가 링크를 클릭하지 않아도 아이폰 내 가상자산 지갑의 정보를 탈취할 수 있는 제로 클릭 취약점이 발견되었습니다.\n- 이번 공격은 별도의 상호작용 없이도 보안 체계를 우회할 수 있어 아이폰 사용자들의 보안 자산 관리 위험이 높아졌습니다.\n- 투자자들은 가상자산 보관 시 거래소나 지갑의 보안 상태를 점검하고, 운영체제 업데이트를 최신으로 유지하는 등 각별한 주의가 필요합니다."
     }
   ],
   "last_briefing_slot": "2026-12-21-23"

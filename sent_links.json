@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRd2JIVUFxTVVkWG9mRWp1dnBvSnBMbERReUVZN29xczBaMThISWpOQjB0X2gzSWlBVVp1QUR4d19zSHBORUlnOUhFQ0JUUjhucnc?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5Gb0dtSlZ4blVqZTkyMXY1cnNKRGxxTVJYMUx3X2pZRmFxODNpSHM4eGdMaVZyajFQLVBLaWZ0VUhtdmFUVWM3M2IzU3RpMW82Y2JiUExhUV9IR2xqaVd4UUtxNlE1QXR4cWhudU1SNGJBZw?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9namk1NDJnaEJLWHNTb3dLb2Fva0lPVDdLNzVIUFV0RmR3cGFXN282NE8xcGJwa0FQN2tRWFdOTHRCcnlNaWpRMHlNdGk3bnBiQjRWSGtvc0VIYTVFR1JfalVteGRLemE1ajZpVTZzYnc?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sa05ZSDA5QlYzRFRTWG8tVzNxLTY0ZU5Xd3ptcmI0TlZXNWFmTlN6bzJzUGRQaGR1YWlBLTNPV1UyRGhvOVhHUmp0ZDU5VzdqdEpkMFpXa3dZZw?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWcTRtQ1BYRktXRmY1Zk9YeTlDeHVSU3Z0S0dYODJCclFFekhTcVd3R2FKTmtUNEFuV1RRWlVhOUhpUWVsZ0V5VlJqUjJqMTNfZzJvbklWNGoxbXMwVEZkZlhUcWc2djduZ1hvNkszOXdWV00?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MTWdMNi0wZW0zUFdCRzlFeF9haUphRVRtcVFCS1V1V1NWd19XVEw1MXFUcHZBUzZWejNfSmJBRk9JellYbEktX2phQU95QmJDdmhON0RKRDhrUHRMcmpUTQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGNE5tSjFGdzBraDRPNDJDV2gzeFF2clVHaDJlSTFZTWF4MXBXYzROZWFrNUNnNEhLVkxYRm9vdmt5RkxfZkdUNS1pbERkbTZjMEtsRHRJOVYwdw?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBudzlicUdwSkRNbk1ZLUxzM0xBQVc5NDVfZDdieDhfWFV6MkZnUDRVOHh0UUgyVVdhOXVsa0lSbHRlczFuUGtOZGYzSTZvY1U2ZlFnMUFXOWRESVNfV3R0Q3BTd2pfa3AzaWx6UHZKWnFoZThJNmNySXM2YVFXN0E?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rMEtPam1oTzZ6Sk9DTE9xQ3hDWXFvb1NDZElMaEVTOC03c0dmUE1yMG1vQ2o2VVRhQlNLZlM4UC0zYUQ0ci1UQzBOZDY3N1Y5?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LaEFwbTAwajlpaEhuUVdyU0IySU8yUmdjeFF2M29jM2dYQzBnNkhpN3FENVhHejJyWk5XYlZkNEdaTFNTQjIwSGpGRnRGdVFxaUHSAVNBVV95cUxNOGFCaVk1T1Z5UVBya0dwQ3oxTEVLME1CVDBlcG9aRGxYa0N2c2FKbUxVRUh0UnlFSXl5U0NJSmdMaFNZeXpYdFpCa3BNT1FSZURyNA?oc=5"
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LaEFwbTAwajlpaEhuUVdyU0IySU8yUmdjeFF2M29jM2dYQzBnNkhpN3FENVhHejJyWk5XYlZkNEdaTFNTQjIwSGpGRnRGdVFxaUHSAVNBVV95cUxNOGFCaVk1T1Z5UVBya0dwQ3oxTEVLME1CVDBlcG9aRGxYa0N2c2FKbUxVRUh0UnlFSXl5U0NJSmdMaFNZeXpYdFpCa3BNT1FSZURyNA?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pa0dMejlXdGVhLWdteEhmbm4zOWt5MXFQOG5fWTJtMFZQUDRuVWNhZF85RV9HaDV1dzd0emxxakRYWVRnT0tiZ0FEVENjT0JPVUZJb1NLdm5nSnduaU90TkZxb2lBNGFPa0h1RW4wcw?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEZGkzeU9RQzRqVGlsYmx5WWtIWmlxbUdEWkoyM2NpM0VzQjg0UlhPWTB3VF9sYUtiRW8tVHFKQk9MMDA0a042RV9YNHFZRkx4UW5YTlN3bFdzdmVGc2VVX2Z0Z1FXc1lLZW9PVV9XTWFzWDg?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2Vm41NkRLR2R0eXRxeXRWWHlldmc4eDQwRjYxVFBqcTlBS2trbjRZVDFvTW1nLVd6QWtLLTNTZ1o1ZUc0YVRWYnBCTUt6S0RxLUZ2c3U4NThTbW9GLS03b0QzSk9uWkk?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1245,6 +1245,14 @@
     {
       "title": "비트코인 5년 실질 수익률 마이너스 기록하며 디지털 금 위상 흔들",
       "summary": "- 비트코인이 인플레이션 방어 수단인 디지털 금으로 불려왔으나 물가 상승률을 고려한 최근 5년간의 실질 수익률은 사실상 손실 구간에 진입한 것으로 분석되었습니다.\n- 가상자산 특유의 높은 변동성과 하락장 여파로 인해 장기 투자 시에도 자산 가치를 안정적으로 보존하는 안전자산으로서의 기능이 미흡하다는 지적이 나옵니다.\n- 투자자들은 비트코인을 무조건적인 가치 저장 수단으로 신뢰하기보다는 거시 경제 지표와 시장 변화에 따른 손실 위험을 충분히 고려해야 합니다."
+    },
+    {
+      "title": "전통 금융과 암호화폐의 융합 가속화: 해시키가 전망한 2024년 디지털 자산 시장",
+      "summary": "- 비트코인 현물 ETF 승인과 반감기 이슈가 맞물리며 디지털 자산 시장의 기관 투자 유입이 본격화될 전망입니다.\n- 전통 금융권의 인프라와 암호화폐 생태계가 결합하면서 규제 준수를 기반으로 한 제도권 금융 서비스가 더욱 확대될 것입니다.\n- 웹3 기술의 실질적인 활용 사례가 증가하고 토큰화된 실물 자산 시장이 커지면서 디지털 자산의 투자 가치가 한층 강화될 것으로 보입니다."
+    },
+    {
+      "title": "마이크로스트래티지, 비트코인 1,500개 추가 매입으로 보유량 확대",
+      "summary": "- 마이크로스트래티지가 비트코인 1,500개를 추가로 매입하며 공격적인 자산 확보 전략을 지속하고 있습니다.\n- 이번 매입을 통해 마이크로스트래티지의 총 비트코인 보유량은 85만 5,000개에 도달했습니다.\n- 대규모 추가 매입은 비트코인 가치 상승에 대한 기업의 강력한 신뢰와 장기적인 투자 의지를 다시 한번 확인시켜 줍니다."
     }
   ],
   "last_briefing_slot": "2026-12-21-23"

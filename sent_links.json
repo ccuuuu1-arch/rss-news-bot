@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Keldybzg3eTIzXzJ1WDh0VHRibEY5SWZwVVdEd1lkTlBfX3NaUUVsazltOEVwX09DRjRodHlrX3picTA3ZnBmYXJKMU8taVJ2?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qNVhVWHVVMEVlU0UzcTFGV1ZPbGZPVnBvelA2VEx3R3FiVFNXRi04N3FFbGtCUXdGbi1FZFpSMzVpRkZmMjJFQlZnSVRiYVFMNHFZQXljLTFuaGk3c0pXUUdvNGNPRmRTdFNhdQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3TDV0bkVENlVxbGxtZHh5VTl4alBSM2lCd3dJbXVKemQzUFZaVFZhZVBsVkM0YmllbnQxYnBLTzFxSUpjZHBDYjRiM2pKZVNISmR5RA?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45YkFXeTZtelVBZmxINXZGMTl4TzhGS0tmUkxqQTVHdFhOSF9qbGtRMTU3emZLZWE4Y1ktMWV1eVQ3Ym5vV3hheDRBRGFEeFVm?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UazZuOHM3QlNoLXpBWjhHeDNPSmpkQk1ZZDF2Y3pJTkpZYUFycGR5MEpoYUJ0T0lVbllyRy1mdlNGY0txYTllRE84ZVVUTGZuWVkwbW94QlJ1NkdINEp6c0VZTlpzdw?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV3hpYzJHUXRwM05DaV8tTWoyVVBlV1lxYkxhekIxRW1PSUVrTVY5UEdZMXM3Qm1Id2VEWVBvQjFZWEY0QXNqeF80VUFmZVozWml3bTFwVE83ck84dldzVWNlNmdnMEdscVI0enUzdHBRaEp0X3hyM3RDVFo1OUJkdy1sNGFuZDdCUUZMTWVrRWl4ZFdPN1NtZTlWZWJBcUlVTHZjQm5PalJrSl8wakE?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52ekJCbXBuWllVOEY4WkV1V240UGpFY2l1T0drS1gwUUJWcVBlMktjNmVEa3VQUlZtWGh2S2RFRmNDamVXOW82OExmcmNOWl9BZDNTckxRY1E4cnJB?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00N0JiYmh6UVd6UDQ5OTRjRWlGRGlMWlpFZy13UWRaRk5mZTRJaWNFNmN5NmdOcVY4REhWUDZzZG96UE5uU3BxQnhqclppd1VU?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuZFhUVktkQzM0bkhKLTlaaU43QzBsakNHV1QyVVctVVQxdDBPZ1JBZXJsOG1UcW1RMmd2RWRoQmZQWHN5TWlUOWI1d2hSREYyWnAwaVVYTU04M3JsTGlNOElkTk9vbDJxdWdVeXhOSGTSAXRBVV95cUxPdmFTZmc4UVdwRm1oSHJXVVdVZVVVazlLV3RQTEFXUGNkZTE0b2VaSTVkdDZRQzd0NW11U3hVUlVPaU1CRkNrTXdkQjNOWGI1NnNwd2NfWkg1UUR3Z3k0Q0VFX1Y1Q1dubmwxRndoQl9lVFBjWA?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3c2djdHVxYjAyNzV1VXcxS2Jad19RT3pCTVBGaDZsS0JYVUM0UUpDTVo2NmF4MmEwX3EwNXdsSF9uZ2hPdG9QbUFsWFRtajVhUGRYMlZJY005dm5paER0b3ctblItMFpIQndIQ0p6TzJ6M3c?oc=5"
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3c2djdHVxYjAyNzV1VXcxS2Jad19RT3pCTVBGaDZsS0JYVUM0UUpDTVo2NmF4MmEwX3EwNXdsSF9uZ2hPdG9QbUFsWFRtajVhUGRYMlZJY005dm5paER0b3ctblItMFpIQndIQ0p6TzJ6M3c?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5LVg1R1ZaUXpIUmpMQnJnZml6SGtfZWlzdWlpa2RoYTAzR1B4MVlsMlZ2WDRwTWtjRWtxTFZLRWV1V1M3U0YxZGpnallpS3dEdFo2RFdFRHVpalJvS19fUHF0VmRFSmxQVWtXQWV1a1hSR0RWRzl4Mg?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93dmw4NV9yQWRXN0JUbno1MEFXczJHeVo2emM5Q083dlNEM3RmcERkclJ2Rzl4VTJOc0luUVN4dENXamI3eGs4cG1DM0VweXBYc1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hNjZkRFR2SFlYelFhN0Z0R09HcWZIQnRqNEFGMG1nZE1mMmtRd0FCNGRmLWdsMGJ2ellaOE9JcWowS0tlYjJtM3JjQi1nZw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1237,6 +1237,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "가상자산 2029년 과세 준비 본격화…민관합동 워킹그룹 출범",
+      "summary": "- 정부가 2029년으로 예정된 가상자산 과세 도입을 앞두고 실무 준비를 위한 민관합동 워킹그룹을 발족했습니다.\n- 과세 체계 마련 과정에서 발생할 수 있는 시장 위축 우려를 해소하고 제도적 안정성을 확보하는 것이 핵심 과제입니다.\n- 투자자들은 향후 논의될 구체적인 과세 기준과 정책 방향에 따라 자산 운용 전략을 선제적으로 재검토할 필요가 있습니다."
+    },
+    {
+      "title": "2029년 가상자산 과세 준비 본격화…민관합동 워킹그룹 출범",
+      "summary": "- 정부가 2029년 가상자산 과세 시행을 앞두고 제도적 기반을 마련하기 위해 민관합동 워킹그룹을 구성해 본격적인 준비에 착수했습니다.\n- 가상자산 거래의 투명성을 높이고 효율적인 과세 체계를 구축하는 과정에서 시장 내 규제 환경이 점진적으로 정교해질 것으로 보입니다.\n- 투자자들은 향후 확정될 구체적인 세법 가이드라인과 제도 변화가 향후 자산 운용 및 수익률에 미칠 영향을 면밀히 모니터링해야 합니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-21-14"
 }

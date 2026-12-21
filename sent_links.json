@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RRUNZSGt3ZHhVSXFRaTlJOXJSSnlvaWpWOXhGZXJLUXFab3lJOWN1QlJhSVB1TXFYVUFtYkd3X0lTNVM4QnhFVE5fT3V4VmJDUnZ4dHNabnc5SzFISm4yQWkxNA?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XeXRyaEpIRVFhQXhmTHZQb0ttNXFzWDFZclc2R01MQ1BLTUY2MElvNkh1UHhzUXU2OXFub2pJUUNmRGwwY2x3S0NEVUVOc1ZFa2EzLXNsV3d6XzBQSTNIV2tPbDNMdw?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNkoxakpmT3ZjelhVZ3lCbUY2Rm9CTUNxbkZnWHk1eTI4TmM3YzJoTlItQXF2ZGgzb3UzTzJWOHpJT0RXbUF6NHBzakhVd2EwTVd1cE9iU3NUTFR1S0NDbW1hMVpWbXJPTFhDbHlSdGkybGtlUDdmd2dmM3NBUVh5SnlkdG5iaktoRkQ1Vg?oc=5",
     "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTeEJIOXNCRzUxZVFrSGl0cEljRkNzeGFPYlJscUdzb0E5dVo4T3RwXzlHc0JjMWdTYnZn?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56V2dFN0NaRC10QzdVUzZzU3BabGVjVFpsZV9yQWhDOWlRakRKY1JJN05CdGpLeFZqMWtwNDZRTVR4RXFyNFJ4YWpnZk5vNFpmajliSTNXbw?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY3NiUHJGOEw1cmVLWWpFNjRhSzhZazZmRnlPeVBuT0JpN1JqMm5JbXBaNjVBNWVTcTFMUU9rTDJ2NVhtYU9kVWprVENBQkZkZG10TXRQbl92d3RFNTlQTW9uSHQ5OEpqNEJqRWc4REhnTkpsVkFUSUJGVFZKWUI1RmN6Ri1yZW0zYlhBVmJaY2xhQVRLQjVUYzBRVkZINjJ5WTJwQVh5RzFXNXh0c2wtODlvQ0w?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sSTZLbHRxY1FoNnNTVWxaY01NYUVUazBwR1BLWEFnVEdTQnlTOE13MDdxSmEwWkZiNXZMX2lWUDNGV2hEZU56TGpvVzlidGZuQWw5YjEzaHBRbUZUajhKTkxhRURSdw?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFAtR3hIQ1JRM3ItX0lDcUtyaDBWZ0xIdWl3MFc3TnpWd1Z1ckljeHByblNfSjVnZTBHV09NS0JpcVhlZHhJSmV5dXNNS3l3bVp5enprcFlYd0RMVUFQSWtGcTdkT1BOVXJNYWZLN1p5WTBWdw?oc=5",
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdHJvano3Yk44eHp0VUhXdmhWYlhKLUR0cHlpM2FlUHk4UkVTMDd2MXVoUlpZUmR3Vm9VSl9TTDczTEpRclotMjkyQ2d3VGFZMXlyelpLLVpxOHJ1YVhxMFl0RTRBM1pjTk41bXJfZEZDRXhobWxxTWI2VUtMSGVtdXc0MDRqNGZ2SU9KSE5abjMzYVNvMExuMnQwcllNVXJzcm9Uazk5WnNyYWt5SE5fMlc0TlRLWHNBZndxODd1dm9QbEpaTG1RYkxyN3BJWE0?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Yel94R2ltb1F5LUdYeXplQ21JVTJaZUs0TlBCWkhvMER4dm41MmJ3d1Y5VTdaam92VGpfdllkdlBYUnoyQUNlS0JXdUQtTkkwdms1SzdDUTFXQ2p3SDdhS9IBeEFVX3lxTFAxX01hTGF2c09sT1ZwdjFXdEs4NHcyREFuVktXYVRUZ2NRQzdiMWczaWJXZ2VsSnpMcnBpaWhsYUcyanFMSEhvSmVTUHNjMDg4ell0YnFuY0tQSTNDbzFJZGpXVXRzNGNmWldMRU04M1lSZFJ5RXJTbg?oc=5"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Yel94R2ltb1F5LUdYeXplQ21JVTJaZUs0TlBCWkhvMER4dm41MmJ3d1Y5VTdaam92VGpfdllkdlBYUnoyQUNlS0JXdUQtTkkwdms1SzdDUTFXQ2p3SDdhS9IBeEFVX3lxTFAxX01hTGF2c09sT1ZwdjFXdEs4NHcyREFuVktXYVRUZ2NRQzdiMWczaWJXZ2VsSnpMcnBpaWhsYUcyanFMSEhvSmVTUHNjMDg4ell0YnFuY0tQSTNDbzFJZGpXVXRzNGNmWldMRU04M1lSZFJ5RXJTbg?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DdjZQR181M1JIU0NtWVdtOS0xcTZMeEcwbE5BcEdSWTdlb09KQmRnejlmRER1T3NQNDl4WWFwV1VWdzRSRm4zRloxbUJ4elF6?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92T2VzSlJseE95T184OTRTY3Q3QUlrcnVGQzNiLUxFUElnejlvZDBGRjVOSjdFX3owVjJiNnBMZE1EMWUwbXZEYWxxLVJFVS01aTNuUGxxaUtQZzVuWjh3?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KQ3hWY0F2VTFuRlZrT18wMWMyZVpEZ0NENDNjNzhRdHhmNHBsMFA3eHE2aEpzVFM2VWlmUGoyQ3RlbjI4TzBMWGxrRGF5bFhD?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1285,6 +1285,14 @@
     {
       "title": "비트코인 어디까지 하락할까…전문가가 짚은 최후의 지지선",
       "summary": "- 비트코인이 최근 변동성을 키우는 가운데 기술적 분석을 통해 심리적 저항선과 지지선을 재확인해야 한다는 분석이 나오고 있습니다.\n- 시장 전문가들은 특정 가격대를 최후의 마지노선으로 제시하며 해당 구간 이탈 여부에 따라 추가 하락 가능성을 경계할 것을 조언합니다.\n- 투자자들은 현재의 조정 국면을 시장의 건전한 숨 고르기로 볼지 혹은 본격적인 하락세의 시작일지 신중한 접근과 리스크 관리가 필요한 시점입니다."
+    },
+    {
+      "title": "디지털자산 과세 민관합동 워킹그룹 출범",
+      "summary": "- 정부와 민간 전문가들이 모여 디지털자산 과세 체계를 구체화하기 위한 실무 논의를 시작했습니다.\n- 과세 시행에 앞서 현장의 애로사항을 청취하고 납세자의 권익을 보호하기 위한 세부 가이드라인을 마련할 예정입니다.\n- 제도적 불확실성을 해소하려는 움직임인 만큼 향후 디지털자산 시장의 규제 환경 변화에 따른 투자 심리 영향이 주목됩니다."
+    },
+    {
+      "title": "아담 백 \"양자 컴퓨팅 위협 현실화되면 사토시가 비트코인을 이동시킬 것\"",
+      "summary": "- 아담 백은 양자 컴퓨터가 비트코인 보안을 위협할 수준에 도달할 경우, 사토시 나카모토가 보유한 비트코인을 더 안전한 주소로 옮길 것으로 내다봤습니다.\n- 양자 기술이 발전함에 따라 비트코인 네트워크 역시 이에 대응하는 업그레이드를 진행할 것이며, 이는 네트워크 생존을 위한 필수적인 과정이 될 전망입니다.\n- 사토시의 비트코인 이동 가능성은 양자 공격이 단순히 이론적 위협이 아닌 실제 위험이 되었을 때 일어날 일종의 긴급 대응 체계로 해석됩니다."
     }
   ],
   "last_briefing_slot": "2026-12-21-23"

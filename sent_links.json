@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBiYkRpNHAxRWpHOTZSdDlaM0lvckE1c3RGUjBCNkMzZnNXeEUzVVRmNUxrUWJ5N0pmSURiMzJBRURLaGx3dng3MEZmZkxYR1RTRExBYy1Cc0JES1hEeGwtRXJXZE4tS0RiTVBZd3ZtazFyQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tQlhkRDFLYkozSjBoelpvX0p2WGNqeWJDUE11aG9WYXlPWUJwTkJSY1ZTLXpiRTFnTklkQ2Zaa3ptX3hSMVlkRi11WHVWNzZSZHZCaHV0cUhhazdqMlZfUXZFdFI5a3pC?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BWUpKLUQ1ZWlWcWxwREtKODktemtPMTRvM1JCeWdQMVJKa3BsTzBWdk9tbjJ4WnFYOWNZWnJoZVRXbFh0aHVhbUJuOWNRWm9XNXhVbW1HMkVqZw?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sQkhpTEZjV2J1dk5BaUFOTVF0TlU3V1ZHLTlzWEJ4eHlZM1JIMVdNcWxydlFWaE1xOUg3all5WHZPVFcxZEtQWGNaalpHaTVCMHJQZkQwd0dxWkx5WFA3UTB3VDRfZkU?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93cW1zNWg5NHl2c0VkcEU5MDM1TWlNcVFpdEJNcW5NZ0hNclY1aUlUamk0UDRPT1lCVndaUjl3SkJfeldvRWk4bHNsXzZaZFZi?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tYXBCbEstMzRRNG1DOFFUT1N6SDVxLVpIWkpyTjA2Z0p4d09jMmxqdVBMVGpiSkllMG9VOElWV1pqa2NPN1lYYzd4elVfWW42U2dNSEcyR09MSHdNenFqMGpVQUYzZw?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KQ3hWY0F2VTFuRlZrT18wMWMyZVpEZ0NENDNjNzhRdHhmNHBsMFA3eHE2aEpzVFM2VWlmUGoyQ3RlbjI4TzBMWGxrRGF5bFhD?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XeXRyaEpIRVFhQXhmTHZQb0ttNXFzWDFZclc2R01MQ1BLTUY2MElvNkh1UHhzUXU2OXFub2pJUUNmRGwwY2x3S0NEVUVOc1ZFa2EzLXNsV3d6XzBQSTNIV2tPbDNMdw?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9nQmowNExRTTQ2bk5Nck00N19oRFBicGlWZXExUFVLQnZiNjAtYUxBczlRQW1DQWd3aERHTUo5SlhtZzZSV1RRZEhVdUxjUkNBa0VZUXczUkJ2Y1JubWJZczdkZHNVOEx1ejd4M2tMVzBZUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYjAzVXRiQjVXazhGZndSeWxzZHFiZkZoUFhzdXdqdkIyMzFYak1HMm90eVBuaVQ2TUI3WGx4MW4tc3A4M1ZMS1pCUXNiSDd1M25mZWc1M1JXUGxwVFRvUnNWT1ZfZGRhcklfei1FamppVzk5ZXFVdGlXTzR0UmJXXw?oc=5"
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYjAzVXRiQjVXazhGZndSeWxzZHFiZkZoUFhzdXdqdkIyMzFYak1HMm90eVBuaVQ2TUI3WGx4MW4tc3A4M1ZMS1pCUXNiSDd1M25mZWc1M1JXUGxwVFRvUnNWT1ZfZGRhcklfei1FamppVzk5ZXFVdGlXTzR0UmJXXw?oc=5",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56V2dFN0NaRC10QzdVUzZzU3BabGVjVFpsZV9yQWhDOWlRakRKY1JJN05CdGpLeFZqMWtwNDZRTVR4RXFyNFJ4YWpnZk5vNFpmajliSTNXbw?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Iak5YMUs3eDNmUzFzMjV4cnFZdnlvTkNfbVdQOW9PRlZtUjFaZE5YUzRUejJhU3doRGxWNzZaZDNpUC1CUG5pZ0hoallncUdvRzBMYTVYNU1oYkNMZ19pb2tITGNWM0pGTlgweldBNXk?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XcHY4TWpHeWdKajVnbHp0QjZMNm9JbmlSSnc1Q0dCNEN4UnlmeFFpOEN5cVFwZTFZU0lmcEZQMFBfSzEydFRXVGVpdWxKNkNuOFpZbFhxdTJubkdsNzJzWjRDMHhUTndVTGNfTE1JONIBc0FVX3lxTE9OYVZ3YlNhbnk3ZDJGRUFwd1k4YWJfVHdRMmZPRWhET1VZbzdTWHN0M0NyR2E5Wk00bHVyUEF3dEU3RnBEdzVLU2dhb0E2NWdhYzkzZ1NYaTdjZk52QjJuaWZKM0xHazZreHMzaU5rNTl0SzQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1237,71 +1237,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "IMF 비트코인은 화폐 아냐 결제도 물물교환에 해당한다고 판단",
-      "summary": "- 국제통화기금은 비트코인이 화폐의 기본 요건을 갖추지 못했으며 이를 이용한 거래는 경제적 관점에서 자산 간의 물물교환에 불과하다고 정의했습니다.\n- 투자자는 비트코인이 법정 통화로서의 지위를 얻기 어렵다는 점을 고려하여 자산 보유에 따른 규제와 과세 리스크를 상시 점검해야 합니다.\n- 결제 수단으로서의 확장성 기대감이 낮아짐에 따라 비트코인을 화폐 대체재가 아닌 변동성이 큰 위험 자산으로 접근하는 보수적인 전략이 필요합니다."
-    },
-    {
-      "title": "비트코인 5년 실질 수익률 마이너스 기록하며 디지털 금 위상 흔들",
-      "summary": "- 비트코인이 인플레이션 방어 수단인 디지털 금으로 불려왔으나 물가 상승률을 고려한 최근 5년간의 실질 수익률은 사실상 손실 구간에 진입한 것으로 분석되었습니다.\n- 가상자산 특유의 높은 변동성과 하락장 여파로 인해 장기 투자 시에도 자산 가치를 안정적으로 보존하는 안전자산으로서의 기능이 미흡하다는 지적이 나옵니다.\n- 투자자들은 비트코인을 무조건적인 가치 저장 수단으로 신뢰하기보다는 거시 경제 지표와 시장 변화에 따른 손실 위험을 충분히 고려해야 합니다."
-    },
-    {
-      "title": "전통 금융과 암호화폐의 융합 가속화: 해시키가 전망한 2024년 디지털 자산 시장",
-      "summary": "- 비트코인 현물 ETF 승인과 반감기 이슈가 맞물리며 디지털 자산 시장의 기관 투자 유입이 본격화될 전망입니다.\n- 전통 금융권의 인프라와 암호화폐 생태계가 결합하면서 규제 준수를 기반으로 한 제도권 금융 서비스가 더욱 확대될 것입니다.\n- 웹3 기술의 실질적인 활용 사례가 증가하고 토큰화된 실물 자산 시장이 커지면서 디지털 자산의 투자 가치가 한층 강화될 것으로 보입니다."
-    },
-    {
-      "title": "마이크로스트래티지, 비트코인 1,500개 추가 매입으로 보유량 확대",
-      "summary": "- 마이크로스트래티지가 비트코인 1,500개를 추가로 매입하며 공격적인 자산 확보 전략을 지속하고 있습니다.\n- 이번 매입을 통해 마이크로스트래티지의 총 비트코인 보유량은 85만 5,000개에 도달했습니다.\n- 대규모 추가 매입은 비트코인 가치 상승에 대한 기업의 강력한 신뢰와 장기적인 투자 의지를 다시 한번 확인시켜 줍니다."
-    },
-    {
-      "title": "비트코인 개발진, 양자 컴퓨터 공격 방어 위한 비용 효율적 대책 연구",
-      "summary": "- 양자 컴퓨터의 발전에 따른 보안 위협에 대비해 비트코인 네트워크의 암호 체계를 업그레이드하려는 기술적 논의가 진행 중입니다.\n- 기존의 방어 방식은 데이터 용량이 너무 크다는 단점이 있어, 이를 개선하기 위해 비용과 효율성을 모두 고려한 새로운 기술적 대안을 모색하고 있습니다.\n- 이번 연구는 향후 비트코인의 보안성을 강화하면서도 거래 수수료와 네트워크 부하를 최소화하려는 장기적인 자산 보호 전략의 일환입니다."
-    },
-    {
-      "title": "비트코인 목표가 잇단 하향…월가 최악은 1만 달러",
-      "summary": "- 가상자산 시장의 불확실성이 커지면서 주요 투자기관들이 비트코인 목표 주가를 하향 조정하고 있습니다.\n- 월가 전문가들은 시장 침체가 지속될 경우 비트코인 가격이 1만 달러 선까지 폭락할 수 있다는 비관적인 전망을 내놓았습니다.\n- 가격 변동성 확대와 투자 심리 위축이 맞물리면서 당분간 비트코인에 대한 보수적인 접근이 필요할 것으로 보입니다."
-    },
-    {
-      "title": "마이크로스트래티지, 비트코인 1,500개 추가 매입하며 8주 연속 매수세 지속",
-      "summary": "- 마이크로스트래티지가 비트코인 1,500개를 추가로 확보하며 공격적인 자산 매입 기조를 유지하고 있습니다.\n- 이번 매입으로 8주 연속 비트코인을 꾸준히 사들이며 기업 보유량을 지속적으로 늘려가고 있습니다.\n- 대규모 물량 확보를 통해 암호화폐 시장 내 영향력을 강화하려는 전략이 이번 행보에도 반영된 것으로 풀이됩니다."
-    },
-    {
-      "title": "클릭 한 번 없이 가상자산 탈취 가능한 아이폰 해킹 공격 주의보",
-      "summary": "- 사용자가 링크를 클릭하지 않아도 아이폰 내 가상자산 지갑의 정보를 탈취할 수 있는 제로 클릭 취약점이 발견되었습니다.\n- 이번 공격은 별도의 상호작용 없이도 보안 체계를 우회할 수 있어 아이폰 사용자들의 보안 자산 관리 위험이 높아졌습니다.\n- 투자자들은 가상자산 보관 시 거래소나 지갑의 보안 상태를 점검하고, 운영체제 업데이트를 최신으로 유지하는 등 각별한 주의가 필요합니다."
-    },
-    {
-      "title": "해커, 투자자 노트북 장악해 가상자산 매도…OKX, 출금 차단",
-      "summary": "- 특정 투자자의 노트북이 해킹되어 보유 중인 가상자산이 강제로 매도되는 보안 사고가 발생했습니다.\n- 가상자산 거래소 OKX는 해당 계정의 비정상적인 자산 유출을 감지하고 즉시 출금을 차단하여 추가 피해 방지에 나섰습니다.\n- 투자자들은 개인 기기 보안 관리의 중요성이 커진 만큼, 자산 보호를 위해 철저한 보안 수칙을 준수해야 할 것으로 보입니다."
-    },
-    {
-      "title": "비트고, 수탁 비트코인 87% 공개키 비노출 처리 완료 및 내년 1분기 100% 달성 목표",
-      "summary": "- 비트코인 수탁 전문 업체 비트고가 자사가 보유한 수탁 비트코인 물량의 87%에 대해 공개키 노출을 차단하며 보안을 강화함\n- 투명성과 보안성 제고를 위해 내년 1분기까지 모든 수탁 자산의 공개키를 비노출 처리하는 것을 목표로 설정함\n- 고객 자산의 보호와 개인정보 보호 수준을 높여 기관 투자자 대상 수탁 시장에서의 신뢰도를 더욱 공고히 하려는 전략으로 풀이됨"
-    },
-    {
-      "title": "코인베이스 CEO, 투기성 토큰 시대 종식 선언 및 업계 동의",
-      "summary": "- 코인베이스 CEO 브라이언 암스트롱은 가상자산 시장에서 단순 투기 목적의 토큰 시대가 막을 내렸다고 진단했습니다.\n- 시장의 관심이 무분별한 토큰 발행에서 벗어나 실질적인 효용성과 유틸리티를 갖춘 프로젝트 중심으로 재편될 전망입니다.\n- 주요 가상자산 업계 리더들도 이러한 흐름에 공감하며 향후 블록체인 산업이 기술적 내실을 다지는 성숙기로 진입할 것으로 평가했습니다."
-    },
-    {
-      "title": "비트코인 어디까지 하락할까…전문가가 짚은 최후의 지지선",
-      "summary": "- 비트코인이 최근 변동성을 키우는 가운데 기술적 분석을 통해 심리적 저항선과 지지선을 재확인해야 한다는 분석이 나오고 있습니다.\n- 시장 전문가들은 특정 가격대를 최후의 마지노선으로 제시하며 해당 구간 이탈 여부에 따라 추가 하락 가능성을 경계할 것을 조언합니다.\n- 투자자들은 현재의 조정 국면을 시장의 건전한 숨 고르기로 볼지 혹은 본격적인 하락세의 시작일지 신중한 접근과 리스크 관리가 필요한 시점입니다."
-    },
-    {
-      "title": "디지털자산 과세 민관합동 워킹그룹 출범",
-      "summary": "- 정부와 민간 전문가들이 모여 디지털자산 과세 체계를 구체화하기 위한 실무 논의를 시작했습니다.\n- 과세 시행에 앞서 현장의 애로사항을 청취하고 납세자의 권익을 보호하기 위한 세부 가이드라인을 마련할 예정입니다.\n- 제도적 불확실성을 해소하려는 움직임인 만큼 향후 디지털자산 시장의 규제 환경 변화에 따른 투자 심리 영향이 주목됩니다."
-    },
-    {
-      "title": "아담 백 \"양자 컴퓨팅 위협 현실화되면 사토시가 비트코인을 이동시킬 것\"",
-      "summary": "- 아담 백은 양자 컴퓨터가 비트코인 보안을 위협할 수준에 도달할 경우, 사토시 나카모토가 보유한 비트코인을 더 안전한 주소로 옮길 것으로 내다봤습니다.\n- 양자 기술이 발전함에 따라 비트코인 네트워크 역시 이에 대응하는 업그레이드를 진행할 것이며, 이는 네트워크 생존을 위한 필수적인 과정이 될 전망입니다.\n- 사토시의 비트코인 이동 가능성은 양자 공격이 단순히 이론적 위협이 아닌 실제 위험이 되었을 때 일어날 일종의 긴급 대응 체계로 해석됩니다."
-    },
-    {
-      "title": "비트코인, 내년 완만한 회복 전망…AI·양자 보안 위협은 변수",
-      "summary": "- 내년 비트코인 시장은 완만한 회복세를 보일 것으로 예상되나 상승폭은 제한적일 수 있음.\n- 인공지능 기술의 발전이 가상자산 시장에 새로운 기회와 효율성을 제공할 것으로 기대됨.\n- 향후 양자 컴퓨팅 기술이 기존 암호화 체계의 보안을 위협할 가능성이 있어 투자 시 주의가 필요함."
-    },
-    {
-      "title": "양자 위협이 가져올 변화, 이더리움에 기회이자 비트코인의 가치 저장 지위 위협",
-      "summary": "- 양자 컴퓨터의 발전이 암호화폐 보안에 위협이 되는 가운데, 이더리움은 강력한 기술적 대응 능력을 바탕으로 오히려 도약의 계기를 마련하고 있습니다.\n- 비트코인은 보안 취약성 이슈가 부각될 경우 가치 저장 수단으로서의 시장 점유율을 잃을 가능성이 제기되고 있습니다.\n- 투자자들은 향후 양자 내성 암호 기술을 얼마나 빠르게 도입하느냐가 블록체인 자산의 미래 가치를 결정할 핵심 변수가 될 것으로 전망합니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-21-23"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-22-08"
 }

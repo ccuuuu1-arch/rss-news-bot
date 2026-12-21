@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZQlVqdno5bmZJTjZhMnJmMHNTaURvUWpQODVVZjFFRHVzc005WXpzRU44bzMwa21SMnVlOTNqZFNlUUlSamdOMTRIV0F6T1R5RTFaa2xjXzhWek3SAWBBVV95cUxOUzVPVkxNYXREX2hCMk9kRFl2ZTRaLTJVU0czTkNnYXdubG9sUlYwQ082QWxPdWxlME10TGstWFNjbWJJMkRVdmFMQlVIZ0hESkxGWjEzRXZlbFNTSE1vb3o?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxU0RUTW1OUzFaLUo1XzRJc0RVYlJ4RUUwbDV1cG5zdUNvTkYxQzBEZmphN3Fzd3IzV3N1Q09KZHhLREl2ZUl0eGZxQ1hyTVpOX2NoVHJ6NHFJYl91R3hkOFJGbEJVcjJfdFE?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5wNk9aSW9kaVlhOTQzUEpoRVEySThnSzFldlFGckhIb0h1SkpiOUtaYzRNQjZyN01rM0hzaU80cm5aQnRUX2lQakRn?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0RTJ3emFmYXVybnp5eFcxNGV0WS1HN1REYXo1UjZYbWJyN3Z3OWxqRWNjc201SmNneUYtUUxsaVloVVRyRjloTVhCX2Q0ekpNTTJJV2RXeGFFQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QbHZ3Nkp1ODN1NFo4ZjFlY0U0NHN0NjVKaTdVNkYwRHh1VE1tQUdLQy1jQks4TDM1WlhQdVNQa3l2WmJKaE92Q2s3dWxOT1hDMWsyZEpqSHBSemYwdUtFWG54MXUtUU0?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1UTgyeGlvSTN4ZnUyYmtfRE5yVWowc1l5c3FuQ3RxZDNuUnhCUDMyWU44QWlYMFRZcjg5M25OeldyS1VhT0dhWlVqeGtkNGNO?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aQ3BKeFpoanlzTU90bzcwNTFGR3pDdjR5eVFvVXhHYkhCbzJGaW1fR0xTVmxmY2g4VFZZajdYUmlfN050S01lWlNGTVJ2eEhWTldobzNWdk4wUEt6TkdtTWxyTjROQQ?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE5leXYzcnhscGN3Wk5PWEM3Xy1jLVJqUEJvekVZcE41dnUwdEhSLXhtSFhyUE0teXFtS203TWpDNndfd0dYQjVIOGpBT3hrWG5MTHVVRlJHRXVBVGZLSHlJcUNJaWhoVFBsWU9sRkMzd2NrdTjSAXdBVV95cUxPMFljenlFblJSUFhiSlNRZE9KV3hCdFd0dGRGc3VpYi1LUzJsSExJY3A4U2ZsREtkN2p5akJyazJjZGd1SnlUMnA3eUtmWmxNM3dsc0hMT3A2NlRuMGwzdWlvNVdvT1ViSTFnX3JnMlF6RkRsXzZ4QQ?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pREJFNDhzOEdsQjNTNEdmNWRMTHBYWVVZT1ZiWlhETndyZkJtd2gzXzZVT1RzMVUzdGVsclBFXy1waXg0UDVvQWxhMGlPMVZuYmNJUXhQT3hZOVBtemsyc1ZpVEN1NDZkN3RUZHdKXzU?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yNzV5QTVmRXl3QmQ2NlppYXRGem4wMUZKTHI3VHhXbW9jNEJxbVVBaXpqS1N5RkUwSmFNSGZPLWdYaS1mMDNxaVV3eVM1eVZUYm5ZT2pSdkVWc1Z5NzE2eDUzbG1nWUJ1aWJ6cDBGWWg?oc=5"
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yNzV5QTVmRXl3QmQ2NlppYXRGem4wMUZKTHI3VHhXbW9jNEJxbVVBaXpqS1N5RkUwSmFNSGZPLWdYaS1mMDNxaVV3eVM1eVZUYm5ZT2pSdkVWc1Z5NzE2eDUzbG1nWUJ1aWJ6cDBGWWg?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rc1dyeHBTdFpMVklpTGF3Z09jZk5ocU5kTlpVbm1pYjcyUUJ1NFF2bkNHM1NBWXNUT1VCa1RNaURPLS1lX2ptREV2M1BvT3JRU3hRRVB3QzJ1RmpCWDBTS2puRjByN2c?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUV9PTXpIdjVpTmZ4NVZJR1pZUVAwYml4YTYxMmJ5Tm5kbkQtV0dTeHRCWGo3VG9rOWhIZGdYNjRRTjVWZGpEMUhnTkhLMUxSX2YxSUNqLWRYMmtqNGVma1Z4RUMzSEVwTndCR0c3eHlfd05yWnVKUTFKMW1reDJlUNIBlAFBVV95cUxOZHZDejFMMUszVXlObGF0X1lXZkFnQXBaTkp1MEpkN0JXNjZFQUZNRFBBT3FQM1hwYzUwM3BLS0ctMG12NmFJTEwtaU1Qa1BJSEJYeG5rOGZEdVVjdkFaSnJWRnhRQWFQbEtoLUJkLVNwSlZXVzVfMkFoZmVQRkJfMHByN3FJeHJZOHBQWGFSc2xHVWM1?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mbTJyb0haNzdPN2dkMnRpNnFvbjJqOVFQS2Joc2hENDBYNlM0bE5FcGRsWW52RU9QUTVaajc2S2luMFdMbnkxTVQ0UUE3dWZUeW1TQnZXdldJdWVJRTNYNUhrRUttak51Zlh2NnRpX1FTNHJQM2cxTnZDMA?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1237,6 +1237,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인 4만6000달러선서 약세… 美 추가 금리 인상 우려 여전",
+      "summary": "- 미국 연방준비제도의 추가 금리 인상 가능성이 시장의 투자 심리를 위축시키며 비트코인 가격이 하락세를 보이고 있습니다.\n- 고금리 기조가 장기화될 것이라는 우려가 안전 자산 선호 심리를 자극하면서 가상화폐와 같은 위험 자산에 대한 투자 매력이 감소했습니다.\n- 시장 참여자들은 향후 발표될 경제 지표와 통화 정책 변화를 예의주시하며 비트코인의 추가적인 가격 변동성에 대비해야 할 시점입니다."
+    },
+    {
+      "title": "비트코인, 26% 크리스마스 랠리 신호 포착",
+      "summary": "- 기술적 분석 지표상 비트코인이 연말까지 26% 추가 상승할 가능성이 있다는 긍정적인 전망이 제기되었습니다.\n- 주요 이동평균선과 시장 심리 지표가 강세 신호를 나타내며 투자자들의 기대감이 고조되고 있습니다.\n- 다만 암호화폐 시장 특유의 높은 변동성을 고려해 단기 급등에 따른 리스크 관리가 병행되어야 합니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-21-08"
 }

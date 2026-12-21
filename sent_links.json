@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0TFNSV1dMaXNjelVVTEJLX001Z0FXaURDZkZpVXk0YWlTTUtOdUU4LURoMmdQQmkzQ2ZDa0tfcjR2b3JQdTNEWnhzbnJiOXZpMWZtZHlGMmRqMW_SAWBBVV95cUxPYlc2b2NwY3d2YnN1dVh3cHRCdnBYZXdhem9LMGI3Q1doRVMwX291d3NORDA0by1xNjEwUENvOHBGT0lYNGphU1BWdGFwUnFyX0laVkpGVkxBVlJQbU9zSEk?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96TjJOUDdmVm1TTWhIbzRlQURYSEFYbzBtUWNGaXdtTTk4aW81WVc5ZjFaS2lUcUJoZ05iQzFrVC1kaUFWVS1ER005bGlmaFZ3?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UemVrOGJXRGF1ZWM3M2FQaVU1RHQyOTA3Y2lDa2E1cTZUNk5uc05ZVVFLc0wtbUo2X2U0QW9xZm9yczVSek1fazhQb245WGdWLW51T0pyS21xQUpJcDNZck56NlRnUUk?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRd2JIVUFxTVVkWG9mRWp1dnBvSnBMbERReUVZN29xczBaMThISWpOQjB0X2gzSWlBVVp1QUR4d19zSHBORUlnOUhFQ0JUUjhucnc?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5Gb0dtSlZ4blVqZTkyMXY1cnNKRGxxTVJYMUx3X2pZRmFxODNpSHM4eGdMaVZyajFQLVBLaWZ0VUhtdmFUVWM3M2IzU3RpMW82Y2JiUExhUV9IR2xqaVd4UUtxNlE1QXR4cWhudU1SNGJBZw?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE9namk1NDJnaEJLWHNTb3dLb2Fva0lPVDdLNzVIUFV0RmR3cGFXN282NE8xcGJwa0FQN2tRWFdOTHRCcnlNaWpRMHlNdGk3bnBiQjRWSGtvc0VIYTVFR1JfalVteGRLemE1ajZpVTZzYnc?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQY0ZZTzdzUjB6U0FhaWttMi1Yc25xeGJyNVZXVk5kRUhoWmNWNzZ2aVZKanlPbVM2M1JQdXoxTEVwRFVVa0hIenVjT081S3RtOVRHMy1KUVpmeEw5TUFEWXJwTW9DSWdwMWlyNlZvc2tHTm54?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zWXdNRVlkdUZFVHFNa053c2VfZ0NQODhHUkMwdm03VW5TN252b0k0bDJ5WHVETElZQTVrckJxSGkyOVlySVpHX0tUYXhIZmRLc1E?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ESWsybDZycDI2VFFfRzZudHNfR1BXNW5YMEtXd2lQLVJYRElzRms0bTUzRHNLZER1R2E4UlFUYlZxM1I2RVIxcjhfVXhRVGFZWHNwb1BoVnlKbzRTMThWTzB1cHZIU0x6VFVMZDFrc3Y?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGNE5tSjFGdzBraDRPNDJDV2gzeFF2clVHaDJlSTFZTWF4MXBXYzROZWFrNUNnNEhLVkxYRm9vdmt5RkxfZkdUNS1pbERkbTZjMEtsRHRJOVYwdw?oc=5"
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGNE5tSjFGdzBraDRPNDJDV2gzeFF2clVHaDJlSTFZTWF4MXBXYzROZWFrNUNnNEhLVkxYRm9vdmt5RkxfZkdUNS1pbERkbTZjMEtsRHRJOVYwdw?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBudzlicUdwSkRNbk1ZLUxzM0xBQVc5NDVfZDdieDhfWFV6MkZnUDRVOHh0UUgyVVdhOXVsa0lSbHRlczFuUGtOZGYzSTZvY1U2ZlFnMUFXOWRESVNfV3R0Q3BTd2pfa3AzaWx6UHZKWnFoZThJNmNySXM2YVFXN0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rMEtPam1oTzZ6Sk9DTE9xQ3hDWXFvb1NDZElMaEVTOC03c0dmUE1yMG1vQ2o2VVRhQlNLZlM4UC0zYUQ0ci1UQzBOZDY3N1Y5?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LaEFwbTAwajlpaEhuUVdyU0IySU8yUmdjeFF2M29jM2dYQzBnNkhpN3FENVhHejJyWk5XYlZkNEdaTFNTQjIwSGpGRnRGdVFxaUHSAVNBVV95cUxNOGFCaVk1T1Z5UVBya0dwQ3oxTEVLME1CVDBlcG9aRGxYa0N2c2FKbUxVRUh0UnlFSXl5U0NJSmdMaFNZeXpYdFpCa3BNT1FSZURyNA?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1237,6 +1237,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "IMF 비트코인은 화폐 아냐 결제도 물물교환에 해당한다고 판단",
+      "summary": "- 국제통화기금은 비트코인이 화폐의 기본 요건을 갖추지 못했으며 이를 이용한 거래는 경제적 관점에서 자산 간의 물물교환에 불과하다고 정의했습니다.\n- 투자자는 비트코인이 법정 통화로서의 지위를 얻기 어렵다는 점을 고려하여 자산 보유에 따른 규제와 과세 리스크를 상시 점검해야 합니다.\n- 결제 수단으로서의 확장성 기대감이 낮아짐에 따라 비트코인을 화폐 대체재가 아닌 변동성이 큰 위험 자산으로 접근하는 보수적인 전략이 필요합니다."
+    },
+    {
+      "title": "비트코인 5년 실질 수익률 마이너스 기록하며 디지털 금 위상 흔들",
+      "summary": "- 비트코인이 인플레이션 방어 수단인 디지털 금으로 불려왔으나 물가 상승률을 고려한 최근 5년간의 실질 수익률은 사실상 손실 구간에 진입한 것으로 분석되었습니다.\n- 가상자산 특유의 높은 변동성과 하락장 여파로 인해 장기 투자 시에도 자산 가치를 안정적으로 보존하는 안전자산으로서의 기능이 미흡하다는 지적이 나옵니다.\n- 투자자들은 비트코인을 무조건적인 가치 저장 수단으로 신뢰하기보다는 거시 경제 지표와 시장 변화에 따른 손실 위험을 충분히 고려해야 합니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-21-23"
 }

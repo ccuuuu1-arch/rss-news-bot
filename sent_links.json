@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBxc0daR0tPd0RRaU5ncm1ocXMtamZNMnRCVk1Nb2k5YTJnOU1oNzE1UllvR19ZVV9MVWZWWkx0dzZ4QTFERXc?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00N0JiYmh6UVd6UDQ5OTRjRWlGRGlMWlpFZy13UWRaRk5mZTRJaWNFNmN5NmdOcVY4REhWUDZzZG96UE5uU3BxQnhqclppd1VU?oc=5",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOclZRMW9BRkxuUmlrSDB6SzgwclNCdFJheVppR2xFRFhXcHpXS2hZSkcwbHBCR3E2TWpQSHA1d0ZZcEpHSDd3SE1VTVFGTVA5S1RJeVZ3UXI5Y2RO?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkd3cWM4bk1BODlSNTVlMTlFRFZlQnlGRGdTZzFwWWxGUWcwdGxMZjhHeDhvRTRES0xsQlg1Y3R3bTM2bWI0azRCcmZqT3dTcFdxUEc3c3ZwSmlaV0RyZ29DSzFkd0NwbDdTODdUSmM5cTc3anllYnhadk81TDg2SVc5MTc1cVFmMVdNVWE4WGtiQQ?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5LVg1R1ZaUXpIUmpMQnJnZml6SGtfZWlzdWlpa2RoYTAzR1B4MVlsMlZ2WDRwTWtjRWtxTFZLRWV1V1M3U0YxZGpnallpS3dEdFo2RFdFRHVpalJvS19fUHF0VmRFSmxQVWtXQWV1a1hSR0RWRzl4Mg?oc=5",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa2FOa3hzakhBRjNJNkRhYVNVYnVIZ3NKY21nN1dlcFZUWjZ6VlptdG5fcHNIOG9manJWQmdrclNtaWVES3lxNHpnVDI5WlhGbTV1Mld4NGJKbG9WV1pjQkNUUFd5Nmxpb2N2SUxEME92SEkweWw2WVlSVVJRcGkzMkVidktZTGN6UEREaGdvb0hWN2FSdWRxb2VPVkFaWHlocl9KMDRwbWl4RFRLOWhGYWRQWF9MQVlK?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mbTJyb0haNzdPN2dkMnRpNnFvbjJqOVFQS2Joc2hENDBYNlM0bE5FcGRsWW52RU9QUTVaajc2S2luMFdMbnkxTVQ0UUE3dWZUeW1TQnZXdldJdWVJRTNYNUhrRUttak51Zlh2NnRpX1FTNHJQM2cxTnZDMA?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxU0RUTW1OUzFaLUo1XzRJc0RVYlJ4RUUwbDV1cG5zdUNvTkYxQzBEZmphN3Fzd3IzV3N1Q09KZHhLREl2ZUl0eGZxQ1hyTVpOX2NoVHJ6NHFJYl91R3hkOFJGbEJVcjJfdFE?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NWUJ0aWhmZ1l2X1c1QzlHeldpeHk1RFB2WDc1Z29IN2w3dDZZb2Zod3RtM0VrVkRuYzIycmJIZFJWRUJLWHdTVnh6NDhGeTZSVng2YUtGNVpiOERBVjE4VHJBSEozMmVFYXBIRll3?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE04MTF1a2JPamJaWHZicTVRRXYwSTFlYXRBa1RTdDFodjhrcEtNeHJCV25OQzVoUmgwdElGYVFaNFBiaVlNanR2ZXhCZWFtR1dPd1dQZ1RqWmxBUTRaNUhVSmo1LTdOa3RCZVIyLVRvONIBc0FVX3lxTFBmb2xkV3owMXJaLTNxeHU1ZVNsTHk0aFhPNm1NbnJjdWZ3ZHpQTWR1b1NLR1A4V0tLaXR3blpDVU5iYWtiNmNwMXpjeEhIZjlSdExJQndQc0tUb0xOdTFBVFIyVHRNNU5IRkh1dzhCY0VheVk?oc=5"
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE04MTF1a2JPamJaWHZicTVRRXYwSTFlYXRBa1RTdDFodjhrcEtNeHJCV25OQzVoUmgwdElGYVFaNFBiaVlNanR2ZXhCZWFtR1dPd1dQZ1RqWmxBUTRaNUhVSmo1LTdOa3RCZVIyLVRvONIBc0FVX3lxTFBmb2xkV3owMXJaLTNxeHU1ZVNsTHk0aFhPNm1NbnJjdWZ3ZHpQTWR1b1NLR1A4V0tLaXR3blpDVU5iYWtiNmNwMXpjeEhIZjlSdExJQndQc0tUb0xOdTFBVFIyVHRNNU5IRkh1dzhCY0VheVk?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BbDFZdFlMV0NNUnFKZFp4bTBPa1d6QTVoNHhWMGZva2pNWTBQRV9HN3FUVDF3MVA3OHFjcXUxRUN4aFJPbERCX3ZOdEFLb2dp?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xLVMyMzlOZFlSN2V1UFQ2b2g4enRiWFprWjdaMFBBeWdOb3I1dkRfU1JySjR5aHY5cU53LTNKU0xjelIxcEJxNV9NeGs5MWlqTGVfTmUtWkZNZWNzYlJIM09YRTZBYkVxXzZTMWZ5cmZmdUk?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52ekJCbXBuWllVOEY4WkV1V240UGpFY2l1T0drS1gwUUJWcVBlMktjNmVEa3VQUlZtWGh2S2RFRmNDamVXOW82OExmcmNOWl9BZDNTckxRY1E4cnJB?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1237,6 +1237,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "휴면 비트코인 지갑에서 2037.79BTC 대규모 이동 발생",
+      "summary": "- 10년 이상 거래가 없던 휴면 비트코인 지갑에서 약 2037.79BTC가 외부로 전송되며 시장의 주목을 받고 있습니다.\n- 과거에 채굴된 비트코인이 대량으로 움직일 경우 매도 압력으로 작용할 가능성이 있어 투자자들의 경계심이 높아지고 있습니다.\n- 온체인 데이터 추적 결과 해당 물량의 이동 목적과 향후 거래소 유입 여부가 비트코인 가격 변동성에 중요한 변수로 작용할 전망입니다."
+    },
+    {
+      "title": "헥토이노베이션, 헥토월렛원 가상자산이전업 등록 완료",
+      "summary": "- 헥토이노베이션의 자회사 헥토월렛원이 금융당국으로부터 가상자산이전업 신고 수리를 완료했습니다.\n- 이번 등록을 통해 가상자산 사업 관련 법적 지위를 확보하며 안정적인 서비스 제공이 가능해졌습니다.\n- 가상자산 시장 진출을 위한 제도적 발판을 마련함에 따라 관련 사업의 확장성이 더욱 커질 것으로 기대됩니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-21-11"
 }

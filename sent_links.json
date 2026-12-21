@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SNzRuVUdDWEVRanM1R1RjWXptTGVOa2ZONEsta0t4bHpvSXMtb2JFWmZaazVTM0IyZWQwSVdjbmNYLVdkdTNVcnN6Ymc1Y1hOejA3OFpB?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HaUpvX0VHYk1lWTF6MVdnRkRvbHVtMXY1TEdzZFJnX3FGeHF2cGtwbDhYRXFZWHVOWE9tUWdpWnFuZXNla3hCY0RQY0hlZXJzUENuZ1JiOFJNczJ1bnlGN0dfajdZTjZZcElIOA?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VMUdpWE5iQVJRNGhxRllsZFhYZHJyaE9Jc2hJeXpvTWtiQ2NDZk9CcjRkWVNFQWhad1R6SEtBd1QwdXVOZHpoazdoMGpqV0dw?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01MXotZWJSVFFVeEpHcXhkdks0T3JCaUZ4dFl3SEhFMFhZMXJ5ZmVad2RyTFlIWlliazZoSHpsTTNSaVhsbnJJX0pLRnVNMnpWbzJicmJCb0QwblNRS2oxM1ZVaGZMUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBydTdGRmxVTFljYTFkWWU2VTFKc2RONjdBNF9PTUNNWWc1XzFqamE1ZHhMNW0tZkRWQTJvdnNPQndSaGthZTVGWHNlc05JZG9s?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80QTRxYVRwekZCZHFzZF9Rc295RWNMZnRjeGFieFdQc0Q5dnIwT0t1OFZ3bnlsS1FUTzMxZnBTeVlfdTFucXcxZjVNaG9XMWJtc2c?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hNjZkRFR2SFlYelFhN0Z0R09HcWZIQnRqNEFGMG1nZE1mMmtRd0FCNGRmLWdsMGJ2ellaOE9JcWowS0tlYjJtM3JjQi1nZw?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMbk4tbjZVSnVUdzBicW5OT2kzX3lRMmhINzMyakYwR0hOeTlMdmprRUJLVktuQzM4d0VqUEtXWTBJVUE0b3Jvekw0TmUwUFN3UFkyR21PR1piOThuRmhtRDFpNUZpUjdqeGc?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sRi11eHFjWW4zU1I0XzRxSzdUdFJhVF84SXRtbEZoNVJvSW1YYzJucHpWcnpkWEZ3c19YMjl2UjRXckJHYlVIZkdnX2tETlFUNHRsN2piXzR1QURhYzhjadIBYEFVX3lxTE9sRi11eHFjWW4zU1I0XzRxSzdUdFJhVF84SXRtbEZoNVJvSW1YYzJucHpWcnpkWEZ3c19YMjl2UjRXckJHYlVIZkdnX2tETlFUNHRsN2piXzR1QURhYzhjaQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wSk9BVEhHcWc0S0ZULWs3aWhpYWl1YnV0ekNfSlFLYmw2cTFkc1diVDR5cHNKNHgtMmQxT1R5S2xkdFhIWk5sdDJMM3BsRFpEREU5WnU2U0M5c2s?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wSk9BVEhHcWc0S0ZULWs3aWhpYWl1YnV0ekNfSlFLYmw2cTFkc1diVDR5cHNKNHgtMmQxT1R5S2xkdFhIWk5sdDJMM3BsRFpEREU5WnU2U0M5c2s?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qNVhVWHVVMEVlU0UzcTFGV1ZPbGZPVnBvelA2VEx3R3FiVFNXRi04N3FFbGtCUXdGbi1FZFpSMzVpRkZmMjJFQlZnSVRiYVFMNHFZQXljLTFuaGk3c0pXUUdvNGNPRmRTdFNhdQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oQ1p0Um5pV3Q3ZHJvdEdtRXNvSloyTzVkN1lnVzJ2dzFidWxiQjRfYXV1VDVCQVQ2d3owemMyY1dsdVBEQXlKdjhlR01lSzZrbUE?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ1hjQVZfbkp6NzR4UERMTGRWRkhSMnk3U1JDZFc3TXVLb25WZEFOVEJpXy01QWtac3h5ckNrODlBb1pvWjMzV0hGTGxzX094Q01YNHo2Q04wSjYwQjNoa0JVYjRoaDhIbkthMHQ2eFh3UDBMWEFDUjJnTC1zODA4bzNOT1duS3FKdjhzcC1rSkhTVkNuNTJ6ZGoxTm1uVGdmVGdSRi1lM21teW92UzNIaFQ0VWtINUpRRmtjTFdlcw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1253,6 +1253,14 @@
     {
       "title": "2029년 가상자산 과세 시행 대비 워킹그룹 가동",
       "summary": "- 정부가 2029년 가상자산 과세 시행을 앞두고 구체적인 거래별 과세 기준과 신고 체계 마련을 위한 워킹그룹을 구성했습니다.\n- 과세 대상과 방식, 손실 이월 공제 여부 등 투자자들의 세금 부담과 직결되는 실무적인 쟁점을 체계적으로 논의할 예정입니다.\n- 제도 안착을 위해 거래소 시스템 고도화와 투자자 편의성을 고려한 신고 절차가 주요 검토 대상이 될 전망입니다."
+    },
+    {
+      "title": "보안 우려에 움츠러든 비트코인…양자컴 공격, 기우인가 현실인가",
+      "summary": "- 양자컴퓨터의 발전이 비트코인의 보안 체계를 무력화할 수 있다는 잠재적 위협이 투자자들 사이에서 우려 요인으로 부상하고 있습니다.\n- 현재의 암호화 알고리즘은 양자 컴퓨팅에 취약할 수 있으나, 업계는 이를 방어하기 위한 양자 내성 암호 도입 등 기술적 대응을 모색 중입니다.\n- 단기적인 실질 위협보다는 장기적인 기술 진화에 따른 시장의 경계감이 투자 심리에 반영되고 있는 상황입니다."
+    },
+    {
+      "title": "비트코인 초기 기여자 애덤 백의 사토시 나카모토 정체 관련 추측",
+      "summary": "- 비트코인 초기 개발자이자 블록스트림 CEO인 애덤 백이 비트코인 창시자 사토시 나카모토의 정체와 관련된 견해를 밝혀 시장의 이목을 끌고 있습니다.\n- 이번 발언은 비트코인 커뮤니티 내에서 창시자의 정체성에 대한 논의를 재점화하며 투자자들 사이에서 비트코인의 기원과 기술적 가치에 대한 관심을 다시 높이고 있습니다.\n- 사토시의 정체는 여전히 베일에 싸여 있으나, 이러한 논의가 비트코인의 상징성과 시장 심리에 미칠 잠재적 영향에 대해 투자자들의 면밀한 주시가 필요합니다."
     }
   ],
   "last_briefing_slot": "2026-12-21-14"

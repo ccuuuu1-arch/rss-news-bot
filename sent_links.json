@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5zd2YzUVJVUjlibUJpX080aWJocHBwanVjMjBOTE9pQU1uc2xfYkR4aTgtdHRPNTRyNXUtOUdRSnhjTkdXVm1jNWw5b19DczNYb3JpWFhPNGpmNHdWTlh2MEZpdzZXb2hMdU1yN1FtdXZVZw?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBtZ3psT3c1Y2ZQLWsxMEg3bGJpOFBFWlN4YTgwUGpRN1VWSF9UM29mNzVySkNwTmd2NXJhcFJPN0hmTUoyRmZXaDltQzRVMV9XcEo4Q2JHbkx6d0pNeXNaV2thWEZOcFhQYmxYNkhnRXdGZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13STFkejBUbV9Ob1BWOXdNZ2xaVThQeUp6RmpjNExLRUJGeV9oLUZaS2xQSG5uUVBFM0pFMVpRZG9pMHdwQ0ROR1pvU1dxOG9ZRzh5UjRFX0YzaDjSAWBBVV95cUxORXNOLU1nZ2xBSGx5bzd0blNkcTVBdk0zV0dVbGFhS2Iyem43Y1FCc3Y3Z19aelJ3M1dWbXlJSFNJYjQyMzBVWjNORXVqdVludzhoNC1JRG9FZGd3RGd1LVM?oc=5",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RRUNZSGt3ZHhVSXFRaTlJOXJSSnlvaWpWOXhGZXJLUXFab3lJOWN1QlJhSVB1TXFYVUFtYkd3X0lTNVM4QnhFVE5fT3V4VmJDUnZ4dHNabnc5SzFISm4yQWkxNA?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XeXRyaEpIRVFhQXhmTHZQb0ttNXFzWDFZclc2R01MQ1BLTUY2MElvNkh1UHhzUXU2OXFub2pJUUNmRGwwY2x3S0NEVUVOc1ZFa2EzLXNsV3d6XzBQSTNIV2tPbDNMdw?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNkoxakpmT3ZjelhVZ3lCbUY2Rm9CTUNxbkZnWHk1eTI4TmM3YzJoTlItQXF2ZGgzb3UzTzJWOHpJT0RXbUF6NHBzakhVd2EwTVd1cE9iU3NUTFR1S0NDbW1hMVpWbXJPTFhDbHlSdGkybGtlUDdmd2dmM3NBUVh5SnlkdG5iaktoRkQ1Vg?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SnFkSTZlc2J3Znc1Q3BYdjk4YzhrRE9NcDM4ZVkwSkg3aFZBb2kxd0hZMUt2ZVBwb0hkLXdYenFzcms5ME9mdzFlOFNXclRO?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvZV9UbUwxckhtOHg4MGNVdGFLQ0c0dkhWc1c5QldFcWl4WTU3NExVMm1MQ0plbE9DdWpkQ1JPTm02UFVXMjRZRFUtNmpoVnVLMVh3OG8zMVbSAV5BVV95cUxOZVNreVB3Wk4wWVhtVjY0aU4wS21rYXFLUm9DQ2lUbEM2RjB0NXIyUkRKcF9WR2t6Z2pYLU1COVhiaGlLWjZBWFRUNVVlY3EtTEVYYm9jbzIwQi1CTFZn?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCWkpJUGxoZThZRFFzUlFQdFQ0b1h5UXpPSnRDRDhnZFl2UTJnaE00ekhHUVpqbG5iSWhvSnRzb2VmNlI1bnJiYXBpeXdHand6?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sSTZLbHRxY1FoNnNTVWxaY01NYUVUazBwR1BLWEFnVEdTQnlTOE13MDdxSmEwWkZiNXZMX2lWUDNGV2hEZU56TGpvVzlidGZuQWw5YjEzaHBRbUZUajhKTkxhRURSdw?oc=5"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sSTZLbHRxY1FoNnNTVWxaY01NYUVUazBwR1BLWEFnVEdTQnlTOE13MDdxSmEwWkZiNXZMX2lWUDNGV2hEZU56TGpvVzlidGZuQWw5YjEzaHBRbUZUajhKTkxhRURSdw?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFAtR3hIQ1JRM3ItX0lDcUtyaDBWZ0xIdWl3MFc3TnpWd1Z1ckljeHByblNfSjVnZTBHV09NS0JpcVhlZHhJSmV5dXNNS3l3bVp5enprcFlYd0RMVUFQSWtGcTdkT1BOVXJNYWZLN1p5WTBWdw?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdHJvano3Yk44eHp0VUhXdmhWYlhKLUR0cHlpM2FlUHk4UkVTMDd2MXVoUlpZUmR3Vm9VSl9TTDczTEpRclotMjkyQ2d3VGFZMXlyelpLLVpxOHJ1YVhxMFl0RTRBM1pjTk41bXJfZEZDRXhobWxxTWI2VUtMSGVtdXc0MDRqNGZ2SU9KSE5abjMzYVNvMExuMnQwcllNVXJzcm9Uazk5WnNyYWt5SE5fMlc0TlRLWHNBZndxODd1dm9QbEpaTG1RYkxyN3BJWE0?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Yel94R2ltb1F5LUdYeXplQ21JVTJaZUs0TlBCWkhvMER4dm41MmJ3d1Y5VTdaam92VGpfdllkdlBYUnoyQUNlS0JXdUQtTkkwdms1SzdDUTFXQ2p3SDdhS9IBeEFVX3lxTFAxX01hTGF2c09sT1ZwdjFXdEs4NHcyREFuVktXYVRUZ2NRQzdiMWczaWJXZ2VsSnpMcnBpaWhsYUcyanFMSEhvSmVTUHNjMDg4ell0YnFuY0tQSTNDbzFJZGpXVXRzNGNmWldMRU04M1lSZFJ5RXJTbg?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1277,6 +1277,14 @@
     {
       "title": "비트고, 수탁 비트코인 87% 공개키 비노출 처리 완료 및 내년 1분기 100% 달성 목표",
       "summary": "- 비트코인 수탁 전문 업체 비트고가 자사가 보유한 수탁 비트코인 물량의 87%에 대해 공개키 노출을 차단하며 보안을 강화함\n- 투명성과 보안성 제고를 위해 내년 1분기까지 모든 수탁 자산의 공개키를 비노출 처리하는 것을 목표로 설정함\n- 고객 자산의 보호와 개인정보 보호 수준을 높여 기관 투자자 대상 수탁 시장에서의 신뢰도를 더욱 공고히 하려는 전략으로 풀이됨"
+    },
+    {
+      "title": "코인베이스 CEO, 투기성 토큰 시대 종식 선언 및 업계 동의",
+      "summary": "- 코인베이스 CEO 브라이언 암스트롱은 가상자산 시장에서 단순 투기 목적의 토큰 시대가 막을 내렸다고 진단했습니다.\n- 시장의 관심이 무분별한 토큰 발행에서 벗어나 실질적인 효용성과 유틸리티를 갖춘 프로젝트 중심으로 재편될 전망입니다.\n- 주요 가상자산 업계 리더들도 이러한 흐름에 공감하며 향후 블록체인 산업이 기술적 내실을 다지는 성숙기로 진입할 것으로 평가했습니다."
+    },
+    {
+      "title": "비트코인 어디까지 하락할까…전문가가 짚은 최후의 지지선",
+      "summary": "- 비트코인이 최근 변동성을 키우는 가운데 기술적 분석을 통해 심리적 저항선과 지지선을 재확인해야 한다는 분석이 나오고 있습니다.\n- 시장 전문가들은 특정 가격대를 최후의 마지노선으로 제시하며 해당 구간 이탈 여부에 따라 추가 하락 가능성을 경계할 것을 조언합니다.\n- 투자자들은 현재의 조정 국면을 시장의 건전한 숨 고르기로 볼지 혹은 본격적인 하락세의 시작일지 신중한 접근과 리스크 관리가 필요한 시점입니다."
     }
   ],
   "last_briefing_slot": "2026-12-21-23"

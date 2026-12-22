@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wVXV0R1hPNmdKSjRfOV8zeG1nSnlQMFc2UFN4U0hRclBUOWlGZjV2SzUtb0JZY3NrNWF4ZHlVZm1BQkI0WnRJWjdvTU40bW1vSWE3ZnlqMG0xWDNNU3JSY2pMZWc1TFpf0gFuQVVfeXFMTWlfYW94Zl94Nk54MEVkM0ZkN3ZYU294Tm52WDBCZm5rNlhUN040RUJ5WGlOV3RVNXVST2o1NHR5QTJKcXVybDN4SGNvbGlXZHJoNDhBeWJPUWZSdkg1RjdZTE5CdFI4Yi15eUNLNnc?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50dFFCZnlzXzBiNHpmR19WNzNpU0RrUXZZcnVEQ1NQU2RjRkdocFhta0w4bnVnbHc1Qnhkenc5c2RaWVowVUlRLU9tVmJ3Vm5hNWdaQUwwLUlhc0R2WFpVaE92V21wcDQ?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMi1vOEcySFlOT1Bjd0w0WHJZUXdMQVMySi1iQ2ZjYXpaZ1p4S2VKSk1iVDFLQ0FLaGF4Z3NPVmxkSUhWQmhNSzNFaTNZcmN3RlFsc2tYZjA4aXZVdWJjQmpGNkpfXzg3UHNTdTlHV2dkVUhUUTJlTkV2cldCQUEtVXgxNFJncHk2V0R0UHJXQk01cnh2amVIMWNRY3A2VVlSZ1Rkb1ByOWx0NVlrS2xOWkxn?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tbWwzMlFSZDFxeDhjT3ZrZUFqYUJVU1JlNnJwV0Q3VUlickYxNVJTRWVBZG5qaGY4LTFISDNIS3ZxNDNFTXIzTi1kZlJhM3J1bGVmb3V3X0FYX185LWRxeC1tbTZPSzg1cFk5Ug?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iWjJjRl9BTHY3M0Y3YmRBX3FZMjBUUF82dnRiZ0dzQy1UVVVOTFdkMUxHY3BXNFIwcjE1dUxMeGhJSkZLbmc5N1lB?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54aWVtVkR2R3NiMXVna25fN1J6cno3Q0xmemtvVXFRdkk0SzA1RVlQSUMzbmcwRnFtc0JKUEtYQUJNbEZKWEFRVzNCZ3N1akJ1blNVcGtiOWM0QQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tWEF2MGtkTXVhZVdYY2NPM19Zal9tRFZRVUUxY0g3VThTbnkzVWtETW5ITVlzZVZkZFhJeWxoYmJNQVJER1ZiZnhkNF9tNlhicjZ1cm9tZDNXcmlNcUpFR1NCckhsOTQ?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE16d2NWbmE0TGd6MzJrWnpUQmNTdmZlQkpVZ0U5cTg0TENZSnBXZUIxanhlYXNSTVJDSzY4bllNd0szd185TV9XRF8tT1Npa010eDhpZWs0OXdKVmdTVk83UDNXQ01xLVJqSkpkdHcxRXJ1Zw?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZTRsdlNEQVk2T1ZsdFRDX0h6cFA5R0w1elZ6aHNoX2VpckFpZ0d0eHp3WWdFemEwY1dZSGZmcVhTbzN6S0RPVWxPRHZZdzVPRzRhRGxqRkY3Q1FodkJ2QXRWYnUyZDRKYTFBWU44djJpZnotcHZnY0RDZGl0Z3ppU1pJNkFpdlpxVFJWMk1faGRoczVjVWU5ckNSbw?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53WHdWYVJDUl9VLU03U3E3QkEtS0RNcTdSekJSSFBOams2Qm1tbmtvUEV5LW9oU2pGMWcyZGlCYnkzcHE3S1NrbnRzV2ZqTmJO?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53WHdWYVJDUl9VLU03U3E3QkEtS0RNcTdSekJSSFBOams2Qm1tbmtvUEV5LW9oU2pGMWcyZGlCYnkzcHE3S1NrbnRzV2ZqTmJO?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBtZ3psT3c1Y2ZQLWsxMEg3bGJpOFBFWlN4YTgwUGpRN1VWSF9UM29mNzVySkNwTmd2NXJhcFJPN0hmTUoyRmZXaDltQzRVMV9XcEo4Q2JHbkx6d0pNeXNaV2thWEZOcFhQYmxYNkhnRXdGZw?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IYlBqdTRrTm5pSjl1SjU3YjI4M01XWEhsTmFVS0h3QmtzaGk4MVlrSUktbGI3UzdxTTVIVDB1SlA0aXFVQ3hlM1dQdDUtUUxjeUJkM25rcWw1dUtxRFRDOFhwTG5ralViQ0Y3QlJn0gFyQVVfeXFMT0NVRnVmT0xmY0ppT2VFSWh4MTlmY2FUdnJxOGJReVRNWU0zX0hVQkZTd3FjVXlyQlpyYXVqNzVXbUFvdHZQWDluNVg5VDZaRVlGSF9qang4YXBIWnNUOUNRdmE4cmlBRVY3VmJrUnVYN1VR?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XYzlMUTkxNU9kanl6VnJVd2xtOW1uaWlkU2pxel8zeXFHSG04UnJRTV82SUZ6d2dQRGRKcFNnZEI0WkxZMDRfRG1SSFpwcU1kMFNsUk43VDJVT1NnRjVWbEtpa2tvUQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1293,6 +1293,14 @@
     {
       "title": "스타크넷, 비트코인 병합 채굴 기반 작업증명 도입 추진",
       "summary": "- 스타크넷이 비트코인 네트워크와 연동된 병합 채굴 방식의 작업증명을 도입해 네트워크 보안성을 강화하려는 계획을 발표했습니다.\n- 이번 조치는 이더리움 레이어 2 솔루션인 스타크넷이 비트코인의 강력한 해시 파워를 활용해 생태계 신뢰도와 안정성을 높이려는 전략으로 풀이됩니다.\n- 투자자 관점에서 이번 기술적 결합은 기존 보안 체계의 한계를 극복하고 생태계 확장성을 높여 네트워크 자산 가치에 긍정적인 영향을 미칠 것으로 전망됩니다."
+    },
+    {
+      "title": "2025년 가상자산 분야 주요 판례 분석",
+      "summary": "- 법원이 가상자산 관련 사기 및 횡령 사건에서 자산의 재산적 가치를 인정하는 판결을 내리며 법적 보호 범위를 구체화하고 있습니다.\n- 가상자산 사업자의 설명 의무와 투자자 보호를 위한 주의 의무 기준이 강화되어 향후 관련 기업의 리스크 관리 필요성이 커졌습니다.\n- 사법 당국이 가상자산 범죄의 실체적 진실을 규명하기 위해 기술적 특성을 반영한 형사적 판단 기준을 정립하고 있어 투자 환경의 투명성이 제고될 전망입니다."
+    },
+    {
+      "title": "비트코인 가치 두고 엇갈리는 월가 거물들의 전망",
+      "summary": "- 비트코인을 저평가된 자산이자 매수 기회로 보는 낙관론과 거품이 꺼지면 결국 0원이 될 것이라는 비관론이 팽팽하게 맞서고 있습니다.\n- 낙관론자들은 디지털 자산으로서의 희소성과 제도권 편입을 높게 평가하지만 비관론자들은 내재 가치 부재와 규제 리스크를 근본적인 문제로 지적합니다.\n- 투자자들은 극단적인 시장 전망 속에서 비트코인의 변동성을 인지하고 개인의 위험 감수 수준에 맞춘 신중한 접근이 필요한 시점입니다."
     }
   ],
   "last_briefing_slot": "2026-12-22-23"

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16bFRlNS1DbU9fUHJ0d0hCMHdWcUVxbG1uX1g0RTk3NmtRQkpVaFZ4SXhZOUdnQjVxS2FHMTdEckJLTGRUQm1iOXQ2S2tEUDl5MTU4WllIX0pfNFpl?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zTTM4VGVzRWR3RHJsWUZuR3F1T1RuOUVFZU9MNGdpWGtLYk9hdUd0SmVYWEx5V3BLZGhGenI1WXc1ZTZhWGgwa1VpVEJ6WHQy?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mOTQ1dHZleFBlQXQ0bXRGaXdCS2R3bWw3dDlsLWw0X3ZSV1BNWFJFZ3YwQW9zVkRBbGpXVll6bnBTdnk3X25kNzV3OFo5aGc3SWhsTEpldlpQdXBoWFJhLXZXZmk2WUJlSkIxdFpB?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41R21QSGczSU1TNE8tSUt1WHNjclZVbHh6OE5aV21XdGNsMkNTTG9tdDBzekhrX3cxQW1rV1NMM1cwcVF2ZlIwUG1GV1o0MmRxbVR1d2hmSWZVV3ZMUTdBUdIBeEFVX3lxTE5KY3RrMXdMcWpQWldvSXZwSUtIRlRVd3Y0bXlQTFg1LXdzMjRCdFRGX1lGWGN4UWRXVGpmUXpWM2ViTVNRdFJ1R2pPTDU2RkxISF90bmpmXy14S0JlSTBIS0R3TkdnblZkbUtfeW93QU5LcE0yTmMwbQ?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKUnM0R21YRmstTW1DTWk4VGhGYVUtUVhNQVI3cm1zNWI4bk83dC1jdGZFanFlRTBxNm00bTB2QlNPdzlLTVV1Qmx1R0l0WkJQ?oc=5",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yRFV6QXZ6emIyQjZTS1labUNFTURwYmYydVE5YVJoWE1aS01RbVUtYUVGSTNOZ1Q1NTNHM2Rwd2JheUJ0M29TY0xzR3pDbVpoV1I2dTBoVWp4MWhHY19EU3UyZmo0bTlDZDl2TXNHT2NoUXNWb0FR?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XYzlMUTkxNU9kanl6VnJVd2xtOW1uaWlkU2pxel8zeXFHSG04UnJRTV82SUZ6d2dQRGRKcFNnZEI0WkxZMDRfRG1SSFpwcU1kMFNsUk43VDJVT1NnRjVWbEtpa2tvUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lQVlmSVhVaXFyN1FNbTBWdzNmcE80WGgyUzU0aXJocHVwcW4xdTJWd0dWZ19OaDQybmNJSFZrcXpvYzFoVmY0bS1R?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04OE5MLUs4SFduWmxQNVhzS3h3YnJPSnhMd2ctUUV0U3U2SzFlRVhjbW0zLVZnVHl1UG1ZRTBKdHRRRzQ3bVdCeVZ2V0ZkRzM3?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Jdi0xUERMVEtyeXVjVzQtVWJQaHJDNGEwMlozNlVnUkpzd0JVZWREaU03Y1lybTY3ZmRwUEpkbjdzRzd2alZnSjNB?oc=5"
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Jdi0xUERMVEtyeXVjVzQtVWJQaHJDNGEwMlozNlVnUkpzd0JVZWREaU03Y1lybTY3ZmRwUEpkbjdzRzd2alZnSjNB?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iWjJjRl9BTHY3M0Y3YmRBX3FZMjBUUF82dnRiZ0dzQy1UVVVOTFdkMUxHY3BXNFIwcjE1dUxMeGhJSkZLbmc5N1lB?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CSUNzUkRCZ2hWbFBBTTJYbkZhS2xtTFA4NnpzSkk4dEp3YWxBYXpUa0c3aDhqalYxdGZ5ZHRoU2dMc3ZWemVaMHAydmRmWmRrbFVoZnczdEtDUU1i?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5samszTG4zYTlIWEtvWW1icTRIdlBfd0ZYbm94d3p0VFNzR0k2UVJMXzJIYnJxWG5vSng0RTNQYTY2STBYQ0dJV0E1Um1lNGV0S0VQdDRPdzRIelZzWFNSZV9vQkttTVZsSmgxb0FkNG0?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1309,6 +1309,14 @@
     {
       "title": "비트코인 6,419만 원 기록 및 양자내성 보안 기술 도입 확산",
       "summary": "- 비트코인 가격이 6,419만 원대를 유지하며 시장의 흐름을 주도하고 있습니다.\n- 차세대 양자 컴퓨터 공격에 대비하기 위한 암호화 기술인 양자내성 보안 관련 소식이 잇따라 전해지고 있습니다.\n- 보안 강화 기술의 발전이 향후 디지털 자산의 장기적인 신뢰도와 가치 보존에 긍정적인 영향을 미칠 것으로 전망됩니다."
+    },
+    {
+      "title": "앤스로픽의 양자 컴퓨터 위협 대응 발표에 비트코인 7% 급등",
+      "summary": "- AI 기업 앤스로픽이 양자 컴퓨팅이 암호화폐 보안에 미칠 위협과 대응 방안을 제시하면서 비트코인 투자 심리가 크게 개선되었습니다.\n- 양자 컴퓨터의 기술적 진보로 인한 기존 암호 체계 무력화 우려가 있었으나 이번 발표로 기술적 해결 가능성이 부각되었습니다.\n- 불확실성 해소에 대한 기대감이 반영되며 뉴욕 시장에서 비트코인 가격이 단기적으로 7% 급등하는 강세를 보였습니다."
+    },
+    {
+      "title": "비트코인, 앤트로픽의 양자내성암호 기술 연구 발표에 급등",
+      "summary": "- AI 기업 앤트로픽이 양자컴퓨터의 위협에 대응할 수 있는 양자내성암호 관련 연구를 공개하며 시장의 보안 우려를 완화했습니다.\n- 양자컴퓨터의 해킹 가능성이 가상자산 시장의 잠재적 리스크로 꼽혀왔으나, 이번 연구로 비트코인의 기술적 안전성에 대한 신뢰가 회복되었습니다.\n- 보안 위협 완화 기대감에 힘입어 비트코인 가격이 강한 상승세를 보이며 투자 심리가 크게 개선되었습니다."
     }
   ],
   "last_briefing_slot": "2026-12-22-23"

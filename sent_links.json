@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbjhlWGdmQWZTU1Z3ak5OS0pycGhITkNOREVZNjloZy1jQlNtY3FVeXM3aHltaWRUMGotaWJ2NUw4UEJBRUU3OUxsclBhcDVjZFFHNWl5cENVTGZLenN2b18wTzRON2dCRC1vOWNCdXB5U3E0YVl0NXFackV5NXlXSHdLVUJyZ2pkQkJmWGxR?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KZjVONVFNSU53OEpLVHNBZFZNWGVtRVpoeDRWMDlobHl1cUFBQWF3YzdLdW1kWXJtWVRkWWFYTGVFb2ZjTEI0QzJnbnYtRzVGamZxalZ3S3cxaHc?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRRVhuQlpIQ190THlCSEp1bDR0akRqOXpsR0IycWVYRjVNSzgyaldjdFNXMjc1S1Zac1JnY2lGOFJidVBXZHhFdEtZenhKR1lUZFHSAVNBVV95cUxPZlJvX0pWdnZFZklPcC1Ucks2Q0VqelhBYUNENTd2V0RNQS11Yzl6ekdPNXFzSkRrUmxjWFBZdDdrSm9vX24zTVlPeU9sem1LbzY4dw?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GYnA4MjlhZlowTmNWR2ZoTEtZWF9BbzEwU28tdE5UVUhkaUpTNkdSY1VSQ3BVSEFMWXE4SWo2MkpkQjVoTHozXzNXYndJaU5MSG03eHlyY3JfQS1yLWVwdklzTlJlYTM5bzlFUg?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rYTFlT2tpVGJJZ3R5WjZtZm9oMzYtbnR4Vjh4Wk1GWUZfdFoybE9vYjBDSGhGWTVsa0FJOEY4VUFrbk1Tem1WTlBhM2RjTV96eGpWcEwtRjFWaW4ybmZPVjBTQ3JuS1hZRGl0RnI0ZjDSAXRBVV95cUxNNVFzX0xYS2pqZGlRNDdWUElEYW1mVlVjd0oyUnlOcEV0ZjRoWkhTR2NKbG1pM2s2LUk4U0RpVG9weERzMkVGQThESzBGTWN4UDE5OVU0T2hoY3lmSFBUNy1hN3owZ0c1NDlXZVdINFlPSzhaeg?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE16d2NWbmE0TGd6MzJrWnpUQmNTdmZlQkpVZ0U5cTg0TENZSnBXZUIxanhlYXNSTVJDSzY4bllNd0szd185TV9XRF8tT1Npa010eDhpZWs0OXdKVmdTVk83UDNXQ01xLVJqSkpkdHcxRXJ1Zw?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LbVRoWlc2dzRCQmJMTXAtZERsMDBZbzBDWXBBaGlLcTlYeHBCajk5Wm9wRS05MTRRd3ktQXdQc01sRFVvQUh4S2hXaVdoODdK?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaV9Mb3lYRW9reWRDaVlaVEVUd0hMa2JJamh5MWhyaWxhZk5qa3VNbzFId0ItZHBnVkZ0M0tQOXJ0eHo3dTF5ZXBmeVh4dnhVMFVQQnptR2V0V09FZUdPeVN6LVJQY2REMldWSUR0b3B0c2JqeGY4WFVxQ2RXWFJxMtIBlAFBVV95cUxQdDRLX05HQXBOd2czRjVublg2ZzVnUGo4NUdfN2g5TG1oT29hUDBLdXlsNUJhX0h2RWNLcFkyZUFfUVFlaVBPOVZkTmlBdTNfVldJdDFTb1BUWkNlVVZvNmNQOE4wX3E4ZlllQWdRR1BoUFF6UVc4ZHBuTHVIMWNNMHA2YlpIdF9fV1JxN2RKSlZzVHZa?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE16R01GQlVqanRhWHNvNmZyUmQxdW4tUnBxeVN3UEozU1YzTE95UF9JNl83M1kxWGpoMnp0S0lTX2ZhTHRuVzZsTmJn?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tT1daeVZrRzdKcmt0R0FjaDdBa0RlVy13UG5HZ2Z2bDgyQlBIem04cVg1dWo0VVlfZko0eW5qSHNnNGdXUU9xeHRfWGo0LW02eDU0WUN0VEUxVjExNVFpemlHN1RhcG8?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tT1daeVZrRzdKcmt0R0FjaDdBa0RlVy13UG5HZ2Z2bDgyQlBIem04cVg1dWo0VVlfZko0eW5qSHNnNGdXUU9xeHRfWGo0LW02eDU0WUN0VEUxVjExNVFpemlHN1RhcG8?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNkhlcEsyMHppMTZsNFQ0ekJTdVlqeERHNHRNQ3JIdGswWGIyWjdsQ0ZHanJXUmd2MEdXa3RINE5rU0JFbk0wQ3lUNER0ZEhCckw1MjBQUFg5WllUTV9YYVJFQ3ZvTS1LNm9adE9VNEx1dy0xNWNXOVd3aVJhV3YzYtIBlAFBVV95cUxOc0xVWlctc2lrZEtPUFBHSU5fQmU4S1ZmUko5R215UWpLX3hsbGJYMXlSRFQtN2J4VnNrbVc1Uy0zMmx1MDlFaXBqVUtIVXpDTDlTTmRKaWRYRW1KQzZQdlV0bVM2V0lMbmR3Zjc5R2NJNU5CMEJuTWJMVzEyWGM1U0dBcVU2cm5fcVBfZzFfaG9pZXk1?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42NnlmZTVhUkVfT1lGTWhyd25pSENhNjBNSm8yWWdjMzRZX2tTOHVGLVRLVHRwUUotYm1xWDI4UmlzZFVCU3dibGNtRjdfakpG?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zZFgwUXVoVFFBMi11SjFqSVRjUVVERVRfTW5SempqdlBlbnVFOUtGQmRTRl9LbzhGUnN1VjQ0RHI2LWFKeXdYQnBtZGVmNDJW?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1245,6 +1245,14 @@
     {
       "title": "비트코인 양자 컴퓨터 위협에 따른 자산 동결 및 네트워크 분리 가능성 제기",
       "summary": "- 향후 양자 컴퓨터 기술이 발전할 경우 비트코인의 보안 체계가 무력화될 수 있다는 우려로 인해 초기 비트코인 자산 동결 논의가 시작되었습니다.\n- 파이어블록스 CEO는 취약한 자산을 보호하기 위한 조치가 실행될 경우 비트코인 네트워크가 두 갈래로 나뉘는 하드 포크가 발생할 수 있다고 경고했습니다.\n- 해당 이슈는 비트코인의 불변성 원칙과 보안성 확보 사이의 갈등을 시사하며 향후 기술적 합의 과정에서의 변동성 리스크를 주의 깊게 살펴야 합니다."
+    },
+    {
+      "title": "파이어블록스 CEO \"양자컴퓨터 대응 놓고 비트코인 체인 분열 가능성\"",
+      "summary": "- 파이어블록스 CEO는 양자컴퓨터의 발전이 암호화폐 보안을 위협할 수 있으며 이에 대한 기술적 대응 방식이 비트코인 네트워크 내의 갈등 요인이 될 수 있다고 경고했습니다.\n- 양자 내성 암호 도입이나 프로토콜 업데이트 과정에서 커뮤니티 내부의 의견 차이가 발생할 경우 비트코인이 두 개로 나뉘는 하드포크 상황이 벌어질 위험이 존재합니다.\n- 투자자들은 향후 비트코인의 보안 체계 업그레이드 과정에서 발생할 수 있는 거버넌스 리스크와 이로 인한 네트워크 분열 가능성을 주요 변수로 고려해야 합니다."
+    },
+    {
+      "title": "비트코인 공개키 노출 지갑에서 한 달 새 156만 개 이탈... 역대 최대 기록",
+      "summary": "- 보안 취약점이 노출된 비트코인 지갑에서 한 달 사이 156만 개의 비트코인이 인출되며 역대 최대 규모의 자금 이동이 발생했습니다.\n- 보안 위협을 인지한 투자자들이 자산을 안전한 주소로 옮기는 과정에서 거래소 및 개인 지갑의 대규모 이동이 나타난 것으로 분석됩니다.\n- 단기적으로 대규모 물량 이동에 따른 시장 변동성이 커질 수 있으므로 투자자들은 자산 보관 및 보안 관리에 각별히 유의해야 합니다."
     }
   ],
   "last_briefing_slot": "2026-12-22-23"

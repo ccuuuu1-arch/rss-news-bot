@@ -1,7 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE85ckhYallnUFh2Ti02SmtIMU1ia1VfMDRPLU9oMVlmRnZxa0s2WHhpNGRMaThYcW93Wm5hbWpDc19kZVJlaHV3TGQ0M0liQmRaU0Y3NVFiX0JVd0JDXzNOWFRULUYtakRUZkd1MlFIZ2w?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03RkxheUdDNHdKLTdWRzBFNnJnOXdOVHlubWU3MENXQkFHWERrZ2prcG1DT1JUWDlPR3JwTzF5LTVILXo0R0dWRmRuVXBieFlxZFJ5Zkg3MlpOdENURW55YzFNN0VqRUE?oc=5",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqdWthekR0ODhZQmp6RVR6bXhBYXozVUtyT0V6WVdDNGhSSXg1emloU2xGOUFiMjB3NU1LTzZrekExTEVKelpfWUtjR2dRWW5ldTUzaTRGTGF1UkU0NF8zSHd3aU1aZ0RnTWZiSDJIa2hEUmJMbG5sRUNwMA?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxUHU1dzVMbDRnd2Y2SDJoRXh5MTB0NnZRTEhkWGhnTDJiZEpsN1JyNllCWC1EZkpFcXFNeDhYVVRYWHpjUWJnT1NlN1kxbjd4QWRMczVYWG1UX1F2RVFNdi04UU12QQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kWFRVWG4tUGdzVHB0Y0c1cEd4Q1dWTnVzdDZvZmxTWHlUTmZQdm54bUc2QUp1N05IamRNQjdnTFRBUFFUbWhPUTR6cTVVajAxLWN1SWdYMkNaUkZFQWxzbm83MjlqUQ?oc=5",
@@ -299,7 +297,9 @@
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcllndTVCYXBqVHY2dnJFYVU5RDYwWWx2R3U0NzZCcUFCZDBxSE5Oa2dSX0JlbWU3UWhxUEtCMTc5Wm9nZWdSWnpFbER1Y29fQ0ZjdGRWRGlVWGlrUm9TTXVFclY3MzRrMG9KQlQ0a0trVmRweDdLcmRZa1JtNG1LSUt0TWxnOTg?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fM2ItbE9GWFB4SDJPTUZKR3NvVEtQZUo0SnlIQzAtdmUzQ2N1b1EwdXc4dXVCbTQ5NHpGSWdvQ2hwLUtQMEY5UTNkMmpHaVFlVjNlT0tKWmZJWGs?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4X3FVRC01anVFYlBrUlJweXAyZWhZSWpkV2pqUlJfekVKSHJmVHo4V0syTzhZUHEzVnR4d3Q3bzU1bzgta0VmeE9yNnBQc0gy?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BM0FvNGVUZFc2TVZmN2pvbWZ2M2VDTF9rUmExb1lkdVRBUlg1d0xtSkhqWGVXTk9FWW9TaHBxYnYtSjVNWGRmdVBkU1VaY0FYTTJ5RFR1NGtlX1kyb2lJR0tpLXfSAWhBVV95cUxQTGZlOWU1Z2JseVd5LUFKaVllM2Nxem11cDZSd1JZMFdUYWVKQkdRYzByM0F1Vlp6dDFKZGt1ZG0xX21sajN4YWx0RFhhM0s0YWFyYUM1Rnh0SUVIUGNGOG02RUJYVlp2UQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BM0FvNGVUZFc2TVZmN2pvbWZ2M2VDTF9rUmExb1lkdVRBUlg1d0xtSkhqWGVXTk9FWW9TaHBxYnYtSjVNWGRmdVBkU1VaY0FYTTJ5RFR1NGtlX1kyb2lJR0tpLXfSAWhBVV95cUxQTGZlOWU1Z2JseVd5LUFKaVllM2Nxem11cDZSd1JZMFdUYWVKQkdRYzByM0F1Vlp6dDFKZGt1ZG0xX21sajN4YWx0RFhhM0s0YWFyYUM1Rnh0SUVIUGNGOG02RUJYVlp2UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVktuRnhMbGdUX0Nxb2ZVQnJOaDFnaUgybUpoRVgwYXJVS2R0MEhyVWZpS1VScUVZa2xzb3JBUER4MlpnVmhqN0pwdzF0cG1LaDh2cTJFUkotMVQxcC1fa09rTlRhM3NoeWJJenA5c01wNmtha3R1UU1iVENPNTlaWXVkYlVobjQ3UmtZLWgzaWxrazlibmNueHd6NGdSaVJfNmNESHVBOTh5MkJ0U2NFTXAzSGFmZG9SdmVCaVJuT3FxRE5YNVZ6czk0blFYV3lzRWRZSEhiMm0zX19JaURjTldR?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKV2oxRVJVaS1GVHo3V1QtN1N1MmVUekpuOTlEb3FEOTlpRjB0RFJFMzhoOUc5Ylh4U1VhVi15RWNNR0R1WURqVHFRVTNGMzBhUlM3bGotb2sxRkdabl96SWNBenRqdWZGNW9DVjl3RE0?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1237,6 +1237,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "가상자산 업계 경영진, 투기는 시장 성숙 과정의 일부라 평가",
+      "summary": "- 코인베이스 CEO 브라이언 암스트롱을 포함한 업계 리더들은 시장 내 투기적 요소를 부정하기보다 산업 발전의 자연스러운 현상으로 해석하고 있습니다.\n- 이들은 투기 현상이 시장의 소멸을 의미하는 것이 아니라 대중적 관심과 자본 유입을 동반하는 성숙 단계의 전형적인 모습이라고 진단했습니다.\n- 투자자들은 단기적인 투기 심리에 일희일비하기보다 가상자산 시장이 점진적으로 주류 금융 시스템에 통합되며 안정화되는 과정에 주목할 필요가 있습니다."
+    },
+    {
+      "title": "유정복 인천시장, 가상자산 신고 누락 혐의 첫 공판서 부인",
+      "summary": "- 유정복 인천시장이 공직자 재산 신고 과정에서 가상자산을 누락한 혐의로 기소되어 첫 재판에 출석했습니다.\n- 유 시장 측은 고의성이 없었으며 행정적 착오였다고 주장하며 공소 사실을 전면 부인했습니다.\n- 이번 재판 결과에 따라 공직자로서의 신뢰도와 정치적 리더십에 타격이 예상되는 만큼 사법부의 판단이 주목됩니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-22-14"
 }

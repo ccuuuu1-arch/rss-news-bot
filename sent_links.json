@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcUZRckNFdXVvaVllbWctOHo1VExETG9zd25aTnFuaTdTRVBPejg0VXR2UHRxYktDWFVyX2ZPTXFFNzZqdmRlLTkzdHNZQTZra19ORV9zaEFhUEZYTjJtcV9abklkR0hURmNWcnpGd2NyVHBqaUM2R1Y0MlptTFRvc29oZw?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvUDJwQkV6Z0pDbUxtRDRnRTRmOUdhMGhJVGhIeXlWOTlsNEZ2UDRUZzNoSGZWRFFtdzZnZVNyemlTMUFDOHJVUUItVEc0WDR0ZUtyaklMZEgxTW1ZWXhEckw3ZjdncDU0V0VLcF96Y21kU00?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BN2gxQVRxUHZneTRzTWt0WlphaUtmU0Jzd1dhemRFblJmY29ydEo1aThRRE9vYXBjWTlsbFZEdHdjaGRHMU5OcXdZUl9uYUN3X1RFS0ZUbExzYmxBZU9NWmkzaE9PUmNZMUJOSQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zZEdZVHc1Vi1qY0FzdFZJb2pnV092QlJzM29WR01tcm5mbnljbFBZUU1WU0l1NXJRaUlCYzhObFVfTEEyd19fMExmRG9DSE8yenk1RXkwVDJzeGZaS0pnWTZ4M183eDA?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veDJCb3lkZ0NrYWFlZ2JYa1ZyUDg4VmdGVl9ybXNhcU9ZOG9tOU9EUnVxdmZtdVJtbmtsaGRxWGtpNmFIYWQ4Slg2bWxnaWFSTTdPSFhWZkR5Vk3SAWBBVV95cUxPOWhxb0dheF9vdUJ4dHBTRzFqeWRudGRoV2lkSGpWUUN0dldzOE53bzJ3dktsLW5IOW1wdUViY08zX0h0ajNsSlBGaFVXaDNIR0ZUVE9PVWFDbVBkZ01kOXg?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkV3FsVldxQWktejVOb0VFenpxQ3dtY1hEMXVHMzhnaENwV1lRaG02S3VMcC1VeGx2QXFlTlBQekt2RzRMcE02UXBLd2JZakdZWUx0dENsb0l2R1BQeXNqLUZibkFWWFU?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zZFgwUXVoVFFBMi11SjFqSVRjUVVERVRfTW5SempqdlBlbnVFOUtGQmRTRl9LbzhGUnN1VjQ0RHI2LWFKeXdYQnBtZGVmNDJW?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYzlyX0pBWU1WeU9hYlpNeGdOelZuSzFWSjczVFdaMEVZVHhVemVSc2ZZbWtRRk9ucmJmX0lQNTlOdHNXOFBqbEhzMmJZeXZjTU1JcHJPRThmNHFMVmx0RHRPWWJvX040a3dLOGdXQVJERlVlbFFTMm9rdGRYNHhmNQ?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UYmN6OVRZekYtc2VzUV9WenF6RHVoWmcwWDFYUElTdWdhTFB6NUNVNDRHMXl3bTVpMXFNa24yaDRUSDRzQktWRFNIX0I0ZFNGWl8xUUNWRVZzNTA?oc=5",
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZEhlWkV5MGxaQnIwbHF1MDBDODh4cUwyWHFnRFUxU0VsTk1wdS1vUHExZHVWYVZka1M3SW5MYnBTMktFSFJUMkpRWGRSaFNRVUY0ckwyVkNycWg1aG1aRXB3Y0lkVFZrTHh4cHp0OTMyR0V0MHItMFJJYmtpejAyaHR4bHJGRFI4Nl8wRWZPZ0lfeFE2c0pkLVBXeS15TGNzVWRoWEFqTm9IWGNwYmowSmR0YjVrWkNiQjYyTnZUQmNaX0NMcE9fcGxmQ0lXQk9FY2NjdlpQVjA0bVow?oc=5"
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZEhlWkV5MGxaQnIwbHF1MDBDODh4cUwyWHFnRFUxU0VsTk1wdS1vUHExZHVWYVZka1M3SW5MYnBTMktFSFJUMkpRWGRSaFNRVUY0ckwyVkNycWg1aG1aRXB3Y0lkVFZrTHh4cHp0OTMyR0V0MHItMFJJYmtpejAyaHR4bHJGRFI4Nl8wRWZPZ0lfeFE2c0pkLVBXeS15TGNzVWRoWEFqTm9IWGNwYmowSmR0YjVrWkNiQjYyTnZUQmNaX0NMcE9fcGxmQ0lXQk9FY2NjdlpQVjA0bVow?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZWNXMEhGSXdDb0pCZjQ2LS11NzdoRDdnOVh6LWp6Y1ZRcFJobmNtYjJUcTY4X1dQZDVON1RFaW5tOEVITkQ1N3BiOGFIM2FhZjNGSlM0dDVTMVUtX2hmOUUwQzBHZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QN1Q4Y0YwcE51bDhfUzVZdl9wMlliQ3czZE5RZWYyV2dneW1nUEdsMy1uaV95empMRHl5bldNWmg3YTFhQWp3T3Bqd2FPOEt2UkpKcWhCdXFyaVhS?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wZUNLNTU2d0hhcS1haDNPOHY5U09CYWQzZ1Z5WU8wQnBIV0JVaUJUcC1Pbjk4TWJFVEhJUjhiOXJuRndGdTlIY1RpdjZYcGh0?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1261,6 +1261,14 @@
     {
       "title": "크라켄의 자회사 xPO, 솔라나 기반 토큰화 주식 공모 플랫폼 본격 가동",
       "summary": "- 암호화폐 거래소 크라켄의 자회사 xPO가 솔라나 블록체인을 활용한 주식 토큰화 공모를 시작하며 첫 발행사를 공개했습니다.\n- 이번 프로젝트는 블록체인을 통해 전통 금융 자산에 대한 접근성을 높이는 것을 목표로 하며, 총 10억 달러 규모의 자금 조달을 추진합니다.\n- 토큰화된 주식 발행은 자산의 유동성을 강화하고 중개 비용을 절감할 수 있어 향후 증권 시장의 디지털 전환에 중요한 사례가 될 것으로 보입니다."
+    },
+    {
+      "title": "비트코인 4만 5500달러 박스권 횡보와 토큰 투기 시대의 종말론",
+      "summary": "- 비트코인 가격이 4만 5500달러 수준에서 정체된 흐름을 보이며 투자자들의 관망세가 짙어지고 있습니다.\n- 주요 기업들이 보유 가상자산을 잇따라 매각하는 움직임이 나타나며 시장 전반의 매도 압력이 커지는 상황입니다.\n- 단기 차익을 노리던 과거의 토큰 투기 모델이 한계에 도달했다는 분석과 함께 시장의 구조적 변화 가능성이 제기됩니다."
+    },
+    {
+      "title": "블룸버그 \"비트코인, 고점 대비 65% 급락에도 추가 하락론 확산\"",
+      "summary": "- 비트코인이 전고점 대비 65% 이상 하락했음에도 불구하고 시장에서는 기술적 분석 등을 근거로 한 추가 하락 전망이 힘을 얻고 있습니다.\n- 거시 경제의 불확실성과 시장 심리 위축이 지속되면서 투자자들 사이에서 저점 매수보다는 관망세가 짙어지는 모습입니다.\n- 전문가들은 현재의 하락세가 바닥을 확인하기까지는 시간이 더 필요할 수 있다고 경고하며 투자 시 신중한 접근을 당부하고 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-22-23"

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mLTVYbk9XNmFGU3JZdG1NOGNXQVc0M2UxM3NTSFdoanl0YzJLMk1hWFM3eExYX25ybFkxRzVjeWxnTVpHVEdNemx4Q0xJS1pCOWRzaTRfcUVCVE45WHl2OUFkeDk?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Pbl9WZlhBS1dONkVzaEhvcmVxdEtjWFpzR0dablowMVVwTW02c2JDak1Qa0ZCNnM5d3hRUUhXQ2ZibmxjbGhDSEhn?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxObTFKcWc3UjNlNmlNNGVqZGtjZ2tSVVhJYWtDUjQzNXBGdlV5NDE3RjFLZG1icE9yRkhiSjRISHczdGt2a3YzeWVfMkpwdVRLTDhQYkVJd01HVGFVYXNXNktCdWJoRmtSYmd1dFRxd0VvSHBjX2dOTWs5VzVTcXRjcWp5T005UHhMd19ycUdYS1ZXcHkzNTlXbEtCV3dxR0NTVDd6eUhPUnFqcGRJZ0hGX2Fn?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2pwam1zbk9zTjEwal81Y0o4QUN1MDlnMjRhTWkteVlIRmJCNFFCakhtV1dmVjR2X3dDQkpKbEJGaHgybFZWQ1pRWEwzLXkzVmt2XzQyWWl5WlRva2E0N3ExNUI4d1BNYjJUUDlFckVGTjlZdFNWRlNSeEE4cVEtb0RFU1BST0JwYXlZeDBkRlV2QjZZZzlKUGdIV2RyRGZUMGJuZDkxQTNEc0pwUGtuamZKbVFaQjhINDVBOGNmcU4?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LaV9OYmUxX2JSaHlFYzZ4ckM2THdPSDZRc25LNEhyaWJXaUdrMXNObENhNkNQdHM0Y0tzT3FVSlR3ZDI0eGZPcE9jekhvUmQt?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ldnpya0phU1YwdjRhV3NXWm1UMjY0VmMxanJDM3F5dVBQV19IcmtGMkh0QzAxZi1uSHFVdHNnWS0zUXVRS3lPWm13?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TWnZrZ2t4WVI3TjNNZElfdVFyNFFPbjJBUHRCelo0QXZvcXBNMzBGU2lLVnlBbUVjM2pzdXlaWmNsbUJxMVIyNlJDazRTSlRBM3dlMEVqMVUzTVplM25LbTJ3d2o2V1J5bF9NQ1ljV28?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeXlGSHo0VmcxWFdIeFp2SXFNa1VxUkM5WDc3ODlrQ0FrV3VHcXJPdWd1NUtCRFpIQUdPWjE1X25FVl9wQWI3ZllPN1dOR0czeUxEbFhvRVZIRWVENkZQblFSYjFMUkNWNm82TllDWVRWYWZZNVFMSGV1eEVkaWxidw?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JTzhsNVI4UXZjZTVtQ2h0MmZWT3d2LWs1N0diUGx4WC1VUlppN0ptZ2JVV29LRG1oejU5TzBlZnBSQXZSQjlTQkwya3NWeW11WmxreURMZERrWkNmdlhXcUtYMHUzR2cxOWxEem85b3hHbkh1Njg5NtIBeEFVX3lxTFBBS2tRbGNkeDZuZnoyVTlNY3I4RXJpZTR1dVVGZ21ZTVR1VlI3NFBNMnJhNS0wcks1NHZVWmppS3FLSHloSWEycVd6UThlZmFaUEFZeV85UGlXTFdILUtVRDRkcHd5YzB3bl9VQnJCNzUzR3NJcHV0ZA?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fUUpTUXdLcXFlZjdYYXRMNGV0bUFXOTkxNE5pU3B4WFRKUzZVNmVqUmIxRzYzNHIyaXpDdHhkZEVxODZkV2lVWlZZTmlUTHh4MVNSTEdaekVqZFHSAWBBVV95cUxNX09LNnpGTWc4SDNURDdQUGlXT3B1S0t6Y1pQQnFYa2E4VXVuU1EwVWJIZlN2bElzcWNNSTlxai0zY0FtSWhnZkhYdjJLeGZPd3dKOEx2T0wyWjdaMUhwVVg?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fUUpTUXdLcXFlZjdYYXRMNGV0bUFXOTkxNE5pU3B4WFRKUzZVNmVqUmIxRzYzNHIyaXpDdHhkZEVxODZkV2lVWlZZTmlUTHh4MVNSTEdaekVqZFHSAWBBVV95cUxNX09LNnpGTWc4SDNURDdQUGlXT3B1S0t6Y1pQQnFYa2E4VXVuU1EwVWJIZlN2bElzcWNNSTlxai0zY0FtSWhnZkhYdjJLeGZPd3dKOEx2T0wyWjdaMUhwVVg?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5QNEUwOFZUVjdpQk9ZcmtMX0ktN1o1WmFheXhYNnJ4eGt3czktbC1iLTRja2pxSzJrZlE4NDEwWUgwZmYydGFjSHpR?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tSk4xSDh2a1g3bEwzeU1OazV3UUxzcERVczBYZFN1VnJxbnBmMnZvLTNmUnBjSnp0akh6dWE2bXlwV0hiTzRXc3djZm96azI0V01RVTd6emU0Z0FjcWR4SjVReDFrVGFXcEFROWV4a09UX2M?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcllndTVCYXBqVHY2dnJFYVU5RDYwWWx2R3U0NzZCcUFCZDBxSE5Oa2dSX0JlbWU3UWhxUEtCMTc5Wm9nZWdSWnpFbER1Y29fQ0ZjdGRWRGlVWGlrUm9TTXVFclY3MzRrMG9KQlQ0a0trVmRweDdLcmRZa1JtNG1LSUt0TWxnOTg?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1245,6 +1245,14 @@
     {
       "title": "가상자산 신고 누락 혐의를 받는 유정복 전 인천시장, 첫 공판에서 혐의 전면 부인",
       "summary": "- 유정복 전 인천시장이 공직자 재산 신고 과정에서 가상자산을 누락한 혐의로 기소되어 첫 재판에 출석했습니다.\n- 유 전 시장 측은 고의성이 없었다고 주장하며 검찰의 공소 사실을 전면 부인했습니다.\n- 해당 재판 결과에 따라 정치적 입지 변화 가능성이 있어 향후 법적 판단이 주목되는 상황입니다."
+    },
+    {
+      "title": "비트코인 트레저리 기업의 명암과 한국 시장에 주는 시사점",
+      "summary": "- 비트코인을 자산으로 보유하는 전략은 기업의 재무 성과와 주가 변동성을 크게 확대하는 양날의 검으로 작용하고 있습니다.\n- 마이크로스트래티지와 같은 성공 사례가 주목받고 있으나, 가상자산 가격 변동에 따른 기업의 재무 리스크 관리 체계 마련이 필수적입니다.\n- 국내 기업들이 비트코인 전략 도입을 검토할 때 규제 불확실성과 회계 처리 기준에 대한 신중한 접근이 선행되어야 합니다."
+    },
+    {
+      "title": "가상자산 재산 신고 누락 혐의 받는 유정복 인천시장",
+      "summary": "- 유정복 인천시장이 공직자 재산 신고 과정에서 가상자산을 누락했다는 혐의로 검찰 수사를 받고 있습니다.\n- 유 시장 측은 고의적 누락이 아닌 단순 착오였음을 주장하며 관련 혐의를 전면 부인하고 있습니다.\n- 이번 사건이 향후 지자체장의 정치적 리스크로 번질 경우 시정 운영의 불확실성이 커질 수 있어 주의가 필요합니다."
     }
   ],
   "last_briefing_slot": "2026-12-22-11"

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JX0ptbjhRbmx5MzNrQUxfY1haWVMxTkh4R2ppLWJwdFBuMjUwdUI5M1gtRmI3R0tZX2F4VHh1VlZJU1hicmRpVktHZ3RsV21w?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeXlGSHo0VmcxWFdIeFp2SXFNa1VxUkM5WDc3ODlrQ0FrV3VHcXJPdWd1NUtCRFpIQUdPWjE1X25FVl9wQWI3ZllPN1dOR0czeUxEbFhvRVZIRWVENkZQblFSYjFMUkNWNm82TllDWVRWYWZZNVFMSGV1eEVkaWxidw?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OTGZuWHU4aVcyYlU2RjYycDVCWnk3eXdTTG02TXB3U0hiUHVuRW5QeDluTWhhOWg4SmhaWm5kaWQxcXZFNzJQVjZ4U1JEbDZQamowZWx1ZGdVdVM1X1B4ZzROZTUzN1NOdFNjUTJOZ2U?oc=5",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LNjlpOUtGYVl5VjNKakZSQ3NZOXROak1TNlJYeHI2UGZsbGZUVUwySnZQMjBGM1RiWldBYWhndWRJQ2pHUUFhUEN5MERQTmxsakFSVQ?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5QNEUwOFZUVjdpQk9ZcmtMX0ktN1o1WmFheXhYNnJ4eGt3czktbC1iLTRja2pxSzJrZlE4NDEwWUgwZmYydGFjSHpR?oc=5",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00S1dvWjJrZFdaalM2d1FQbDJuUjdvS2c2dk1uTlNvS1RGRldCQVNtVUpIN0YzYzZIeE9XS2JHVW1RRVoxekluSXN2LUMwNG5MYTVteTQ2ZWU5ZTVF?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XcHY4TWpHeWdKajVnbHp0QjZMNm9JbmlSSnc1Q0dCNEN4UnlmeFFpOEN5cVFwZTFZU0lmcEZQMFBfSzEydFRXVGVpdWxKNkNuOFpZbFhxdTJubkdsNzJzWjRDMHhUTndVTGNfTE1JONIBc0FVX3lxTE9OYVZ3YlNhbnk3ZDJGRUFwd1k4YWJfVHdRMmZPRWhET1VZbzdTWHN0M0NyR2E5Wk00bHVyUEF3dEU3RnBEdzVLU2dhb0E2NWdhYzkzZ1NYaTdjZk52QjJuaWZKM0xHazZreHMzaU5rNTl0SzQ?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YVGx1M3pzRjEtSE5CZzBBTlNrWHpZekxJQldQQVpvbEpRUWRxUUJEdFRXVUZmWHhqWVJMMVFscGl1aC05ODZVOEdERDJlVkZSMGsxVmo2WFpUUkllR1hWZXBYRU1ya2swaUNKYg?oc=5",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PRTgyMDdzLTRvNXpfSUJnNFl0ZmlUcmdoSk91UkV0XzNwaE9DbFVPSm1wdzFQLUJ1NmdEZjhJUmtsVFRyUWZURUU4d3hscENsaUVXSEVqMDZZNjdjQVdvQmdNVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JcGZldndQbktXX3IxRzVmMTFhSjM2dzNWblNZNW1WVndsbENjcG81NWFJTmczb1hqS25XUUJnaGRLOU9mOXBqZ3pWQUJhS1RkbW1zVFNBTkpvUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JcGZldndQbktXX3IxRzVmMTFhSjM2dzNWblNZNW1WVndsbENjcG81NWFJTmczb1hqS25XUUJnaGRLOU9mOXBqZ3pWQUJhS1RkbW1zVFNBTkpvUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93cW1zNWg5NHl2c0VkcEU5MDM1TWlNcVFpdEJNcW5NZ0hNclY1aUlUamk0UDRPT1lCVndaUjl3SkJfeldvRWk4bHNsXzZaZFZi?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOVlhVjVWVzNJNnktX21KWnV0ZnJZRURTc3hmSDZBTzdaNmJmdlpJTnJhVWNqbE5MOWpnWjctSFA3TDlDVjRmTkN5V2R4NTJOM3UyV0Jua29lZ0ZFREhmcDVwWEFJbV9uU2otM2ZGOTRLdG40WGVCZ2NlaEJVbXF1ddIBlAFBVV95cUxQYTV6aG1jUzlqQUhUcjZJUU5USFJRcHU1Qm9EYmp0ODU3RVJUYldBaXBnRVZfa3JEMEFXR3phNE8weFRzMUVIaTM3bHQ0UHBKVmUxUmlTMXVHRzdDTUlfRXVBMk52cElQQUU0OGE4ZUxmTWRCYS1nM0FNcEpFNkV0dUZvb2lESmJKUHo3dHFBcWY3czdk?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TWnZrZ2t4WVI3TjNNZElfdVFyNFFPbjJBUHRCelo0QXZvcXBNMzBGU2lLVnlBbUVjM2pzdXlaWmNsbUJxMVIyNlJDazRTSlRBM3dlMEVqMVUzTVplM25LbTJ3d2o2V1J5bF9NQ1ljV28?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1237,15 +1237,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "가상자산 과세의 본질적인 쟁점은 시행 시기가 아닌 제도적 보완",
-      "summary": "- 가상자산 과세 도입 시기를 늦추는 것보다 시장의 신뢰를 확보할 수 있는 투명한 거래 환경 구축이 더 시급하다.\n- 투자자 보호를 위한 인프라가 미비한 상태에서의 과세는 조세 형평성 논란과 함께 시장 위축을 불러올 수 있다.\n- 정부는 일방적인 과세 강행보다는 가상자산의 특성을 반영한 합리적인 공제 한도 설정과 명확한 과세 체계를 먼저 마련해야 한다."
-    },
-    {
-      "title": "비트코인 전량 매각 소식에 상한가 기록한 우리기술투자",
-      "summary": "- 우리기술투자가 보유 중이던 비트코인을 전량 매각하여 대규모 매각 차익을 실현했다는 소식에 주가가 급등하며 상한가를 기록했다.\n- 이번 매각은 가상화폐 시장의 변동성에 따른 리스크를 해소하고 수익을 확정 짓는 차원으로 투자자들에게 긍정적인 평가를 받았다.\n- 가상화폐 관련주로서 시장의 관심을 받아온 동사는 이번 매각을 통해 확보한 유동성을 바탕으로 향후 투자 운용의 유연성을 확보할 것으로 기대된다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-22-08"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-22-11"
 }

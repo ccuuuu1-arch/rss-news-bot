@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdng5R3R5Ql94M0dkUHlWZXdiRTNUckdrYjA0YmRBMGtocmUzWkRoWlUwZWtGY3VuQVVhbHFpZGhyS3lCVi1LdkZtNV9LdDR6WWxjZGFRN2tCVkdWMFNIcmNLM2IxTzM0NEhKWnVVSTJUcUVxdW1CNHJ3QXl6cFl4QndZQUpHRy1WTzV4b1Z3?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UR3R1RUVzUTlxSmtjVGtGQ2YwYnhMZWkyQTZxUjJhZlNFOVNPS1MyRzFPU2NfbXRjbWhCUmJ1UjFzdTA3N2dWdFFaSHJybFM3?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMGdtWjBwRlFFS2t4enA3c250V2NjcVBickJmdThxSXNPTUdCTEFmemM0dGoySmVOYnJrTU9oY2ExU3lLQmxjajI0MW5ua1FDMlZ3bEg1ajJ5blR1Tlp4YUpJTkVRRmJzeXFCYzZ3d9IBZkFVX3lxTE5hc1ZZdWxwY0Jqdzh1LTljRW40eWxLckFsOFphVkJiNVZMcmh0MDhET2NvSHE4ZFphc3NjczlxNGEzbjROOVNySmdNSlV5S283SktPN0JOX3BNQ3FONVhjMkowSnZrdw?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zSnl6S1FCRUVCSmt5M0pXampBb0hWQV83LUxLSHREbHFodUdXb0ZaYWxZdGRtWWZqQy1wQmZSdHBtMVM4X1dxMk1oQklkSkNOZG54alpxS1NzdGRuazhsbQ?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lQVlmSVhVaXFyN1FNbTBWdzNmcE80WGgyUzU0aXJocHVwcW4xdTJWd0dWZ19OaDQybmNJSFZrcXpvYzFoVmY0bS1R?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9zakNpX0JXeGFfMEZJNmhsa3pZS0Z1QjZIVEFaRHVMTnJ5MC05RjlYLXB6WF8wWGttUklyTGVqMzdsLXdTaTZUamRaTEpoRXFBX01TY2xrSDVhY004dHZHNXFPam9MdlBPdDB0c3lSWm5Ndw?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wZUNLNTU2d0hhcS1haDNPOHY5U09CYWQzZ1Z5WU8wQnBIV0JVaUJUcC1Pbjk4TWJFVEhJUjhiOXJuRndGdTlIY1RpdjZYcGh0?oc=5",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcUZRckNFdXVvaVllbWctOHo1VExETG9zd25aTnFuaTdTRVBPejg0VXR2UHRxYktDWFVyX2ZPTXFFNzZqdmRlLTkzdHNZQTZra19ORV9zaEFhUEZYTjJtcV9abklkR0hURmNWcnpGd2NyVHBqaUM2R1Y0MlptTFRvc29oZw?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9CamowYTdGUFE3akNDRmREYUtEbGJuT3pEM2t0bkxlNmpqUXBQVjNqbWt6a2s3YW51WXFwbU5aVWVoV1Bja0U1Rm85ZFY2OW9BUXp6eVJRcUhFeUtEVGY3cUNEd2NOaFIwT0dkLVBjUGVhQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpNEpheU1kMmduQ1RJa25hS1FRRkxLdlZYcTFEMHdPSVZzTHZGdG5RbEV1TzROSWZXVThYbm0zcmI4bzR2N2JmR25RUndRd3lwd3pBUjZPc3UtLWlPN3JUMUdmRmlaU1c5N2VWLS1pUDhsY0U?oc=5"
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpNEpheU1kMmduQ1RJa25hS1FRRkxLdlZYcTFEMHdPSVZzTHZGdG5RbEV1TzROSWZXVThYbm0zcmI4bzR2N2JmR25RUndRd3lwd3pBUjZPc3UtLWlPN3JUMUdmRmlaU1c5N2VWLS1pUDhsY0U?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veDJCb3lkZ0NrYWFlZ2JYa1ZyUDg4VmdGVl9ybXNhcU9ZOG9tOU9EUnVxdmZtdVJtbmtsaGRxWGtpNmFIYWQ4Slg2bWxnaWFSTTdPSFhWZkR5Vk3SAWBBVV95cUxPOWhxb0dheF9vdUJ4dHBTRzFqeWRudGRoV2lkSGpWUUN0dldzOE53bzJ3dktsLW5IOW1wdUViY08zX0h0ajNsSlBGaFVXaDNIR0ZUVE9PVWFDbVBkZ01kOXg?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xb2J6TWJrR1M0MmltNFlzQ05hVDUtUmdrRnpURktOWkZZRkV4QUlhUzNLX2FzcnloU2RmWXBtS3dJei1HYWlRZFNwUVp4eHAw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tWEF2MGtkTXVhZVdYY2NPM19Zal9tRFZRVUUxY0g3VThTbnkzVWtETW5ITVlzZVZkZFhJeWxoYmJNQVJER1ZiZnhkNF9tNlhicjZ1cm9tZDNXcmlNcUpFR1NCckhsOTQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1277,6 +1277,14 @@
     {
       "title": "비트코인, 비트코인 현물 ETF 자금 유출 지속으로 4만 5,400달러대 보합세 유지",
       "summary": "- 비트코인 현물 ETF에서 지속적으로 자금이 유출되면서 가격 상승세가 제한되고 있습니다.\n- 시장의 매도 압력이 이어지며 비트코인은 4만 5,400달러 선에서 횡보하는 모습을 보입니다.\n- 투자자들은 ETF 유출입 흐름과 향후 시장 방향성을 결정지을 주요 변수들에 주목하고 있습니다."
+    },
+    {
+      "title": "비트코인, 양자 보안 업그레이드 도입 여부 두고 커뮤니티 의견 갈려",
+      "summary": "- 비트코인 네트워크의 미래 보안을 위해 양자 내성 암호 도입이 논의되고 있으나 기존 서명 체계 유지 여부가 핵심 쟁점으로 떠올랐습니다.\n- 양자 컴퓨터의 발전에 따른 보안 위협에 대비해야 한다는 목소리와 비트코인의 근간인 탈중앙화와 호환성을 해칠 수 있다는 우려가 팽팽히 맞서고 있습니다.\n- 이번 논쟁은 향후 비트코인의 기술적 업그레이드 방향성과 생태계의 의사결정 체계에 중요한 영향을 미칠 것으로 보입니다."
+    },
+    {
+      "title": "글래스노드 \"비트코인 연말 4만1,000~5만1,000달러대 횡보…흐름은 여전히 약세\"",
+      "summary": "- 비트코인 가격이 연말까지 4만1,000달러에서 5만1,000달러 박스권 내에서 횡보할 것으로 예상됩니다.\n- 현재 시장의 전반적인 기술적 흐름은 여전히 약세 국면에 머물러 있어 추세 전환에는 시간이 필요할 전망입니다.\n- 단기적으로 유의미한 상승 모멘텀이 부족한 상황이므로 투자 시 변동성 관리에 유의해야 합니다."
     }
   ],
   "last_briefing_slot": "2026-12-22-23"

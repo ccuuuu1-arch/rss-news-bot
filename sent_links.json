@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaYVg0ZUNvVEhlVnhVZzZjUFV0aEdSUjl6OVplWktuaTExQ0tZeU5sTjNVd2RBMXhma3ZHSk4tXzdCZndrVWgxc0EzQWN4QjJqZTgwdTY5MnJuSVlTVlhoVg?oc=5",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5Skw3eUI2T3JfeHpZN255d0tFRXp0TFhDVlV3eWxVUmF0SjhXbkpBVWs2TF90eElzZ2hYbE1JWGxUcnhtNjRldWo0YlNqNTF3OEJlbFFWN0jSAV5BVV95cUxNWTFGSEZBUUw5RXBPMnhjQjRSSlJWWkRfTzY0al93ZVdzWlhGTUt4dHdJR0d6ekhjT2ljWHdRb08zRVQzZFVlLXdreF82aVc2dzJwY2p1ZHhmTjFfZnln?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jcnI1TmUxc1U0c0xld3BFdWNUZWF1STdsaG5NM2VYVm05UHBLSVZJbHdzallwd01qYzA0NUxxNlNJSmxrVVA1T1RqTzczZDEzaVJobzlpSHVUZ3ZNN1RWNk5FajlicGpJNTZDSVR3RTZMSkE?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pMFp6UFNFQ0FCYWYxNzlwbjF0NU51Z18xUFNTSXRIcnZMcFFJYXk0UEZuMDBGYjBJc0NVTkUzVTZuQnFjTllheWl3UHFzekQtaE5CMjlnQXc4MFnSAWBBVV95cUxOREF2Ui1EM21uZHBBSHVGUkl2Z2tGRjR6RFh3OEl4aGRSV25YeV9oTkFTeU9IQThBNTBsb3BBSEw0SDN0cVNYVDc3TVNaUVJSQU1XR0Z3YzNoRjloZTVIQzY?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hM21wVDVvT3F4M0FRTGI1Y0dIdzhtU2NPaUNUb3h4UFhqQlh2MWEzaUxNRGpVRFVRMU5ZaGdub3dXZklrd3luVUN3?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tV3dRVV95TFpxMzZ1ck40TjRvTHY3bmp1Rjdma0FrN2lPQi0xTkJJN29MWnBkd0FfNGQwTkhZaGRXVm93anNteEpaYXBZNWVXd0pUUlczUUJBRXM?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tbXVLRGd6czl2TDVNRnM4bml6VXJQaHczaUF0WlVKekxhR1hoOVNnYUpEbExyc0I0cm9Oc0RVcjY2MmlXTEo2UkxXVkREaWdj?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LUldONVdPdXliZ1dLTGpjVFdVclpjNlM2V2l4aEM3bnl4YkZqbHZ0cnEzWGNkaEhJOUNpM21KS0g4cWdIcF9MUGtTcGFza2xYVlBOdHA0NTkzYVNIMDkwMGgxUW9McGdz?oc=5",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRk1raXRhejN2bmVWZnk1RnJMaklYbEpwV29MSDJWYmk5TEVYWU9OTVpNSVFqem95ZnFSR2RyWjYxX1FIUUV6TEpOZTNYMnJueEhqbDlSa2NBTkFJbkJfT3UzbU9EVHV5ZFNidGRwX0ltVG9PbXc2cXJVMEJPY0ZVN0JjT3ZXOFh0c1lZMURQai1iZllsN0lsb3dDYXg2elJqMTVsVkRBdkJxbjVlNEN6eHZrMGxxcEVLXzdMcw?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZVFGM20tSGhBeHkyVjR1cnNrSzZOU3BJakZVN3FPbmEyYjBTenpiekpmTzMzSW1mdFljb0NUV1YzenZLZkpndHkxaFhjV0s5SVJLVDdxbFltcVRndncyZHF2MUpTa0xKZm9zRjRWRUh3RXF4NUUzdDFDNzBobzRwVWNOUmRLUHdMT3ZyN1ZCNnkzd1l1QjUyRDRmX19xSWZrZVExbUpERG4wbUNuOVR5Z2NLYWxQZ1E0VnNFbFNQX04xS3d1U29Zag?oc=5"
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZVFGM20tSGhBeHkyVjR1cnNrSzZOU3BJakZVN3FPbmEyYjBTenpiekpmTzMzSW1mdFljb0NUV1YzenZLZkpndHkxaFhjV0s5SVJLVDdxbFltcVRndncyZHF2MUpTa0xKZm9zRjRWRUh3RXF4NUUzdDFDNzBobzRwVWNOUmRLUHdMT3ZyN1ZCNnkzd1l1QjUyRDRmX19xSWZrZVExbUpERG4wbUNuOVR5Z2NLYWxQZ1E0VnNFbFNQX04xS3d1U29Zag?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50dFFCZnlzXzBiNHpmR19WNzNpU0RrUXZZcnVEQ1NQU2RjRkdocFhta0w4bnVnbHc1Qnhkenc5c2RaWVowVUlRLU9tVmJ3Vm5hNWdaQUwwLUlhc0R2WFpVaE92V21wcDQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NNDdpQVp1d0U2YUIxTy1KU3FRdjk2MjY4dWtDVDZ3eWxjRTlneWdnTFdyanV0Y0xOdWhDSkpseVBQYU5sWXdieUJZX2tGdlVR?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DZXdaNUptQVV6OTRHdzFJLUpURGt3ZVpMZnVOZVQxSDBMSVBySEIycFJxQlFKTk9rbFd3bjNkSzg0bUpkTURKR254cE5GeTFI?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1284,6 +1284,14 @@
     {
       "title": "러시아 최대 은행 스베르방크, 모든 고객 대상 비트코인 거래 서비스 개시",
       "summary": "- 러시아 최대 국영 은행인 스베르방크가 서방의 강력한 경제 제재 상황 속에서도 일반 고객들에게 비트코인 거래를 허용하며 가상자산 시장 진출을 본격화했습니다.\n- 이번 조치는 기존 금융 시스템에 대한 제재를 우회하거나 디지털 자산을 통한 자금 흐름을 확보하려는 러시아 금융권의 전략적 움직임으로 해석됩니다.\n- 글로벌 규제 환경이 악화되는 가운데 대형 금융기관의 가상자산 서비스 도입은 규제 리스크와 시장 확장성 사이에서 투자자들의 주의 깊은 관찰이 필요한 사안입니다."
+    },
+    {
+      "title": "미국 상원 가상자산 규제 강경파의 위원장 임명에 따른 입법 불확실성 증대",
+      "summary": "- 가상자산 규제에 부정적인 인사가 상원 핵심 위원장직을 맡게 됨에 따라 내년도 관련 법안 통과에 상당한 차질이 예상됩니다.\n- 입법 환경이 악화되면서 업계가 기대했던 가상자산 명확성 확보 및 제도권 편입 과정이 지연될 가능성이 커졌습니다.\n- 투자자들은 정책 변화에 따른 시장의 변동성을 경계하며 미국의 규제 기조가 산업 전반에 미칠 장기적 영향을 예의주시해야 합니다."
+    },
+    {
+      "title": "디지털자산 영토 넓히는 SBI…베트남 거래소 지분 49% 확보 추진",
+      "summary": "- 일본 금융 대기업 SBI홀딩스가 베트남 암호화폐 거래소 지분 49%를 인수하며 동남아시아 디지털 자산 시장 공략을 본격화합니다.\n- 이번 투자는 베트남 내 신규 디지털 자산 플랫폼 구축 및 현지 금융 인프라와의 결합을 통한 시장 점유율 확대를 목표로 합니다.\n- 글로벌 금융사가 베트남 시장에 직접 진출함에 따라 현지 암호화폐 생태계의 제도권 편입 및 관련 산업 성장이 가속화될 전망입니다."
     }
   ],
   "last_briefing_slot": "2026-12-25-23"

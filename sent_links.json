@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pMFp6UFNFQ0FCYWYxNzlwbjF0NU51Z18xUFNTSXRIcnZMcFFJYXk0UEZuMDBGYjBJc0NVTkUzVTZuQnFjTllheWl3UHFzekQtaE5CMjlnQXc4MFnSAWBBVV95cUxOREF2Ui1EM21uZHBBSHVGUkl2Z2tGRjR6RFh3OEl4aGRSV25YeV9oTkFTeU9IQThBNTBsb3BBSEw0SDN0cVNYVDc3TVNaUVJSQU1XR0Z3YzNoRjloZTVIQzY?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hM21wVDVvT3F4M0FRTGI1Y0dIdzhtU2NPaUNUb3h4UFhqQlh2MWEzaUxNRGpVRFVRMU5ZaGdub3dXZklrd3luVUN3?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tV3dRVV95TFpxMzZ1ck40TjRvTHY3bmp1Rjdma0FrN2lPQi0xTkJJN29MWnBkd0FfNGQwTkhZaGRXVm93anNteEpaYXBZNWVXd0pUUlczUUJBRXM?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UTVgzcnQ0RGlpQXhPbHNfcmRncHNhN25MQkxMUkplTUpOV1EteEk5b3V3cFE5XzBQaDRFanZ1UGJ6SVNVQUNUb2w3RlVlMFJZYi1wclBQT3Q?oc=5",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tc211Um5MOWNBRUw3enJhWnMta09NenFWYWs0eS0wMkFEcmNlX091dHhJWG56WWM0SnBaNFp1V2pyOXlkd1M4NW9aMHBaa0d3NmJ4Sg?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kZTlBWUxxN2lhVWxpcGZnQ3hFekd5SzFoZktCQTg4VjFzYkw0QzRKM1ZsSERLOTM5RzFMUFo2Q2xRUXFnMlgzNDdOS0phYXlWc2NYYlBYQzdaRlB0WENxZ3Rkb2lWbndZR1lsaURGWGlLWFU?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZVFGM20tSGhBeHkyVjR1cnNrSzZOU3BJakZVN3FPbmEyYjBTenpiekpmTzMzSW1mdFljb0NUV1YzenZLZkpndHkxaFhjV0s5SVJLVDdxbFltcVRndncyZHF2MUpTa0xKZm9zRjRWRUh3RXF4NUUzdDFDNzBobzRwVWNOUmRLUHdMT3ZyN1ZCNnkzd1l1QjUyRDRmX19xSWZrZVExbUpERG4wbUNuOVR5Z2NLYWxQZ1E0VnNFbFNQX04xS3d1U29Zag?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50dFFCZnlzXzBiNHpmR19WNzNpU0RrUXZZcnVEQ1NQU2RjRkdocFhta0w4bnVnbHc1Qnhkenc5c2RaWVowVUlRLU9tVmJ3Vm5hNWdaQUwwLUlhc0R2WFpVaE92V21wcDQ?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NNDdpQVp1d0U2YUIxTy1KU3FRdjk2MjY4dWtDVDZ3eWxjRTlneWdnTFdyanV0Y0xOdWhDSkpseVBQYU5sWXdieUJZX2tGdlVR?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DZXdaNUptQVV6OTRHdzFJLUpURGt3ZVpMZnVOZVQxSDBMSVBySEIycFJxQlFKTk9rbFd3bjNkSzg0bUpkTURKR254cE5GeTFI?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DZXdaNUptQVV6OTRHdzFJLUpURGt3ZVpMZnVOZVQxSDBMSVBySEIycFJxQlFKTk9rbFd3bjNkSzg0bUpkTURKR254cE5GeTFI?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBnR1lWUE9iV2ZvdzAxUllqYmJmdHZPZHBEZFdGZ1d2QzdkaWxrSkNJcXhWcmR4Y21jM1RYQTFxMWxlSVEtUF9JWUVB?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeWloRVA5UWkyenFtZ2tEM0drMzFwUnlBc3IwVENoSDBHUnNhMVZhR19xeXdROUpneDBYNXkzaEZCc1luYTFQWmItdFhlSVZVbjEwZ1hNbFdWRjZMUHp6V1ZkbVhXNWl6Z0pmQ2dueWNWSTdvYVFlRVY4RTduN2o4N0hB?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZbDVDOW9FdkwzS1NKamVkOTlvQnp6RF9YSHo3dmN6RjJmZFc5TnIxaVMtci1Ja21udjNoWXA0NFZxdlJYOGlBTDdTWGZ0bHBGdFB6RWppM0JxSWJVZk90UW5DZmFjRVk?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1292,6 +1292,14 @@
     {
       "title": "디지털자산 영토 넓히는 SBI…베트남 거래소 지분 49% 확보 추진",
       "summary": "- 일본 금융 대기업 SBI홀딩스가 베트남 암호화폐 거래소 지분 49%를 인수하며 동남아시아 디지털 자산 시장 공략을 본격화합니다.\n- 이번 투자는 베트남 내 신규 디지털 자산 플랫폼 구축 및 현지 금융 인프라와의 결합을 통한 시장 점유율 확대를 목표로 합니다.\n- 글로벌 금융사가 베트남 시장에 직접 진출함에 따라 현지 암호화폐 생태계의 제도권 편입 및 관련 산업 성장이 가속화될 전망입니다."
+    },
+    {
+      "title": "2026년 12월 25일 비트코인 시장 현황 및 주말 전망",
+      "summary": "- 크리스마스 당일 비트코인 시장의 주요 가격 변동성과 기술적 분석 지표를 점검해야 합니다.\n- 주말 동안 이어질 거래량 변화와 시장의 심리적 지지 및 저항 구간을 확인하는 것이 중요합니다.\n- 연말 투자자들의 포트폴리오 조정 가능성을 염두에 두고 시장의 단기적인 추세 전환 여부를 주시해야 합니다."
+    },
+    {
+      "title": "핀란드, 2027년부터 가상자산 세금 자동 신고 도입…취득가액 증명 책임 강화",
+      "summary": "- 핀란드 국세청이 2027년 봄부터 가상자산 거래 내역을 세금 신고서에 자동 반영하는 시스템을 도입합니다.\n- 투자자가 취득가액을 정확히 증명하지 못하면 해당 자산의 취득 원가를 0유로로 간주하여 전체 매도액에 대해 높은 세금이 부과될 위험이 있습니다.\n- 투자자들은 향후 세금 폭탄을 피하기 위해 거래소 기록이나 매수 시점의 데이터를 체계적으로 보관하고 증빙 자료를 철저히 관리해야 합니다."
     }
   ],
   "last_briefing_slot": "2026-12-25-23"

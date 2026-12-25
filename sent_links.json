@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mMktEQkFkZFV3RExKMWI3X3pBRnNScG5jYlAtNy1wN19xZFpOVmxrcXBRQkxjQVZ3by1aWVdZYW1hQXNVLWc3UjhTVHdaMXRmWnpYeXNRSVg1ZWZ6bUdYVlI4MFRSdw?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kY1lHZVdObG5oOVI1U1Nsb3htMThHODREenpwSENGdVpjZ281Z3dBUzJraktmTEtCOHVqQm1FUWVoRDJ3S3BEOGc1NjhKOXRGNHBCQWJ0TUMzdklXZjBsNjZ6RzlNRDI5Tjl30gFwQVVfeXFMTi1QXzJyeU9zLWt6clFTTG1UT3EtSmotWW5yQTQxNmVPdnV6UWlFaXI4MXV2RDI4c21Sc2ZjRG9kenZhQmxFdENSR0NNaWtjNGlmdHE3OWlTeVdHaDdqX2VuOHEwVkdlYnYzMU05N1pOVA?oc=5",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53Nkc5d2hzWHVURVZHUFRQVmZXWXJ2V3huZXdiSDJHc1U3UUxWS3BkRVdLVl9scUptRnJVWkJjUnk4TnZ4cl9NODlVY3JJdw?oc=5",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFN2tjOEx4dnZWNm1pR202XzkydFplSFBDSk1EQWlUblVRQTE3U0lDZ0hnNVhmaHk2YU5XcU14OXJFMGZIWU9GMzh5MXA5VkpPYVpYQ3dleXB5bmxfcUVTY2pR?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iQzN4NTM3SVRGeGd1c3NZLUhWRGtsMGxDenpYTHZmTmU1VVFOMVBlNThQN0t0cDU5cmw2cmMxRGJrUHZaaDZHbUVVQ3VhSXhudExnbmZlRlctZTFTNkg0bkx4VjlXMzZyeVFZcUlVSF8?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UWmpwN2d2c1o3ZkZWNEtxMlBfZ01rRG1IcGFEd3ZHeU9hR2VScUdxT2ZVRS0wdFJJN2R2OXlKNEhCbjhZQVlVRUpGLUo2OGh1R3gtZVVDT3ZreE5qTTV3NUhIckFnMDkydjBHNF9nUl8yQ2s?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RYUUwT1VOWk1iOWEySWdYM2pjZ0YwUVNMajlHSlkyTEtSSkFWWDltQ1NNRk44U05ORHpGcE5Va0FMZHBmREs4MlhVUUdEYVhz?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE93S3IxSGxBWTBEeGZ3dmhOZVdnN2paeVpCUVQ1UTVjX2t5dXFjaHZaempPeWVFU2t4ckNFeV9wdUtUZjNGZFhnS0Nn?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oOC1MNDVabDZVanVGU0tZNThpQWlEZnowbVRtMVc1MkoxbjBpa0k2dHgyVmxock5UdFB3Z0RxRGNMUERuaVp1SmxDQ2dDaUtp?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxMFBSWUUxZEVubjk4bnJ6Z1kzeG5rZWVtWlpPTHpSWFNrbnAxUFRWVmVXa014ZVBRQzlzWURFaFA1anQtZVlGYkFLLUpGZjVs?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxMFBSWUUxZEVubjk4bnJ6Z1kzeG5rZWVtWlpPTHpSWFNrbnAxUFRWVmVXa014ZVBRQzlzWURFaFA1anQtZVlGYkFLLUpGZjVs?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9lQk5JT3ZJRUZJNUFMb3JFSVFiWE5LTUxOeFM3MGNBbjBtQ0hSSVNZRkpOWW92X0JZeGM1bFlTZzFsWWpRWl9vU2NiT0ZUTnVuXzR4dndvS1V1WW0wQi1HN18wUEZpZXBWVHI3V0pIZDljZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BS0pIdzFzLVFuUERCanFFNWlGc1BpOERzYWwzWHRSWXpGX3pJT19uSGpSZEhhY09VS1F0THhCQUZMakV6aC1tOUp1b2VRS2Zh?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJRGRJYnNMeGw0bWotVUxjT0FEODlqbUhrdTNGYmxoVWVvYnZCeWpyblQ1QkJNTm5GNG1oNWd3eFRRcGJDcXN6TDQ1OFJHeS15VVVJRU40UUZrLU9LVUl1YTlzdnlYa29lUzhuTGo0UjdzWUE?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1244,6 +1244,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "가상자산 부호 7인의 자산 79조 원 달성, 그러나 절반 이상은 접근 불가능",
+      "summary": "- 세계적인 가상자산 부호 7명의 보유 자산이 총 79조 원 규모에 달하며 막대한 경제적 영향력을 입증함.\n- 다만 이들 중 4명은 개인키 분실 등 관리 소홀 문제로 인해 보유 자산에 전혀 접근할 수 없는 상태임.\n- 가상자산은 물리적 실체가 없어 보안 관리 실패 시 자산 증발 위험이 매우 크다는 투자적 리스크를 시사함."
+    },
+    {
+      "title": "비트코인 고래 매수 재개…월가 따라올까?",
+      "summary": "- 대규모 자산을 보유한 비트코인 고래들이 다시 매수세로 전환하며 시장의 하방 압력을 완화하고 있습니다.\n- 고래들의 축적 움직임은 향후 가격 반등에 대한 기대감을 높이며 시장 참여자들에게 긍정적인 신호를 보내고 있습니다.\n- 기관 투자자 중심의 월가 자금이 고래들의 움직임을 따라 본격적으로 유입될지에 따라 시장의 다음 변동성이 결정될 전망입니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-25-23"
 }

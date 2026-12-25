@@ -14,7 +14,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 # ================= 설정 =================
 RSS_URLS = [
-    "[https://news.google.com/rss/search?q=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8+OR+%EC%95%94%ED%98%B8%ED%99%94%ED%8F%90+OR+%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&hl=ko&gl=KR&ceid=KR:ko](https://news.google.com/rss/search?q=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8+OR+%EC%95%94%ED%98%B8%ED%99%94%ED%8F%90+OR+%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&hl=ko&gl=KR&ceid=KR:ko)",
+    "https://news.google.com/rss/search?q=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8+OR+%EC%95%94%ED%98%B8%ED%99%94%ED%8F%90+OR+%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&hl=ko&gl=KR&ceid=KR:ko",
 ]
 LISTING_RSS_QUERY = "(업비트 OR 빗썸 OR 바이낸스) (상장 OR 거래지원)"
 
@@ -107,7 +107,7 @@ def get_working_models():
     if _CACHED_MODELS:
         return _CACHED_MODELS
 
-    list_url = f"[https://generativelanguage.googleapis.com/v1beta/models?key=](https://generativelanguage.googleapis.com/v1beta/models?key=){GEMINI_API_KEY}"
+    list_url = f"https://generativelanguage.googleapis.com/v1beta/models?key={GEMINI_API_KEY}"
     res = requests.get(list_url, timeout=20)
     res.raise_for_status()
     models = res.json().get("models", [])
@@ -147,7 +147,7 @@ def call_gemini(prompt, json_mode=False):
 
     last_err = None
     for model_name in get_working_models():
-        url = f"[https://generativelanguage.googleapis.com/v1beta/](https://generativelanguage.googleapis.com/v1beta/){model_name}:generateContent?key={GEMINI_API_KEY}"
+        url = f"https://generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={GEMINI_API_KEY}"
         for _ in range(2):  # 429 발생 시 1회 대기 후 재시도
             try:
                 res = requests.post(url, json=payload, timeout=45)
@@ -347,7 +347,7 @@ def upload_image_to_github(local_file_path, repo_path="images/coin_briefing.png"
     if not GITHUB_TOKEN or not GITHUB_REPOSITORY:
         raise RuntimeError("GITHUB_TOKEN 또는 GITHUB_REPOSITORY 환경변수가 없습니다.")
 
-    url = f"[https://api.github.com/repos/](https://api.github.com/repos/){GITHUB_REPOSITORY}/contents/{repo_path}"
+    url = f"https://api.github.com/repos/{GITHUB_REPOSITORY}/contents/{repo_path}"
     headers = {
         "Authorization": f"Bearer {GITHUB_TOKEN}",
         "Accept": "application/vnd.github+json",
@@ -375,7 +375,7 @@ def upload_image_to_github(local_file_path, repo_path="images/coin_briefing.png"
         break
 
     ts = int(time.time())
-    return f"[https://raw.githubusercontent.com/](https://raw.githubusercontent.com/){GITHUB_REPOSITORY}/main/{repo_path}?t={ts}"
+    return f"https://raw.githubusercontent.com/{GITHUB_REPOSITORY}/main/{repo_path}?t={ts}"
 
 
 def _post_telegram_with_retry(url, **kwargs):
@@ -398,7 +398,7 @@ def _post_telegram_with_retry(url, **kwargs):
 
 
 def send_telegram(message):
-    url = f"[https://api.telegram.org/bot](https://api.telegram.org/bot){TELEGRAM_TOKEN}/sendMessage"
+    url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage"
     payload = {
         "chat_id": CHAT_ID,
         "text": message,
@@ -409,7 +409,7 @@ def send_telegram(message):
 
 
 def send_telegram_photo(image_path, caption):
-    url = f"[https://api.telegram.org/bot](https://api.telegram.org/bot){TELEGRAM_TOKEN}/sendPhoto"
+    url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendPhoto"
     with open(image_path, "rb") as photo:
         photo_bytes = photo.read()
     _post_telegram_with_retry(
@@ -424,8 +424,8 @@ def send_threads_with_image(image_url, text, reply_text=None):
         print("⚠️ 스레드 토큰이 없어 스레드 업로드를 건너뜁니다.")
         return False
 
-    create_url = "[https://graph.threads.net/v1.0/me/threads](https://graph.threads.net/v1.0/me/threads)"
-    publish_url = "[https://graph.threads.net/v1.0/me/threads_publish](https://graph.threads.net/v1.0/me/threads_publish)"
+    create_url = "https://graph.threads.net/v1.0/me/threads"
+    publish_url = "https://graph.threads.net/v1.0/me/threads_publish"
 
     create_res = requests.post(
         create_url,
@@ -490,7 +490,7 @@ def send_threads_with_image(image_url, text, reply_text=None):
 def check_upbit_listings(state):
     """업비트 공식 마켓 API에서 신규 상장 코인 감지 (텔레그램 전용)"""
     try:
-        res = requests.get("[https://api.upbit.com/v1/market/all?isDetails=false](https://api.upbit.com/v1/market/all?isDetails=false)", timeout=20)
+        res = requests.get("https://api.upbit.com/v1/market/all?isDetails=false", timeout=20)
         res.raise_for_status()
         markets = res.json()
     except Exception as e:
@@ -513,7 +513,7 @@ def check_upbit_listings(state):
             f"<b>🚨 [업비트 신규 상장 감지]</b>\n\n"
             f"• 마켓: <b>{code}</b>\n"
             f"• 코인명: {kr_name} ({en_name})\n\n"
-            f"🔗 <a href='[https://upbit.com/exchange?code=CRIX.UPBIT](https://upbit.com/exchange?code=CRIX.UPBIT).{code}'>업비트 거래소 바로가기</a>\n"
+            f"🔗 <a href='https://upbit.com/exchange?code=CRIX.UPBIT.{code}'>업비트 거래소 바로가기</a>\n"
             f"{html.escape(DISCLAIMER_TEXT)}"
         )
         try:
@@ -527,7 +527,7 @@ def check_upbit_listings(state):
 def check_listing_news(state):
     """업비트/빗썸/바이낸스 상장 속보 뉴스 수집 (텔레그램 전용)"""
     sent_links = state["links"]
-    rss_url = f"[https://news.google.com/rss/search?q=](https://news.google.com/rss/search?q=){quote(LISTING_RSS_QUERY)}&hl=ko&gl=KR&ceid=KR:ko"
+    rss_url = f"https://news.google.com/rss/search?q={quote(LISTING_RSS_QUERY)}&hl=ko&gl=KR&ceid=KR:ko"
     feed = feedparser.parse(rss_url)
     count = 0
 

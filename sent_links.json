@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94NzR0TFNOQTg2b0h6WXAtb2RtN3NveEpIMjNJNUlMZ2pUcWNSSjAtaGtiNmxUM2RWeWJ6YXpGckVzWXVTVXRPWEVhbHkwTlNZcDFoVDlTT3FxSXRaLUpuX01zZkE?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWkhoODFFQkRuSjVvT3BSVkh4Q0pHeGpxQWlzc1hRMi1KbDRwTU9QQXZCeFdTV3VoOGtCV2EwRlN6NmRBSE0tN3E3S0V0RmM0dDcydjE3X0c2a0ZKMFpQTDRncUk1Qy1maTJjblFyQzZaUkJOZmlzTnJScG4xU293a9IBlAFBVV95cUxONThkWGNoMkZtOGh0eVlYcDBGVVRDTzA5cTRleDh6aXNGc1RhTVFkbXViczBZcVd0bF9nZUdSTVhhT1NDLUIwNDlvZ1hCci1jbURBdXpSOHhPZzA0ay1PZ1hHeUdLRDJNa0kzNlYxWDNMekFlM3dFbDJkVU9aX3hmTWlWU0hHVHlQS2wwM05HQVYxSFVn?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fWHViZy0wbVBPUURCWkwzZGJmYlRMTHdCd2pkVmJZT1hsRUoxWE02UkFfcFVzd0dkMDZDU3ZIUm9aR0FNVnhTX085bWlHZUE2YVFUMmw2WFRPcVZKX0J3SE9oVUdoYjRtSHfSAW5BVV95cUxNU2dkMnVUMVhDVFBwdGVGNzFpZWo3MWcxUlctb3E5a2ptOUw1am5rMy1vU2FoYzA4d3RabGhHclMzb3dxU2dMbnZxRG1ISzMydXhZa25reWpYbWhyTmc2R1kyMm5iRHN4ME5uOTZMdw?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnTVBweFFYS09vRjUtaWRqQVZURVdWR2luN09LR1pfbTBGQWZWakFRZ0JWODFqTUFHaXFUam1weGFGbEtJdHBidkR0N0l0NWxSM2Y5UXBYVUdzTlJyNTNacWJEaldqOFk?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRFBEVFV0SnppNFhYVXY4V1dBRlJKdzU0enpXMmhHRktIZHA1ekRQWFFhb3BuNFo4RktOWlVHQ0QxejVTNnZfYndQVnFDWFVIR2QyazhybldmWTN2VkdRVlNaZDdMeVotbVl1NUhRejNwSVdnU0RFMjhPMml5NHc1bdIBlAFBVV95cUxPMHVJbGNka2xyUzR5V3JMUnE1YTQwUTM2VXBXdDFQUWdveWhCNWttT1NjVzNweHlnX1VhS0pINVVvZlZIaGtabnpfaEM5NnNPS1YxVFF3ZlRhejJVVFZVdF8yT2c3c0I4bjQ5dmhtRW42aHlaZlhKNnN1TTFtS1pZZXp5c19PZ1VjSTlBSVA3VFQtdTJG?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtbEduQk1QQmZGaW1LRVhMVWY0RGFVaEszQ1JMbDgyQkRUU0tQTjlsRkhiOUZRaDctbjIxcWx2U2tiS0NsaDR4MUlYR1FGWDRkbDBtTWJCaDJKTW5FSFlTMDhYS0VvczJI0gFsQVVfeXFMT3JEQ19QTHBaWEJwWHhTN01iSXRpVGwza1poMDBodnU1anE5d0VlUVpYODVRSDItcTRjRlc4YnFnWFZqNVludEpDRlgxeGJTTDRxMUo1T2p5MHQ1alVndjJLSnVfbU5JMVpWUHpV?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJRGRJYnNMeGw0bWotVUxjT0FEODlqbUhrdTNGYmxoVWVvYnZCeWpyblQ1QkJNTm5GNG1oNWd3eFRRcGJDcXN6TDQ1OFJHeS15VVVJRU40UUZrLU9LVUl1YTlzdnlYa29lUzhuTGo0UjdzWUE?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PcmtGVFQyQUpLRU9lMDNGbXp5NXpVM05wb3VuNnBGcnFSX1Vqei1aSE9KVFg5cXY4LWlOWmlJbnlkYUtoc1YteFhzWjhqWUFrb2VVRDl6U2hMRUxwNWdwT05RaFVlVUJP?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oc1pEQndRU0wyQkkzYzgwal9fZmp5OUx1M1dubEg1d2NETG5IZ2hyY3BWTFF3T3o1VE9RcjB6U25yUWZTV3FIbHVRSXp5bWh5YXQzcGxR?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Zek9lLVBVOXFkUmpOMHVWamx0X2ctWlM2WW43MnVVYno4NzhnOWFuZGdIZ2ZrWmF6a0FERGV0RWJmLU9LTHFMY1FlOVlGV0NF?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Zek9lLVBVOXFkUmpOMHVWamx0X2ctWlM2WW43MnVVYno4NzhnOWFuZGdIZ2ZrWmF6a0FERGV0RWJmLU9LTHFMY1FlOVlGV0NF?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NTmZGT0llc1ZQaUxYcFl1a3FvRkJRaHh1V3R0dDc1c1RSYzY2MzRzUURBLVZfUDRwbkxuVU8wOG43cDM3Ui1kRWF1NXhMTVp5anZXaTdlS21ZZTI1QVQxeVljREJ0b01QUFA5eWdUeHBwdWwxRVBfeS1QMjc1ZjA?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tSmxFX2taM1RQSktYRVFuZ3BBU3U3NGU2WXJaUlRsU2gzU0FMQ19PdUZ6blptNVlOSTZpZzFmWG1lNlBNNm1mVHowaURETWNT?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CYUVJQkNwYzZZaWJUZVBBUGlaWXdoN2x5RUh5T2NRUklWRG5qY2d4UzM2YVIwVzBWT2xrblhnOXNkS0ZyZVQzLWdmcW5IVnVv?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1260,6 +1260,14 @@
     {
       "title": "비트코인, 2주 만에 5만달러 회복…글래스노드 \"추가 하락 가능성 배제 못 해\"",
       "summary": "- 비트코인 가격이 2주 만에 5만달러 선을 다시 회복하며 단기적인 반등세를 보이고 있습니다.\n- 시장 데이터 분석 업체 글래스노드는 현재의 반등에도 불구하고 추가적인 가격 조정이나 신저점 경신 가능성이 여전히 존재한다고 경고했습니다.\n- 투자자들은 기술적 반등 구간에서 시장의 불확실성이 해소되지 않은 만큼 신중한 대응과 리스크 관리가 필요한 시점입니다."
+    },
+    {
+      "title": "블룸버그 애널리스트, 비트코인 5만달러 반등에도 1만달러 하락 전망 유지",
+      "summary": "- 비트코인이 5만 달러선을 회복하며 반등세를 보이고 있음에도 불구하고, 블룸버그의 분석가는 여전히 1만 달러대로의 추가 하락 가능성을 경고했습니다.\n- 이번 분석은 단기적인 가격 상승을 일시적인 현상으로 보고 시장의 하방 압력이 해소되지 않았음을 시사합니다.\n- 투자자들은 현재의 반등을 추세 전환으로 속단하기보다 가격 변동성에 따른 잠재적 하락 위험에 유의해야 할 시점입니다."
+    },
+    {
+      "title": "가상자산 매집 기업들의 무한 매수 전략 한계와 생존 경쟁",
+      "summary": "- 비트코인을 대량 보유하며 공격적인 매수 전략을 펼치던 기업들이 자금 조달 부담과 수익성 악화로 인해 성장 동력을 잃고 있습니다.\n- 시장 변동성이 커지면서 무리한 차입을 통한 매집 방식이 기업 재무 구조에 위험 요소로 작용하며 생존을 위한 체질 개선이 요구됩니다.\n- 향후 가상자산 관련 기업들은 단순 보유 중심에서 벗어나 실질적인 수익 모델을 증명해야 하는 본격적인 옥석 가리기 구간에 진입할 전망입니다."
     }
   ],
   "last_briefing_slot": "2026-12-25-23"

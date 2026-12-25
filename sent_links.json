@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UTVgzcnQ0RGlpQXhPbHNfcmRncHNhN25MQkxMUkplTUpOV1EteEk5b3V3cFE5XzBQaDRFanZ1UGJ6SVNVQUNUb2w3RlVlMFJZYi1wclBQT3Q?oc=5",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tc211Um5MOWNBRUw3enJhWnMta09NenFWYWs0eS0wMkFEcmNlX091dHhJWG56WWM0SnBaNFp1V2pyOXlkd1M4NW9aMHBaa0d3NmJ4Sg?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kZTlBWUxxN2lhVWxpcGZnQ3hFekd5SzFoZktCQTg4VjFzYkw0QzRKM1ZsSERLOTM5RzFMUFo2Q2xRUXFnMlgzNDdOS0phYXlWc2NYYlBYQzdaRlB0WENxZ3Rkb2lWbndZR1lsaURGWGlLWFU?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaaDZQZmJmaDdCWGpXZjYwNEMxTHJmUTh4TUdQdXM3LUM4cmJubzJISlZIRHp2S2kwTXNkQmhXdVdDM09zMFh3aGdKRmR3NGJScEtLREVXMHJOaFRYT21DSzdyQkJFeVE?oc=5",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pbHhfLUhOS2pwcWVEY0V3eXNMamRObkctVktZUk5DZmVZb1JKbWhGZ29fakJ4T2IyNHdGcEdQSVZVSU05d1Q0bDUxTXFMWk9fbUxxUS13NnFHSjNfcWo2aTVGc2p1QXJjNDNidXk2WlNNNnVW?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iXzFUaEVSM2tHMjVHd1dERXhtMVpONEJNbVpHYlZwZ0g4WGp5dHFGU0RKOHFGMVFkRTZibXFtbC1QWHJHa1VqanVfNXY5anpJU3ViYUpiaHowWGpqVGp1Wmx6WXVaMHFBb0NyczhjbGlQUzQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DZXdaNUptQVV6OTRHdzFJLUpURGt3ZVpMZnVOZVQxSDBMSVBySEIycFJxQlFKTk9rbFd3bjNkSzg0bUpkTURKR254cE5GeTFI?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBnR1lWUE9iV2ZvdzAxUllqYmJmdHZPZHBEZFdGZ1d2QzdkaWxrSkNJcXhWcmR4Y21jM1RYQTFxMWxlSVEtUF9JWUVB?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeWloRVA5UWkyenFtZ2tEM0drMzFwUnlBc3IwVENoSDBHUnNhMVZhR19xeXdROUpneDBYNXkzaEZCc1luYTFQWmItdFhlSVZVbjEwZ1hNbFdWRjZMUHp6V1ZkbVhXNWl6Z0pmQ2dueWNWSTdvYVFlRVY4RTduN2o4N0hB?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZbDVDOW9FdkwzS1NKamVkOTlvQnp6RF9YSHo3dmN6RjJmZFc5TnIxaVMtci1Ja21udjNoWXA0NFZxdlJYOGlBTDdTWGZ0bHBGdFB6RWppM0JxSWJVZk90UW5DZmFjRVk?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZbDVDOW9FdkwzS1NKamVkOTlvQnp6RF9YSHo3dmN6RjJmZFc5TnIxaVMtci1Ja21udjNoWXA0NFZxdlJYOGlBTDdTWGZ0bHBGdFB6RWppM0JxSWJVZk90UW5DZmFjRVk?oc=5",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yM0RyTHFDZzBNTC1QZ1A5bzhiN2N0S3M5R1FaN3V5bDVLM0prNzJkbkpmazR1cFVDOE5DMjlUdEdlaG9GdFlIblllZlhyaWt1LUdkMEJFQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE93Nm51dWVVWk5GVkdnUktFaWNIVnJlczFEcmZqTzB1SmdFUHNXdXRHOGpTVUp4Tk16WjUtTzdqdkg5NGtQak9scVFiNjZ6TEFqWk9FU3hlOFRodTJRVXRXX25PZ1A5YW9rVmxLcEtGZUPSAXRBVV95cUxPX3VOaEFVUnRFTXFHbXFZXzhmc1hYRERzYkRkVllWWG5jMGVwNnBPYU1FSFluak1ZUHZ2cFJkVXByc1dNRXROMmUyZENBcnBSSUdwcVNxLUJHajRoNE5jVW5VTmhEMnI1OFE4YnFsZV9aQUh6ZA?oc=5",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wSmh6elpFOUdGOVlRZ0ZrWlE0TGR4Smp6SFBtMUdvYUpja0pDbjVrMWpOc2R2cmFzbE9xUExMb0VydHhRaEFHZjh2VFpNb0hDWklwaEg4X2duSnM1UlRWLUh3?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1300,6 +1300,14 @@
     {
       "title": "핀란드, 2027년부터 가상자산 세금 자동 신고 도입…취득가액 증명 책임 강화",
       "summary": "- 핀란드 국세청이 2027년 봄부터 가상자산 거래 내역을 세금 신고서에 자동 반영하는 시스템을 도입합니다.\n- 투자자가 취득가액을 정확히 증명하지 못하면 해당 자산의 취득 원가를 0유로로 간주하여 전체 매도액에 대해 높은 세금이 부과될 위험이 있습니다.\n- 투자자들은 향후 세금 폭탄을 피하기 위해 거래소 기록이나 매수 시점의 데이터를 체계적으로 보관하고 증빙 자료를 철저히 관리해야 합니다."
+    },
+    {
+      "title": "비트코인 5% 반등하며 산타 랠리 기대감 고조",
+      "summary": "- 비트코인이 최근 하락세를 멈추고 5%가량 반등하며 저점 통과 가능성이 제기되고 있습니다.\n- 시장에서는 연말 상승장인 산타 랠리에 대한 기대감이 다시 살아나며 투자 심리가 개선되는 모습입니다.\n- 가상자산 시장의 변동성이 완화되고 반등 흐름이 나타나면서 향후 가격 추이에 대한 관심이 집중되고 있습니다."
+    },
+    {
+      "title": "비트코인 5만 달러 재진입 눈앞, 거시경제 호재로 가상자산 시장 회복세",
+      "summary": "- 유가 하락으로 인한 인플레이션 우려 완화와 미국 기술주 반등이 가상자산 투자 심리를 개선하며 비트코인 가격 상승을 견인하고 있습니다.\n- 시장 내 위험 자산 선호 현상이 강해지면서 비트코인이 5만 달러 돌파를 시도하는 등 주요 가상자산 전반이 뚜렷한 회복세를 보이고 있습니다.\n- 거시경제 지표가 안정화 국면에 접어들면서 가상자산 시장의 변동성이 완화되고 투자자들의 유입이 다시 활발해질 것으로 전망됩니다."
     }
   ],
   "last_briefing_slot": "2026-12-25-23"

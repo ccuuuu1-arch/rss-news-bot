@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJWGF5WFlpM0ZXSjdTOEtDc0NOelpoYnpSeTZFVzFpTVBNVV9XVXZ1YUFoU20wbkxBS2hjZnZxUWFfbWJ3WkpLQjVEZTlHUEkxLVVhV3dhSDhnQ3dEaXdwV0hUdUxCUTNvaVAybA?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE95b1RRNXhMYlFDcDZjel9JRi1reW5QeE9td0htc3pYZzd2R3hEOHBiaVAtMDkxeWdaZU81TGFDYXRqZkRVTktGVGNqaGRhc3E3YUJfNGVBS1QxQlRNWmo4VmRZNkVFenE1OTBGNWlpOUJ2QVNHYUJzaGJWcmE3RVE?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEd2hPRmRmczNyd1Y4ZGxaMWpQdG5mMEQxSjR4a1JhWFZXRGJFWDA4SXM3bno2cTZlUTVLdEsyRW1lR0F0Q0N6NkxwMmJoeHNfLTJVVXIxUDUxZw?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaYVg0ZUNvVEhlVnhVZzZjUFV0aEdSUjl6OVplWktuaTExQ0tZeU5sTjNVd2RBMXhma3ZHSk4tXzdCZndrVWgxc0EzQWN4QjJqZTgwdTY5MnJuSVlTVlhoVg?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5Skw3eUI2T3JfeHpZN255d0tFRXp0TFhDVlV3eWxVUmF0SjhXbkpBVWs2TF90eElzZ2hYbE1JWGxUcnhtNjRldWo0YlNqNTF3OEJlbFFWN0jSAV5BVV95cUxNWTFGSEZBUUw5RXBPMnhjQjRSSlJWWkRfTzY0al93ZVdzWlhGTUt4dHdJR0d6ekhjT2ljWHdRb08zRVQzZFVlLXdreF82aVc2dzJwY2p1ZHhmTjFfZnln?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jcnI1TmUxc1U0c0xld3BFdWNUZWF1STdsaG5NM2VYVm05UHBLSVZJbHdzallwd01qYzA0NUxxNlNJSmxrVVA1T1RqTzczZDEzaVJobzlpSHVUZ3ZNN1RWNk5FajlicGpJNTZDSVR3RTZMSkE?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CYUVJQkNwYzZZaWJUZVBBUGlaWXdoN2x5RUh5T2NRUklWRG5qY2d4UzM2YVIwVzBWT2xrblhnOXNkS0ZyZVQzLWdmcW5IVnVv?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBfZ1R0MnBPbVVEbklDdlpPLWh4aTF0dm5PQlFqaEJ2a19ZRWI0YTdEUVk3TV92OW1FMHc0WEFjZ1BFMWhXS21zRFBVdGIzX05yWC1SX0hWU2xXcHVxRnM2Mzg0ZkN6Y1ByN1RWWm9USGJHZw?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Cb3BxVUpxcENuQkZGTVl5dVJZcnlWeWFwb2ttMno0Qnd5Y1VQNUN4Tm43S3pfZUIzZmo5cThJS1E1QkVpLV9tMkVpNF9Zc1Jx?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tbXVLRGd6czl2TDVNRnM4bml6VXJQaHczaUF0WlVKekxhR1hoOVNnYUpEbExyc0I0cm9Oc0RVcjY2MmlXTEo2UkxXVkREaWdj?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tbXVLRGd6czl2TDVNRnM4bml6VXJQaHczaUF0WlVKekxhR1hoOVNnYUpEbExyc0I0cm9Oc0RVcjY2MmlXTEo2UkxXVkREaWdj?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LUldONVdPdXliZ1dLTGpjVFdVclpjNlM2V2l4aEM3bnl4YkZqbHZ0cnEzWGNkaEhJOUNpM21KS0g4cWdIcF9MUGtTcGFza2xYVlBOdHA0NTkzYVNIMDkwMGgxUW9McGdz?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRk1raXRhejN2bmVWZnk1RnJMaklYbEpwV29MSDJWYmk5TEVYWU9OTVpNSVFqem95ZnFSR2RyWjYxX1FIUUV6TEpOZTNYMnJueEhqbDlSa2NBTkFJbkJfT3UzbU9EVHV5ZFNidGRwX0ltVG9PbXc2cXJVMEJPY0ZVN0JjT3ZXOFh0c1lZMURQai1iZllsN0lsb3dDYXg2elJqMTVsVkRBdkJxbjVlNEN6eHZrMGxxcEVLXzdMcw?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZVFGM20tSGhBeHkyVjR1cnNrSzZOU3BJakZVN3FPbmEyYjBTenpiekpmTzMzSW1mdFljb0NUV1YzenZLZkpndHkxaFhjV0s5SVJLVDdxbFltcVRndncyZHF2MUpTa0xKZm9zRjRWRUh3RXF4NUUzdDFDNzBobzRwVWNOUmRLUHdMT3ZyN1ZCNnkzd1l1QjUyRDRmX19xSWZrZVExbUpERG4wbUNuOVR5Z2NLYWxQZ1E0VnNFbFNQX04xS3d1U29Zag?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1276,6 +1276,14 @@
     {
       "title": "월가로 진출한 비트코인, 제도권 편입에 따른 탈중앙화 가치 시험대",
       "summary": "- 비트코인이 월가 등 전통 금융 시장에 본격적으로 유입되면서 기존 자산들과 유사한 금융 상품으로 편입되고 있습니다.\n- 기관 투자자의 참여가 확대되며 시장 규모는 커졌지만, 비트코인 본연의 핵심 가치인 탈중앙화 정신이 희석될 수 있다는 우려가 제기됩니다.\n- 제도권 편입은 비트코인의 대중화와 안정성을 높이는 계기가 되겠으나, 동시에 규제와 중앙 집중적 영향력이라는 새로운 과제에 직면하게 되었습니다."
+    },
+    {
+      "title": "토큰화 주간 브리핑: 미 증권거래위원회, 월가와 가상자산의 연결고리 강화",
+      "summary": "- 미국 증권거래위원회가 전통 금융기관의 자산 토큰화 참여를 가로막던 규제 장벽을 완화하며 제도권 금융과 가상자산의 융합이 가속화되고 있습니다.\n- 월가 대형 금융사들이 토큰화 시장에 진입함에 따라 실물 자산의 블록체인 기반 운용이 확대되면서 금융 인프라의 효율성이 크게 개선될 전망입니다.\n- 규제 당국의 태도 변화는 가상자산 시장의 제도적 신뢰도를 높여 기관 투자자들의 자본 유입을 촉진하는 핵심 동력으로 작용할 것입니다."
+    },
+    {
+      "title": "러시아 최대 은행 스베르방크, 모든 고객 대상 비트코인 거래 서비스 개시",
+      "summary": "- 러시아 최대 국영 은행인 스베르방크가 서방의 강력한 경제 제재 상황 속에서도 일반 고객들에게 비트코인 거래를 허용하며 가상자산 시장 진출을 본격화했습니다.\n- 이번 조치는 기존 금융 시스템에 대한 제재를 우회하거나 디지털 자산을 통한 자금 흐름을 확보하려는 러시아 금융권의 전략적 움직임으로 해석됩니다.\n- 글로벌 규제 환경이 악화되는 가운데 대형 금융기관의 가상자산 서비스 도입은 규제 리스크와 시장 확장성 사이에서 투자자들의 주의 깊은 관찰이 필요한 사안입니다."
     }
   ],
   "last_briefing_slot": "2026-12-25-23"

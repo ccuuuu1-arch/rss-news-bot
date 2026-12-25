@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxRHBDaGRLc2l5bWhOOEEtODNQNGtlbmd2OF9xcFhsWFhDR1JnWXF1Szg2RjJlbS1PT2lCbHV0ZU1NYkpNYldQVTdoUzZUWTM3ZkVIREtrMWlVZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zR2x5NDBiSGZxSndhalZJdk44dnV1ckZrdUhXcGhtVUZCUmE0NlhZbnR6bV92ZThzVHFCLWt6MU9wZGhPVDJNa2l6Y3JwQUdv?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZzE0SmdsdEVWTXo1SkJqbWQxeU1oc0RtN3hfLXR1dFNSOHF4QUN6NVItLTQyN25RMFYzQVpSYnZiLU5pS3NvenVZZmVKMUlhd0dWcmxhXzdNWmlnM0lFekdKWWpfUVRkQTVuNHlVb0Vkc0FoTzBpdXc5cnR5TFdzaQ?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLX1FCQW4wMEJESUloX1hSaHNaRWdob0Q2MFdESUxLMHA0QUU3WGhadm1TRXFPLTVlYWZwZGVVUlVUS0xrSmhyOFhnWnZ6SDhLa0F4WUxR?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVljczRSWG81cHhmcFkzSDdlZF9DOEQzbDdGZVRrSFpra0wzT2Fabk1RbEdLVnE5MjVXNnkzUWd4SURYTWZKMTA3ZGEzSzlIYTB5MDRUOU9NbzVLc1FzQmJLQmc0VTgxb0dkWnFfbm5LZmNKaEk2SkF4UTZfQVZPRA?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPM1daN3pJVVlzNWluMENFaXNiakZzUXhmeGtwdFg1azFfQmpDaXRTdzhSQ29hMGhEVE5BWFRvSUd4YXRaTVQ0R1IyMGZqaTJnR0c4NjZmYUg1M3FvRTFxUmptNGMwbEE?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ja2NqTVY2LTRLeW1pUlpybHVOU3dOVkVkNmdvUXV1MDBtS2lRLThwYm1NNHk5RlRvWVpmNkFVTm1FQ3RkVzlFVEc1VWdodl9mck9HdlJCbGJ0V2ZteV9V?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aMXo5cVNRcHNiS0JrNl83aTZOWXVodlhqeml6cHJPWjlhVkZyUnVnT0I2LVhkZTJzNk9QMFZiWlhYN2xyTG5NbzBTUnpSTU5VWGdHXzRfUTlLUVlMbThDd0tfTTFhcEU?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyakNBWEIwZlZhNGNEUWFwdHpsUF9yc0RxWnpxRUdid1RtTjBIT3RvcDhRWU1kdmtXZmNzd2VuUXFGMHZ1X1hfSUtyeG9ERkZlb1kxWDdTM09rUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBldmhUQkRRd3ZEZFFvWmczWURkSXZkdFZvd25BVVFJMHdHM1Z5U0I4WG11ODNDSzZtdW1FbTJSTklnMW9hOVpaTWxNcElaV3B4SUpUNEFEYkxOby10elBzVjJZR25iN1VaMG5kTzgxbG1yZHF5VmJletIBeEFVX3lxTE9XcWlzcGhvYkVVOE8zVm1iNndORGdmc3ZwMC1PdXVGSlhlVVNZWjMzT0dLWTBqZUVDTEpmR096RW5xTWx1SEVaa3gxV0VpN2J6X2xjVVVCZFJQLTdVX0JTdEc0Nm9td0dLVWVWNUpFZHRfUHpnN20xeA?oc=5"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBldmhUQkRRd3ZEZFFvWmczWURkSXZkdFZvd25BVVFJMHdHM1Z5U0I4WG11ODNDSzZtdW1FbTJSTklnMW9hOVpaTWxNcElaV3B4SUpUNEFEYkxOby10elBzVjJZR25iN1VaMG5kTzgxbG1yZHF5VmJletIBeEFVX3lxTE9XcWlzcGhvYkVVOE8zVm1iNndORGdmc3ZwMC1PdXVGSlhlVVNZWjMzT0dLWTBqZUVDTEpmR096RW5xTWx1SEVaa3gxV0VpN2J6X2xjVVVCZFJQLTdVX0JTdEc0Nm9td0dLVWVWNUpFZHRfUHpnN20xeA?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1paHFJc2JzREJNZ0E3ZVkwejhPR0I2eEl3RjZuTlhRYWNoejAxSEYySlNmVnRoc3FUcVhLcTZrSW1kMEhqLWY3SHhUSGFFM1B2?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pR3RxQmdwNTNPWEJIQ3c1WE15VlZpd0NSUll3VzdUR3NUWW95S0dDRW5HdTlsNlpUX1VCYm5JbzFhYU5rVTFMTzFHalRlazFE?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE85NzVMQ3ZFYi10U1dIdGRIcF9kR2xLTEZUSmNSTHlhS1pDcmhoNTNNaWp4SnFzc0JpOWFudV9DR3daTlF1NTF5RGRSaGdHUlNaUUo2SFR1dURZcEZ0OC02SkNXdUNwY083TjBzdWUtQXZteXh5Zk1KLQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1252,6 +1252,14 @@
     {
       "title": "국내 대학 및 기업 대상 가상자산 갈취한 '클롭' 랜섬웨어 조직원 국내 송환",
       "summary": "- 클롭 랜섬웨어를 이용해 국내 대학과 기업의 전산망을 공격하고 가상자산을 갈취한 외국인 조직원이 국내로 강제 송환되었습니다.\n- 이번 사건은 기업의 데이터 자산과 정보 보안이 재무적 리스크로 직결됨을 보여주며 사이버 보안 강화의 중요성을 시사합니다.\n- 랜섬웨어 범죄에 대한 국제 수사 공조가 강화됨에 따라 디지털 자산 보안 솔루션을 제공하는 관련 보안 기업들의 시장 주목도가 높아질 것으로 예상됩니다."
+    },
+    {
+      "title": "아서 헤이즈 \"비트코인, 내년 1분기 9만달러까지 반등\"",
+      "summary": "- 암호화폐 거래소 비트멕스의 공동 창업자 아서 헤이즈가 비트코인 가격이 내년 1분기 중 9만 달러까지 상승할 것으로 전망했습니다.\n- 시장 내 유동성 공급과 미국 연방준비제도의 통화 정책 변화가 비트코인 상승세를 뒷받침하는 핵심 동력이 될 것으로 분석했습니다.\n- 거시 경제 환경이 점차 개선됨에 따라 비트코인이 위험 자산으로서의 강한 반등 탄력을 받을 것이라는 기대감을 나타냈습니다."
+    },
+    {
+      "title": "주간 코인플릭스 26년 52주차 암호화폐 상승률 1위 스타크넷",
+      "summary": "- 26년 52주차 암호화폐 시장에서 스타크넷이 가장 높은 주간 상승률을 기록하며 투자자들의 주목을 받았습니다.\n- 이번 상승세는 스타크넷 생태계의 기술적 확장성이나 프로젝트에 대한 시장의 기대감이 반영된 결과로 풀이됩니다.\n- 투자자들은 특정 코인의 단기 급등세뿐만 아니라 레이어 2 솔루션 전반의 시장 흐름을 지속적으로 모니터링할 필요가 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-25-11"

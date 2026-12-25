@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jcWVMQV9vT1VDUTRZUnBTNVVNVk9IeFo5ZEd6clZOaVpPQ2hmX3BWaGFmRkppMXRiZVVERGZHSEdIdGlSemJVcC1URl9yMDZSRXJ0Tw?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMEtab0w3ZUNDS3NoNFpSSWRVS3FqRG5NZ05iejNWcHdkOEtvUGYtZzZwUHdKU1B4LWRReDFORjY0Mm5qczBHRjg3bU5yaTRlOVdMMlc0VVBrQm9BYzVkbl9WWXp4Y0pONkVJanVwLV9RaGR5YjdodTh4dGpzYzhKZNIBlAFBVV95cUxQNHBKV0E3OVhwVGhZMTItOXFJSjFEcWJqNUN4Z3lhYWVhWUgzbGRybUlHXzBOSEI5blc4UXBReElEMDBWS0hvZDJVZV9OVjhLSEJFdC1uZnlYMGwzZGJmRkc3dWVNUmllU2dhWEFVM1JPZDNpY2Yxc1AtVk9fY1JGVGU4ek9Ja3A3dF9lWDNIaDFoTExB?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE96THFNTkI0SWV6S3JfaW1jajd3U2ZqQlJ2YU1KdGZrbFBEQl8yWTRVckwxVkg1Qi15YnFsYW43V0dPbVc1YnB4QWJqSk1ISDc4UUhYcTJZakFTbHlQc3BqT3F4dENraEEtN0tPYjNZcy3SAXRBVV95cUxObGRFcjdfOW15QVkwZkdSZUM4by1Nd0VDWnkzUEttMHhIcl9xX1NEVkJfQmZpeEVfeE1GeVdENW9aNmxVN1FHd1BvYS1qeVRzMmZYR3pHQnREQzJCSFFJdGtnMDU5WEVRaW01eDd6aWppaGdhTQ?oc=5",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxV1pQVW9MTEN6Tks5ejdRZGFUSm9faGltazExTnV1UXVmS3JVemxpcVlGdVZTdG1fakRNTGRMdVowZUVHVl9rSGp3YmktNGI0cmRlR0pfQ016ME10SWdJREtUZi15WnJQaDUzc2I0c05QalVSUDQ3clZMMNIBgAFBVV95cUxNNXpuZzlJTEtnZUM1RGx1ZUEzTnJORDZFZG9iQnE2bWlMWENUNlIzUFkzZl8xLV9DRzFBano2a3h3eURpb3d6OElKb0hkQk9pZ1RzR1BJMzJYcDNWYUNsZFZSQ2o5b0p1R0ZQd1R5QmRlMGVWUzF6TXBZcEh2S0xLWg?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRFR2ZU4tN2U3c0QxTDc0VndaaWFnb21IV2I3OUxURk16T1F2NWZlREcyTGV4RDFBRk5BdE44dThFZ1hONlJwaUpmNUxxRDBqdHlEZkFsN1V6WFZOLUk5elFyNW40MmZ1NnJxU0NVZHBjUdIBdkFVX3lxTE9PdzVDVzlqWTlSbDAwd3B2TkotWEFmZWtFM1VRMGdxRDZuUnVrVkQ1TlZTTWJIeUM4NFdWa3FaMUZab3ZHTmt2Ym9xeVNNcEJUQm9LcEVCZGZkQW92eXc4LW5IN1hjcm50ZmZzQ2ozd3BvQ0ZaYWc?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcXhlc2hmWGVZaXYtaEEtMnRQcXhXX1FTd1VhNG5TWTZlQzA5WC04Mmo4ZUVEcWp5eXM4QmtZcHhlai1OS045bjh5VXZoRzl4cDdIdUk1bEEzQTJwQjZteVFPXzhqWmo0V0dBZHdEWTA5MHp6U216RVRmaHhtclh5TWJPeDFSY1p4SE40QVpR?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBveWx1YnRJdFA2OFhpN0dHVGRSX2xJMzRtbFd1d25DeFBYQi1EbTNHTEF2dF9tWXRwcUNCWU9DZ3ZxOW0ybjNreHRLbHRlWjhkWWJ1SWFqSUU4UQ?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8waVpVd3E5YjFxb3k5aVB3Q3R6U3p2VGUycjNnajk1ams5NXZTZHM2cXJUc3lkMDR5c0FrblRNMjdCQ01JZVJQZnNkdmNaM09GUngwYW1zVVhHZmVob0NYQXR1MzQ1NFVG?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxONU9WUTlGbV8yWDRLTEJ4dVRrWUR4S0NRVkdDaTBFbWw0SGhHczJycGhLUDNQenUzSWN1MlVGZVVhRHZ0a180enNaU01UdUtDQU9LdHlrREtwaU1wd3g1YlFKWktOVlVsaEtJVWc5UFJULTBfYmpGT2RKdW1lb1FwZFBBTU45QnhxSHFOWUlxTWpyTGhOdzQyVW1KUGZOU28tb01SVXhyTDl5bXpZLUNwbFlTR3k0UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4QXh6eDlEcy16MGFSdW1zak02T2YtbGduemVSdGdiRWV0d29lNi1Za08tZk12M2VzaW8yWkZrV1dWeWZQTlFHekZVcG5rY3RyTVZuN3hxMEstY1FVMkZHZ2VUNzJSeDQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4QXh6eDlEcy16MGFSdW1zak02T2YtbGduemVSdGdiRWV0d29lNi1Za08tZk12M2VzaW8yWkZrV1dWeWZQTlFHekZVcG5rY3RyTVZuN3hxMEstY1FVMkZHZ2VUNzJSeDQ?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qaDdqVTQwc1JCR0dFUVJyY2o3R1RMVzFGa20weU1HQlpXY1U0czhxR1EtbjRaZGNLV3ZfNWxsdWU0QUVRa1BLLW8ya1NQcGdxZHpTclZyQ29JTkZFVjBFckxBREc4N09vZVoyVE5lbWNqeEUwd2tBVw?oc=5",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0bVZBT3k0Vl8wbWdVSW1aQWlNSTZiMmNKSFNxUE53VVpqRXBPZWVhN0JGQVVST2NPU2dNTmdRZGVZVWFoQWRpZmdWazJqajVzd0tNZQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNldNaW1nTFVVOFRDS2xhaVpnYlJ4eHVtSzRocUlTUEdnOW1fU2I1TF9jVExpS0xrUkhGeGtZT2lWbGlFcVZKNDVTMG9wWkpVeVViNXJ1VEdVTFFrLWtYZENkZGhzMU8zaVlpcFBOWnQ0LXRfVXVnWGl6REdDRGdNOA?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1244,6 +1244,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인 요구하며 7년간 도피한 국제 사기범, 공조 수사로 국내 송환",
+      "summary": "- 가상자산 관련 범죄 수익을 노리고 피해자를 감금한 뒤 비트코인을 요구했던 피의자가 7년 만에 해외에서 검거되어 국내로 송환되었습니다.\n- 이번 사건은 국제 공조 수사의 성과를 보여주며, 가상자산을 악용한 범죄에 대해 사법 당국이 끝까지 추적한다는 강력한 경고 메시지를 시장에 던졌습니다.\n- 가상자산 관련 불법 행위에 대한 단속과 규제가 강화되는 추세이므로, 투자자는 관련 법적 리스크를 인지하고 거래소나 투자 대상의 신뢰성을 철저히 검증해야 합니다."
+    },
+    {
+      "title": "비트코인 2주 만에 5만 달러 재돌파하며 산타랠리 기대감 고조",
+      "summary": "- 비트코인 가격이 투자 심리 개선에 힘입어 2주 만에 5만 달러 선을 회복하며 연말 상승장인 산타랠리에 대한 기대감이 커지고 있습니다.\n- 이번 반등은 시장 전반의 위험 자산 선호 심리가 강화되는 가운데 주요 암호화폐에 대한 매수세가 유입되면서 나타난 결과로 풀이됩니다.\n- 투자자들은 이번 회복세가 지속적인 상승 추세로 이어질지, 혹은 일시적인 기술적 반등에 그칠지 여부를 주시하며 시장의 변동성에 대비하고 있습니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-25-20"
 }

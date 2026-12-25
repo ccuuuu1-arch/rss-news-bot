@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBURUFyNVJwLWlzbmpVdG1MMHQ0bV94R1JvTUh1aW8tQ3gzVlR0WWx5VGs5NVQ0WDVNN1lMdTIwanpYRHYtWE1QZTF3bFVScjR3a3ZaQ3NVSGQwdkHSAWBBVV95cUxQcTRHc1BsUEx2T3JiaTVIWl9UaWU0QXpMbWxHUHBZa1YxR2cwZWY4dkw1eWRtRGNWeFB2MElYa2pFUlZNNDdFTWtaYUQtTGZNNm14amxhazhxbFJEQW9SOE4?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE82eXhMZXVhejB3TXhSSVV6NGtDM3hGOW9RY2ZPNVdLNzlMTXd2MFZDV19kZ2JPcXZFT2I2R25xVDVWRENzdkpxZFdxVm5fNk03Q2p2LUN6WkctajdxXy0wekR1RVJFeGhTQnEyWElyWXJFeEU?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LRzhUUDVaUWVLR0NBcU9vZnBGczc0X04xVzRFZklZV0FFMzhKbEYtbHZOdDFkZkZuUHU4TzJnSFR2WkNpSmdhSjM1MXdZQU1lakVfMXRHNEVqeDlzTmszeWVaMllZR3l3OFRzeHpQWmFyNjVZTmfSAWZBVV95cUxOVlQxVG9YTUZoWFE0b21YTmlmSXd6LVZHUENTWUx4azhQd3FWZERRRkpzSFRrTzlMbC0yeTBOWmdlRnBQSGRneVRBTWlFd1hMM2RIQ2VfVHNuVnNIUi1OWkJzM0pqd1E?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxRHBDaGRLc2l5bWhOOEEtODNQNGtlbmd2OF9xcFhsWFhDR1JnWXF1Szg2RjJlbS1PT2lCbHV0ZU1NYkpNYldQVTdoUzZUWTM3ZkVIREtrMWlVZw?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zR2x5NDBiSGZxSndhalZJdk44dnV1ckZrdUhXcGhtVUZCUmE0NlhZbnR6bV92ZThzVHFCLWt6MU9wZGhPVDJNa2l6Y3JwQUdv?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZzE0SmdsdEVWTXo1SkJqbWQxeU1oc0RtN3hfLXR1dFNSOHF4QUN6NVItLTQyN25RMFYzQVpSYnZiLU5pS3NvenVZZmVKMUlhd0dWcmxhXzdNWmlnM0lFekdKWWpfUVRkQTVuNHlVb0Vkc0FoTzBpdXc5cnR5TFdzaQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUUZQd205OUFPSmExVDZvRXQ4NXc4Z21XbVo3cE5PajRSZEZseGxfWWw5a2psMVlQNUFPcnFjbUtEVkM0cnp3SkJ3eXpFYjNHUEhMLXBsdHp2SjZha25KSFFfanRaRGh3Rm00T2pleW8yRHlLYkpEVmZPZC1XWm5pY0dQQW4?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QR28xbzZZaC1SenJpODZfZFlaZmFQc0FsYlM5UFV5VXY4RjZyNmdGRG9ya0p6T3JjZmlYejQ2NTFTVGljZnVJWnpnWG9TQVVGMDJjczFlSmlvczNYTS1IdkVQNENyejRXSy1SVllfejE4R3VyZWc?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOGVGQjduQkJSbjlTbUFmUGRBUWs0YThXOEJOQmI4YWR4dTZudHdtWmI0NmE4Mng0SFFETW45cjludjdBRWlRNjF5ck1zOElZQ1FrQlUyNnJZWDE1dXYzNmw5QkJ4SnFWY2hKdlV4YVdOUHREOHUzakRmWVZNREVvNdIBlAFBVV95cUxNNkFFczliOFNsQk9jUkNLTmZSZkVNY0RrV2w5cGRSWWJPUzlGei1kVXUzd2dxRHRNcXcyZ1h0MmpHMU8tX3pBWld6ckFTenVqbThoOEtMQW9NRnJEbW5hN0RXNjNNM3V5SEVzTUdMN2p3U1JWZmFNenhUdWNiMExsXzdScndlZVJ3NHktb3Fsd1lldWVy?oc=5",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ja2NqTVY2LTRLeW1pUlpybHVOU3dOVkVkNmdvUXV1MDBtS2lRLThwYm1NNHk5RlRvWVpmNkFVTm1FQ3RkVzlFVEc1VWdodl9mck9HdlJCbGJ0V2ZteV9V?oc=5"
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ja2NqTVY2LTRLeW1pUlpybHVOU3dOVkVkNmdvUXV1MDBtS2lRLThwYm1NNHk5RlRvWVpmNkFVTm1FQ3RkVzlFVEc1VWdodl9mck9HdlJCbGJ0V2ZteV9V?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aMXo5cVNRcHNiS0JrNl83aTZOWXVodlhqeml6cHJPWjlhVkZyUnVnT0I2LVhkZTJzNk9QMFZiWlhYN2xyTG5NbzBTUnpSTU5VWGdHXzRfUTlLUVlMbThDd0tfTTFhcEU?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyakNBWEIwZlZhNGNEUWFwdHpsUF9yc0RxWnpxRUdid1RtTjBIT3RvcDhRWU1kdmtXZmNzd2VuUXFGMHZ1X1hfSUtyeG9ERkZlb1kxWDdTM09rUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBldmhUQkRRd3ZEZFFvWmczWURkSXZkdFZvd25BVVFJMHdHM1Z5U0I4WG11ODNDSzZtdW1FbTJSTklnMW9hOVpaTWxNcElaV3B4SUpUNEFEYkxOby10elBzVjJZR25iN1VaMG5kTzgxbG1yZHF5VmJletIBeEFVX3lxTE9XcWlzcGhvYkVVOE8zVm1iNndORGdmc3ZwMC1PdXVGSlhlVVNZWjMzT0dLWTBqZUVDTEpmR096RW5xTWx1SEVaa3gxV0VpN2J6X2xjVVVCZFJQLTdVX0JTdEc0Nm9td0dLVWVWNUpFZHRfUHpnN20xeA?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1244,6 +1244,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "반토막 난 비트코인, 과세 도입 전 매도해야 할까",
+      "summary": "- 가상자산 과세 시행이 다가오면서 절세 전략을 위한 손절매 고민이 늘고 있으나 무조건적인 매도는 신중해야 합니다.\n- 비트코인 등 주요 자산의 향후 시장 전망과 본인의 투자 목적 및 기간을 재점검하여 매도 여부를 결정할 필요가 있습니다.\n- 세금 부과 자체가 투자 결정의 절대적 기준이 되어서는 안 되며 포트폴리오의 장기적 가치를 최우선으로 고려해야 합니다."
+    },
+    {
+      "title": "국내 대학 및 기업 대상 가상자산 갈취한 '클롭' 랜섬웨어 조직원 국내 송환",
+      "summary": "- 클롭 랜섬웨어를 이용해 국내 대학과 기업의 전산망을 공격하고 가상자산을 갈취한 외국인 조직원이 국내로 강제 송환되었습니다.\n- 이번 사건은 기업의 데이터 자산과 정보 보안이 재무적 리스크로 직결됨을 보여주며 사이버 보안 강화의 중요성을 시사합니다.\n- 랜섬웨어 범죄에 대한 국제 수사 공조가 강화됨에 따라 디지털 자산 보안 솔루션을 제공하는 관련 보안 기업들의 시장 주목도가 높아질 것으로 예상됩니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-25-11"
 }

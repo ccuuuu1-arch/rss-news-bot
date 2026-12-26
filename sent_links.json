@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ELVpydVJiT2J0dS13M1hNZlZ5YTdfT0Y0UUVQRk9PNGgyRzU3U18wTENnN3pwMUplV1F3WldqT1llS2psTFZfQmsyb1paclpZYlk1SFRMMko1LWpvOG9SRHBtaFk4MldnZy1qdQ?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtNEVHY1lka3RsWVBDMmNwcnNWNVk5eGY5NnJXM1BxcmN5ckhnOGt5bW1kSkRpLThtMXdfOWp2NnhtT3EzMVBtNlBuSVFxVXRKZ20yamI4QnAwam5EZGROdkdaTHd3aU9pNU5fcEctOXE?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR3NYNE1zSFczVFR5N280N2lWUm5CclllclNyLW8za25mdHFISXR5VFVLemJzRTk2dWJxWDVKbWhaejFoeEhHSVQyUDRHVF9HdDhlWnBHcnk4VlhNSXBmaE9vNmRSVHp0MS1iTEE4VXJzcU5QdXd5NXdmODNmMjkwZWZkWnQ?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTVG5FUlZSSkM1WHVyOWRjUEFYbFM0dHc5aHQ0UElyazNJak45d2RraEZCejBrdXBaU29CXy1qTlMzZWQtMFR4aUw0SUs0X2pCcm1iOWJ4VGIzZVhNaXhkRzI1RGd2XzA0MmQza3JmbUbSAXRBVV95cUxPVkNhRlRTMlpJQWRpcUhJSUFfLTF3bVltTkRJWHNWZHZ4U25RUUNQN0RxdUtCR1dLaUxSUlhQRHRVa3JndXIyZjVUdVY0dDNTT1VnT3ZhdTRNUGNDR1AzTDZFSlVnbGI5MEh1azdMa3o3M3dYdw?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VTHh1X25sOGU0el9ERFY0anpJcEhQZVB0RjhFWGxjclYwWWNPMEVQb25KWXRHaWxqYTRfVEFQa3BjWkhuQ1ZMQmlydWNRQjJ5?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52Nm01WEVuYm9OcW5ITUdIenNnLWFsTjJHRGs5MmVYV1RRYVpVWW0wdGh1QktJakVPXzE2YkJpQnZjRmJqb3NOSXJkc29ETjNDTEliRldvd0lwQQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1yYXRxaGRzU1BHSTdGeTA3VkJWbkhWX1pOaWlqN1puMUxZZDlhd1ZSUFdRVW5FUmx2Z0lfNzNGZm52X0Z0RWdpdGJuNzAwUEVrd2NhYTllNVhCMGdZZXlPVHdJSnVSWUhTeEJkVVZHejJHdw?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TX2N3NG5VWmhSbWVDSDB2YVc1aDZ0eVpZSzlmVlo3d3N0bFdLUXhLbFFkeXpPUWxCXzNUN3F5eHdjcTU5WHpPdmE3Mks3Q3czRnc?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mMlFaaExwdnhvSjRHc29ESU9CclZWc29EU0NxSXF5eHhXVWlQbGVGTEtYNHZlbVBveXhEa3lra200eFpGRGU2RzdjcU80YmJzRXZYcjFLTWpobmhtd3JHa1JPNlFWVEE?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbnFQVEpHUzFmU25KUEVLaGt4bEE4UUNVcXpuV3h5LVRrQXhiX0VsOV93VG1HUnhJQ2w1ZmMxNnhJaFZaUUxNcWtkeFR6QTlSZGpjMnJZSE84aWlKMGxBaDZRMnpBVmhmaU81VjJvOXlXaEZOc3FXNEZMakRNSXJIal82Q1pMNE1aeVJFZg?oc=5"
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbnFQVEpHUzFmU25KUEVLaGt4bEE4UUNVcXpuV3h5LVRrQXhiX0VsOV93VG1HUnhJQ2w1ZmMxNnhJaFZaUUxNcWtkeFR6QTlSZGpjMnJZSE84aWlKMGxBaDZRMnpBVmhmaU81VjJvOXlXaEZOc3FXNEZMakRNSXJIal82Q1pMNE1aeVJFZg?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNnZzT0tTM0xST3BVblluSzlsYXhxa19vMW5UbFFpd2VwVFRvekF4VXVxZWJBUkFGY3ZvdURtaHNEZmRjNnMtcFRJM1FnQnVEVDJNOHhpTUVFM25kS1ZiXw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oQmFNandoS2tMaHVuV3VoWnN6YWp4OEI4OGltZFdVdUtmWXdlV3gwSVBDVGVpcV9VQ2hocWFKemJkVVVibWpNMFcydzV0THRieXJuVV96ZEY2cUVBRlRjME9LUF9zRFk?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE44dC1zNXVXUm5tS0ZFNkxBQlowc3N1WmtNelRsTzE4RGl3dEc2RklEOWJmMVExU1NIaU9lcng2TFJob3pzNUVvZndn?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1260,6 +1260,14 @@
     {
       "title": "마틴 슈크렐리의 비트코인 발언과 정보 검증의 중요성",
       "summary": "- 과거 논란의 중심이었던 마틴 슈크렐리가 특정 비트코인 관련 주장을 펼쳤으나, 시장과 투자자들은 이를 신속하게 교차 검증하며 루머의 실체를 파악했다.\n- 검증 가능한 정보가 넘쳐나는 시장 환경에서 출처 불분명한 소문은 단기간에 시장 변동성을 일으킬 수 있지만, 결국 사실관계 확인을 통해 신뢰도가 즉각 판가름난다.\n- 투자자는 인플루언서나 유명인의 자극적인 발언에 맹목적으로 반응하기보다, 데이터와 기술적 근거를 바탕으로 5분 내외의 시간이라도 직접 팩트체크를 수행하는 습관이 필수적이다."
+    },
+    {
+      "title": "비트코인 무기한 선물 펀딩비 하락세, 시장 심리 위축",
+      "summary": "- 주요 거래소의 비트코인 무기한 선물 펀딩비가 0.005% 미만으로 떨어지며 약세 구간에 진입했습니다.\n- 펀딩비 감소는 파생상품 시장에서 매수세가 약화되고 있음을 의미하며 투자자들의 심리가 관망세로 돌아섰음을 나타냅니다.\n- 단기적으로 레버리지 투자 수요가 줄어들면서 시장의 변동성과 상승 동력이 다소 제한될 가능성이 있습니다."
+    },
+    {
+      "title": "비트코인 15만 달러 시대 열릴까? AI가 제시한 강세장 시나리오",
+      "summary": "- 인공지능 분석 모델이 비트코인의 잠재적 상승 가능성을 언급하며 15만 달러 도달 시나리오를 제시했습니다.\n- 시장 내 긍정적인 기술적 지표와 데이터 분석 결과가 비트코인의 추가 상승 동력이 될 것으로 기대됩니다.\n- 투자자들은 AI 예측 모델의 변동성 위험을 고려하면서 향후 시장 흐름에 따른 대응 전략을 점검할 필요가 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-26-23"

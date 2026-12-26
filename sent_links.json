@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91d1pkLWVFWnpzay1GdEdhZ0VELWFOTUJHQXVYZEZ6cjZjX0hfeUxhRUVaZkRyMTBpTDlPT0RxZG01d3l5d29RRDlBNHROVnlJTmpSVXNnZHJYLVnSAWBBVV95cUxQQ2JsMWJFWXI1MHBmaFFhbGF5WWJXQ0ExTkwtLUVGOF8wUzUzVFRCNXVxMnQyTjVCN1FoSUtOeEx3eXVybjVCZXlZQ1dVMXA1LWNjUVhhdEV5UTZSbmhZbGI?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjeUJWdXRveXRlaDVJOUFKd2ZHNUpqc3ZMUGh0eE9zQXJPYl9tZ3hjaUZOUkF4M2J0Vk9GOUhkSVI1R1RZdC1OblFHczNXZmcwdlRubnR3bWpNZw?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFA3UHNPYXowMGpXTWRHbzgxR2hlRTN3MkFKUmc1UXVmZlFMajQyeUUwdlJQenVoMTR1RjdnYWRUd3RXRzZORmZwZ3ZyOGcxU0lfSkpoOWpuSkJDSXlYdWsxdlpwUm4wVHRfLWdfUktBMkNzQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZT1dXa3RXV1g0T0V4a2VjWE56QWJQb3JUQWpSR1ZWcURYVTAtQ3R5VXY5b3ZnRkNsYmlNQV9qbmg2Nkg1NnRELXZ0OUxPcXBz?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wYUlmc1ZqMHgwMW5hRTVTdGU1QXhkZGg2NGN4TDFsTGdZV3lxWnFBN2MxTGJnekJvU0dmcV9zenZOajhZOVJzcUVOSDZvM3d6?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fTVVIVXJCbkhnOEdHR2VodkxPdy15MVpFaEJwNzktSGo1QlNPWV85N1ZYd0owU1E4dG54c1JTdERqRmNXTlhwR09jVWFLRklXSEdnc3NWR0w?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OdS0tTkRDT2JGcGwwUklzeDRpa25TSUFQV0tjTE5XTTgxVE5TUDNuZUk3U0NBX3B2aC1tOEExMjZfRlpETTdWQUJYTzl0ck9fZnc?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JUWI5dWo2bVhIYVJHSmZzSktBZ3EyZDl3WHFTTTh1dFc5dFR4RHMyeXZDbTdSZnNDUGF5alFza3UyTTMxOVZJMk4zeVlmMzh3Z05EZTREV2zSAV5BVV95cUxPQk5tSi1oV2ZQalhwbmJaeDg3QktNRzA5eFhiMXN4VnprR2lOd19DbTI3VlNZYTFLLWlLbGhRMDB2UkFybWZFMDNMUU0yaWZvRUdYanl3aVQwWXhIeXdB?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzdWY0WnlEUElwSkR5NHZNRXU2Q3h4eF85Y2RvT2ZTT0ZONkI5VkdRTklxdnNCTkdCX05YcWYtc1R0QThlaG9lcWdVQmVTODhGVi1EcUlaQWlpNHfSAWBBVV95cUxPSWFrU2VzNVQ5ZWdFZGgxMm54Qmpod3FiZHhYWGpjN2VUWHEyR2RJZ3lKQWF3XzZya092czd4RWhoTXktNzFJSkVmMVNxSWhjbFhwQ201VFlPemEtTEtLMmU?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TZndnQUhWaXc4cHZlc0ROdjREamNWNnNOMllid2ZMU2p5bmozQ0VsSVhqMmVjODQzWTVmTXBIT084TUg4NDV0N3c3d1dmTFdfMGfSAVNBVV95cUxOWG9iSkFmNjhtcHFzZzg5Zzl5X1VHMVcyTjExQ1RQV1o0alNfMlRUWEdNTzI2UFU1ZFdoQWRkUElteFF4MktUN1R6SHBzTWFhUEZSaw?oc=5"
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TZndnQUhWaXc4cHZlc0ROdjREamNWNnNOMllid2ZMU2p5bmozQ0VsSVhqMmVjODQzWTVmTXBIT084TUg4NDV0N3c3d1dmTFdfMGfSAVNBVV95cUxOWG9iSkFmNjhtcHFzZzg5Zzl5X1VHMVcyTjExQ1RQV1o0alNfMlRUWEdNTzI2UFU1ZFdoQWRkUElteFF4MktUN1R6SHBzTWFhUEZSaw?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxRHBDaGRLc2l5bWhOOEEtODNQNGtlbmd2OF9xcFhsWFhDR1JnWXF1Szg2RjJlbS1PT2lCbHV0ZU1NYkpNYldQVTdoUzZUWTM3ZkVIREtrMWlVZw?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtakNmNWgzOGxWRXZETUE2UW04YWstX3M1OTNDODktRHZVTGl0eEZBX3BUNnc0T1VXanVYMmpQZVB0cUhtY2t3NkI2STAwZ3dTanJYeFZ6U3UzSF9XczhxQmhlTG5UOFl0VDlZR2tWRXnSAXRBVV95cUxPWDBXYVFqODJaQTNibmQ2Z0NiR19SeERqX3pLN0VKRERoUHVFWDJpTjRiUDhwSkRiYVNBUzVwbXZDaE40R0FrUVB6N2hDeWkzUWotM0pUR25oaEU5VU5LWk53d0ViTHFnYndLbXFaOGJBUzNyOQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV01vWWpLN0pCY2pVUkM0bXVlLXFjUlNBYVR1YmxNSnNSY0ZCc1doV096SncxazRfdkJTSXZzR2Q3bm5UNVlGWks4T3RqZFZsZFZXZzdmZE9UMDFtYVFHaGxLT3dJbFF0dzVDbUJGend6M2hzUXhfOENBZTE4U0lXXw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1244,6 +1244,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트맥스, 보유 비트코인 전량 매각 및 주가 상승과 사업 모델 한계 노출",
+      "summary": "- 비트맥스가 보유하고 있던 비트코인을 전량 매각함에 따라 현금 유동성 확보 기대감으로 주가가 단기 급등했다.\n- 이번 매각은 시장 상황에 따른 자산 재편의 성격이 강하지만, 기업이 추진해온 기존 디지털 자산 거래 모델의 구조적 한계를 시장에 재확인시켰다.\n- 투자자들은 비트맥스의 수익성 개선 여부와 향후 비즈니스 전략 수정이 기업 가치에 미칠 중장기적 영향을 신중히 지켜봐야 한다."
+    },
+    {
+      "title": "비트코인, 우리는 무엇을 믿어 왔는가…암호에서 책임으로",
+      "summary": "- 비트코인의 가치는 단순한 기술적 암호화를 넘어 발행 주체의 부재와 탈중앙화된 신뢰 시스템에 기반하고 있습니다.\n- 자산의 안전성을 보장하기 위해 개인의 자기 주도적 관리와 책임 있는 금융 행동이 필수적으로 요구되는 시점입니다.\n- 제도권 진입과 함께 비트코인이 투기적 수단을 넘어 가치 저장 수단으로 자리 잡기 위해서는 신뢰를 뒷받침할 구조적 책임감이 중요합니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-26-11"
 }

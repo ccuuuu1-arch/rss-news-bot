@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54ZVlndXRheWZZRi16MjRUUTl1NFhGV0lRY2VEWlVraVdwUWNIOHRZVFRGcUt3VnlqcTlKd2xyeTVSQ0hXSDBUOGJLZnczTGRv?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4TFNoQVJ3dmY3Wktwc0pPZzhUcmxhY0hRMjMxTmgzTEZRanVBVndPUmVTTU0yNE9TdmNReThLZlBCcXlHRGUwaFh6Zl82YnBYTDFqVWlydVM4VWZteDM3QQ?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wbFhjd2FScEpVWmpiOGVZMmRvV1pkd09WNkF6YU5xbmE3V3Y3dmJZRTNSQzRGUFdxVmV5eVpmYVlqNVROdzRBYTd0VEp5Zlo2V0NLQUtTZnFMXzJHcG1OajRieUI0SXhEREZ2emNTN2p4MlBx?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKcFNlOTNKVmNINXJ3clhGWVk4dG5ab1lrVVZiLUk0Q0ZpWHBtNWxLSEhteXJiamprZE4zYm9LcGN5Z3dOSjh5Zm5Dc2RYdEtQbUxIRmdB?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JREpwR2pPN21SU1kwQnZOcmo4XzhMTUk4WXAyazlKRkYxc1c3M1V2VWtOejluMmNVWlZldEp0Z3VTdVo4Z1BqN2hoMUY4M0pKWGoxY0JUZl9rX2pWN1pRbDJIcUtKdWJ1bF8zbXRpaTPSAXRBVV95cUxObkRTb0YwT1VxREVneUJLVm1zVXI3QjNvYWRzR2xXN2gtV0ZFTE9tbTg1ZGk0NXVWZHBtUUt1clNnRzF6elFDOG96VzhFSFhmV3Uxa1N6V3JXTl9GSXdIanF4TC1uUjBCNE9oaGR3OXpzdzVGZg?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqQzVIWXNGNTVBRFpmMjh2UTRFN2R1ZnZlZWdjcm5jcVMzaTFFbFFxSHptZDlwenZtWTFETTQxQkZhcGpkOGE4bGFLX0kyTXJ6ckhFbVNIbUxickZRQ3YzT1pETFN2bnc?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTFAtbmd2czlvVWhlaUhDUjU4S0xHX0J2d1RPSXBOZWhsY19oNW5FTnA0d3REcE51LUV3NmRlS0pUU1JVN242NlFxT2xYMnRMTV9GUGstQnQ2NmtnTGJsLS13S19rTWgzVURxMERwSFJzcWJEQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wYUlmc1ZqMHgwMW5hRTVTdGU1QXhkZGg2NGN4TDFsTGdZV3lxWnFBN2MxTGJnekJvU0dmcV9zenZOajhZOVJzcUVOSDZvM3d6?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ING11U3FNY21uYnRCZ3U2Q2tsUVBtdWdmV0t2WmFUR3pVdFJDSndMS3V1dTRUcC1mMHJ1WnRvLUVKUzdkZFQ5RjhKZnBidFFNbFl1MEpYLTFiUjV1Y0twRm5kc2taZVcx?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZWk94SkNRczZjbUpuUm5NVlRxSWVheFZfSFUzb1NVSTBjajAzaUgzbWN3ckRKNDlPTTRUT2gyYkdoQWtCWENvUTNpbFhYY2VPNnV5bGtLZnZyMWZtb3FVbURsaE1wMnczTUhMbVdZUlF6UQ?oc=5"
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZWk94SkNRczZjbUpuUm5NVlRxSWVheFZfSFUzb1NVSTBjajAzaUgzbWN3ckRKNDlPTTRUT2gyYkdoQWtCWENvUTNpbFhYY2VPNnV5bGtLZnZyMWZtb3FVbURsaE1wMnczTUhMbVdZUlF6UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE56djVVdFo5aENRU1J6WndLYzBZSmFNRmxILUo4RE0tTnc1UlgwQzA5LWN2eVVKaWFxemVYRmhmQjFRVGR6OVpEalRkYXFZNkpsT2EtMXBTVUVtUDZ5dmtjdHZYVTc5a041Mnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBOHdHeklibzd6NlNwZ0JsMUlIYkVHeVktMWpjdGxJWjQ4aU1fejdZcVBxNE5YTFIwRkJ5WGxwemlpV2h2Zk94X213WDdjMkpaN0JwV3pSa1o3S3N1MTVlZXNRWFZPc1U?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lM2RRYWZBRWlQcUZvTmJVNXByZ0xpcElVRFJCaTNvWnJjbTF6RHo0V1dHWFlqM2JKZEw0SHhRV0wtWWZEcmVBbjB0NTlZMzZ5c09CSzRrTjdSZ1VMd3ptcHI2TmxqV19RdWdIampYc9IBc0FVX3lxTE11UmNkUjc1eDM2V0VlclV6eC02SFVaOV9CbFZsaW5HS3hMSk82YU15d1REdEE3bHY0RjhaTjRCdm1LamZkSi1KWnZvdWtrMTQ0OE15bFJPNUItTUpsUjVFNDJRbllHdFUtaDR5LVBqRmJmT2M?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1244,31 +1244,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "비트맥스, 보유 비트코인 전량 매각 및 주가 상승과 사업 모델 한계 노출",
-      "summary": "- 비트맥스가 보유하고 있던 비트코인을 전량 매각함에 따라 현금 유동성 확보 기대감으로 주가가 단기 급등했다.\n- 이번 매각은 시장 상황에 따른 자산 재편의 성격이 강하지만, 기업이 추진해온 기존 디지털 자산 거래 모델의 구조적 한계를 시장에 재확인시켰다.\n- 투자자들은 비트맥스의 수익성 개선 여부와 향후 비즈니스 전략 수정이 기업 가치에 미칠 중장기적 영향을 신중히 지켜봐야 한다."
-    },
-    {
-      "title": "비트코인, 우리는 무엇을 믿어 왔는가…암호에서 책임으로",
-      "summary": "- 비트코인의 가치는 단순한 기술적 암호화를 넘어 발행 주체의 부재와 탈중앙화된 신뢰 시스템에 기반하고 있습니다.\n- 자산의 안전성을 보장하기 위해 개인의 자기 주도적 관리와 책임 있는 금융 행동이 필수적으로 요구되는 시점입니다.\n- 제도권 진입과 함께 비트코인이 투기적 수단을 넘어 가치 저장 수단으로 자리 잡기 위해서는 신뢰를 뒷받침할 구조적 책임감이 중요합니다."
-    },
-    {
-      "title": "북한 해커들, 암호화폐 탈취를 위해 미국 AI 기술 활용",
-      "summary": "- 북한 해커 조직이 자금 조달을 목적으로 암호화폐를 탈취하는 과정에서 챗GPT와 같은 미국 기업의 생성형 AI 기술을 악용하고 있음이 밝혀졌습니다.\n- 이러한 사이버 공격 수법의 고도화로 인해 가상자산 관련 보안 위협이 증가하고 있으며, 이는 암호화폐 거래소 및 관련 기업들의 보안 투자 비용 상승 요인이 될 수 있습니다.\n- 미국 정부와 관련 업계는 생성형 AI의 무분별한 사용을 막기 위한 규제 강화와 기술적 방어책 마련에 나설 것으로 보여, 향후 AI 보안 솔루션 시장의 중요성이 더욱 커질 전망입니다."
-    },
-    {
-      "title": "2027 시장전망: 비트코인 가격 하락에도 지속되는 시장 성장",
-      "summary": "- 비트코인 가격이 급락하는 상황 속에서도 가상자산 시장의 전체적인 생태계와 인프라는 오히려 견고하게 성장하고 있습니다.\n- 단순한 시세 변동을 넘어 시장의 내실이 다져지고 있으며, 이는 향후 장기적인 투자 가치와 산업의 성숙도를 높이는 기반이 됩니다.\n- 투자자들은 가격 등락에 일희일비하기보다 시장의 구조적 발전과 기술적 진보가 동반되는 흐름에 주목할 필요가 있습니다."
-    },
-    {
-      "title": "비트코인 5만 달러 지지선 공방과 현물 ETF 순유입 지속",
-      "summary": "- 비트코인 가격이 5만 달러 구간을 두고 매수와 매도 세력 간의 치열한 공방이 이어지고 있습니다.\n- 현물 ETF로의 자금 유입이 꾸준히 발생하며 시장의 하방 경직성을 뒷받침하고 있습니다.\n- 전반적인 암호화폐 시장의 변동성이 확대되는 가운데, 주요 가격대 돌파 여부가 향후 투자 심리의 향방을 결정할 것으로 보입니다."
-    },
-    {
-      "title": "비트코인 5만달러 돌파 임박 속 거래량은 위축",
-      "summary": "- 비트코인 가격이 5만달러 달성을 눈앞에 두고 상승세를 이어가고 있습니다.\n- 시장 내 암호화폐 거래대금이 이전 대비 17% 감소하며 투자자들의 관망세가 짙어지는 모습입니다.\n- 가격 상승 기대감은 높으나 거래량이 줄어들고 있어 단기적인 변동성에 주의가 필요합니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-26-11"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-26-14"
 }

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JLUwwSmZoODA1MldieVNvMUwxQi1vZHVfMkFwS3RHWFVsaFlraVhYZDlxaFpHT1lSTWpuVk9FSk9JS29faEVRZjNzeGl3THNNT2VqOGZ6Vm53eGh4bUJRTWQ2MUlyNnNJSkVEaXdBbEFOZWc?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LN0RvWkF3Z0d0RzJOZkY2RW9CY1JFWVpnU1NwRm5LRkVYYTVsNGt1ZjJMOUstRWVFVWh2MFBqQWlWdGwtR3RmMXVYYmRBdU5WdGFwVjF1aTZIdzjSAWBBVV95cUxOR0xVS0xDNnpNRm9EeXFzaGg5dGNaSlpwNjE3V3lUbGdsOE9EVTRFeWZYX1hqeGhqeVc2QmZMeExlNkJNYUM5R3JNUWJiVFY1eFNmRFpySkdhemFIejMwa00?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcTU3VlY3QjZvNTRfWVZOYVpBRFVYel9TOGotZVlMc3FuUjE2YUJHN3VmLURHa0RDLUFKaVFETF93cUo0dG1TbGlwX0MzZ3lhWUh3SjRPa2pxQ2pNcHFFMWhCSnlHR1c0VHNTZTZGZFNWSExxeDNmRGlUOS1oU0dLdnpuazZReW8?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54ZVlndXRheWZZRi16MjRUUTl1NFhGV0lRY2VEWlVraVdwUWNIOHRZVFRGcUt3VnlqcTlKd2xyeTVSQ0hXSDBUOGJLZnczTGRv?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4TFNoQVJ3dmY3Wktwc0pPZzhUcmxhY0hRMjMxTmgzTEZRanVBVndPUmVTTU0yNE9TdmNReThLZlBCcXlHRGUwaFh6Zl82YnBYTDFqVWlydVM4VWZteDM3QQ?oc=5",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wbFhjd2FScEpVWmpiOGVZMmRvV1pkd09WNkF6YU5xbmE3V3Y3dmJZRTNSQzRGUFdxVmV5eVpmYVlqNVROdzRBYTd0VEp5Zlo2V0NLQUtTZnFMXzJHcG1OajRieUI0SXhEREZ2emNTN2p4MlBx?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV01vWWpLN0pCY2pVUkM0bXVlLXFjUlNBYVR1YmxNSnNSY0ZCc1doV096SncxazRfdkJTSXZzR2Q3bm5UNVlGWks4T3RqZFZsZFZXZzdmZE9UMDFtYVFHaGxLT3dJbFF0dzVDbUJGend6M2hzUXhfOENBZTE4U0lXXw?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZW1ZRFN6dlhUdFYxbzhMeU1BbGNXdUFOYUFfZGg2NTc3LS1VU0x3Z2dNWl9kT2dWYlhsT2w5UlRLOVNZTmJ3RmZaUnlOSzBEbEpVa3hGNDloOFJNWlQ0WlpOSFoxQUptUzlXYXJPZTBtNTBjT0NPclYtSllyREkxd9IBlAFBVV95cUxObTJGYjRpV2dFNDNqeG1lZmx6OXV5UjhDQ00wdko1ZG1hVEVwd19NSF9KVUpBdjc2OVYtUWRQbDdTOWJsYXdIUHVZMWEyd3Azd0djZE03empQLW9ock9rUDZtV1JveVBCdHliN3BLRWVKTTctbzJETUZTQVFrVFRNNVdvMzV6dE1Id0ZRVEJPdlhuMmhQ?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE51Q1UtcTg3OW5GakhEMWFNUWttRU1zTjFpbFFZbmF4XzM3Y0VNUDRCREg3T1lwczRTc0xENXdocXg4R3dmcXQtc0p3ZTlMMk1LMWlEaDRYSmZGYm9ULWtvWWQtdDNDM2lfR1pyaGNR0gFzQVVfeXFMUF84U0FBQno5aE5OWHZvaGljb291ODRGclFDbTBvRUlNYkZ5YklIR1dnRm1QUjdBZTVKZ0RnREhpbWVNejdOZFNrWHFjQ1JYdTJxei1mcXl4NmtHYjN3bTVMZTZkbHNNWDJHeURUeU4wVXh3WQ?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFAtbmd2czlvVWhlaUhDUjU4S0xHX0J2d1RPSXBOZWhsY19oNW5FTnA0d3REcE51LUV3NmRlS0pUU1JVN242NlFxT2xYMnRMTV9GUGstQnQ2NmtnTGJsLS13S19rTWgzVURxMERwSFJzcWJEQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFAtbmd2czlvVWhlaUhDUjU4S0xHX0J2d1RPSXBOZWhsY19oNW5FTnA0d3REcE51LUV3NmRlS0pUU1JVN242NlFxT2xYMnRMTV9GUGstQnQ2NmtnTGJsLS13S19rTWgzVURxMERwSFJzcWJEQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wYUlmc1ZqMHgwMW5hRTVTdGU1QXhkZGg2NGN4TDFsTGdZV3lxWnFBN2MxTGJnekJvU0dmcV9zenZOajhZOVJzcUVOSDZvM3d6?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ING11U3FNY21uYnRCZ3U2Q2tsUVBtdWdmV0t2WmFUR3pVdFJDSndMS3V1dTRUcC1mMHJ1WnRvLUVKUzdkZFQ5RjhKZnBidFFNbFl1MEpYLTFiUjV1Y0twRm5kc2taZVcx?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZWk94SkNRczZjbUpuUm5NVlRxSWVheFZfSFUzb1NVSTBjajAzaUgzbWN3ckRKNDlPTTRUT2gyYkdoQWtCWENvUTNpbFhYY2VPNnV5bGtLZnZyMWZtb3FVbURsaE1wMnczTUhMbVdZUlF6UQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1260,6 +1260,14 @@
     {
       "title": "2027 시장전망: 비트코인 가격 하락에도 지속되는 시장 성장",
       "summary": "- 비트코인 가격이 급락하는 상황 속에서도 가상자산 시장의 전체적인 생태계와 인프라는 오히려 견고하게 성장하고 있습니다.\n- 단순한 시세 변동을 넘어 시장의 내실이 다져지고 있으며, 이는 향후 장기적인 투자 가치와 산업의 성숙도를 높이는 기반이 됩니다.\n- 투자자들은 가격 등락에 일희일비하기보다 시장의 구조적 발전과 기술적 진보가 동반되는 흐름에 주목할 필요가 있습니다."
+    },
+    {
+      "title": "비트코인 5만 달러 지지선 공방과 현물 ETF 순유입 지속",
+      "summary": "- 비트코인 가격이 5만 달러 구간을 두고 매수와 매도 세력 간의 치열한 공방이 이어지고 있습니다.\n- 현물 ETF로의 자금 유입이 꾸준히 발생하며 시장의 하방 경직성을 뒷받침하고 있습니다.\n- 전반적인 암호화폐 시장의 변동성이 확대되는 가운데, 주요 가격대 돌파 여부가 향후 투자 심리의 향방을 결정할 것으로 보입니다."
+    },
+    {
+      "title": "비트코인 5만달러 돌파 임박 속 거래량은 위축",
+      "summary": "- 비트코인 가격이 5만달러 달성을 눈앞에 두고 상승세를 이어가고 있습니다.\n- 시장 내 암호화폐 거래대금이 이전 대비 17% 감소하며 투자자들의 관망세가 짙어지는 모습입니다.\n- 가격 상승 기대감은 높으나 거래량이 줄어들고 있어 단기적인 변동성에 주의가 필요합니다."
     }
   ],
   "last_briefing_slot": "2026-12-26-11"

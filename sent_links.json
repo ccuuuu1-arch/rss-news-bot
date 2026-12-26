@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBtYVc0NGJGRTQ3MUNpZEZ0WEpBYmdXUlRmTlIwbXE2MDhTLWxhTm1ra2ZOazZ0SDBKbTJ4ZmNyVG1IeU91LW5jLVBZQm9EODVuakZBT3ZEcG45VFRlTGtoVDdHWGNWM3JTREtHMGFBTnhSdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ucFV5WkJNUkZtNktzSElJbTRoQXBVQkxnVjdrZXpPODVtdXRXNGdvTGM5M3VKZGRQTm1RdHZaN0kxQi12T0FFa1FRVGNwcjM3ZkloREZB?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXRzdqMUdpMHVFMENEaUsxNEVxbmx4QW5KalFrNW5oVUpOTi1adV83MjlXUGFLV0xlNmFHRFlDNzdCc2FmVE1nRXNWRE02RFRDalNvN1NfR3oxclZ3cEJEbmoxb1F2ZEE?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mRm1wTXNMQzJkeWp5TFBUSVpEeDFNSlJrRVEzZmVOR0l2SXcteXZmTjVuWkwydmllcDF5YjJLbVVRMFZGUDhCRm40SlF1VXZrbUEzajAtRVR4TzVTeGVKNnA5ejhRYV9kZk9DTWQxOHJQTDA?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16UjRySXVfUGdoR2dPTmoydG9reUYzOEJ1ZXc4NGNRVUprdENXTUlTNG1kSDVNTXQxbGxMaU9pN2N3VDA4aHVKNkJ6NXk3V2lsSVZrNVpCQTdUQW8?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ORW9sZHA0a0FHR3lSbGhiSzhQNTl5NnlGaVhSeEEzYWFnQTcyclllVEctZmh6SGxMQkE0YzZaMEFRUlhaOF9ud2F1SlRzRVhqWFg1THdPX25PWjJ0Y2JqWHZudVBzdw?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQVh3OEo4ZHlaWlJJV0FBZ002czZPX1pCME1hclFQUmZnRlJfNFNjRE50OVkzcXNoeTJ5c0xuVEZyZDN1bDZubmE2V0dtdjZfY2hXVl83WlVrVkMxbGdnWkh6b2g3SExUOGtaVU1SbWdfc1NTd2tIcDM1SVpzTk5oWXZBQVdqblotdU1uYzRLbzY4TUczX2UtMHpaMnItd1NQbDN3M0p2dThzX2NNSXBZcl9Ic2pQeklMLWFXRw?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYNjA2NzRtemw3a2V3QmVXdnN1aGJMMGt2V0NvTnphWG5yV1ZtdHFYWWk2aWdyQmhWc3lUaHpTWE9rOFNaMmNpSWIzdWk4ZnJrU3p6LTRQLUhXbTdjZy1GQk1fRFRPQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EeERsejk3QVpkQktUYTlaRDJsTnk3bHI0WTI3cHJxRVNUN1R4SUdTTnJ5WEhHcF80SzJVdGV3Y2E2U0xTa0Z2ZDNIX1V4RTB3bEhvekFVTGUwRXRRZWx0eml1bDNLOFE?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9CZ1p2QVRoMTV4QUFieDJybWN0cTRsYWJMV1k0R1ZueWMwQ3QzMFh5QTVBd1ZLUWpTVVJLQk9rUTBSTXJFSnFtMWJ3?oc=5"
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9CZ1p2QVRoMTV4QUFieDJybWN0cTRsYWJMV1k0R1ZueWMwQ3QzMFh5QTVBd1ZLUWpTVVJLQk9rUTBSTXJFSnFtMWJ3?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zYklXNjNwR0FmZWpuV1JQRUhnZE50aG9pdnRjZDgwSGsycUo4Tms3R3B4SXZCS1BDRnFCUkN3aDUyNl9kUkN2RDloLW9jNnNKQUczTndxMWxQaHl2SHVQNDBqalg?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BSmN2U21sNEhQTkxXZThsRGthQlhqYWlKVk1YOGRrRkxUd3lGSHJIMzBqN1Y2b1NxbTJPYmN4czBmd1RhVFROZUpZZGluT05RT3hfQktwWWdSUy1SZHM1d2J5LW14WFZkc1VqODFnRHFWNGM5VC1sNkFoSEw2N00?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfUUtoSEUyT0ExUU5ZS3dPYUJ4S2h3VERYeWpNaGJCc0Q5ZHdFMWJYYzlQQXFwdFpEVmZmVHdXSXFyVTVZVnRoRnR4bk5VU0ZJeGtQY09udWhFTmhtNDJIWU5SR3hUSTA?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1244,71 +1244,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "러시아, 미등록 가상자산 채굴에 최대 징역 5년형 부과 추진",
-      "summary": "- 러시아 정부가 가상자산 채굴 시장에 대한 강력한 규제를 도입하며 미등록 채굴 활동을 형사 처벌 대상으로 규정했습니다.\n- 하원을 통과한 이번 법안은 상원 승인과 푸틴 대통령의 서명만을 남겨두고 있어 곧 법적 효력을 발휘할 전망입니다.\n- 러시아 내 가상자산 채굴의 제도권 편입이 가속화됨에 따라 미신고 채굴 사업자의 법적 리스크가 크게 확대되었습니다."
-    },
-    {
-      "title": "국내 4대 가상자산 거래소 비트코인 김치 프리미엄 평균 1.21% 기록",
-      "summary": "- 국내 4대 주요 거래소의 비트코인 가격이 해외 시장 대비 1.21% 높은 수준에서 형성되었습니다.\n- 김치 프리미엄의 존재는 국내 시장의 매수세가 해외보다 상대적으로 강하거나 자금 유입이 원활함을 의미합니다.\n- 투자자는 국내외 가격 차이가 확대될 경우 차익 실현 매물이나 규제 리스크로 인한 변동성 확대를 주의해야 합니다."
-    },
-    {
-      "title": "대규모 자산 교체 단행한 고래, 비트코인 팔고 이더리움 집중 매집",
-      "summary": "- 한 대형 투자자가 비트코인 5,105개를 매도하고 이더리움 16만 4,145개를 확보하며 포트폴리오를 대폭 조정했습니다.\n- 해당 투자자가 확보한 이더리움 중 74% 이상이 스테이킹에 활용되고 있어 장기 보유 의지가 강한 것으로 분석됩니다.\n- 주요 고래의 자산 이동은 이더리움 생태계의 성장 가능성에 대한 신뢰를 보여주며 시장 흐름에 영향을 줄 수 있습니다."
-    },
-    {
-      "title": "마틴 슈크렐리의 비트코인 발언과 정보 검증의 중요성",
-      "summary": "- 과거 논란의 중심이었던 마틴 슈크렐리가 특정 비트코인 관련 주장을 펼쳤으나, 시장과 투자자들은 이를 신속하게 교차 검증하며 루머의 실체를 파악했다.\n- 검증 가능한 정보가 넘쳐나는 시장 환경에서 출처 불분명한 소문은 단기간에 시장 변동성을 일으킬 수 있지만, 결국 사실관계 확인을 통해 신뢰도가 즉각 판가름난다.\n- 투자자는 인플루언서나 유명인의 자극적인 발언에 맹목적으로 반응하기보다, 데이터와 기술적 근거를 바탕으로 5분 내외의 시간이라도 직접 팩트체크를 수행하는 습관이 필수적이다."
-    },
-    {
-      "title": "비트코인 무기한 선물 펀딩비 하락세, 시장 심리 위축",
-      "summary": "- 주요 거래소의 비트코인 무기한 선물 펀딩비가 0.005% 미만으로 떨어지며 약세 구간에 진입했습니다.\n- 펀딩비 감소는 파생상품 시장에서 매수세가 약화되고 있음을 의미하며 투자자들의 심리가 관망세로 돌아섰음을 나타냅니다.\n- 단기적으로 레버리지 투자 수요가 줄어들면서 시장의 변동성과 상승 동력이 다소 제한될 가능성이 있습니다."
-    },
-    {
-      "title": "비트코인 15만 달러 시대 열릴까? AI가 제시한 강세장 시나리오",
-      "summary": "- 인공지능 분석 모델이 비트코인의 잠재적 상승 가능성을 언급하며 15만 달러 도달 시나리오를 제시했습니다.\n- 시장 내 긍정적인 기술적 지표와 데이터 분석 결과가 비트코인의 추가 상승 동력이 될 것으로 기대됩니다.\n- 투자자들은 AI 예측 모델의 변동성 위험을 고려하면서 향후 시장 흐름에 따른 대응 전략을 점검할 필요가 있습니다."
-    },
-    {
-      "title": "비트코인, 우리는 무엇을 믿어 왔는가…암호에서 책임으로",
-      "summary": "- 비트코인은 초기 암호 기술에 대한 절대적 신뢰를 기반으로 성장했으나, 이제는 제도권 편입과 함께 운용의 투명성 및 책임성이 강조되는 성숙기 단계에 진입했다.\n- 기술적 무결성만으로 가치를 증명하던 시대를 지나, 대규모 자산 운용에 걸맞은 거버넌스와 금융 시스템 내의 제도적 책임이 투자자 보호의 핵심 요소로 떠올랐다.\n- 투자자들은 기술적 혁신뿐만 아니라 시장의 신뢰를 유지하기 위한 비트코인 생태계 전반의 관리 체계와 책임 있는 운영 여부를 면밀히 평가해야 한다."
-    },
-    {
-      "title": "비트코인 채굴 수익성 악화로 2027년까지 AI 데이터센터 전환 가속화 전망",
-      "summary": "- 비트코인 반감기 이후 채굴 수익성이 급격히 떨어지면서 많은 채굴 기업들이 적자 구조를 타개하기 위한 대안을 찾고 있습니다.\n- 상당수의 채굴 업체들이 전력 인프라를 그대로 활용할 수 있는 인공지능 및 고성능 컴퓨팅 데이터센터로 사업 모델을 변경하고 있습니다.\n- 2027년까지 채굴 기업들의 AI 인프라 전환 흐름이 더욱 거세질 것으로 보여 관련 기업의 밸류에이션 재평가가 예상됩니다."
-    },
-    {
-      "title": "AI 기술 발전이 비트코인 보안에 미칠 영향과 사토시 나카모토의 자산 향방",
-      "summary": "- 양자 컴퓨터 등 AI 기술이 비트코인 암호화 알고리즘을 해독할 위험이 제기되면서 비트코인 보안성에 대한 우려가 커지고 있습니다.\n- 비트코인 창시자 사토시 나카모토가 보유한 막대한 규모의 비트코인이 해킹 위협에 노출될 경우, 이를 안전한 주소로 옮기거나 현금화할 가능성이 제기됩니다.\n- 투자자들은 기술적 보안 위협이 향후 비트코인 시장의 변동성을 키울 수 있는 잠재적 악재가 될 수 있다는 점에 유의해야 합니다."
-    },
-    {
-      "title": "북한 해커들, 제미나이와 챗GPT 등 미국 생성형 AI를 활용해 암호화폐 탈취 시도",
-      "summary": "- 북한 해커 조직이 제미나이와 챗GPT 같은 최신 생성형 인공지능을 악용해 해킹 기술을 고도화하고 암호화폐를 탈취하려는 움직임이 포착되었습니다.\n- 이러한 AI 기술은 해커들의 악성 코드 작성이나 보안 취약점 분석 속도를 높여 사이버 공격의 효율성을 극대화하는 수단으로 활용되고 있습니다.\n- 인공지능 보안 위협이 현실화됨에 따라 관련 기업들은 보안 시스템 강화가 필수적이며, 향후 사이버 보안 분야의 투자 가치와 중요성이 더욱 커질 전망입니다."
-    },
-    {
-      "title": "인공지능 발전으로 인한 비트코인 보안 위협과 사토시 나카모토의 자산 이동 가능성",
-      "summary": "- 양자 컴퓨팅 등 인공지능 기술의 비약적 발전이 향후 비트코인 암호화 체계를 위협할 수 있다는 우려가 커지고 있습니다.\n- 비트코인 창시자 사토시 나카모토가 보유한 것으로 추정되는 100만 비트코인이 보안 위험을 피해 지갑을 옮기거나 현금화될 가능성이 제기되었습니다.\n- 전문가들은 이러한 대규모 물량의 이동이 발생할 경우 가상자산 시장 전반에 상당한 변동성과 투자 심리 변화를 가져올 것으로 전망합니다."
-    },
-    {
-      "title": "AI 기술 발전 속 비트코인 창시자 사토시 나카모토의 자산 이동 가능성 제기",
-      "summary": "- AI 연산 능력이 급격히 향상되면서 비트코인 암호 체계가 위협받을 수 있다는 우려가 창시자의 초기 보유 물량에 대한 관심으로 이어지고 있음\n- 보안 전문가들은 양자 컴퓨터 기술 등이 발전하면 100만 개 이상의 비트코인을 보유한 사토시의 지갑이 해킹될 위험이 있다고 경고함\n- 이에 따라 보안 강화를 위해 자산을 이동하거나 잠재적인 가치 하락을 우려해 대규모 현금화에 나설 가능성이 투자 시장의 변수로 떠오름"
-    },
-    {
-      "title": "비트코인 산타 랠리는 신화에 불과하다",
-      "summary": "- 지난 11년간 비트코인의 12월 중위 수익률은 0.2%에 그쳐 연말 상승장에 대한 기대가 과도함을 시사한다.\n- 12월 평균 수익률을 높게 만드는 수치는 특정 연도의 급등에 의한 것으로, 통계적 신뢰도가 낮다.\n- 투자자들은 역사적 통계에 기반할 때 연말 비트코인 시장에서 큰 폭의 추가 수익을 낙관하기 어렵다."
-    },
-    {
-      "title": "비트코인 산타 랠리의 명성을 확인시켜 준 두 번의 급등 사례",
-      "summary": "- 과거 비트코인 가격 흐름을 분석한 결과 연말에 나타나는 산타 랠리가 특정 시기에 강력한 상승 동력으로 작용하며 수익률을 견인해 왔음이 확인됨.\n- 역사적으로 비트코인은 12월에 유의미한 변동성을 보이며 투자 심리를 자극해 왔으며 이번 분석은 연말 시장의 투자 전략 수립에 참고할 만한 통계적 근거를 제공함.\n- 연말 시장은 전통적인 계절적 강세장과 맞물려 비트코인의 단기 성과에 긍정적인 영향을 미쳐왔으나 투자자는 과거의 패턴이 반드시 미래 수익을 보장하지 않는다는 점을 유의해야 함."
-    },
-    {
-      "title": "비트코인 중형 고래 미실현 손실 2% 기록, 사이클 저점 가능성 제기",
-      "summary": "- 비트코인 중형 고래 투자자들의 미실현 손실률이 2% 수준으로 낮아지며 시장의 바닥 구간 진입 가능성이 거론되고 있습니다.\n- 과거 사례를 볼 때 주요 투자 주체의 손실 폭이 줄어드는 현상은 매도 압력이 약화되고 반등을 준비하는 신호로 해석되는 경우가 많습니다.\n- 투자자들은 현재 상황을 추세 전환의 긍정적 지표로 보고 있으나, 향후 변동성에 대비한 시장 데이터의 추가적인 확인이 필요합니다."
-    },
-    {
-      "title": "비트코인 6,658만원대 하락세, 연준 의사록 발표 앞두고 관망세 지속",
-      "summary": "- 비트코인이 5만 달러 선을 하회하며 6,658만 원대에서 거래되고 있습니다.\n- 시장 참여자들은 향후 금리 정책의 향방을 가늠할 미국 연방준비제도 의사록 공개에 촉각을 곤두세우고 있습니다.\n- 주요 거시경제 이벤트 발표를 앞두고 투자 심리가 위축되면서 가격 조정과 함께 관망세가 이어지는 모습입니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-26-23"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-27-08"
 }

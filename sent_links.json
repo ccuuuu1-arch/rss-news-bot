@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zU2RMUklwU1o5RXJFTk81RTFHdkxsRWw3NS0zeTFCb185TGcwLVY1d2tNblVSd1dUTnBlRXluSERHalBqSEtkWnZZNjBhZEdjYWo2VGN3?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lb2R1U1lLM1F3VnFGQUVXOHRHWkJYWmxMNWJ3SlJUNUt5dW51alo0N3k2TVoxTERkXzNSb0M4NXhsME1VZXhEOHNjZjFsQTQ4TElnT2ZaS3g2RXZ1YzJiT3AxZWhxdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HUFUtdXlvODhTZmRSakJYNkxFQ1E4NzQ5cjBxRmhxeTdSSlktS05DSVA2ZTJPTnVrTVIzQ05ybV9Yb0tEem1GdldEMElVQQ?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wSDFrZ3NKRjRBOElzOUtSM3FhM2JiN3g3RGZNV05TNzJKbk9jX1lOc05PRXBRVTNVV0UtS0sxWXpWbkhXdWZrbkVicHNpNERROFRTbDc1Vm50NkNxVndpckF4YlFLeDBja21lOVZrTmQzVVU?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rVm9vQktZbV9mS19WUUlNby1oZVJ3emp4Vzk4bGZBVGNQZVZ6RUtZQ0tDQmRmSnh6N0M2dFZrTmQ3QjQxSHFfcjY5ZVlTT21NbW1nRi1BTXlYYWhla3ktVDI3emcybVhidTFJV1pjTUZ4dHc?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42XzdnWGppYTdtV3UtTlhjNm14X0FSQlUycllGVGFLUU5yUnYtMlI1T2Q2ZUo4MVEzc3VJaFhIdGtDemFOR2ROY2VlRFFIM2FReFZRMkFVZUJYUQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vbjVSWXg5Zkh0ZXN0a050c0ozV3l6Y3QyeWI3c3ZhWWJsX2w5ZzhXbHFSYXJoS3VHMnEtdmpoNXljal9MbGhCd2s5aHBQNHFt?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRFR2ZU4tN2U3c0QxTDc0VndaaWFnb21IV2I3OUxURk16T1F2NWZlREcyTGV4RDFBRk5BdE44dThFZ1hONlJwaUpmNUxxRDBqdHlEZkFsN1V6WFZOLUk5elFyNW40MmZ1NnJxU0NVZHBjUdIBdkFVX3lxTE9PdzVDVzlqWTlSbDAwd3B2TkotWEFmZWtFM1VRMGdxRDZuUnVrVkQ1TlZTTWJIeUM4NFdWa3FaMUZab3ZHTmt2Ym9xeVNNcEJUQm9LcEVCZGZkQW92eXc4LW5IN1hjcm50ZmZzQ2ozd3BvQ0ZaYWc?oc=5",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RSGhHVDBHRGtlS2k2U0RUdXpQZkZ4UlNvR2J3bjBqV0VUUXdIUkRZZy03Yms3NGhYNmE0VGRFdEU3aGlUVXhmYnFKeU5kZko2alF6ZWxITnlOZUQzNDVnZTJOU2xScEtRRUtWaXBpTTJqdWVxUlIxQ3JRa9IBgAFBVV95cUxPU2NQQ084TFZxRmQtdHVCX0ZQY0Z1RC1ydnpwYWJyUjZVdzNzcGF6WEk5LXpUM0pNZElQNklxbE5rZGhJbGhiZzRfVkdsMXFQWWtQaXFxeGw2Zkx6Y2dJMGt2aWV4OGZZbngxUVFHbVJ6RXhuNDUzeWdsdk0zZDE0RA?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Sd2tyM3RDZFRwWGdaY2wweFVLM2NJNURDdjdXdFhfalZoc2c4LWx6Vmh5VXNsdl9GU0ZFOEdfcGg4X2w4M285NkN4cVlyeVFiZ2lpcXlESktsbGFUWndNeVhrRmZPeVhKX2c?oc=5"
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Sd2tyM3RDZFRwWGdaY2wweFVLM2NJNURDdjdXdFhfalZoc2c4LWx6Vmh5VXNsdl9GU0ZFOEdfcGg4X2w4M285NkN4cVlyeVFiZ2lpcXlESktsbGFUWndNeVhrRmZPeVhKX2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBURUFyNVJwLWlzbmpVdG1MMHQ0bV94R1JvTUh1aW8tQ3gzVlR0WWx5VGs5NVQ0WDVNN1lMdTIwanpYRHYtWE1QZTF3bFVScjR3a3ZaQ3NVSGQwdkHSAWBBVV95cUxQcTRHc1BsUEx2T3JiaTVIWl9UaWU0QXpMbWxHUHBZa1YxR2cwZWY4dkw1eWRtRGNWeFB2MElYa2pFUlZNNDdFTWtaYUQtTGZNNm14amxhazhxbFJEQW9SOE4?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lTEVvc3ZOWERUejhlMldJejRxR0pCU2FkRzZGUG03MDZMbXBTUFR0UVl3TE00Q3JMZmJsc2p1X0lGTDJBVDZoRWpwOFdWYTVSdEZxVmNvam15QdIBX0FVX3lxTE12aFB5WDVWUlBNSEx6Qm1SbV9wSXkyNXYtNG1GRDFNMWhwYzZBOEVJSkMwb0tlaXkxLVFodzR1RmI2blk2OXBFMV9FMlFZS3RMMmlsc241QTNKd3lMN1Nz?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwalc1NllEQ2hBMlZ6T0hCQXhTZktsaGhEOXgwQzc0UGNUN0RJMXhXbzZrSldLU1M2cGVoR3J1VEpPa05GTDJvY0dZWTBNRkFO?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1244,6 +1244,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "북한 해커들, AI 기술 활용해 가상자산 5300억 원 탈취",
+      "summary": "- 북한 해킹 조직이 AI 기반 딥페이크 기술을 악용해 신원을 위조하고 글로벌 가상자산 시장에서 약 5300억 원을 탈취했습니다.\n- 보안 기술 고도화에도 불구하고 인공지능을 이용한 신원 도용 공격이 가속화되면서 가상자산 거래소와 관련 플랫폼의 보안 리스크가 더욱 커졌습니다.\n- 이러한 사이버 공격은 가상자산 업계 전반의 규제 강화와 보안 비용 상승을 유발하여 투자 심리에 부정적인 영향을 줄 가능성이 있습니다."
+    },
+    {
+      "title": "비트코인 장기 보유자들의 기록적인 움직임 분석",
+      "summary": "- 비트코인 장기 보유자들의 물량 이동이 역대 최고 수준으로 활발해지며 시장 내 상당한 매도 압력이 발생하고 있습니다.\n- 장기 보유자들이 보유 자산을 거래소로 옮기거나 매도하는 움직임은 단기적인 가격 변동성을 키우는 주요 요인이 되고 있습니다.\n- 투자자들은 이러한 보유자들의 공격적인 차익 실현 움직임이 향후 비트코인 가격 방향성에 미칠 영향을 면밀히 주시해야 합니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-26-20"
 }

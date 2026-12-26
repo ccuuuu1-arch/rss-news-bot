@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRVEYtWjVENUoteUNBTFMxZGRGdU9yN3VpWmtOZ3RQY2RyZXBNMC1sVFJ2N1h1MGNYdzNLdWJNMU1wN2txcjZBX1M0V080bElzTWV2SHlSSjNEUFEwaHlueHFreXFlN3c?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zYUdCODJKWTdKZTJLelFvZGdIMk56dzdzazNDWkp1YUFvR2FWaDFXdnVCZDBHRzJRWTVSRnpaZ3c2UTNoVUVUX1pKT1FxV0JqN0Zxb0M0empuSjjSAWBBVV95cUxQaU1nTW9BWFRvLTBVdHpVaWQySlJQeF9wTTB0NWgwNWd0cjFWRVJnX09Ib0VGV3pBSjlSdzg5dW9HaWZwN2xFUENtWU5sMnRJWl9PUzNaQ0gtTWpNbTdvU2M?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNMGN5ZUpuLVZ4ZDg2M1Jfbk41NnZrVGNqT0ctYTdxU0RnRzV2ZzZrTXZ1TTNKVTZ2elc4UXdGZk4ydmxsZ3NaVlFtS3h2dlNXbmxPc2VTbXJaZVJOdmVJQg?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zU2RMUklwU1o5RXJFTk81RTFHdkxsRWw3NS0zeTFCb185TGcwLVY1d2tNblVSd1dUTnBlRXluSERHalBqSEtkWnZZNjBhZEdjYWo2VGN3?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lb2R1U1lLM1F3VnFGQUVXOHRHWkJYWmxMNWJ3SlJUNUt5dW51alo0N3k2TVoxTERkXzNSb0M4NXhsME1VZXhEOHNjZjFsQTQ4TElnT2ZaS3g2RXZ1YzJiT3AxZWhxdw?oc=5",
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HUFUtdXlvODhTZmRSakJYNkxFQ1E4NzQ5cjBxRmhxeTdSSlktS05DSVA2ZTJPTnVrTVIzQ05ybV9Yb0tEem1GdldEMElVQQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTFAtem9qZmYxV3ktNFd4NThsWjdWdUNkeVFEcHp0NkJ5aVdFdUtoTTdZTW94akhZNEsyejJBY19iZUFQaDM5SWpOSkNncWk2Y1cwWUlNVjhmaS1aNzZEN2owbjUyWFdCd2pqc0ZMNnRHVkxzUQ?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iQzN4NTM3SVRGeGd1c3NZLUhWRGtsMGxDenpYTHZmTmU1VVFOMVBlNThQN0t0cDU5cmw2cmMxRGJrUHZaaDZHbUVVQ3VhSXhudExnbmZlRlctZTFTNkg0bkx4VjlXMzZyeVFZcUlVSF8?oc=5",
     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaWNNN05rbHF1YnNDbU5VOVoyY05xYzZJWExMVnpub2Z2X2NIZWdnMDJNZUhpMHNhMElfcFV2NFM3eGlvSUFGMHlGcVNhc3NWX2l4cHMtb3FzNGVsd24tNjJHelVQbkx4WWhWWHZUb0t5MmhMTzdDTGdOYzhnN3FlTkEzcFBUMHE2dFJqMzd4bHJyRVRSOVpLOVB5NHFDYkNvZ2ZlQUwweUJqUFkxY1RVaG9hbGF3X2hIQ3d3RTNvc19ZY0RfcWUyV20xRWhROU5IY19CNTFKQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vbjVSWXg5Zkh0ZXN0a050c0ozV3l6Y3QyeWI3c3ZhWWJsX2w5ZzhXbHFSYXJoS3VHMnEtdmpoNXljal9MbGhCd2s5aHBQNHFt?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vbjVSWXg5Zkh0ZXN0a050c0ozV3l6Y3QyeWI3c3ZhWWJsX2w5ZzhXbHFSYXJoS3VHMnEtdmpoNXljal9MbGhCd2s5aHBQNHFt?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRFR2ZU4tN2U3c0QxTDc0VndaaWFnb21IV2I3OUxURk16T1F2NWZlREcyTGV4RDFBRk5BdE44dThFZ1hONlJwaUpmNUxxRDBqdHlEZkFsN1V6WFZOLUk5elFyNW40MmZ1NnJxU0NVZHBjUdIBdkFVX3lxTE9PdzVDVzlqWTlSbDAwd3B2TkotWEFmZWtFM1VRMGdxRDZuUnVrVkQ1TlZTTWJIeUM4NFdWa3FaMUZab3ZHTmt2Ym9xeVNNcEJUQm9LcEVCZGZkQW92eXc4LW5IN1hjcm50ZmZzQ2ozd3BvQ0ZaYWc?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RSGhHVDBHRGtlS2k2U0RUdXpQZkZ4UlNvR2J3bjBqV0VUUXdIUkRZZy03Yms3NGhYNmE0VGRFdEU3aGlUVXhmYnFKeU5kZko2alF6ZWxITnlOZUQzNDVnZTJOU2xScEtRRUtWaXBpTTJqdWVxUlIxQ3JRa9IBgAFBVV95cUxPU2NQQ084TFZxRmQtdHVCX0ZQY0Z1RC1ydnpwYWJyUjZVdzNzcGF6WEk5LXpUM0pNZElQNklxbE5rZGhJbGhiZzRfVkdsMXFQWWtQaXFxeGw2Zkx6Y2dJMGt2aWV4OGZZbngxUVFHbVJ6RXhuNDUzeWdsdk0zZDE0RA?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Sd2tyM3RDZFRwWGdaY2wweFVLM2NJNURDdjdXdFhfalZoc2c4LWx6Vmh5VXNsdl9GU0ZFOEdfcGg4X2w4M285NkN4cVlyeVFiZ2lpcXlESktsbGFUWndNeVhrRmZPeVhKX2c?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1244,31 +1244,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "북한 해커 조직, 생성형 AI 활용해 5800억 원 규모 암호화폐 탈취",
-      "summary": "- 북한 해킹 조직이 챗GPT와 제미나이 등 미국산 생성형 AI 기술을 악용해 사이버 공격의 효율성을 높이고 보안망을 돌파하고 있습니다.\n- 이번 범죄로 약 5800억 원의 암호화폐가 탈취되었으며, 이는 AI 기술이 범죄자들의 공격 수단으로 고도화되고 있음을 보여줍니다.\n- 기업과 금융 기관은 AI 기반의 정교한 공격에 대비해 보안 체계를 강화해야 하며, 이와 관련된 사이버 보안 분야의 투자 가치가 더욱 중요해질 전망입니다."
-    },
-    {
-      "title": "스트라이브 CEO \"지금이 비트코인 역대 최고의 매수 기회\"",
-      "summary": "- 스트라이브의 애셔 에델만 CEO는 현재가 비트코인 투자에 있어 역사상 가장 매력적인 진입 시점이라고 평가했습니다.\n- 시장 내 비트코인의 가치 저장 수단으로서의 입지가 더욱 견고해지고 있다는 점을 매수 추천의 주요 근거로 제시했습니다.\n- 기관 투자자와 개인 투자자 모두에게 비트코인은 포트폴리오에 반드시 포함해야 할 핵심 자산으로 자리 잡고 있습니다."
-    },
-    {
-      "title": "북한, 미국산 AI 기술 이용해 5800억 원 상당의 암호화폐 탈취",
-      "summary": "- 북한 해커 조직이 미국 기업의 인공지능 기술을 악용하여 대규모 암호화폐 해킹을 감행한 것으로 드러났습니다.\n- 이번 범행으로 탈취된 피해 규모는 약 5800억 원에 달하며, 북한의 불법 자금 확보 수법이 고도화되고 있음을 시사합니다.\n- 사이버 보안 리스크가 국가 간 외교 문제로 확대됨에 따라 관련 보안 기술을 보유한 기업들에 대한 시장의 주목도가 높아질 전망입니다."
-    },
-    {
-      "title": "2027 시장 전망: 전통 금융권의 디지털 자산 시장 진입 가속화",
-      "summary": "- 글로벌 금융사들이 비트코인 현물 ETF와 같은 상품을 넘어 블록체인 인프라를 활용한 자산 토큰화 등 실질적인 디지털 금융 사업을 확장하고 있습니다.\n- 규제 환경이 점차 명확해짐에 따라 제도권 금융기관들이 신뢰성을 바탕으로 가상자산 시장의 주도권을 확보하기 위한 투자를 늘리고 있습니다.\n- 2027년까지 전통 금융과 디지털 자산의 결합이 고도화되면서 금융 시장의 전반적인 운영 방식과 투자 체계가 크게 변화할 것으로 전망됩니다."
-    },
-    {
-      "title": "일본 최대 전력회사, 비트코인 채굴 사업 매각 및 온천 활용 재기 모색",
-      "summary": "- 도쿄전력의 자회사인 TEPCO가 비트코인 채굴 사업을 완전히 매각하기로 결정하며 사실상 해당 사업에서 철수함.\n- 이번 매각은 경영 효율화 및 자산 재배치의 일환으로, 비트코인 채굴과 같은 에너지 집약적 사업의 수익성 회의론이 반영된 결과로 풀이됨.\n- 채굴 장비와 기술을 매입한 업체는 일본의 온천 지대에서 발생하는 지열 에너지를 활용해 채굴 사업을 재개할 계획을 검토 중임."
-    },
-    {
-      "title": "비트코인 해시레이트, 고점 대비 14% 급락",
-      "summary": "- 비트코인 네트워크의 연산 처리 능력인 해시레이트가 최근 최고점 대비 14% 감소하며 채굴 환경의 변화를 시사했습니다.\n- 채굴 수익성 악화가 주된 원인으로 지목되며, 일부 채굴자들이 가동을 중단하거나 장비를 교체하는 움직임이 나타나고 있습니다.\n- 해시레이트 하락은 네트워크 보안성과 채굴 난이도 조정에 영향을 줄 수 있어 시장의 공급 압력 변화를 주시해야 합니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-26-17"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-26-20"
 }

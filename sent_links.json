@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wSDFrZ3NKRjRBOElzOUtSM3FhM2JiN3g3RGZNV05TNzJKbk9jX1lOc05PRXBRVTNVV0UtS0sxWXpWbkhXdWZrbkVicHNpNERROFRTbDc1Vm50NkNxVndpckF4YlFLeDBja21lOVZrTmQzVVU?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rVm9vQktZbV9mS19WUUlNby1oZVJ3emp4Vzk4bGZBVGNQZVZ6RUtZQ0tDQmRmSnh6N0M2dFZrTmQ3QjQxSHFfcjY5ZVlTT21NbW1nRi1BTXlYYWhla3ktVDI3emcybVhidTFJV1pjTUZ4dHc?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42XzdnWGppYTdtV3UtTlhjNm14X0FSQlUycllGVGFLUU5yUnYtMlI1T2Q2ZUo4MVEzc3VJaFhIdGtDemFOR2ROY2VlRFFIM2FReFZRMkFVZUJYUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tU3c0SFRDR0VNQ1ZHenRucWI1WWpybFVLdU13UG1mSmFQYUxFV01qMG5WRlFjT25BU3o3R1lzVU5RU0xjRzEtcmQwOHp2SFJZZ1hwNlVKWGFfTFVKajZYcll3YkF2M1k?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vZ3p1TWlKUzA2WWU2b2RJN2FYanp0UGZiZTJ2MDJHS04yN0wteW42T3lNTnNoaGxpbnpWUmkwU3FRa3ZVMTloalJwTGh4d1NxV0Z6RlVoSXhOekpKcEd6WmpuRU4?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rMDhlWVRDQnRDeHhnWlV1NnI5MjMwdlpzTEFFVzJaNC03aE1pS1F4VHlkVi1JVzd5Q3hha0xCZWJPTTFXTmZoUXdqeS1BRTR6bmN6UXk2RWF1VDA?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Sd2tyM3RDZFRwWGdaY2wweFVLM2NJNURDdjdXdFhfalZoc2c4LWx6Vmh5VXNsdl9GU0ZFOEdfcGg4X2w4M285NkN4cVlyeVFiZ2lpcXlESktsbGFUWndNeVhrRmZPeVhKX2c?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBURUFyNVJwLWlzbmpVdG1MMHQ0bV94R1JvTUh1aW8tQ3gzVlR0WWx5VGs5NVQ0WDVNN1lMdTIwanpYRHYtWE1QZTF3bFVScjR3a3ZaQ3NVSGQwdkHSAWBBVV95cUxQcTRHc1BsUEx2T3JiaTVIWl9UaWU0QXpMbWxHUHBZa1YxR2cwZWY4dkw1eWRtRGNWeFB2MElYa2pFUlZNNDdFTWtaYUQtTGZNNm14amxhazhxbFJEQW9SOE4?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lTEVvc3ZOWERUejhlMldJejRxR0pCU2FkRzZGUG03MDZMbXBTUFR0UVl3TE00Q3JMZmJsc2p1X0lGTDJBVDZoRWpwOFdWYTVSdEZxVmNvam15QdIBX0FVX3lxTE12aFB5WDVWUlBNSEx6Qm1SbV9wSXkyNXYtNG1GRDFNMWhwYzZBOEVJSkMwb0tlaXkxLVFodzR1RmI2blk2OXBFMV9FMlFZS3RMMmlsc241QTNKd3lMN1Nz?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwalc1NllEQ2hBMlZ6T0hCQXhTZktsaGhEOXgwQzc0UGNUN0RJMXhXbzZrSldLU1M2cGVoR3J1VEpPa05GTDJvY0dZWTBNRkFO?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwalc1NllEQ2hBMlZ6T0hCQXhTZktsaGhEOXgwQzc0UGNUN0RJMXhXbzZrSldLU1M2cGVoR3J1VEpPa05GTDJvY0dZWTBNRkFO?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54RFNvdlVPVlpwbG9pcFFNUHNVcEtma2NXc3NEcWJHTmpqbDR5cWFUNXo1U0o0QVotZ1ludmFidk5nR2FRR3BROXN2NUdXc2xo?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTYWJaM0FpbUFMSVRCYjIzZDdaMUI5VkxvSFI3ZUNrcnNOa3h3RVpaUlBwY0JjdGVRSWloa1NPZ2U1UURnb3Mzb0R5OEtBR1hv?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qTFE4ZHJ3SWY1QVpfaW5kUGxqR3BCdTQ4aHVvSy1NSmZpVml6N0NHUnlhOGZoOG9MMVNxQV9JR0pVc3k5M0xua3BVUDRBTnpI?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1252,6 +1252,14 @@
     {
       "title": "비트코인 장기 보유자들의 기록적인 움직임 분석",
       "summary": "- 비트코인 장기 보유자들의 물량 이동이 역대 최고 수준으로 활발해지며 시장 내 상당한 매도 압력이 발생하고 있습니다.\n- 장기 보유자들이 보유 자산을 거래소로 옮기거나 매도하는 움직임은 단기적인 가격 변동성을 키우는 주요 요인이 되고 있습니다.\n- 투자자들은 이러한 보유자들의 공격적인 차익 실현 움직임이 향후 비트코인 가격 방향성에 미칠 영향을 면밀히 주시해야 합니다."
+    },
+    {
+      "title": "양자컴퓨팅 공격에 취약한 비트코인 비중 27%로 역대 최저 기록",
+      "summary": "- 양자컴퓨팅 기술 발전에 따라 보안 위협이 제기되는 비트코인 물량이 전체의 27% 수준까지 감소하며 역대 최저치를 경신했습니다.\n- 과거 생성된 주소들은 상대적으로 양자 보안에 취약하지만, 최신 주소 체계들은 강화된 암호화 방식을 사용하여 해킹 위험이 크게 낮아졌습니다.\n- 양자 위협에 노출된 비트코인은 주로 초기 생성된 물량으로 구성되어 있으며, 기술적 진화에 맞춰 네트워크 보안성이 지속적으로 개선되고 있다는 점은 투자에 긍정적인 요소입니다."
+    },
+    {
+      "title": "비트코인 5만 달러 회복에도 현물 매수세 부재로 인한 변동성 주의",
+      "summary": "- 비트코인이 5만 달러선을 다시 회복했으나 상승 동력을 뒷받침할 실질적인 현물 매수세가 여전히 부족한 상황이다.\n- 시장 내 매수세가 강하지 않아 추가 상승보다는 가격 조정이나 변동성에 노출될 위험이 존재한다.\n- 투자자들은 기술적 반등보다는 거래량과 현물 시장의 수급 변화를 면밀히 지켜보며 보수적으로 접근할 필요가 있다."
     }
   ],
   "last_briefing_slot": "2026-12-26-20"

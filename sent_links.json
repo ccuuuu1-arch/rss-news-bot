@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMDZCX3NWSm92emxiQ3NYY0o1UW1jSUk1QTBpdENfWGdUbVhWSVBIRUw2ZmttN19mZXJQMFJseExrbEY0dFRUa0kyZlpSUVVxS1IzVWNFR3JrY1RFWVRZSURNRzZ0anFqUG9EdVZaUU9fZEx0ZzNLdE0yS29EZWhyOQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZOUJoZGdna25FZXVtcThYa3RQQTlNSm5wNFVwZFNFVW1pN29iUElkS1NWMDZDZ0Nuc0dCR3F5ZVNDVWl3TEZwbFdsLWNLdXVn?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvSDluUmxWckVYbHAyVU1PdXNvOW1WbEQ0Qk02bVUzQTRJOTQtZ0JnREpQcXVnNzI4X1RJTXg3UFE1QnMyNHR4NTJZbzh6Q1lyUUdrSy1HQ0g3bWVNYzJkSlVvQVBIVjFIMHBlNzZZaVhPY3M?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ELVpydVJiT2J0dS13M1hNZlZ5YTdfT0Y0UUVQRk9PNGgyRzU3U18wTENnN3pwMUplV1F3WldqT1llS2psTFZfQmsyb1paclpZYlk1SFRMMko1LWpvOG9SRHBtaFk4MldnZy1qdQ?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtNEVHY1lka3RsWVBDMmNwcnNWNVk5eGY5NnJXM1BxcmN5ckhnOGt5bW1kSkRpLThtMXdfOWp2NnhtT3EzMVBtNlBuSVFxVXRKZ20yamI4QnAwam5EZGROdkdaTHd3aU9pNU5fcEctOXE?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR3NYNE1zSFczVFR5N280N2lWUm5CclllclNyLW8za25mdHFISXR5VFVLemJzRTk2dWJxWDVKbWhaejFoeEhHSVQyUDRHVF9HdDhlWnBHcnk4VlhNSXBmaE9vNmRSVHp0MS1iTEE4VXJzcU5QdXd5NXdmODNmMjkwZWZkWnQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vNXc5UDhoVjNUM1R4Qm1PbTNkbklKOUl1emVOZlhpaDhIS2RNOTUtY3l0NW5rckJJODJXNU8tbG5GTlhhRzhfLVJiWEhNUXJ0?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkRG05WTFPLWxqWjYtT3BoR2Mzb1ZMZkJpcERZTEt5c3JEQkVzdlRhVXJqRElrbWx2dlhuOFpXa01uQ1F4eG1HMVhiMUlDd205?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxallhSk9GalZFNnZCaEN4WjJWc0cyNjI2czlXRUFfcy1HVmFudm42dF83VktYdEJVYW9PbFE2d1g3d1h4cjM0QnFVaV9senVCNU9IcnhISDVkX3F0aUJLa0xWWFdYYUU?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE1yYXRxaGRzU1BHSTdGeTA3VkJWbkhWX1pOaWlqN1puMUxZZDlhd1ZSUFdRVW5FUmx2Z0lfNzNGZm52X0Z0RWdpdGJuNzAwUEVrd2NhYTllNVhCMGdZZXlPVHdJSnVSWUhTeEJkVVZHejJHdw?oc=5"
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1yYXRxaGRzU1BHSTdGeTA3VkJWbkhWX1pOaWlqN1puMUxZZDlhd1ZSUFdRVW5FUmx2Z0lfNzNGZm52X0Z0RWdpdGJuNzAwUEVrd2NhYTllNVhCMGdZZXlPVHdJSnVSWUhTeEJkVVZHejJHdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TX2N3NG5VWmhSbWVDSDB2YVc1aDZ0eVpZSzlmVlo3d3N0bFdLUXhLbFFkeXpPUWxCXzNUN3F5eHdjcTU5WHpPdmE3Mks3Q3czRnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mMlFaaExwdnhvSjRHc29ESU9CclZWc29EU0NxSXF5eHhXVWlQbGVGTEtYNHZlbVBveXhEa3lra200eFpGRGU2RzdjcU80YmJzRXZYcjFLTWpobmhtd3JHa1JPNlFWVEE?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbnFQVEpHUzFmU25KUEVLaGt4bEE4UUNVcXpuV3h5LVRrQXhiX0VsOV93VG1HUnhJQ2w1ZmMxNnhJaFZaUUxNcWtkeFR6QTlSZGpjMnJZSE84aWlKMGxBaDZRMnpBVmhmaU81VjJvOXlXaEZOc3FXNEZMakRNSXJIal82Q1pMNE1aeVJFZg?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1252,6 +1252,14 @@
     {
       "title": "국내 4대 가상자산 거래소 비트코인 김치 프리미엄 평균 1.21% 기록",
       "summary": "- 국내 4대 주요 거래소의 비트코인 가격이 해외 시장 대비 1.21% 높은 수준에서 형성되었습니다.\n- 김치 프리미엄의 존재는 국내 시장의 매수세가 해외보다 상대적으로 강하거나 자금 유입이 원활함을 의미합니다.\n- 투자자는 국내외 가격 차이가 확대될 경우 차익 실현 매물이나 규제 리스크로 인한 변동성 확대를 주의해야 합니다."
+    },
+    {
+      "title": "대규모 자산 교체 단행한 고래, 비트코인 팔고 이더리움 집중 매집",
+      "summary": "- 한 대형 투자자가 비트코인 5,105개를 매도하고 이더리움 16만 4,145개를 확보하며 포트폴리오를 대폭 조정했습니다.\n- 해당 투자자가 확보한 이더리움 중 74% 이상이 스테이킹에 활용되고 있어 장기 보유 의지가 강한 것으로 분석됩니다.\n- 주요 고래의 자산 이동은 이더리움 생태계의 성장 가능성에 대한 신뢰를 보여주며 시장 흐름에 영향을 줄 수 있습니다."
+    },
+    {
+      "title": "마틴 슈크렐리의 비트코인 발언과 정보 검증의 중요성",
+      "summary": "- 과거 논란의 중심이었던 마틴 슈크렐리가 특정 비트코인 관련 주장을 펼쳤으나, 시장과 투자자들은 이를 신속하게 교차 검증하며 루머의 실체를 파악했다.\n- 검증 가능한 정보가 넘쳐나는 시장 환경에서 출처 불분명한 소문은 단기간에 시장 변동성을 일으킬 수 있지만, 결국 사실관계 확인을 통해 신뢰도가 즉각 판가름난다.\n- 투자자는 인플루언서나 유명인의 자극적인 발언에 맹목적으로 반응하기보다, 데이터와 기술적 근거를 바탕으로 5분 내외의 시간이라도 직접 팩트체크를 수행하는 습관이 필수적이다."
     }
   ],
   "last_briefing_slot": "2026-12-26-23"

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MVnBJSlpVOWg4SFZmbDZ4QkMyWHNvMkZ6WTUtNDRNWW9zd3hTOExHbEdPYkVIdGdHMHpxYzJUTW5lM1RPYVQ0ZmhfYWpBWTFV?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4X3RSMDQ2V3RQSUVRYkdVby1XaERDSmtSeGROcncwNDlnY3ZabzRNN0ZBUXRDTjc3c094MXh5azF5NGhjT0JoOTA0TkZCWGI1QmY3UFJ0OTR3TEJVeUxpenFnM0tzZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zWE5BNjZtVVpoX252LTdpdXhvMzJ5VEFwMDRJTUJHZ2N2U2p6MHFvSkJZQ0JSM053MTJaZVh3WEtrRllnSERmMG5wTFRXMmhxMUJteHlGVlRqVWlDdl8wbDVLR3ZucEE?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xaVhmUFlwVjE3X3pHUVVGOGxpbkR5ejMxdGVzTnR6RUZOQVoza1ladDFONk1aWmlZVDdGMW5ldlVnSGtaRDdpeUZn?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xdkxkSk1JRUR5clQ5eURvOVcxaUphR0N4RV84VnFvX3JGWW5QNkFKbGg5alZnRmNQSFRZUERqaUhNR3luMFVBZWJiWG5ldkZUblFubkc4eWtfQQ?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVlpINXZraDhKTTB2V2ItazF5cGZfaTJJMFJNU2V1VmZ0NFVoMmVZSmptZUExZDYzY3NJTFBFRk5ZRmpTZHlRZGhoT1lWaWE1eGctcEZCajZ1ZmFVQUVucldUUm5KWnZOVmFVaXkwNHlvS2lxZW5DVGgyTk1jcHNzcg?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iVjYwX0VQWmp0dVBsTTViWGxzY1Jub1Y1cWNuUjRDWlB3Tm9tTzhXUnhIOC11WDBERkJWRnVOYVlKeDhsdC1EUXNKZFB0akYyMngzbzRMLXdDNDJ0a0VxWjNUQlVDUzg?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMEtab0w3ZUNDS3NoNFpSSWRVS3FqRG5NZ05iejNWcHdkOEtvUGYtZzZwUHdKU1B4LWRReDFORjY0Mm5qczBHRjg3bU5yaTRlOVdMMlc0VVBrQm9BYzVkbl9WWXp4Y0pONkVJanVwLV9RaGR5YjdodTh4dGpzYzhKZNIBlAFBVV95cUxQNHBKV0E3OVhwVGhZMTItOXFJSjFEcWJqNUN4Z3lhYWVhWUgzbGRybUlHXzBOSEI5blc4UXBReElEMDBWS0hvZDJVZV9OVjhLSEJFdC1uZnlYMGwzZGJmRkc3dWVNUmllU2dhWEFVM1JPZDNpY2Yxc1AtVk9fY1JGVGU4ek9Ja3A3dF9lWDNIaDFoTExB?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DMHdSeVVYUm03cTZ0S09HX214YUFXalFYenU2bE9ZSTd0XzQ2c2JmU1VsdzVkejJXQkRPb1c0MVh2Z2hQU05DSC0zMVgwcmdfRXFSYVA0R3UzaWVfcEZ1eg?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xRURKNUU3TkxORHBwNHdNMDVBWGQ5aGJ3TkFHM1cyVzYzRFJuV285MzJ4eElscU9kUlVFczYtX2VvSXViS0xEMjNjQ290SWc2?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xRURKNUU3TkxORHBwNHdNMDVBWGQ5aGJ3TkFHM1cyVzYzRFJuV285MzJ4eElscU9kUlVFczYtX2VvSXViS0xEMjNjQ290SWc2?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tQTVXRE1GUlBwTC0xQW1VN184M3c0bzJJR2RCenFDNUF0aUtCSkZ4WjVxemlybmJVMUxKRFlJQmJZUEw2Ymt4MXJqMms1X01U?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BSFpLRUtBQ0lUQ1p1ZEV0bXpEck5WeXI2NU9BSDEtNlFvUTVwdkRfOGltbFVNOHoyLTZETnFVTGdqbFBYQllITlFrQThodE02WEdJOU1NUmYxTDJ5X0FMdzlxbzFlSW5n0gFuQVVfeXFMT3JKOGZVZ2VQMktBcjlEMUhkTTc2MF9kaTV6RE02aUpTWno4VmJfTm9MZUh1S2szNDlQdE5FdXBsSHBJMDdLSVVsRkdjNWVqcEhaVGJfYlkxeEJhSUVXZHhieEV4b2FnTkdMUWlQRWc?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFAtem9qZmYxV3ktNFd4NThsWjdWdUNkeVFEcHp0NkJ5aVdFdUtoTTdZTW94akhZNEsyejJBY19iZUFQaDM5SWpOSkNncWk2Y1cwWUlNVjhmaS1aNzZEN2owbjUyWFdCd2pqc0ZMNnRHVkxzUQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1252,6 +1252,14 @@
     {
       "title": "스트라이브 CEO \"지금이 비트코인 역대 최고의 매수 기회\"",
       "summary": "- 스트라이브의 애셔 에델만 CEO는 현재가 비트코인 투자에 있어 역사상 가장 매력적인 진입 시점이라고 평가했습니다.\n- 시장 내 비트코인의 가치 저장 수단으로서의 입지가 더욱 견고해지고 있다는 점을 매수 추천의 주요 근거로 제시했습니다.\n- 기관 투자자와 개인 투자자 모두에게 비트코인은 포트폴리오에 반드시 포함해야 할 핵심 자산으로 자리 잡고 있습니다."
+    },
+    {
+      "title": "북한, 미국산 AI 기술 이용해 5800억 원 상당의 암호화폐 탈취",
+      "summary": "- 북한 해커 조직이 미국 기업의 인공지능 기술을 악용하여 대규모 암호화폐 해킹을 감행한 것으로 드러났습니다.\n- 이번 범행으로 탈취된 피해 규모는 약 5800억 원에 달하며, 북한의 불법 자금 확보 수법이 고도화되고 있음을 시사합니다.\n- 사이버 보안 리스크가 국가 간 외교 문제로 확대됨에 따라 관련 보안 기술을 보유한 기업들에 대한 시장의 주목도가 높아질 전망입니다."
+    },
+    {
+      "title": "2027 시장 전망: 전통 금융권의 디지털 자산 시장 진입 가속화",
+      "summary": "- 글로벌 금융사들이 비트코인 현물 ETF와 같은 상품을 넘어 블록체인 인프라를 활용한 자산 토큰화 등 실질적인 디지털 금융 사업을 확장하고 있습니다.\n- 규제 환경이 점차 명확해짐에 따라 제도권 금융기관들이 신뢰성을 바탕으로 가상자산 시장의 주도권을 확보하기 위한 투자를 늘리고 있습니다.\n- 2027년까지 전통 금융과 디지털 자산의 결합이 고도화되면서 금융 시장의 전반적인 운영 방식과 투자 체계가 크게 변화할 것으로 전망됩니다."
     }
   ],
   "last_briefing_slot": "2026-12-26-17"

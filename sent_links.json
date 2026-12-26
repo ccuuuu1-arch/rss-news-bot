@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xRjF2Mmk4bUtROFZFWnlnVjc0ekU1bVNQajdiUkl0ZW9FT2UwMjVKTWE0Ui1RWVd2UVc1LU15YzBMNkIwRHI1LU1hekt0NzlSZkFaLWhjZlNPUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXdHF0MG1yUTJ4bmw4aWhTSkVyQWNDVHphdmVQU1pNTUdDZDNFdGg0RnRrLXZtZ0NISzlNU0FwSGJTNWhNbjhfdmpFRHg4YUdsc1E?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqbWpibGt3Qmg2NjJVSXUyT21tQW1jLVlyREhpYkZCVmthZ2h3V0hTVlRLa2tYak5FSzltYTVlR0JmSWdxZkJHcmdua204REpraWNLdmVYaDUzeU16OEtYaFNfSWFnZWc?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiS1U4OXItYmNiNGdVLWVlSTk3T19RdWV3c1FvOHJ3ZnlMZk1PM2JMUTRUTnFKcExHOTB0RDVFTndJT0NZTjNGNWJFOGZyQmVFUDNMWjhPd0lLNXlzWmVWX0hjR0V2TmM?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYNjA2NzRtemw3a2V3QmVXdnN1aGJMMGt2V0NvTnphWG5yV1ZtdHFYWWk2aWdyQmhWc3lUaHpTWE9rOFNaMmNpSWIzdWk4ZnJrU3p6LTRQLUhXbTdjZy1GQk1fRFRPQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aWkpiM3dlRmhwdVF3LTluLXdLM1lCVHJYeVh5TDNlWXF0c0VsUEdreHZMakg4aXQ3VkdWTVhkUExRYloxTXB1WVBBbDVDVmZXbW5nR2dJQ1RvYzdzc2dtV25iSWhKN25r?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81c05aUnYtSUo1N3lKZGdhbUVzbng2bWpPWWxPVjlvUENsUjNlR1BCSk5CMjJLUnNGcU8zOHo1RjRBdmpTNk1iRm1R?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ubXhZdm1Ka3RpcFZpcHRsZkdKY25DbzNvanZldWtkSnE4RzBDOHJOWWkwd3FsUG92b1VsaWY3QXdOX2xiZUhZV1FzUXhxSzIyWkE?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hT0NYOGpsSHpaRUU0RTY0Q01lQnktN2huQ3V5LWVQd0JCcWJ6a2VTbUZ3anhYbU9TbnVLeGFERllnRmI5TTZlYzlTRWlRMjhNTkE?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzRUR5NjJOZnlBcDAtR2lWYS02Y0NEYmZDdjZaTGluQWtOZm84dnU3OFVRd3JTRzJuNHY2SlJJWGk0QkdqRno2MklFQ054Ty1URHVkUkN5MDVURWVwUEZkTtIBeEFVX3lxTE9uY2FTTTUzeHRqN3RGeEkxTjVGMW9MVWQ0Ri1qTUpOelhUQTA0c2RYMjZlaXRnMlpWNGF3cFZPUVViai1NYUIwbUViYl9tUVlON0FKTnN5NU84dWV1ajI4LWh5UGl6akVXWlFDLVBmSTVPemFJa2N4Vw?oc=5"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzRUR5NjJOZnlBcDAtR2lWYS02Y0NEYmZDdjZaTGluQWtOZm84dnU3OFVRd3JTRzJuNHY2SlJJWGk0QkdqRno2MklFQ054Ty1URHVkUkN5MDVURWVwUEZkTtIBeEFVX3lxTE9uY2FTTTUzeHRqN3RGeEkxTjVGMW9MVWQ0Ri1qTUpOelhUQTA0c2RYMjZlaXRnMlpWNGF3cFZPUVViai1NYUIwbUViYl9tUVlON0FKTnN5NU84dWV1ajI4LWh5UGl6akVXWlFDLVBmSTVPemFJa2N4Vw?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mc2RFNzVKLWEtbDV5WlEtT0VqOU53cmFoclIzNmM5aVUzT3VUcFc2cWhHVXJQWW1VaktXNmRPRFlyNU83N21JcWg4bHdfMWd0?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZbVVRaThZbVFfUUZKcXVoNk5pU0dBS29BYW9UT2k5QzNnZTFRTFc0R1hLYTIxSVdpYjZUR2h4ZmoyV1lYMVhXOFNjX0dib3d5aUhVN0lIMXdMSTTSAWBBVV95cUxOX3VCLVQ0Y0VrWFRGTEFEWlFjaVk1U0JraWNxczY3R0dTalhxWFlvUnlBZ2p4LUgtcEZGdXZXdzhNYjQ3RmFMX2IzdlNUbXFJUWxkeUQ2RnlhdlVVNS13Vkg?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QOEI5b0c3OWZDWjV6ZGwxOVZYSWs4OEEyXzdRbktaTzBHQVZjLWQ2aUZrY3BrbTJZYms1aFRuQWszS0NSY0tiWkdpazh4U1BhaGtYN25ySTNacFU?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1284,6 +1284,14 @@
     {
       "title": "북한 해커들, 제미나이와 챗GPT 등 미국 생성형 AI를 활용해 암호화폐 탈취 시도",
       "summary": "- 북한 해커 조직이 제미나이와 챗GPT 같은 최신 생성형 인공지능을 악용해 해킹 기술을 고도화하고 암호화폐를 탈취하려는 움직임이 포착되었습니다.\n- 이러한 AI 기술은 해커들의 악성 코드 작성이나 보안 취약점 분석 속도를 높여 사이버 공격의 효율성을 극대화하는 수단으로 활용되고 있습니다.\n- 인공지능 보안 위협이 현실화됨에 따라 관련 기업들은 보안 시스템 강화가 필수적이며, 향후 사이버 보안 분야의 투자 가치와 중요성이 더욱 커질 전망입니다."
+    },
+    {
+      "title": "인공지능 발전으로 인한 비트코인 보안 위협과 사토시 나카모토의 자산 이동 가능성",
+      "summary": "- 양자 컴퓨팅 등 인공지능 기술의 비약적 발전이 향후 비트코인 암호화 체계를 위협할 수 있다는 우려가 커지고 있습니다.\n- 비트코인 창시자 사토시 나카모토가 보유한 것으로 추정되는 100만 비트코인이 보안 위험을 피해 지갑을 옮기거나 현금화될 가능성이 제기되었습니다.\n- 전문가들은 이러한 대규모 물량의 이동이 발생할 경우 가상자산 시장 전반에 상당한 변동성과 투자 심리 변화를 가져올 것으로 전망합니다."
+    },
+    {
+      "title": "AI 기술 발전 속 비트코인 창시자 사토시 나카모토의 자산 이동 가능성 제기",
+      "summary": "- AI 연산 능력이 급격히 향상되면서 비트코인 암호 체계가 위협받을 수 있다는 우려가 창시자의 초기 보유 물량에 대한 관심으로 이어지고 있음\n- 보안 전문가들은 양자 컴퓨터 기술 등이 발전하면 100만 개 이상의 비트코인을 보유한 사토시의 지갑이 해킹될 위험이 있다고 경고함\n- 이에 따라 보안 강화를 위해 자산을 이동하거나 잠재적인 가치 하락을 우려해 대규모 현금화에 나설 가능성이 투자 시장의 변수로 떠오름"
     }
   ],
   "last_briefing_slot": "2026-12-26-23"

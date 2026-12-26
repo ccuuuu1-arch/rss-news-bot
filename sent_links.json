@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiS1U4OXItYmNiNGdVLWVlSTk3T19RdWV3c1FvOHJ3ZnlMZk1PM2JMUTRUTnFKcExHOTB0RDVFTndJT0NZTjNGNWJFOGZyQmVFUDNMWjhPd0lLNXlzWmVWX0hjR0V2TmM?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYNjA2NzRtemw3a2V3QmVXdnN1aGJMMGt2V0NvTnphWG5yV1ZtdHFYWWk2aWdyQmhWc3lUaHpTWE9rOFNaMmNpSWIzdWk4ZnJrU3p6LTRQLUhXbTdjZy1GQk1fRFRPQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aWkpiM3dlRmhwdVF3LTluLXdLM1lCVHJYeVh5TDNlWXF0c0VsUEdreHZMakg4aXQ3VkdWTVhkUExRYloxTXB1WVBBbDVDVmZXbW5nR2dJQ1RvYzdzc2dtV25iSWhKN25r?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSMk1aalY0SExYOW1mSlNHS0dxcTA4QVdJREpjbHFjbXdydUJzRHBWQkRNbjVZenhkNk1HWFkybTNRTE9FTHZ6U21HOGtBcFNTNFZiZGo0aWswM0l6RVlWbl84a1dQZXc?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RSGpwZHphdkxWaEx2WU1pVTV1dmV5NExmZjQ1SGpQcmR3ZnVuYldXbW5PZ0pCWVNsNUdVLWRsRUI4UGc4cGVWWm1XMFh2NHhYSHlzS2hwRVRRQnNRN3VmMnJhSTlLd00?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zYklXNjNwR0FmZWpuV1JQRUhnZE50aG9pdnRjZDgwSGsycUo4Tms3R3B4SXZCS1BDRnFCUkN3aDUyNl9kUkN2RDloLW9jNnNKQUczTndxMWxQaHl2SHVQNDBqalg?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzRUR5NjJOZnlBcDAtR2lWYS02Y0NEYmZDdjZaTGluQWtOZm84dnU3OFVRd3JTRzJuNHY2SlJJWGk0QkdqRno2MklFQ054Ty1URHVkUkN5MDVURWVwUEZkTtIBeEFVX3lxTE9uY2FTTTUzeHRqN3RGeEkxTjVGMW9MVWQ0Ri1qTUpOelhUQTA0c2RYMjZlaXRnMlpWNGF3cFZPUVViai1NYUIwbUViYl9tUVlON0FKTnN5NU84dWV1ajI4LWh5UGl6akVXWlFDLVBmSTVPemFJa2N4Vw?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mc2RFNzVKLWEtbDV5WlEtT0VqOU53cmFoclIzNmM5aVUzT3VUcFc2cWhHVXJQWW1VaktXNmRPRFlyNU83N21JcWg4bHdfMWd0?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZbVVRaThZbVFfUUZKcXVoNk5pU0dBS29BYW9UT2k5QzNnZTFRTFc0R1hLYTIxSVdpYjZUR2h4ZmoyV1lYMVhXOFNjX0dib3d5aUhVN0lIMXdMSTTSAWBBVV95cUxOX3VCLVQ0Y0VrWFRGTEFEWlFjaVk1U0JraWNxczY3R0dTalhxWFlvUnlBZ2p4LUgtcEZGdXZXdzhNYjQ3RmFMX2IzdlNUbXFJUWxkeUQ2RnlhdlVVNS13Vkg?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QOEI5b0c3OWZDWjV6ZGwxOVZYSWs4OEEyXzdRbktaTzBHQVZjLWQ2aUZrY3BrbTJZYms1aFRuQWszS0NSY0tiWkdpazh4U1BhaGtYN25ySTNacFU?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QOEI5b0c3OWZDWjV6ZGwxOVZYSWs4OEEyXzdRbktaTzBHQVZjLWQ2aUZrY3BrbTJZYms1aFRuQWszS0NSY0tiWkdpazh4U1BhaGtYN25ySTNacFU?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pbHhfLUhOS2pwcWVEY0V3eXNMamRObkctVktZUk5DZmVZb1JKbWhGZ29fakJ4T2IyNHdGcEdQSVZVSU05d1Q0bDUxTXFMWk9fbUxxUS13NnFHSjNfcWo2aTVGc2p1QXJjNDNidXk2WlNNNnVW?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43bW5Uc2VMXzJQYUQyS3Q3czhlb3Z2cGxNeEY0ZlVsWnFGLWpZVFFrTWVwd2JISDA2VVh1V1c0RktsQnZCWnlQOXktZ2x1TnVVYklfalJwbm1Da3BYeTJ3QlBpdEJqZw?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQVh3OEo4ZHlaWlJJV0FBZ002czZPX1pCME1hclFQUmZnRlJfNFNjRE50OVkzcXNoeTJ5c0xuVEZyZDN1bDZubmE2V0dtdjZfY2hXVl83WlVrVkMxbGdnWkh6b2g3SExUOGtaVU1SbWdfc1NTd2tIcDM1SVpzTk5oWXZBQVdqblotdU1uYzRLbzY4TUczX2UtMHpaMnItd1NQbDN3M0p2dThzX2NNSXBZcl9Ic2pQeklMLWFXRw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1292,6 +1292,14 @@
     {
       "title": "AI 기술 발전 속 비트코인 창시자 사토시 나카모토의 자산 이동 가능성 제기",
       "summary": "- AI 연산 능력이 급격히 향상되면서 비트코인 암호 체계가 위협받을 수 있다는 우려가 창시자의 초기 보유 물량에 대한 관심으로 이어지고 있음\n- 보안 전문가들은 양자 컴퓨터 기술 등이 발전하면 100만 개 이상의 비트코인을 보유한 사토시의 지갑이 해킹될 위험이 있다고 경고함\n- 이에 따라 보안 강화를 위해 자산을 이동하거나 잠재적인 가치 하락을 우려해 대규모 현금화에 나설 가능성이 투자 시장의 변수로 떠오름"
+    },
+    {
+      "title": "비트코인 산타 랠리는 신화에 불과하다",
+      "summary": "- 지난 11년간 비트코인의 12월 중위 수익률은 0.2%에 그쳐 연말 상승장에 대한 기대가 과도함을 시사한다.\n- 12월 평균 수익률을 높게 만드는 수치는 특정 연도의 급등에 의한 것으로, 통계적 신뢰도가 낮다.\n- 투자자들은 역사적 통계에 기반할 때 연말 비트코인 시장에서 큰 폭의 추가 수익을 낙관하기 어렵다."
+    },
+    {
+      "title": "비트코인 산타 랠리의 명성을 확인시켜 준 두 번의 급등 사례",
+      "summary": "- 과거 비트코인 가격 흐름을 분석한 결과 연말에 나타나는 산타 랠리가 특정 시기에 강력한 상승 동력으로 작용하며 수익률을 견인해 왔음이 확인됨.\n- 역사적으로 비트코인은 12월에 유의미한 변동성을 보이며 투자 심리를 자극해 왔으며 이번 분석은 연말 시장의 투자 전략 수립에 참고할 만한 통계적 근거를 제공함.\n- 연말 시장은 전통적인 계절적 강세장과 맞물려 비트코인의 단기 성과에 긍정적인 영향을 미쳐왔으나 투자자는 과거의 패턴이 반드시 미래 수익을 보장하지 않는다는 점을 유의해야 함."
     }
   ],
   "last_briefing_slot": "2026-12-26-23"

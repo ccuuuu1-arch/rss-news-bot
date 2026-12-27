@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jTG9ob1RPc0pOQkhTLWpDS2hiV05aTkNGU3hYMFFnajQ0bXd5RG1raWZBZTR3bXVqekdGSDFtOFpKZXU4RFpxeUkzZkhPTkY2NGVFQzRqNjRabW5Tb3hwTXB6WWVQUTVDb3VFVGo4c1lvdUk?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzOEp2UUZlVC1IaU9CeGtKUVdOQXpvWTlNTmg4OGtXNnNEQ0pMVHZoOE9ZbkxOUk50NGZfQS1hdmhQRmVFblVfamdUaGFhRk56?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oT3hRMXJQTXpjMF9YcGc0OGFoQXlpVUQ4a2ZMOE1laWVoQk9MbDFYTDJYZ3BGX3pnb20wUGJ5UW1Md3E4MVJINU5QUVVlQ0JoZ0dnakRyZEVjRWFjb3FLMXdscjZwZGV2cUdvZ1VJWGFKLVVnOUE?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QNnBNTHVGcTUxV1ExWWRQVzNhV0lHU3RBdWg5UU45MXhIblozV05UWlFHVnYyMG5tTk5uN1BESnlZOEpDN3NCR21SMXY1YTQxOE1KQWpIUlUwQTZ1bUkwUXJLRmt1NTVqZHJYMThWbHJlTzdEWGRfTFJjZGw?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBuNWVfQXVaOW9IR3FEc0VFWFo0YkloOUZvY3FSVHhQbEludzFsd091eFo4UWgzMzIweTVVeUJUYlk1blBwdWFlQ213?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1qZ1VnaEJvR3N6eGhISG5XYzlrQnNKYlY4SktxbE1VSmxOZi0xMUFaRE9uZngwdERQamN3VF9ud0MyaS1BOXRyVEMtNWE0dUxVQUxsMmgxZzJ0Z05NZmZIRE9SdTNfQVBqc2pmZTEzbUJqUQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfUUtoSEUyT0ExUU5ZS3dPYUJ4S2h3VERYeWpNaGJCc0Q5ZHdFMWJYYzlQQXFwdFpEVmZmVHdXSXFyVTVZVnRoRnR4bk5VU0ZJeGtQY09udWhFTmhtNDJIWU5SR3hUSTA?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zYUdCODJKWTdKZTJLelFvZGdIMk56dzdzazNDWkp1YUFvR2FWaDFXdnVCZDBHRzJRWTVSRnpaZ3c2UTNoVUVUX1pKT1FxV0JqN0Zxb0M0empuSjjSAWBBVV95cUxQaU1nTW9BWFRvLTBVdHpVaWQySlJQeF9wTTB0NWgwNWd0cjFWRVJnX09Ib0VGV3pBSjlSdzg5dW9HaWZwN2xFUENtWU5sMnRJWl9PUzNaQ0gtTWpNbTdvU2M?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBraGlnNUhHTk1FSTlBaldDMjdLT0NqVUVPcUpmVi02ZFN0YldnVG94LW9WQXYtTldVWVlqeGtxaFVuNUtBbzhSN2Q5N2VkbDNHSUpGaElJTkYzYmZJT2pPMQ?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHc0huWWlISFI2aVpXLXZwQ3V0X1FJQTRDS19PZ29pYmtXeF95dVNXOXpCY2hwWVZVTnpUYVQ3VmVlZlB4dGlUYVRZdnA0MGpFZDZ0bEtKdHJPSlkteERvQl9VcnZlZ2diaTVJUEFCUjNXM28?oc=5"
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHc0huWWlISFI2aVpXLXZwQ3V0X1FJQTRDS19PZ29pYmtXeF95dVNXOXpCY2hwWVZVTnpUYVQ3VmVlZlB4dGlUYVRZdnA0MGpFZDZ0bEtKdHJPSlkteERvQl9VcnZlZ2diaTVJUEFCUjNXM28?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxaXd6OGxjcWxjVFpTeDNhem1EbENNT1ZGUW5qMDYxOFFFUnpGQzBabm9WcUJiOG52YThNWmJnOGFnTXJXZ0JsWUxPSzNTdm5tQ2toa0psN3g1OHZkTUFBRFNoN21vQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6QUl6NDBQQ1I0SXViamxpN1VKVHM4ZkVIMVIydDY1QVNlUV91YXJpZ2V3MnU4MkV6cHlLajE0WkdBUWd6ZE1fS2owNzlzbWtEenFwQUN3?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1idWVVdU0zQXZxQ3BxTmd4SlhNNW9GbVdCZFIwQUU0ejBtaU1xb0FXMGwycGN3MU16MmZIWTZHenFlLUJvcFNmWjdBNTFmTGt3?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1244,15 +1244,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "가상자산 업계의 암호 전환 딜레마",
-      "summary": "- 가상자산 기업들이 보안 강화를 위해 도입하려는 고도화된 암호 기술이 오히려 시스템의 복잡성과 비용 부담을 가중시키고 있습니다.\n- 새로운 보안 표준을 적용하는 과정에서 기존 서비스와의 호환성 문제가 발생해 기술적 전환과 운영 효율성 사이에서 기업들의 고심이 깊어지고 있습니다.\n- 투자자들은 기술적 안전성 확보가 필수적이지만, 이것이 기업의 수익성과 서비스 확장성에 미칠 부정적 영향 또한 면밀히 검토해야 합니다."
-    },
-    {
-      "title": "유럽연합의 가상자산사업자 등록 시스템 부실 논란",
-      "summary": "- 유럽연합 내 가상자산사업자 등록 데이터의 신뢰성에 문제가 제기되면서 규제 체계의 허점이 드러나고 있습니다.\n- 백서 10개 중 1개꼴로 정보 오류가 발견되고 일부 사업자가 등록에서 누락되는 등 관리 부실 상황이 확인되었습니다.\n- 유럽 시장 진출을 고려하는 투자자들은 향후 규제 당국의 관리 감독 강화와 이로 인한 시장 변동성 확대 가능성을 주의 깊게 살펴야 합니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-27-08"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-27-11"
 }

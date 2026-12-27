@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qNVhVWHVVMEVlU0UzcTFGV1ZPbGZPVnBvelA2VEx3R3FiVFNXRi04N3FFbGtCUXdGbi1FZFpSMzVpRkZmMjJFQlZnSVRiYVFMNHFZQXljLTFuaGk3c0pXUUdvNGNPRmRTdFNhdQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oQ1p0Um5pV3Q3ZHJvdEdtRXNvSloyTzVkN1lnVzJ2dzFidWxiQjRfYXV1VDVCQVQ2d3owemMyY1dsdVBEQXlKdjhlR01lSzZrbUE?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ1hjQVZfbkp6NzR4UERMTGRWRkhSMnk3U1JDZFc3TXVLb25WZEFOVEJpXy01QWtac3h5ckNrODlBb1pvWjMzV0hGTGxzX094Q01YNHo2Q04wSjYwQjNoa0JVYjRoaDhIbkthMHQ2eFh3UDBMWEFDUjJnTC1zODA4bzNOT1duS3FKdjhzcC1rSkhTVkNuNTJ6ZGoxTm1uVGdmVGdSRi1lM21teW92UzNIaFQ0VWtINUpRRmtjTFdlcw?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HaUpvX0VHYk1lWTF6MVdnRkRvbHVtMXY1TEdzZFJnX3FGeHF2cGtwbDhYRXFZWHVOWE9tUWdpWnFuZXNla3hCY0RQY0hlZXJzUENuZ1JiOFJNczJ1bnlGN0dfajdZTjZZcElIOA?oc=5",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CSUFrQVk5RFpyUkljcDNKODhpZW5JejA0dldRQkZNUlp3VXJ4Y3ljMUVHS0pXZXE2TFlRUzdfXy00ckRIblc3dWJsSWZNVEp6NzJ3Z2EtT1N0bTYt?oc=5",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iNkxVRlRRTi1ibXRyZU5hREw2eXI3d0JJMFYyRDVDQ0VCclNNMUhPSW9HNk9mWkVDYlF4YTRjbEZNR2xTSW1vWDBuc0drZVl1NkNjaHZFWEVTcXBpNUVydjNZaGt2YlJtY1BLdHo0bGR2ZVNz?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5LUnZZbm5DeUR5WTJVMXRDWXZQd1pSTHpabC14LVlFZjd2RHJWWmVxMndtclZfSEJPakgwaHExNVF0dXBYVi1rUUtB?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5LVg1R1ZaUXpIUmpMQnJnZml6SGtfZWlzdWlpa2RoYTAzR1B4MVlsMlZ2WDRwTWtjRWtxTFZLRWV1V1M3U0YxZGpnallpS3dEdFo2RFdFRHVpalJvS19fUHF0VmRFSmxQVWtXQWV1a1hSR0RWRzl4Mg?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oaWZFVDJsZlEwU3pNOTBUTy1SOXpQaE1BcWxlZUlreTBQNkUwZDZhc3JfRHFhMGZPY0dWN1JiT0hocldQSnJhbHRZSmlKUFlZSGFjS0FIUkJjUlVyb3pVSGlxRl9vYTIwNVQxQw?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM1RmOU9WRTNjejhZLWlhRzNSRW43bS1HdkVuZTZBM3l5STVzenRHZ2R1WV8yZEp1RG1NaFZlQkZjQ2NoYnU4bzJSbXkzVmR0SFdIcnJxUnNuQ2dMLUZpWEhSbzJFaHI4ajBvWnhwX2Y0N3F5dFFMSGtlc1VINDNtY1dNWmlIYTFqb0g4Vlg3UQ?oc=5"
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM1RmOU9WRTNjejhZLWlhRzNSRW43bS1HdkVuZTZBM3l5STVzenRHZ2R1WV8yZEp1RG1NaFZlQkZjQ2NoYnU4bzJSbXkzVmR0SFdIcnJxUnNuQ2dMLUZpWEhSbzJFaHI4ajBvWnhwX2Y0N3F5dFFMSGtlc1VINDNtY1dNWmlIYTFqb0g4Vlg3UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMbk4tbjZVSnVUdzBicW5OT2kzX3lRMmhINzMyakYwR0hOeTlMdmprRUJLVktuQzM4d0VqUEtXWTBJVUE0b3Jvekw0TmUwUFN3UFkyR21PR1piOThuRmhtRDFpNUZpUjdqeGc?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFAyNTF6MjRxS2thYjFLS0gyVjdXaVE0QXpFUnMteVlnd1p2blRqcVpRQm1idEU5VnFxQzZiOTRRMnZ3YUdPVHhVeWZPcW9iRXYzdzFhcjNkU2dQclJPX0l5NVE5Y014UFJNUVZoVmFYOGJjZw?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QazlvaUhaZWNCTkNfaXhia09fZGlRRjNmczFrazFlZlFSYjZXcUVYclhhWHFxZU5lcW5oRXdwdFAtTEhJRGViSDlpZHZEN0xLTVRKV2dnYVlaYk9wT1B6Nmd4V3ctZlJodXZQN0VpTm5WaGM?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1252,6 +1252,14 @@
     {
       "title": "KB금융, AI 및 디지털 자산 부문 조직 강화",
       "summary": "- KB금융그룹이 미래 성장 동력 확보를 위해 AI와 디지털 자산 관련 조직을 확대 개편하며 기술 기반 금융 경쟁력 제고에 나섰습니다.\n- 급변하는 금융 환경에서 AI 혁신 기술을 내재화하고 디지털 자산 분야의 신규 사업 기회를 선점하려는 전략적 포석으로 풀이됩니다.\n- 이번 조직 개편은 단순한 시스템 고도화를 넘어 디지털 금융 생태계 주도권을 확보하려는 경영진의 강력한 의지를 반영하고 있습니다."
+    },
+    {
+      "title": "국내 4대 거래소 비트코인 김치 프리미엄 평균 1% 기록",
+      "summary": "- 국내 가상자산 거래소와 해외 거래소 간의 가격 차이를 의미하는 김치 프리미엄이 평균 1% 수준으로 안정적인 흐름을 보이고 있습니다.\n- 김치 프리미엄의 축소는 국내 시장의 과열 현상이 진정되었음을 시사하며 투자자들의 심리가 중립적인 상태임을 나타냅니다.\n- 투자자들은 현재 시장이 큰 가격 괴리 없이 글로벌 가격과 동조화되어 움직이고 있다는 점을 투자 전략 수립 시 참고해야 합니다."
+    },
+    {
+      "title": "방향은 맞았지만 수치는 빗나간 12개 기관의 2026년 가상자산 전망 성적표",
+      "summary": "- 주요 금융기관들이 가상자산 시장의 상승 흐름을 예측하는 방향성은 적중했으나 가격 도달 시점이나 구체적인 수치 예측에는 큰 오차가 발생함.\n- 시장 변동성이 극심한 가상자산 특성상 기관들의 수치 중심 전망 모델은 현실적인 시장 대응 지표로 활용하기에 한계가 있음이 드러남.\n- 투자자들은 특정 기관의 가격 예측치에 의존하기보다 시장의 거시적 추세와 정책적 환경 변화를 중심으로 투자 전략을 수립할 필요가 있음."
     }
   ],
   "last_briefing_slot": "2026-12-27-23"

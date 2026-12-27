@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBudzlicUdwSkRNbk1ZLUxzM0xBQVc5NDVfZDdieDhfWFV6MkZnUDRVOHh0UUgyVVdhOXVsa0lSbHRlczFuUGtOZGYzSTZvY1U2ZlFnMUFXOWRESVNfV3R0Q3BTd2pfa3AzaWx6UHZKWnFoZThJNmNySXM2YVFXN0E?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rMEtPam1oTzZ6Sk9DTE9xQ3hDWXFvb1NDZElMaEVTOC03c0dmUE1yMG1vQ2o2VVRhQlNLZlM4UC0zYUQ0ci1UQzBOZDY3N1Y5?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LaEFwbTAwajlpaEhuUVdyU0IySU8yUmdjeFF2M29jM2dYQzBnNkhpN3FENVhHejJyWk5XYlZkNEdaTFNTQjIwSGpGRnRGdVFxaUHSAVNBVV95cUxNOGFCaVk1T1Z5UVBya0dwQ3oxTEVLME1CVDBlcG9aRGxYa0N2c2FKbUxVRUh0UnlFSXl5U0NJSmdMaFNZeXpYdFpCa3BNT1FSZURyNA?oc=5",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pa0dMejlXdGVhLWdteEhmbm4zOWt5MXFQOG5fWTJtMFZQUDRuVWNhZF85RV9HaDV1dzd0emxxakRYWVRnT0tiZ0FEVENjT0JPVUZJb1NLdm5nSnduaU90TkZxb2lBNGFPa0h1RW4wcw?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEZGkzeU9RQzRqVGlsYmx5WWtIWmlxbUdEWkoyM2NpM0VzQjg0UlhPWTB3VF9sYUtiRW8tVHFKQk9MMDA0a042RV9YNHFZRkx4UW5YTlN3bFdzdmVGc2VVX2Z0Z1FXc1lLZW9PVV9XTWFzWDg?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2Vm41NkRLR2R0eXRxeXRWWHlldmc4eDQwRjYxVFBqcTlBS2trbjRZVDFvTW1nLVd6QWtLLTNTZ1o1ZUc0YVRWYnBCTUt6S0RxLUZ2c3U4NThTbW9GLS03b0QzSk9uWkk?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOb0J2cVVsVHNLNjM2MWt4V0xvWlZ3bVVNSmpRY3U0c1hWWDRXT094SkZuWGZUdW1DN2I2aFhkYUdPQU1zYXpmTkY3cmdNZTlqbEFwS3pYZ1ZSeTZPUDlGS1lZRWZkVlk1VWZCYXl5REE?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rVm9vQktZbV9mS19WUUlNby1oZVJ3emp4Vzk4bGZBVGNQZVZ6RUtZQ0tDQmRmSnh6N0M2dFZrTmQ3QjQxSHFfcjY5ZVlTT21NbW1nRi1BTXlYYWhla3ktVDI3emcybVhidTFJV1pjTUZ4dHc?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pb3ZNdUhHdm42aWJQaEJrX3pCWXpmSEVjV0s2LWdDWXUtM1Ezb3Awc2ViY2trc0lLMmJObmh0RDRHaFVJV2EwU0lkTlZ4MUZMT0E0VlRSYXl3cHJmTGJraUFGYkVKdk92WGNxQU9zQXU1UGZXS1HSAWZBVV95cUxPOGZzUndRNmVOTTJBVVRnYnFaS29xSWFnSWM5d1Q4NmQySkpuOEIwMWc1TTBhSVVtLWh4eG1wc2dncTF5aFJXamhkVE5GMGh3ZVE0NEdBd096c1NxekFFTVcyQ3pYWXc?oc=5",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uMjItcEViSWtXYVdTUWNud05KSWRzY0wxWVdYQWFnN2VMcjN5OGZ4dTFWV09OdmdkSEF0X2xvRmc1YnZKdlRCQmx0QXpaRTdQT1pmQkc1NzlfQ0J3NG5R?oc=5"
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uMjItcEViSWtXYVdTUWNud05KSWRzY0wxWVdYQWFnN2VMcjN5OGZ4dTFWV09OdmdkSEF0X2xvRmc1YnZKdlRCQmx0QXpaRTdQT1pmQkc1NzlfQ0J3NG5R?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zWXdNRVlkdUZFVHFNa053c2VfZ0NQODhHUkMwdm03VW5TN252b0k0bDJ5WHVETElZQTVrckJxSGkyOVlySVpHX0tUYXhIZmRLc1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jTHFSWXVscmplSVZENmpxQ0d1cmNXTnV6TWsyUmlWandIQkJELThHMkZWQjZxajhwS1NhalV0aEc4WXNFQjBtUVJ1czVRNDdfcFNHVUtPbkFfal9mZ0FoeDNVYXlpbmM?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzWEFESHhaZGhYd19udVRIRHdlNEhkVUhlNXdlNU1peTY5MjV6LThDZ3RwekhKRlFJMU9OamM5UWtpMzZQR0I3dFU3bTRvMi1aOXBLNjh6ZFBweldoUXhQeXQzY0Y?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1292,6 +1292,14 @@
     {
       "title": "국제통화기금(IMF), 비트코인을 화폐로 인정하지 않겠다는 공식 입장 발표",
       "summary": "- 국제통화기금(IMF)이 비트코인을 공식적인 화폐가 아닌 투기성 자산으로 규정하며 제도권 편입에 대해 강력한 경고 메시지를 보냈습니다.\n- 주요국 중앙은행과 금융 당국이 비트코인의 화폐적 기능을 거부함에 따라 향후 암호화폐 시장의 규제 강화와 변동성 확대가 예상됩니다.\n- 투자자들은 비트코인이 국가적 법정화폐 시스템을 대체할 수 없다는 국제기구의 입장을 고려하여 가치 저장 수단으로서의 리스크를 재평가해야 합니다."
+    },
+    {
+      "title": "비트코인 대기 거래 17만 건 돌파, 송금 수수료 상승세",
+      "summary": "- 비트코인 네트워크 내 처리되지 않은 대기 거래 건수가 17만 건을 넘어서며 네트워크 혼잡도가 증가하고 있습니다.\n- 거래 처리를 서두르기 위해 지불해야 하는 우선순위 수수료는 약 18센트 수준으로 형성되었습니다.\n- 네트워크 부하가 지속될 경우 송금 속도 지연과 비용 부담이 투자자 및 이용자에게 영향을 줄 것으로 보입니다."
+    },
+    {
+      "title": "북한 해커, AI 챗봇 악용해 개인정보 및 암호화폐 탈취…피해자 1400명 돌파",
+      "summary": "- 북한 해킹 조직이 AI 챗봇을 활용해 사용자들의 얼굴 인식 정보와 암호화폐 지갑 개인키를 탈취하는 정교한 사이버 공격을 감행했습니다.\n- 이번 공격으로 1400명 이상의 피해자가 발생했으며, 기술적 보안 장벽을 우회하는 해커들의 수법이 갈수록 지능화되고 있음을 시사합니다.\n- 사이버 보안 위협이 자산 탈취와 직결됨에 따라 관련 보안 소프트웨어 및 솔루션 기업들에 대한 투자 심리와 수요가 강화될 것으로 전망됩니다."
     }
   ],
   "last_briefing_slot": "2026-12-27-23"

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaSDJENHJPdTlCcldrdXFEZnMyN1ZzTGY4Q3ZKU1JvR1ctTnhuWFZ4ZzhnU3NIUDAyZXFXdlJXc01rc2xPbzhfaTV3SXNnQnFz?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yal9LbFpvb3FFYTN0dHUzTTU0LVRCTS1nZTdqTGNCZ1FlMWtPOUFWNHJCWWN4UVUxR25yQ3RFQW1DMDNpS1ByejFPek5CM0p5?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQY0ZZTzdzUjB6U0FhaWttMi1Yc25xeGJyNVZXVk5kRUhoWmNWNzZ2aVZKanlPbVM2M1JQdXoxTEVwRFVVa0hIenVjT081S3RtOVRHMy1KUVpmeEw5TUFEWXJwTW9DSWdwMWlyNlZvc2tHTm54?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zWXdNRVlkdUZFVHFNa053c2VfZ0NQODhHUkMwdm03VW5TN252b0k0bDJ5WHVETElZQTVrckJxSGkyOVlySVpHX0tUYXhIZmRLc1E?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ESWsybDZycDI2VFFfRzZudHNfR1BXNW5YMEtXd2lQLVJYRElzRms0bTUzRHNLZER1R2E4UlFUYlZxM1I2RVIxcjhfVXhRVGFZWHNwb1BoVnlKbzRTMThWTzB1cHZIU0x6VFVMZDFrc3Y?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGNE5tSjFGdzBraDRPNDJDV2gzeFF2clVHaDJlSTFZTWF4MXBXYzROZWFrNUNnNEhLVkxYRm9vdmt5RkxfZkdUNS1pbERkbTZjMEtsRHRJOVYwdw?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yWHZVUklHQmFqbEZoOWRtNjREcW9jT0lha0tvYXNRMW5EcVFtLWwyM3V5S3pTWnhSTE5XOUVZb2lQZmNpNGdkczFFV00yM2NU?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aWkpiM3dlRmhwdVF3LTluLXdLM1lCVHJYeVh5TDNlWXF0c0VsUEdreHZMakg4aXQ3VkdWTVhkUExRYloxTXB1WVBBbDVDVmZXbW5nR2dJQ1RvYzdzc2dtV25iSWhKN25r?oc=5",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10alo3U3Z1R2ZwYlRXekNZQ3hPVHE5emtKSmhYMlpua1lXV2w2NVdGRjYxalBBTzRPckdkclJRVjZNdkJ4LUs1Umc5OHk5ZkgxcXVV0gFYQVVfeXFMT3FMVUNrWUxsdzdmMFlnenpPUzhDRWdMN3NZMzNyZTBfWFl3Y0VYUmJoRUdyRHJZdGtXLWpBcFgxR1FvU1ByM2o3ZGhSY3pVZWpsWTU1amRpTw?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3N0tvTWFFc3V2R3lJczJmd1hGWFhNLUFCSm9LSU5oN3Mxb2h5TWd1dGdORXAwU3JyXzlDOVhlUnFJX2xiSV9sM01RTHkzeHhZUUhaejdpT3RSbXRkVGZlT2NtYXAyQzFremZ0Tg?oc=5"
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3N0tvTWFFc3V2R3lJczJmd1hGWFhNLUFCSm9LSU5oN3Mxb2h5TWd1dGdORXAwU3JyXzlDOVhlUnFJX2xiSV9sM01RTHkzeHhZUUhaejdpT3RSbXRkVGZlT2NtYXAyQzFremZ0Tg?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxRHBDaGRLc2l5bWhOOEEtODNQNGtlbmd2OF9xcFhsWFhDR1JnWXF1Szg2RjJlbS1PT2lCbHV0ZU1NYkpNYldQVTdoUzZUWTM3ZkVIREtrMWlVZ9IBX0FVX3lxTFA5OVhHeXI2RGZnWGNsVmxBeVlFX2tscUhFZzdaN2FpOS13T0NlUzgtYkROdHI2UVFsUmhzME1EN2dpOGU5Y21rTm9KOXJmRjh4WnVmRV9XY2t6N0NfVVNJ?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4M2NOcEhZckJsOUItWDB6SXVCVjBUQ0tiX0NJZkxVU3AxZmJ2OWdGa1RmWGhkY1BJbGowZUtHbUEwUmpBV1dBLWxFcHNtT2JMeGM4M1pRZFg0ZXNPRzJJeNIBZkFVX3lxTE9TY285RzhmNVVwUnB6MnBHMFpWaVVkb0F6Qzk3YlpLaHU5UU5vMTFaR3Y5SUFlZWwybWZjVDA4UHlrOW1way1oakZvQ2NPSmpwVENESG96VWZ0eHNIT3ZWU0JseHdZdw?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOb0J2cVVsVHNLNjM2MWt4V0xvWlZ3bVVNSmpRY3U0c1hWWDRXT094SkZuWGZUdW1DN2I2aFhkYUdPQU1zYXpmTkY3cmdNZTlqbEFwS3pYZ1ZSeTZPUDlGS1lZRWZkVlk1VWZCYXl5REE?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1276,6 +1276,14 @@
     {
       "title": "비트코인 선물시장, 순매수 전환에도 미결제약정은 감소",
       "summary": "- 비트코인 선물 시장에서 매수 우위로 시장 분위기가 전환되었으나, 전체 미결제약정 규모는 오히려 줄어드는 현상이 나타나고 있습니다.\n- 이는 시장 참여자들이 새로운 포지션을 적극적으로 구축하기보다 기존 물량을 정리하거나 보수적인 접근을 취하고 있음을 시사합니다.\n- 투자자들은 미결제약정 감소와 맞물린 이번 수급 변화가 일시적인 조정인지 아니면 시장 유동성 위축의 신호인지 면밀히 주시할 필요가 있습니다."
+    },
+    {
+      "title": "최근 1주일간 비트코인 거래소 순유입량 2833.31개 기록",
+      "summary": "- 지난 7일 동안 중앙화 거래소로 유입된 비트코인 물량이 순유입 기준 2833.31개로 집계되었습니다.\n- 일반적으로 거래소 내 비트코인 유입 증가는 매도 압력이 높아질 수 있음을 암시하는 신호로 해석됩니다.\n- 단기적인 가격 변동성이 커질 가능성이 있으므로 투자자들은 향후 매도세 출현 여부를 주의 깊게 살필 필요가 있습니다."
+    },
+    {
+      "title": "비트코인 4년 주기설의 시험대, 금리 인상과 기술적 위협이 변수",
+      "summary": "- 비트코인 반감기 이후의 상승 공식인 4년 주기설이 내년 고금리 기조와 맞물려 유효성을 검증받게 될 전망입니다.\n- 연준의 고금리 장기화 가능성이 위험 자산인 가상화폐 전반의 투자 심리와 유동성에 부담으로 작용하고 있습니다.\n- 향후 양자컴퓨터 기술 발전에 따른 보안 우려와 실질적인 수요 회복 여부가 비트코인 가격 방향성을 결정할 핵심 변수가 될 것입니다."
     }
   ],
   "last_briefing_slot": "2026-12-27-23"

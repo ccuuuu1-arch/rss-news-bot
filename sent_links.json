@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMbk4tbjZVSnVUdzBicW5OT2kzX3lRMmhINzMyakYwR0hOeTlMdmprRUJLVktuQzM4d0VqUEtXWTBJVUE0b3Jvekw0TmUwUFN3UFkyR21PR1piOThuRmhtRDFpNUZpUjdqeGc?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sRi11eHFjWW4zU1I0XzRxSzdUdFJhVF84SXRtbEZoNVJvSW1YYzJucHpWcnpkWEZ3c19YMjl2UjRXckJHYlVIZkdnX2tETlFUNHRsN2piXzR1QURhYzhjadIBYEFVX3lxTE9sRi11eHFjWW4zU1I0XzRxSzdUdFJhVF84SXRtbEZoNVJvSW1YYzJucHpWcnpkWEZ3c19YMjl2UjRXckJHYlVIZkdnX2tETlFUNHRsN2piXzR1QURhYzhjaQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wSk9BVEhHcWc0S0ZULWs3aWhpYWl1YnV0ekNfSlFLYmw2cTFkc1diVDR5cHNKNHgtMmQxT1R5S2xkdFhIWk5sdDJMM3BsRFpEREU5WnU2U0M5c2s?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qNVhVWHVVMEVlU0UzcTFGV1ZPbGZPVnBvelA2VEx3R3FiVFNXRi04N3FFbGtCUXdGbi1FZFpSMzVpRkZmMjJFQlZnSVRiYVFMNHFZQXljLTFuaGk3c0pXUUdvNGNPRmRTdFNhdQ?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oQ1p0Um5pV3Q3ZHJvdEdtRXNvSloyTzVkN1lnVzJ2dzFidWxiQjRfYXV1VDVCQVQ2d3owemMyY1dsdVBEQXlKdjhlR01lSzZrbUE?oc=5",
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ1hjQVZfbkp6NzR4UERMTGRWRkhSMnk3U1JDZFc3TXVLb25WZEFOVEJpXy01QWtac3h5ckNrODlBb1pvWjMzV0hGTGxzX094Q01YNHo2Q04wSjYwQjNoa0JVYjRoaDhIbkthMHQ2eFh3UDBMWEFDUjJnTC1zODA4bzNOT1duS3FKdjhzcC1rSkhTVkNuNTJ6ZGoxTm1uVGdmVGdSRi1lM21teW92UzNIaFQ0VWtINUpRRmtjTFdlcw?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9XRzBVUlJhb3ZheDNWUzZuZGRTYXhURGdjdml5VGl4V0cxdHZQZklVeEI0OTZIQTBEbHczX2tfdjdhUnhJVHY5Rjh3?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00N0JiYmh6UVd6UDQ5OTRjRWlGRGlMWlpFZy13UWRaRk5mZTRJaWNFNmN5NmdOcVY4REhWUDZzZG96UE5uU3BxQnhqclppd1VU?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXgtRjNzZ0lXS2hDRVlCSFhnVVdCaV95QThpRmx5S2I2aGlfT2JTRWlwdHJtM2ZwZGZmNmV4c3dGSE1MRi1WOGVsTFR0SW8wMXVUcmNR?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5LUnZZbm5DeUR5WTJVMXRDWXZQd1pSTHpabC14LVlFZjd2RHJWWmVxMndtclZfSEJPakgwaHExNVF0dXBYVi1rUUtB?oc=5"
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5LUnZZbm5DeUR5WTJVMXRDWXZQd1pSTHpabC14LVlFZjd2RHJWWmVxMndtclZfSEJPakgwaHExNVF0dXBYVi1rUUtB?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5LVg1R1ZaUXpIUmpMQnJnZml6SGtfZWlzdWlpa2RoYTAzR1B4MVlsMlZ2WDRwTWtjRWtxTFZLRWV1V1M3U0YxZGpnallpS3dEdFo2RFdFRHVpalJvS19fUHF0VmRFSmxQVWtXQWV1a1hSR0RWRzl4Mg?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oaWZFVDJsZlEwU3pNOTBUTy1SOXpQaE1BcWxlZUlreTBQNkUwZDZhc3JfRHFhMGZPY0dWN1JiT0hocldQSnJhbHRZSmlKUFlZSGFjS0FIUkJjUlVyb3pVSGlxRl9vYTIwNVQxQw?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM1RmOU9WRTNjejhZLWlhRzNSRW43bS1HdkVuZTZBM3l5STVzenRHZ2R1WV8yZEp1RG1NaFZlQkZjQ2NoYnU4bzJSbXkzVmR0SFdIcnJxUnNuQ2dMLUZpWEhSbzJFaHI4ajBvWnhwX2Y0N3F5dFFMSGtlc1VINDNtY1dNWmlIYTFqb0g4Vlg3UQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1244,6 +1244,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "양자내성암호 전환 가속화에 따른 블록체인 보안 전략과 메인넷의 과제",
+      "summary": "- 양자 컴퓨터의 발전으로 기존 암호 체계가 위협받으면서 블록체인 업계의 양자내성암호 전환이 필수적인 생존 과제로 부상하고 있습니다.\n- VNB Chain은 차세대 보안 기술을 선제적으로 도입하여 기존 메인넷들이 가진 보안 취약점 문제를 해결하려는 전략을 제시하고 있습니다.\n- 투자자들은 향후 블록체인 프로젝트의 기술적 경쟁력이 양자 컴퓨팅 시대에 대응 가능한 보안 인프라 확보 여부에 따라 크게 갈릴 것으로 전망됩니다."
+    },
+    {
+      "title": "KB금융, AI 및 디지털 자산 부문 조직 강화",
+      "summary": "- KB금융그룹이 미래 성장 동력 확보를 위해 AI와 디지털 자산 관련 조직을 확대 개편하며 기술 기반 금융 경쟁력 제고에 나섰습니다.\n- 급변하는 금융 환경에서 AI 혁신 기술을 내재화하고 디지털 자산 분야의 신규 사업 기회를 선점하려는 전략적 포석으로 풀이됩니다.\n- 이번 조직 개편은 단순한 시스템 고도화를 넘어 디지털 금융 생태계 주도권을 확보하려는 경영진의 강력한 의지를 반영하고 있습니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-27-23"
 }

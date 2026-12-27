@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lV2xRQ0UxSXhVaTQyWHFRTTZ5OVpEbjF6Y1NJV3hGeDh4NXAyMHI2RmlyZzhBUzZSYkVvU24xN2RIRm40LWo4bVFCaDhhaWpXMG8yREVR?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE00RDFkRW9yejdTelVaUEdhcTFQNmRrMjV5NTZsb1VYTTM3TWpZbEpocTViU1dOSnFwNVp4YmxJY1p4el82R3JVZGtFbXQ1RF9HOXhzVEpHWTQ1c0FZVFlwTjR0R3FSUEVwejdpag?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qWEd2OUI5ejhSYVFwSEdEcDNaelB3ZGZVNTFZdElYYzdXMElIMTNUaXVabjdkWjgzLWxkTXNad2o4ZUtLXy1PTHdNU1BSLUd6c2c?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeXI5V1hOalV6NnFVQVRoSHprbDhBZi1CYUhWV19SdXRpNFI5dWlPU3B2T1lzZjVlRDlGRGZsTXVHUGd2OWk5a1o2a1RkX0U5MUpMU0tIcmoxMUpCNExQdk1oLU8wRzZURzlMOUI4MHFRZm9xeHhJaUVzODI1OWw0cU9n?oc=5",
@@ -299,7 +298,8 @@
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWkzcnJVMDkydEFTQThXY2NUVndWUVc3UzJOR3IyaWxaVWowR0tBbUcwOUswWk45RjAxTVlXc1JkSk1GWVpVRjZYQ21VMXEwNXBGY0tORkJ1MEtUTldoSmJWNkV6S2o3bGdwejZ4dHc5MnBvYWU0Nk1fczRZTi02TUwtVUJiVTRT?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84NDFjS3hJanU1d0ozdDhUcDQ1YTh5b19ySGxTTmVGd0ctZERGbGhPT1pHOG5WSURNdHZ1S1lvUllhN05vZHVKV2RyWkJKaDQyaW9DaGo1YXBqbVpKQmJ4VkZ1Rkd1a0k?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uci1kdGFJR3NNeUE2WHpiU0hrTzBRY05rUUVaZ3R0d3J1ZkcxWnpfcHpCMDhlM29rYkQzQVJoTzFhTkdzNl9uZUhJaTd6SXRETWp4d05mc0h6cFdyeXVyLVdqWUVuU3FPdzdFRzFXQUtaRDA?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPenRtVEM4WWFsRWdWM2NuSVpFLThnNUhGRFZtaVc4NElDUGZDQVZtM3l5RUlIWVV4dTVEeW5XT1BZRXk3bDJRSUtXTDFtNTBITWhEYTdCV3N5QTBSVERyejZfX3JWMkZDaVJyUWozNW9XRDJnRFBwMERpalNPQ3BpOUdLTl8?oc=5"
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPenRtVEM4WWFsRWdWM2NuSVpFLThnNUhGRFZtaVc4NElDUGZDQVZtM3l5RUlIWVV4dTVEeW5XT1BZRXk3bDJRSUtXTDFtNTBITWhEYTdCV3N5QTBSVERyejZfX3JWMkZDaVJyUWozNW9XRDJnRFBwMERpalNPQ3BpOUdLTl8?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mUGdjTmQ2bDhWTUotdk51M3dUNGZSSi13bm9nblh5V1RnbnhOOU9mUV9mbjhMa2hWMGIxOV9nZ21sWFc2Uk5LcFNZTklHZ1ZaYUM3aWhNSmFxejFldG43anBKbWktdk1k?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1244,31 +1244,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "북한 해커, 생성형 AI 활용해 5350억 원 규모의 가상자산 탈취",
-      "summary": "- 북한 해킹 조직이 챗GPT와 제미나이 등 생성형 AI 기술을 악용해 보안 취약점을 탐색하고 사이버 공격의 효율을 높이고 있습니다.\n- 이번 공격으로 피해 규모가 약 5350억 원에 달하며 가상자산 시장을 대상으로 한 북한의 탈취 범죄가 더욱 지능화되고 있습니다.\n- 가상자산 관련 기업들은 AI 기반의 고도화된 보안 위협에 노출된 만큼 보안 체계 강화와 자산 보호를 위한 투자자의 각별한 주의가 요구됩니다."
-    },
-    {
-      "title": "AI 기술의 급격한 발전으로 인한 재앙 우려에 억만장자들의 대비 움직임 확산",
-      "summary": "- 인공지능이 인류에게 실질적인 위협이 될 수 있다는 공포감이 확산되면서 실리콘밸리 억만장자들이 생존용 벙커를 구축하는 등 극단적인 대비에 나서고 있습니다.\n- AI 발전에 따른 사회 시스템 붕괴 가능성이 제기되면서, 디지털 자산인 비트코인 또한 불확실성에 따른 시장 변동성 위험에 노출된 상황입니다.\n- 기술 낙관론과 생존주의적 위기감이 공존함에 따라 향후 AI가 자산 시장과 글로벌 안보에 미칠 영향력에 대한 투자자들의 경계심이 고조되고 있습니다."
-    },
-    {
-      "title": "코인베이스, 해킹 피해로 1000억 원대 가상자산 유출 발생",
-      "summary": "- 대형 가상자산 거래소인 코인베이스에서 보안 사고가 발생하며 약 1000억 원 규모의 자산 유출 피해가 추정됩니다.\n- 이번 사건으로 인해 투자자들의 거래소 보안 신뢰도에 타격이 예상되며, 플랫폼의 안전성 문제가 다시 부각되고 있습니다.\n- 대규모 자산 유출에 따른 시장의 불안 심리가 확산되면서 향후 관련 당국의 규제 강화와 코인베이스의 주가 변동성 확대 가능성이 제기됩니다."
-    },
-    {
-      "title": "사토시 나카모토의 비트코인 지갑에서 70조 원 규모의 대규모 자산 이동 발생",
-      "summary": "- 비트코인 창시자로 알려진 사토시 나카모토 소유로 추정되는 지갑에서 약 70조 원 규모의 막대한 비트코인이 이동하며 시장에 큰 긴장감을 주고 있습니다.\n- 이번 자금 이동은 비트코인 가격 변동성에 직접적인 영향을 줄 수 있는 대형 이슈로, 시장 참여자들의 매도 압력 우려와 함께 경계감이 고조되고 있습니다.\n- 가상자산 시장의 초기 공급 물량이 움직일 수 있다는 불확실성이 커짐에 따라 투자자들은 고래들의 자금 흐름과 향후 비트코인 수급 변화를 예의주시해야 합니다."
-    },
-    {
-      "title": "사토시 나카모토의 침묵이 비트코인 시장에 미치는 영향",
-      "summary": "- 사토시 나카모토가 보유한 것으로 추정되는 110만 개의 비트코인이 시장에 풀릴 경우 공급 충격으로 가격 변동성이 크게 확대될 위험이 있습니다.\n- 사토시의 부재는 비트코인이 중앙 주체 없는 탈중앙화 자산이라는 가치를 증명하지만 동시에 잠재적인 매도 물량에 대한 투자자의 불안감을 높이는 요소입니다.\n- 장기 투자자들은 사토시의 물량이 이동하지 않는 현재 상황을 일종의 시장 안정 요인으로 보고 있으나, 향후 거시 경제 환경에 따라 리스크로 돌변할 가능성을 염두에 두어야 합니다."
-    },
-    {
-      "title": "코인베이스 관련 1100억 원대 가상자산 탈취 의혹 및 안전성 논란",
-      "summary": "- 코인베이스와 연관된 대규모 가상자산 탈취 사건이 발생하며 약 1100억 원 규모의 피해가 추정되고 있음.\n- 사고 발생 직후 코인베이스 측은 고객의 자금은 안전하게 보호되고 있다고 공식 입장을 밝히며 진화에 나섬.\n- 이번 보안 사고는 투자자들의 불안감을 자극하고 있어 거래소의 실질적인 보안 체계 검증과 관련 자산 관리에 대한 주의가 요구됨."
-    }
-  ],
-  "last_briefing_slot": "2026-12-27-11"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-27-14"
 }

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjTk16N2xhVWlUd05VOHdZX0gzT2U1eXh1VllfdGd0aFJVcVF2bnBIcUM0VWZIZjl4ZVo5M0RDd1lLWC13WldMNmN3?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPXzZjMzBSUkVDSVJyVTFsdGhiLUhuUEpyOENVc2JpOW5nV1lyOVFCcHJFcU5XdUs3NmRzemRMMlQ5YVpjTV9YcDdRYXhIWk8xclJWTFRhM3hfc2JYd2k4Wmh3a1NZN2FQVVp4MGZZRzZ3VE5UckttelkycVIwVUtVdtIBlAFBVV95cUxNTWQ5UjN2OXRiUGNHU0JUdDdqWGl5MmxEOTBNSWg5U3hGVl9yVy1hN0o4NFo2TjF1SjFlZy14cnpSSUtlOWlwQnZ3SjBmMWh0UzRQc1lxMENVQ2xKckpzTnY4RG44SXZaaHNfcTZYdjVRRUZiaTluWkxfWWYydi1MZkZCWHJTbHFUTVJrdjhQeURybzZH?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Lb3V4NmV0MEtFcHZfaDYzNUJnckpsb1BnVnAyX0tfMXp1YV9mWkNBNjdvWk5WUmEtNW45TDdPT09ZTVZjeFlSZzNralFReXFHX3BmUkl3?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lV2xRQ0UxSXhVaTQyWHFRTTZ5OVpEbjF6Y1NJV3hGeDh4NXAyMHI2RmlyZzhBUzZSYkVvU24xN2RIRm40LWo4bVFCaDhhaWpXMG8yREVR?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE00RDFkRW9yejdTelVaUEdhcTFQNmRrMjV5NTZsb1VYTTM3TWpZbEpocTViU1dOSnFwNVp4YmxJY1p4el82R3JVZGtFbXQ1RF9HOXhzVEpHWTQ1c0FZVFlwTjR0R3FSUEVwejdpag?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qWEd2OUI5ejhSYVFwSEdEcDNaelB3ZGZVNTFZdElYYzdXMElIMTNUaXVabjdkWjgzLWxkTXNad2o4ZUtLXy1PTHdNU1BSLUd6c2c?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KZHBNaHRqcjR6dGxJbzdCT0R3dFhwTXpVWTIzOWRkQ3Btei00anVRMWhXNUw3S1pGMFRiZkZLRUZicUNJVmxxcTZqZjA0RkZFcGw0WHpxNVlKVG1KanRRQ3JWcXB2WDNSVHdMS1owSm5QWVpTWnJTNGxBNNIBgAFBVV95cUxQWTM3MmotM0FBVnVmbHpOYWx3b0h1M1BMbTBVUEtseUs3SHJhdEM2ZWo1V2ktUTFTV1pWR3JuRk5qbFNwMkVkSllkV2lqMkhKZmpTWFBfa0VGeldfTEJyYjZMbHphYjRiZWZHMEFlN1hWNlJ2REc4S05QcWozSF92MQ?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oT3hRMXJQTXpjMF9YcGc0OGFoQXlpVUQ4a2ZMOE1laWVoQk9MbDFYTDJYZ3BGX3pnb20wUGJ5UW1Md3E4MVJINU5QUVVlQ0JoZ0dnakRyZEVjRWFjb3FLMXdscjZwZGV2cUdvZ1VJWGFKLVVnOUE?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4N1BLMU12QmEzSWhQd3ItWHgwSkI2cnJVZTF6anRkQUZTTVF2b3VIVVF0OUVZQklkOXBYTEJmYllCOTFSbFVZWF9IQnYwYzBqUjQ4bGVxU0tEaVBzVmtxN3puS0pacF9MSlNoVVU1TTE?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWkzcnJVMDkydEFTQThXY2NUVndWUVc3UzJOR3IyaWxaVWowR0tBbUcwOUswWk45RjAxTVlXc1JkSk1GWVpVRjZYQ21VMXEwNXBGY0tORkJ1MEtUTldoSmJWNkV6S2o3bGdwejZ4dHc5MnBvYWU0Nk1fczRZTi02TUwtVUJiVTRT?oc=5"
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWkzcnJVMDkydEFTQThXY2NUVndWUVc3UzJOR3IyaWxaVWowR0tBbUcwOUswWk45RjAxTVlXc1JkSk1GWVpVRjZYQ21VMXEwNXBGY0tORkJ1MEtUTldoSmJWNkV6S2o3bGdwejZ4dHc5MnBvYWU0Nk1fczRZTi02TUwtVUJiVTRT?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84NDFjS3hJanU1d0ozdDhUcDQ1YTh5b19ySGxTTmVGd0ctZERGbGhPT1pHOG5WSURNdHZ1S1lvUllhN05vZHVKV2RyWkJKaDQyaW9DaGo1YXBqbVpKQmJ4VkZ1Rkd1a0k?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uci1kdGFJR3NNeUE2WHpiU0hrTzBRY05rUUVaZ3R0d3J1ZkcxWnpfcHpCMDhlM29rYkQzQVJoTzFhTkdzNl9uZUhJaTd6SXRETWp4d05mc0h6cFdyeXVyLVdqWUVuU3FPdzdFRzFXQUtaRDA?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPenRtVEM4WWFsRWdWM2NuSVpFLThnNUhGRFZtaVc4NElDUGZDQVZtM3l5RUlIWVV4dTVEeW5XT1BZRXk3bDJRSUtXTDFtNTBITWhEYTdCV3N5QTBSVERyejZfX3JWMkZDaVJyUWozNW9XRDJnRFBwMERpalNPQ3BpOUdLTl8?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1260,6 +1260,14 @@
     {
       "title": "사토시 나카모토의 비트코인 지갑에서 70조 원 규모의 대규모 자산 이동 발생",
       "summary": "- 비트코인 창시자로 알려진 사토시 나카모토 소유로 추정되는 지갑에서 약 70조 원 규모의 막대한 비트코인이 이동하며 시장에 큰 긴장감을 주고 있습니다.\n- 이번 자금 이동은 비트코인 가격 변동성에 직접적인 영향을 줄 수 있는 대형 이슈로, 시장 참여자들의 매도 압력 우려와 함께 경계감이 고조되고 있습니다.\n- 가상자산 시장의 초기 공급 물량이 움직일 수 있다는 불확실성이 커짐에 따라 투자자들은 고래들의 자금 흐름과 향후 비트코인 수급 변화를 예의주시해야 합니다."
+    },
+    {
+      "title": "사토시 나카모토의 침묵이 비트코인 시장에 미치는 영향",
+      "summary": "- 사토시 나카모토가 보유한 것으로 추정되는 110만 개의 비트코인이 시장에 풀릴 경우 공급 충격으로 가격 변동성이 크게 확대될 위험이 있습니다.\n- 사토시의 부재는 비트코인이 중앙 주체 없는 탈중앙화 자산이라는 가치를 증명하지만 동시에 잠재적인 매도 물량에 대한 투자자의 불안감을 높이는 요소입니다.\n- 장기 투자자들은 사토시의 물량이 이동하지 않는 현재 상황을 일종의 시장 안정 요인으로 보고 있으나, 향후 거시 경제 환경에 따라 리스크로 돌변할 가능성을 염두에 두어야 합니다."
+    },
+    {
+      "title": "코인베이스 관련 1100억 원대 가상자산 탈취 의혹 및 안전성 논란",
+      "summary": "- 코인베이스와 연관된 대규모 가상자산 탈취 사건이 발생하며 약 1100억 원 규모의 피해가 추정되고 있음.\n- 사고 발생 직후 코인베이스 측은 고객의 자금은 안전하게 보호되고 있다고 공식 입장을 밝히며 진화에 나섬.\n- 이번 보안 사고는 투자자들의 불안감을 자극하고 있어 거래소의 실질적인 보안 체계 검증과 관련 자산 관리에 대한 주의가 요구됨."
     }
   ],
   "last_briefing_slot": "2026-12-27-11"

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10RUVCU0ljcDZEU2JMWjdHVndvY09OY3pLSVBzdTBKTEg1U01vTUg1Q2lvY0ZBLVRSSGRVWnFOUExROUdZYXEtX2ZJcjdtVmJS?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5JbWpfTEc2eHI5VG5RYnlVcXFjSUkyZ3dsZ2JjS0R1QzNQVTdwU1RIZFJHV3J4VERMcHY2RU9ibXlVbm5ZUzFDSXBB?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OcTh2cjdOZ08tSnF2NHQtN3hPTU5GbU1VbFFOVGJYb3lsZ210OFM3T0Q2MTBReEM3d0dHS3FFTG1xTDZLM3UwTVk0aE5aTmNTUUdud3RQNlE1bGdPQjFUcVdYeEdUd185YV82eg?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFcUdPTG00VFV4WlFfYmtwc1V3UzdaVXVpa2pFWnNZRkJHenduS1ZPVTlNN1MxR0E1b0sxUC00RWgwaHZWTVozc0lCVWRxbnJ3TUs1bGQxYlBYVWUtWXZ5VHJTSG1aM2l6Y0xFUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrZThSZWQ4cTg1ZGhReW1aVjA5N21icTZWR2RiTzREVkd2RlJ3ZWREdk9yS0lRNUROOHBsRDNDWHVnV2t6TTU4enpR?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aQ3BKeFpoanlzTU90bzcwNTFGR3pDdjR5eVFvVXhHYkhCbzJGaW1fR0xTVmxmY2g4VFZZajdYUmlfN050S01lWlNGTVJ2eEhWTldobzNWdk4wUEt6TkdtTWxyTjROQQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mUGdjTmQ2bDhWTUotdk51M3dUNGZSSi13bm9nblh5V1RnbnhOOU9mUV9mbjhMa2hWMGIxOV9nZ21sWFc2Uk5LcFNZTklHZ1ZaYUM3aWhNSmFxejFldG43anBKbWktdk1k?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPXzZjMzBSUkVDSVJyVTFsdGhiLUhuUEpyOENVc2JpOW5nV1lyOVFCcHJFcU5XdUs3NmRzemRMMlQ5YVpjTV9YcDdRYXhIWk8xclJWTFRhM3hfc2JYd2k4Wmh3a1NZN2FQVVp4MGZZRzZ3VE5UckttelkycVIwVUtVdtIBlAFBVV95cUxNTWQ5UjN2OXRiUGNHU0JUdDdqWGl5MmxEOTBNSWg5U3hGVl9yVy1hN0o4NFo2TjF1SjFlZy14cnpSSUtlOWlwQnZ3SjBmMWh0UzRQc1lxMENVQ2xKckpzTnY4RG44SXZaaHNfcTZYdjVRRUZiaTluWkxfWWYydi1MZkZCWHJTbHFUTVJrdjhQeURybzZH?oc=5",
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1icUNwVmFLdS1tSXVaMWRFZ0w2ZjBHaWNrMXlYSkpUUlJ2MTQ4MFFSR1lqY2w4cUJvTFhHWG5EbC1EcmlYaGM0dmRCSVUxQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EUDBRWF9GcWNQQVlnRklSb3ptdE5TWnEtMF9wamdudzlMUzlrX0hiVnVRX2Nvd0NMRGExeF9fMFQwc0dLVnpIbXZQZWszT0JSVlYyYWNLTGdLaUhYcEFEVDZ2NWxlV3p5U3FZYkpzUnl4NGM?oc=5"
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EUDBRWF9GcWNQQVlnRklSb3ptdE5TWnEtMF9wamdudzlMUzlrX0hiVnVRX2Nvd0NMRGExeF9fMFQwc0dLVnpIbXZQZWszT0JSVlYyYWNLTGdLaUhYcEFEVDZ2NWxlV3p5U3FZYkpzUnl4NGM?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXdHF0MG1yUTJ4bmw4aWhTSkVyQWNDVHphdmVQU1pNTUdDZDNFdGg0RnRrLXZtZ0NISzlNU0FwSGJTNWhNbjhfdmpFRHg4YUdsc1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iOXBydzF0VEczLWxjMDYyNTlBNV9hV0xRNjRNTVlNc2lZd01wLWFQOFhxS0dDOVNYLVBHZEVtbUltZ1RvUk1Ka3FsZ2hjMjRXa2pPVHp2YW9VQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDMzdGdLSkpIeTdnWng5VWRiWEk0ZjFid1ZMTGI0cGt3TERFWWY1Z1hjR1Y0NDdqUEREZVdZZ1B0RnVaZVJHTVNUY0ZJb2tBSnN5Mnp3NDZjMzg2RVpYMVJwTzRTZGJhSktLQU1kNjkyMG9TQVBCLTZWLTdzczBpSQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1252,6 +1252,14 @@
     {
       "title": "비트코인, 금리 전망과 유동성 우려 속 4만 9,000달러대 횡보",
       "summary": "- 미국 연준의 금리 인하 기대감 변화와 시장 내 유동성 불안이 겹치며 비트코인 가격이 4만 9,000달러 부근에서 정체된 모습을 보이고 있습니다.\n- 거시경제 지표에 대한 불확실성이 지속되면서 투자자들의 위험 자산 회피 심리가 비트코인 상승세를 제한하는 주요 요인으로 작용하고 있습니다.\n- 단기적으로 비트코인은 주요 경제 이벤트와 글로벌 유동성 공급 변화에 따라 박스권 내에서 변동성을 보일 가능성이 큽니다."
+    },
+    {
+      "title": "AI에 쫓기는 비트코인 창시자? 67조원 움직이면 대폭락 오나",
+      "summary": "- 비트코인 창시자 사토시 나카모토가 채굴한 약 110만 개의 비트코인이 현재 약 67조 원 규모로 추산되며 시장의 잠재적 리스크로 주목받고 있습니다.\n- 최근 AI를 활용한 온체인 데이터 분석 기술이 고도화되면서 오랫동안 움직이지 않던 사토시의 지갑 주소를 추적하려는 시도가 이어지고 있습니다.\n- 만약 사토시의 비트코인이 실제로 시장에 매도될 경우 막대한 공급 물량에 따른 가격 대폭락 가능성이 제기되어 투자자들의 경계심이 높아지고 있습니다."
+    },
+    {
+      "title": "사토시 나카모토의 침묵, 비트코인 시장에 미치는 영향",
+      "summary": "- 비트코인 창시자 사토시 나카모토가 보유한 막대한 물량이 향후 시장에 매물로 나올 경우 가격 급락의 잠재적 리스크로 작용할 수 있습니다.\n- 사토시의 익명성과 부재는 비트코인의 탈중앙화 철학을 상징하지만, 동시에 중앙 통제 주체 부재로 인한 시장 불안정성의 원인이 되기도 합니다.\n- 투자자들은 사토시 물량의 이동 가능성을 경계하며, 비트코인이 단순한 투기 자산을 넘어 자산 가치로서의 지위를 확고히 하는 과정을 지속적으로 관찰해야 합니다."
     }
   ],
   "last_briefing_slot": "2026-12-27-14"

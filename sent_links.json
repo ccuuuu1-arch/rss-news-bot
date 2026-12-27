@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ydm53bVRISktiX2ZLUkx6SXZwdW9vM25qMWRSMlpFckFUZUJYRDFGS2VZbExRdzlyWVJURHoyZVFNeXRZQjJUTnU2eUJrZDlNWjZRZmNndVV1bUdnTnlHSQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrQzNnQkx2azVvWVQ1aGhySXUyWHdxdjBhVDd2SE44U0R3enpraHpZSENNVmpsZFB4Yl9ZeUNMWjNROGNnMnpRUGEtY0w0UGJv?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE1GbHIteGdTdDhGSVlqa1BBbFQ3dW5ab1NaeFJKb1hrTnhsbkoxQWNLY3drN2V1c0xVYzM2WHR1RHBVY1F4U3pPOFlBT2NnUXpTQ3RRSXlIcXZqeDhyYmZENEYyN3NmZjBVbVRaQmFUcllmZw?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaSDJENHJPdTlCcldrdXFEZnMyN1ZzTGY4Q3ZKU1JvR1ctTnhuWFZ4ZzhnU3NIUDAyZXFXdlJXc01rc2xPbzhfaTV3SXNnQnFz?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yal9LbFpvb3FFYTN0dHUzTTU0LVRCTS1nZTdqTGNCZ1FlMWtPOUFWNHJCWWN4UVUxR25yQ3RFQW1DMDNpS1ByejFPek5CM0p5?oc=5",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQY0ZZTzdzUjB6U0FhaWttMi1Yc25xeGJyNVZXVk5kRUhoWmNWNzZ2aVZKanlPbVM2M1JQdXoxTEVwRFVVa0hIenVjT081S3RtOVRHMy1KUVpmeEw5TUFEWXJwTW9DSWdwMWlyNlZvc2tHTm54?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QazlvaUhaZWNCTkNfaXhia09fZGlRRjNmczFrazFlZlFSYjZXcUVYclhhWHFxZU5lcW5oRXdwdFAtTEhJRGViSDlpZHZEN0xLTVRKV2dnYVlaYk9wT1B6Nmd4V3ctZlJodXZQN0VpTm5WaGM?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BbDFZdFlMV0NNUnFKZFp4bTBPa1d6QTVoNHhWMGZva2pNWTBQRV9HN3FUVDF3MVA3OHFjcXUxRUN4aFJPbERCX3ZOdEFLb2dp?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NYjlyQWtvOGdseG52U2hxY1lacUtUT3B3N21rSVVkZ0xranJwMWd1TVBmUFliLUtfRjV5cEhFTi01WjJ3b1FrbFVzVkMzNWxmT2Y2SzdpcGI3OVMxUUN1MDBjUDJ6U1k?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yWHZVUklHQmFqbEZoOWRtNjREcW9jT0lha0tvYXNRMW5EcVFtLWwyM3V5S3pTWnhSTE5XOUVZb2lQZmNpNGdkczFFV00yM2NU?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yWHZVUklHQmFqbEZoOWRtNjREcW9jT0lha0tvYXNRMW5EcVFtLWwyM3V5S3pTWnhSTE5XOUVZb2lQZmNpNGdkczFFV00yM2NU?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aWkpiM3dlRmhwdVF3LTluLXdLM1lCVHJYeVh5TDNlWXF0c0VsUEdreHZMakg4aXQ3VkdWTVhkUExRYloxTXB1WVBBbDVDVmZXbW5nR2dJQ1RvYzdzc2dtV25iSWhKN25r?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10alo3U3Z1R2ZwYlRXekNZQ3hPVHE5emtKSmhYMlpua1lXV2w2NVdGRjYxalBBTzRPckdkclJRVjZNdkJ4LUs1Umc5OHk5ZkgxcXVV0gFYQVVfeXFMT3FMVUNrWUxsdzdmMFlnenpPUzhDRWdMN3NZMzNyZTBfWFl3Y0VYUmJoRUdyRHJZdGtXLWpBcFgxR1FvU1ByM2o3ZGhSY3pVZWpsWTU1amRpTw?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3N0tvTWFFc3V2R3lJczJmd1hGWFhNLUFCSm9LSU5oN3Mxb2h5TWd1dGdORXAwU3JyXzlDOVhlUnFJX2xiSV9sM01RTHkzeHhZUUhaejdpT3RSbXRkVGZlT2NtYXAyQzFremZ0Tg?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1268,6 +1268,14 @@
     {
       "title": "메타플래닛 추정 지갑에 1억 1천만 달러 규모의 비트코인 2270여 개 입금",
       "summary": "- 일본 상장기업 메타플래닛으로 추정되는 지갑에 약 1억 1천만 달러 상당의 비트코인 2270여 개가 추가로 입금되었습니다.\n- 이번 대규모 자산 이동은 기업 차원의 비트코인 보유 전략이 공격적으로 지속되고 있음을 시사합니다.\n- 대량의 비트코인 확보는 시장 내 해당 기업의 입지를 강화하고 투자자들에게 강력한 보유 의지를 확인시켜 주는 신호로 해석됩니다."
+    },
+    {
+      "title": "비트코인 근본적 신뢰 위기 올 수 있다",
+      "summary": "- 비트코인 가치 저장 수단으로서의 신뢰성에 대한 의문이 제기되면서 시장 변동성이 커질 가능성이 있습니다.\n- 기관 투자자들의 유입에도 불구하고 비트코인의 내재적 가치와 지속 가능성에 대한 회의론이 투자 심리에 악영향을 줄 수 있습니다.\n- 향후 규제 환경 변화와 시장의 신뢰 회복 여부가 비트코인 장기 투자의 핵심 리스크 요인으로 작용할 전망입니다."
+    },
+    {
+      "title": "비트코인 선물시장, 순매수 전환에도 미결제약정은 감소",
+      "summary": "- 비트코인 선물 시장에서 매수 우위로 시장 분위기가 전환되었으나, 전체 미결제약정 규모는 오히려 줄어드는 현상이 나타나고 있습니다.\n- 이는 시장 참여자들이 새로운 포지션을 적극적으로 구축하기보다 기존 물량을 정리하거나 보수적인 접근을 취하고 있음을 시사합니다.\n- 투자자들은 미결제약정 감소와 맞물린 이번 수급 변화가 일시적인 조정인지 아니면 시장 유동성 위축의 신호인지 면밀히 주시할 필요가 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-27-23"

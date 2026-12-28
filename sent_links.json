@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNkhlcEsyMHppMTZsNFQ0ekJTdVlqeERHNHRNQ3JIdGswWGIyWjdsQ0ZHanJXUmd2MEdXa3RINE5rU0JFbk0wQ3lUNER0ZEhCckw1MjBQUFg5WllUTV9YYVJFQ3ZvTS1LNm9adE9VNEx1dy0xNWNXOVd3aVJhV3YzYtIBlAFBVV95cUxOc0xVWlctc2lrZEtPUFBHSU5fQmU4S1ZmUko5R215UWpLX3hsbGJYMXlSRFQtN2J4VnNrbVc1Uy0zMmx1MDlFaXBqVUtIVXpDTDlTTmRKaWRYRW1KQzZQdlV0bVM2V0lMbmR3Zjc5R2NJNU5CMEJuTWJMVzEyWGM1U0dBcVU2cm5fcVBfZzFfaG9pZXk1?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42NnlmZTVhUkVfT1lGTWhyd25pSENhNjBNSm8yWWdjMzRZX2tTOHVGLVRLVHRwUUotYm1xWDI4UmlzZFVCU3dibGNtRjdfakpG?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zZFgwUXVoVFFBMi11SjFqSVRjUVVERVRfTW5SempqdlBlbnVFOUtGQmRTRl9LbzhGUnN1VjQ0RHI2LWFKeXdYQnBtZGVmNDJW?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYzlyX0pBWU1WeU9hYlpNeGdOelZuSzFWSjczVFdaMEVZVHhVemVSc2ZZbWtRRk9ucmJmX0lQNTlOdHNXOFBqbEhzMmJZeXZjTU1JcHJPRThmNHFMVmx0RHRPWWJvX040a3dLOGdXQVJERlVlbFFTMm9rdGRYNHhmNQ?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UYmN6OVRZekYtc2VzUV9WenF6RHVoWmcwWDFYUElTdWdhTFB6NUNVNDRHMXl3bTVpMXFNa24yaDRUSDRzQktWRFNIX0I0ZFNGWl8xUUNWRVZzNTA?oc=5",
     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZEhlWkV5MGxaQnIwbHF1MDBDODh4cUwyWHFnRFUxU0VsTk1wdS1vUHExZHVWYVZka1M3SW5MYnBTMktFSFJUMkpRWGRSaFNRVUY0ckwyVkNycWg1aG1aRXB3Y0lkVFZrTHh4cHp0OTMyR0V0MHItMFJJYmtpejAyaHR4bHJGRFI4Nl8wRWZPZ0lfeFE2c0pkLVBXeS15TGNzVWRoWEFqTm9IWGNwYmowSmR0YjVrWkNiQjYyTnZUQmNaX0NMcE9fcGxmQ0lXQk9FY2NjdlpQVjA0bVow?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yNnZfdjRkYkxsR1Awc0ZRTGFkd0FTSGRweWFxd2Y1SHkyZm5VcGxiQWt0Y2RNUnNCbThpUWZXQl9MZjFPM0Q4MmNxc0didkNUSFZuaThXOS1TUTBnbTVjdmFSX3E0aGltdXhxUHU1c2lPeWZOZVHSAWZBVV95cUxPeUtLM20zMlNxUVVCWFpwcDRRTnA3OExNTnVfNkhzZkZ2Sk1zX2c0SVNUeG9ZYkpkNV9ocGJ3UzlWRkNSTzlfWkdqNnpBbzFPdXlQMUtEc2N2c1RYSVJhVWRNMFhmWkE?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BRVFENTlmc1dBUHVTdFY2Q2NYNXJ0T2ZNS2YyOTh3NmY0Tmhybl9faFZhcURQYTRLQ2Y1d1hNV01RYTVxV3lCcGM4N1V1dXVMeXVFU19nWGJ5Q21QMDVSb2hhYTQtT2J1V01KY3ZSa0JwcHfSAXdBVV95cUxQYjBMOEpKdUJXQk9sRi1NMzRQNzNKcTZ2c2dEMVQ1bC1TTlhMeHQySTlNTzJHb3ljWmpJc3NqQkFXMEl4XzFxNE1NcVN1TEplYjRGbkNZWVpZMU5JMktHMHJNRjFTbmVyaTdoU1A1bjZabGlVSVVPOA?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE84SDdsTFljaVllZF80UGJ6QnY5VjM1aDV4YXJGRGtZY3Q0eVZGY1NIY285YWh3MHBkSlFIOFBXVXBIRGpoY1BsYXNzajBwWjg0R1NHQ3F5ZU1KektnSVh5Y1hUSW5lV3BkamJqRy1ia2XSAXNBVV95cUxQbWdzc3VpVHp3N3pNUkluVEVtRjBTUWxscEw4SG9zYkN2OHp3S2NiMFowN0FfQzdiRndtRnZWY0RZVDZxekdtWmdTc1JETVpVNGF0YUd5OEdDT3RlV1ZERkhXRjhwOTEydVd0NUdNQjhyTGxj?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2YWM2dkJwNHJyWGJkU3JxZUFWY2U4bUp3bmU5WC1wb1dNczBYNmFMOUlCbnhhOTF0SVlaN0ZQdVluZ3VPUG5sZVVaMjEyZHdF?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2YWM2dkJwNHJyWGJkU3JxZUFWY2U4bUp3bmU5WC1wb1dNczBYNmFMOUlCbnhhOTF0SVlaN0ZQdVluZ3VPUG5sZVVaMjEyZHdF?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jbTU4ZDFWampHSkhkYW43cF9sZ01fOXdoX0JuMjBtMXlGczZHZW9OX2NvSWpZQW9YcGUyU3VPV3JMOVRja05sQktrdEYyUGJDeWIwSW81amM0NGtBellPTtIBZkFVX3lxTE1oaDVfN0Q1czRiWGdELVJZSE1rX3EzQTFkd05SM19WNEtHWmxWdWVZb0ppSmtZVFhWaHNEU0NYSDF2dVZNSVluaUlqbFZJRG9BRU93MUNaQVQzR0FtanRUdmVWUlROdw?oc=5",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcEZvaDJMeEpKVlkxWDBVZ2JBbmVkYTEyYTVmdmFpQW9BUkdnUHJ0dHpfZGJCQ0QwaFRsRVg0bWh3eEtlRVpKbHVVRzlkcFVVcHoxMTJxWEE4cmZxWDBHZ1YxUEJVeGhzekdJUXpPT1JSaURRS0tKWTQ4dUlrUGc3TW1ERTczSmNTZkFyM0tVeWNzM1J6ajhZZXNKMmlDdEVwd3NNQU5PSFZqMDREU1dpSjJrd0xBdkswQ2VHSENEMGNzdGYwaHlGNXo1MTRqZXVYSG4yVmVUOFlwUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEZ5OUF0bVp5RlhrR2h0d0tBLWZyUlNEclk1QnhkQVl5MmNnWVlJWUthek82TDRHbzNvTUxHZjNBRFJiWjQ0dlBacDJRNVZvZ0tuSHRuUFdkc3BhcTVvUFF0dFNXSEI2bHdxUUN2UFk3TUFvdFREeG1CUkFsSjJmaNIBlAFBVV95cUxNNDl5dVRwTXhTMXd6U3k1NHg1cE5iUUp3NU44VzhrQWhxZ3VqNDZ5YmVUYS1pbGN3T0Y2Q3NxUXNOcGZaX21NZDI0dl9XdHFvcUdxWHpTMGdaV1EwTUNBYy1DQVpjWllhcjJXRzliOEpaa1RKZ1F0SGFQcGx2RjlLSFR0Ylk5ZGoyZlYzWDg1NjJ0Q2xC?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1244,71 +1244,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "쿠바 공습 소식에 달러 강세 및 비트코인 하락",
-      "summary": "- 쿠바 공습으로 인한 지정학적 리스크 확대로 글로벌 금융 시장의 불확실성이 급격히 커졌습니다.\n- 안전 자산 선호 심리가 강해지면서 달러 가치가 상승하고 외환 시장 내 달러 강세 현상이 뚜렷해졌습니다.\n- 대표적 위험 자산인 비트코인은 시장 불안감에 따른 매도세가 유입되며 가격 하락세를 기록 중입니다."
-    },
-    {
-      "title": "NHN KCP, 토큰증권 제도 시행 대비 디지털 자산 검증 블록체인 특허 확보",
-      "summary": "- NHN KCP가 토큰증권 시장 활성화에 대비해 디지털 자산의 유효성을 신속하고 안전하게 검증하는 블록체인 기술 특허를 취득했다.\n- 이번 기술은 분산 원장 기반의 데이터 검증 효율을 높여 향후 토큰증권 발행 및 유통 과정에서 핵심적인 인프라 역할을 할 것으로 기대된다.\n- 결제 시장에서의 기술적 우위를 바탕으로 토큰증권 사업 추진을 본격화하며 신성장 동력 확보에 나선 것으로 평가된다."
-    },
-    {
-      "title": "파산한 거래소 마운트곡스, 6개월 만에 16억 달러 규모 비트코인 이동 재개",
-      "summary": "- 과거 파산한 거래소 마운트곡스가 보유 중인 16억 달러 상당의 비트코인을 외부 지갑으로 이체하며 자산 이동을 다시 시작했다.\n- 이번 자산 이동은 6개월 만에 이루어진 조치로, 채권자들에 대한 자산 반환 절차가 본격화될 가능성을 시사한다.\n- 시장에서는 대규모 물량이 매도 압력으로 작용할 가능성을 경계하며, 향후 분배 과정이 암호화폐 시장의 변동성에 미칠 영향을 주시하고 있다."
-    },
-    {
-      "title": "미국 쿠바 공격 여파에 달러 강세 및 비트코인 3%대 하락",
-      "summary": "- 지정학적 긴장감이 고조되면서 시장 내 안전자산 선호 심리가 빠르게 확산하고 있습니다.\n- 달러화가 강세를 보이는 반면 위험자산으로 분류되는 비트코인은 3% 이상 급락했습니다.\n- 중동 및 중남미 지역의 불확실성이 투자 심리를 위축시키며 당분간 변동성 장세가 이어질 전망입니다."
-    },
-    {
-      "title": "비트코인 약세 속 반등 가능성 및 일부 알트코인으로의 자금 이동 포착",
-      "summary": "- 비트코인이 단기적인 약세를 보이고 있으나 기술적 지표상 반등할 수 있는 가능성이 여전히 남아 있다.\n- 투자자들의 자금이 비트코인에서 일부 특정 알트코인으로 옮겨가는 흐름이 시장에서 관측되고 있다.\n- 시장 변동성이 큰 만큼 비트코인의 추세 전환 여부를 주시하며 알트코인의 순환매 장세를 대비할 필요가 있다."
-    },
-    {
-      "title": "트럼프의 대중국 반도체 규제 가능성 부각에 따른 비트코인 하락세",
-      "summary": "- 트럼프 전 대통령이 중국을 겨냥한 강도 높은 반도체 규제를 시사하면서 시장 내 지정학적 리스크가 고조되고 있습니다.\n- 대외 정책 불확실성이 커지자 투자 심리가 위축되며 비트코인 가격이 4만 8500달러 선을 하회했습니다.\n- 반도체 등 핵심 산업에 대한 보호무역 강화 기조가 위험 자산 전반의 투자 매력도를 낮추는 요인으로 작용하고 있습니다."
-    },
-    {
-      "title": "미국 가상자산 관련주, 비트코인 약세에 동반 하락",
-      "summary": "- 비트코인 가격이 하락세를 보이면서 스트래티지, 서클 등 주요 가상자산 관련 기업들의 주가가 3%대 하락을 기록했습니다.\n- 가상자산 시장의 변동성이 개별 기업 주가에 직접적인 영향을 미치고 있어 투자자들의 주의가 요구됩니다.\n- 거시 경제 상황과 비트코인 시세 흐름이 가상자산 관련주 투자 심리를 결정짓는 핵심 변수로 작용하고 있습니다."
-    },
-    {
-      "title": "비트코인 채굴 난이도, 2009년 네트워크 출범 이후 첫 연간 하락세 기록 전망",
-      "summary": "- 비트코인 네트워크의 채굴 난이도가 연간 기준으로 첫 하락을 앞두고 있어 채굴업계의 수익성 압박이 완화될 가능성이 제기됩니다.\n- 이는 지난 4월 반감기 이후 효율성이 낮은 채굴기들이 대거 가동을 중단하면서 네트워크 경쟁이 줄어든 결과로 분석됩니다.\n- 채굴 난이도 하락은 비트코인 가격 상승 시 채굴 수익성을 극대화할 수 있는 환경을 조성하므로 투자 관점에서 긍정적인 신호로 해석될 수 있습니다."
-    },
-    {
-      "title": "비트코인 현물 거래량 7월 대비 74% 급증…매도 압력은 여전",
-      "summary": "- 8월 비트코인 현물 거래량이 7월 대비 74% 급증하며 시장의 활성도가 크게 높아졌습니다.\n- 거래량 증가는 투자자들의 활발한 시장 참여를 의미하지만, 동시에 여전히 강력한 매도 압력이 시장에 존재함을 시사합니다.\n- 높은 변동성 속에서 매도 세력이 강하게 대응하고 있어 향후 가격 방향성을 결정할 추가적인 수급 유입이 중요해 보입니다."
-    },
-    {
-      "title": "2026년 가상자산 시장 영향력 1위는 미국…일본·EU 이어 북한 4위",
-      "summary": "- 미국이 전 세계 가상자산 시장에서 압도적인 영향력을 유지하며 1위를 차지할 전망입니다.\n- 일본과 유럽연합이 그 뒤를 이어 시장 내 주요 거점으로 자리 잡을 것으로 예측됩니다.\n- 북한이 가상자산 시장 영향력 4위에 오르며 불법적인 자금 조달 등을 통해 글로벌 시장에서 상당한 변수로 작용하고 있습니다."
-    },
-    {
-      "title": "양자컴퓨터 위협에 가상자산 업계 대응 가속…비트코인·이더리움 보안 전환 본격화",
-      "summary": "- 양자컴퓨터의 연산 능력이 기존 암호화 체계를 무력화할 수 있다는 우려에 따라 가상자산 업계가 양자 내성 암호 도입을 서두르고 있습니다.\n- 비트코인과 이더리움을 비롯한 주요 블록체인 프로젝트들은 네트워크 보안 강화를 위해 차세대 암호화 기술 표준을 검토하며 전환 준비에 착수했습니다.\n- 보안 기술의 세대교체는 향후 가상자산의 생존과 직결된 문제인 만큼 관련 기술을 선점하는 프로젝트와 기업의 장기적 가치가 중요해질 전망입니다."
-    },
-    {
-      "title": "금융권, 양자컴퓨터 해킹 대응 위해 암호체계 전면 개편",
-      "summary": "- 금융위원회는 양자컴퓨터 발전에 따른 보안 위협에 대응하고자 은행과 카드사, 가상자산 사업자의 암호체계를 양자내성암호로 전환합니다.\n- 기존 암호체계의 무력화 가능성에 대비해 금융 보안 인프라를 전면 재구축함으로써 금융 데이터의 신뢰성과 안전성을 확보하려는 전략입니다.\n- 이번 정책 추진으로 차세대 보안 기술을 보유한 사이버 보안 관련 기업들의 시장 진출과 기술 개발 기회가 대폭 확대될 것으로 전망됩니다."
-    },
-    {
-      "title": "비트코인 4만 9천 달러 아래로 하락, 마이크로스트래티지 매수세 중단",
-      "summary": "- 비트코인 가격이 6,586만 원 수준까지 떨어지며 4만 9,000달러 선을 하회하는 약세를 보이고 있습니다.\n- 비트코인 최대 보유 기업인 마이크로스트래티지가 최근 공격적인 매수세를 멈추면서 시장의 상승 동력이 다소 약화되었습니다.\n- 단기적인 매수세 실종과 가격 하락으로 인해 투자자들의 관망세가 짙어지며 변동성이 커질 가능성이 있습니다."
-    },
-    {
-      "title": "미국 쿠바 공격에 따른 달러 강세로 환율 1340원 돌파 및 자산 시장 하락",
-      "summary": "- 지정학적 리스크 확산으로 안전 자산인 달러 가치가 급등하며 원달러 환율이 1340원대를 넘어섰습니다.\n- 환율 급등과 불확실성 증대에 따라 외국인 자금 이탈 우려가 커지며 국내 주식 시장이 하락세를 보이고 있습니다.\n- 위험 자산으로 분류되는 비트코인 역시 투자 심리 위축으로 인해 동반 하락하며 시장의 변동성이 확대되었습니다."
-    },
-    {
-      "title": "미국 쿠바 공격 여파에 따른 암호화폐 급락 및 미 증시 하락세",
-      "summary": "- 지정학적 긴장감이 고조되면서 투자 심리가 위축되어 암호화폐 자산 가격이 큰 폭으로 하락했습니다.\n- 미국 증시 또한 대외적인 불확실성 증대로 인해 전반적인 하락세를 보이며 투자자들의 주의가 요구됩니다.\n- 미국 국채 금리는 시장의 불안과 기대가 교차하며 방향성을 쉽게 잡지 못하고 혼조세를 나타내고 있습니다."
-    },
-    {
-      "title": "미국 증권거래위원회, 증권사 디지털 자산 진입 규제 완화로 거래소와 경쟁 예고",
-      "summary": "- 미국 증권거래위원회가 증권사들의 디지털 자산 시장 진입 장벽을 낮추면서 기존 가상자산 거래소들과의 본격적인 시장 점유율 경쟁이 예상됩니다.\n- 제도권 증권사들이 디지털 자산 서비스를 확대할 수 있는 환경이 조성됨에 따라 시장의 신뢰도 제고와 기관 투자자들의 유입이 가속화될 전망입니다.\n- 이번 조치로 인해 디지털 자산 거래 시장의 구조가 개편되고 기존 거래소들은 수수료 경쟁 및 서비스 차별화라는 새로운 과제에 직면하게 되었습니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-28-23"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-29-08"
 }

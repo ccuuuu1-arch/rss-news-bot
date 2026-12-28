@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zYW9ENExOZW44Z0hISktsMDdnV3ZIWk0zODRObWpIZU9STnIwZGhFSUx4S0xLT0xOUWxfNXA0dXdvR0hMa1M2QkpkUmdxd25i?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zWDAxb0Z1dDE4VV9TUFNvb0RwYTg5MmVlclpuSHNPem9zODhDc3RqazhTNFhRdGVWRlVuaFd4MWdwV1lRanNMdTh6THAxOFktZmdCSlVxSEVTZmd3Y3JMaGpLMzZFams?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTWZiYWJFWFZQSzB1WEw1anYxcWVlZ09sT2lhcUF5TmdHSVRuRFdGTHZBS2xRY3VoTGVHb1EwVHBsQzV4bDJTZXBaRXhSY1ZkRy1LWC05VGI0NUZvMV9vVmh5NTJJVzNzRUNlXzNrUVRlQU5FNkduMFU4Q0VrajUzaXU1MlM3bDRZUXN4UTF0dGlIYVo5bXFtM2taU2QyS3hfckt4d1RQVURfdVJXLU1SeGFEOTFiT2RWamRBRElCZw?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Uc1hCNGEyUXFZU0M5dWx0SC1uRUV2eUNqZWhwWUg5UkJ6SzVGN2tSR3JOSm4ycVdoRmI1ZU1GdkJwR1htTmNEUFR4Smg2TTVMdFJaR2NYeGbSAV5BVV95cUxOX3BFWUY2YVdMU21kZmFTQ2tPN0RBeHJPaHNZM1E5eDVVZDU3QnJCZWlrX2pCX2lEVlotbzliUVVkMDExUmdGay1lYktISEdfSktfTVZwdmtyWTZkaGlR?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0w3Nk1yTDB4NFFocW0zMHZxV1FuTEJSSl9KbDBubDlSSHpMNmpNc0ZpQm5veF9oQmpCUV9ZRGNwbUtpU19md3RQNkVkYXlZcElYTGgxSVVrN2NqVW9GZ3g3TVRRQmxDNmhjNVpEQzNzMHlEeVlGelhqU2hGeXM1Mg?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LbVRoWlc2dzRCQmJMTXAtZERsMDBZbzBDWXBBaGlLcTlYeHBCajk5Wm9wRS05MTRRd3ktQXdQc01sRFVvQUh4S2hXaVdoODdK?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONUNNUTNEMkNMRVkwYU9HUlFYOVdEV084QUR3dFNJN29ZeUNoT05UdWI2QTJseWxlZW1fRERqcVdlVzQtOUQza3BKVE1fTm1PMnNkYXQteGxFcEdybnpyMWQ2TWFGY0JxMjRBWlVsWDZKS3dWSVJrelhZX1JLVHNvX1VqTlZUeTVrdXVUY2x3YkUxU0NJUGl2Z05yaExXSkladVMtZVBGNVg4NUxvN2NyajM0WkdSdjBNUnAybTQtdHpnNENRQ1F3Mw?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tOG5NakNBUUh4dUxqY0p2TFNRVXJ2ajY0ckJUQWRDbDFCcFRfeUVBcUN0cTU5TFFybTBIaVgxWnA2ZEhoLXBvNVhmSXpyVE1HMnlaYmdiMGtsSklqbmNsbDVsSjVBVGxodW5nSFprU1poODg?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81MTVZYnp6T1FaZlNkVkFfLWhIak9mZjJ0Wndxb25tckRFRnMxZ3B1UFdoTG5QUVdyTk55TkFraDlYTWlnckdmblBJWjFJUWZD?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vVjgwZGE1ZUF0THFReWdmMDVqRjRYaHBKWTI3YWR0a19UWFFrNE5VbXBIMkxSX28zLXVYUmJQb0JJc1RwN1VYOHFVZmlEa2xK?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vVjgwZGE1ZUF0THFReWdmMDVqRjRYaHBKWTI3YWR0a19UWFFrNE5VbXBIMkxSX28zLXVYUmJQb0JJc1RwN1VYOHFVZmlEa2xK?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51cTFZZ0d3TG9ocXlHajR3NEtVWFFxMXJIbWR0ZXBlQi01XzBqSXBNbkZNZ3lMeG9IaHMtZVhwdTJoZDZxQ29UTEVaaXZVN2d5N3oyZ0lMb2g?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82MlVRXzU3aGNVWm45RmFnalNlNUFVQ3o5ZTlUUGdIVEdpNy1VRTNuY3VkU2dIdHFvSENHWllxNUdFVzlzOXY5N3ktbHg2enFj?oc=5",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuWDhWZ01wWUtFRWI1d0ZtV1F3ekIzSzQ3bkRpWWxtVXg3YUhsX3RubGZERkVZd3F3S1cxYkIxS3ZQNVdSSW9pdFp5RENnZ1RoLTZnOTVlMHIyVVRRYzhhNnBn?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1284,6 +1284,14 @@
     {
       "title": "2026년 가상자산 시장 영향력 1위는 미국…일본·EU 이어 북한 4위",
       "summary": "- 미국이 전 세계 가상자산 시장에서 압도적인 영향력을 유지하며 1위를 차지할 전망입니다.\n- 일본과 유럽연합이 그 뒤를 이어 시장 내 주요 거점으로 자리 잡을 것으로 예측됩니다.\n- 북한이 가상자산 시장 영향력 4위에 오르며 불법적인 자금 조달 등을 통해 글로벌 시장에서 상당한 변수로 작용하고 있습니다."
+    },
+    {
+      "title": "양자컴퓨터 위협에 가상자산 업계 대응 가속…비트코인·이더리움 보안 전환 본격화",
+      "summary": "- 양자컴퓨터의 연산 능력이 기존 암호화 체계를 무력화할 수 있다는 우려에 따라 가상자산 업계가 양자 내성 암호 도입을 서두르고 있습니다.\n- 비트코인과 이더리움을 비롯한 주요 블록체인 프로젝트들은 네트워크 보안 강화를 위해 차세대 암호화 기술 표준을 검토하며 전환 준비에 착수했습니다.\n- 보안 기술의 세대교체는 향후 가상자산의 생존과 직결된 문제인 만큼 관련 기술을 선점하는 프로젝트와 기업의 장기적 가치가 중요해질 전망입니다."
+    },
+    {
+      "title": "금융권, 양자컴퓨터 해킹 대응 위해 암호체계 전면 개편",
+      "summary": "- 금융위원회는 양자컴퓨터 발전에 따른 보안 위협에 대응하고자 은행과 카드사, 가상자산 사업자의 암호체계를 양자내성암호로 전환합니다.\n- 기존 암호체계의 무력화 가능성에 대비해 금융 보안 인프라를 전면 재구축함으로써 금융 데이터의 신뢰성과 안전성을 확보하려는 전략입니다.\n- 이번 정책 추진으로 차세대 보안 기술을 보유한 사이버 보안 관련 기업들의 시장 진출과 기술 개발 기회가 대폭 확대될 것으로 전망됩니다."
     }
   ],
   "last_briefing_slot": "2026-12-28-23"

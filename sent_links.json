@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1bXNCeTRPUU5qTWV4NWR0T2czalFfZlU3QWZGTGJsWWhxbzRSa3dOS1ZESEIwdEhqVlU2c3dPUnppZG5tbVhmbmNRMA?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lYXlQdkZhLTFpUmRKb0lsNHpYWDc1X0o4anJ5UjI4aXFya09jSjFIcG9aazByRlltYUt0V2p0ZVVVVHJvelJKdl9nSEozTjZr?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OUkY1ejZYUjVMX1FFSEo4UWdvM3Utb21LNjF2V3l2T3otWi1DVGg4RDhwN2NTVHVwMGlvSXpkTFBVaHJSdUtfSnpGaUU1c2hFbFNCY2U5UUg0MEZBTkhRcm02bldQNFM1QWRjd3E4a2piTmxSc1NWRg?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51cTFZZ0d3TG9ocXlHajR3NEtVWFFxMXJIbWR0ZXBlQi01XzBqSXBNbkZNZ3lMeG9IaHMtZVhwdTJoZDZxQ29UTEVaaXZVN2d5N3oyZ0lMb2g?oc=5",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9feUxwU05PMWdJRVBIZGZtcDZnaHc2RVdXNTA1RUExMEtGdnZlZUpiTXFidWJxTXZhRFRGMzY4cU5XZHhUMXk1N1pxc0JvLWF5ajN5U1BUM3VNXzA1?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PLWJnWUZDUWsxSVBrNkZqcjRheDF0aGlDRW9QbXlPaldZQTZCYmJOQkNXY011aXFHSkhYRENSdnRsb0wtZUhLWmVLZnNONkp0akx4Q1B0YUtlRFJKdWYzaVl0Ri02QUd2cG4yMDItNGRDaEJTVFE?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wRFJfdlZGN1pEU3B0aUVPM2dwM1hYZkp4QzYzTnpNRTBTeE5KNGFGdFV1VzlKcFhWTmdGWDF6WERsNzVQdzk5MkdoZ1JzeVNtd3dhUUFLajJWdmxpYkNSaUlMOHRPdlFuVDE4MDJYSdIBc0FVX3lxTE1kM3JaTnhlNzgwdzA4T1NZNXFDNkFma2lUOUQ4WGVyMlN5VXgwZGJLUEZidXpnd3VEbzJOYnFwZERoSUY5RzVjeVd1TXZ6RnJ4eEM4dGZlZkRKZDNpbGFjUVFZVTRTV09yOFA2OEs2YzBTQmM?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYjR5SW50dGlmODF5UmxBWEgzNURDa2NjMHhEenhQSDNqVXNhTUJFallUWVAtZEdIalpaaEM1Zmd2SDJNYjVEV0Z6X1B4LXkwTjJLNTR6QmZPTGVVYmRmMXhwd2VKdWtaT0tYbDB6d0FDeHEtZmhsYzN1QzhHSlN5WmhiQVVRNUNNS3hN?oc=5",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeEhJel96Mi1JUW85alRLM3dja2VHVjNfell1czNQOTlIZW9ZMFQ5cTNHTlpkYTNRYml4NHZWRDNGSGRMVVF0N1B3UkFOZFFBUFcwaFdUN1dOYmtNaC1mR2JtWVVwQ2M1SUNiUDE2YmRKbjE4ZEhzdHJtN3p4amxjV3BPX3dBbzgyaGRHdmlqdHZnc21jeVdOQnNoNkJlTUdybUdRNlFMNFBfNTNfcjc0RGhyM2V0OVdROEY4RA?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByZFVkMjRGTDkyd253ZTlTZVVTR25vWVA1VWhXZDlHQ0wxZ2llOWc4UkNDRXB6T2NXNEpOaUNCN3oyc05EZFlGWVZRNDZsOTJzR2d0dnBVaWJrZUs0VldwVw?oc=5"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByZFVkMjRGTDkyd253ZTlTZVVTR25vWVA1VWhXZDlHQ0wxZ2llOWc4UkNDRXB6T2NXNEpOaUNCN3oyc05EZFlGWVZRNDZsOTJzR2d0dnBVaWJrZUs0VldwVw?oc=5",
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcGtXTDFTRU94M2t2N05rc3RnNGE4Q1NQVzh2dHFLWjA4MnRwWDlob1VfRXZrNDhZS1ROSVFwT2lJYWZKX3BiVGdFUlA2V2x5bXRreTlTZjJPVW04ekdZNmh3QVIzb1RLS1FMN2ZHNDNWRGRkOXBYck5FOE5UZXhnWDU2V0JaaEkyWU1XSGIyUEJCajJMZ3U2MDN6cDN5TjExWG9VdDZ3V1JHYXdqY1hMRTdYVHItN3ZEQmNMQW1SZUNiSDF3YUpya3lRQXNJRVlLQTFDTjh3UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkX28yTnhwQk5mLVE2djRhM3h5VzhpVEV1MXI5WFg1MGdMRWR0RUJBa2Q1VTc0SndEc21lMDl5T0kyOG1PMjBZVnN1djFlVF9L?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd3Y4anlocllYVjBVNUV1ZlQ4SHlzRzloRXJWRXIyeldXTDJRNTNMZ2QxVG1jMVBEb2Q3S3BVM3pSb1B4c21ObFRCenI1NmdvcllfOEhnQmdlbFR1NmNpbnNtUV81TE80bW5NZEM2eHZvNkQxUkFfUTZyR056TE8tS01CVGtfTk1Xc3N3OXB3T2gzUzlsdmotdWpIc1RELWFGNFdLT1dMb1R4M0Flbk9qVnJXOEk0SVdl?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1260,6 +1260,14 @@
     {
       "title": "미국 쿠바 공격 여파에 달러 강세 및 비트코인 3%대 하락",
       "summary": "- 지정학적 긴장감이 고조되면서 시장 내 안전자산 선호 심리가 빠르게 확산하고 있습니다.\n- 달러화가 강세를 보이는 반면 위험자산으로 분류되는 비트코인은 3% 이상 급락했습니다.\n- 중동 및 중남미 지역의 불확실성이 투자 심리를 위축시키며 당분간 변동성 장세가 이어질 전망입니다."
+    },
+    {
+      "title": "비트코인 약세 속 반등 가능성 및 일부 알트코인으로의 자금 이동 포착",
+      "summary": "- 비트코인이 단기적인 약세를 보이고 있으나 기술적 지표상 반등할 수 있는 가능성이 여전히 남아 있다.\n- 투자자들의 자금이 비트코인에서 일부 특정 알트코인으로 옮겨가는 흐름이 시장에서 관측되고 있다.\n- 시장 변동성이 큰 만큼 비트코인의 추세 전환 여부를 주시하며 알트코인의 순환매 장세를 대비할 필요가 있다."
+    },
+    {
+      "title": "트럼프의 대중국 반도체 규제 가능성 부각에 따른 비트코인 하락세",
+      "summary": "- 트럼프 전 대통령이 중국을 겨냥한 강도 높은 반도체 규제를 시사하면서 시장 내 지정학적 리스크가 고조되고 있습니다.\n- 대외 정책 불확실성이 커지자 투자 심리가 위축되며 비트코인 가격이 4만 8500달러 선을 하회했습니다.\n- 반도체 등 핵심 산업에 대한 보호무역 강화 기조가 위험 자산 전반의 투자 매력도를 낮추는 요인으로 작용하고 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-28-23"

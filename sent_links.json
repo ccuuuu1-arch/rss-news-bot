@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51cTFZZ0d3TG9ocXlHajR3NEtVWFFxMXJIbWR0ZXBlQi01XzBqSXBNbkZNZ3lMeG9IaHMtZVhwdTJoZDZxQ29UTEVaaXZVN2d5N3oyZ0lMb2g?oc=5",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9feUxwU05PMWdJRVBIZGZtcDZnaHc2RVdXNTA1RUExMEtGdnZlZUpiTXFidWJxTXZhRFRGMzY4cU5XZHhUMXk1N1pxc0JvLWF5ajN5U1BUM3VNXzA1?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PLWJnWUZDUWsxSVBrNkZqcjRheDF0aGlDRW9QbXlPaldZQTZCYmJOQkNXY011aXFHSkhYRENSdnRsb0wtZUhLWmVLZnNONkp0akx4Q1B0YUtlRFJKdWYzaVl0Ri02QUd2cG4yMDItNGRDaEJTVFE?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBody1fWFVHdGI4OTFtTlRial9nenMtZmN3MHVOQXBxQXNNSDVzZEU0eXZkNHg2a21zRGhNYnJGQWdaZklxZi1iYlNzU0NRLXRSbEtKand3RUZkekdDRU44WTZGMHpRdw?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4waHhYLW1laGxEOEl5YmdzVjlrR1JkdzV4a1JybUZwT3lmWUxwQ04tTUNtTUVDdF9VYjBQOGh2RlhjZDRPNmlkcm8tbF9GUUc0bnlyQ3NhYUF6ZGM?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DT1FocTAxR2VYeGdDNGJKTUVHUmhlOWpxZWRXdnEwbkpuVUl0dFhGbmhmSkFnYjVTMEk5Q1VwSVFCM2txdXZ3Y2JzUTVLdEZYZE8zdTJuUVBnRHc?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByZFVkMjRGTDkyd253ZTlTZVVTR25vWVA1VWhXZDlHQ0wxZ2llOWc4UkNDRXB6T2NXNEpOaUNCN3oyc05EZFlGWVZRNDZsOTJzR2d0dnBVaWJrZUs0VldwVw?oc=5",
     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcGtXTDFTRU94M2t2N05rc3RnNGE4Q1NQVzh2dHFLWjA4MnRwWDlob1VfRXZrNDhZS1ROSVFwT2lJYWZKX3BiVGdFUlA2V2x5bXRreTlTZjJPVW04ekdZNmh3QVIzb1RLS1FMN2ZHNDNWRGRkOXBYck5FOE5UZXhnWDU2V0JaaEkyWU1XSGIyUEJCajJMZ3U2MDN6cDN5TjExWG9VdDZ3V1JHYXdqY1hMRTdYVHItN3ZEQmNMQW1SZUNiSDF3YUpya3lRQXNJRVlLQTFDTjh3UQ?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkX28yTnhwQk5mLVE2djRhM3h5VzhpVEV1MXI5WFg1MGdMRWR0RUJBa2Q1VTc0SndEc21lMDl5T0kyOG1PMjBZVnN1djFlVF9L?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd3Y4anlocllYVjBVNUV1ZlQ4SHlzRzloRXJWRXIyeldXTDJRNTNMZ2QxVG1jMVBEb2Q3S3BVM3pSb1B4c21ObFRCenI1NmdvcllfOEhnQmdlbFR1NmNpbnNtUV81TE80bW5NZEM2eHZvNkQxUkFfUTZyR056TE8tS01CVGtfTk1Xc3N3OXB3T2gzUzlsdmotdWpIc1RELWFGNFdLT1dMb1R4M0Flbk9qVnJXOEk0SVdl?oc=5"
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd3Y4anlocllYVjBVNUV1ZlQ4SHlzRzloRXJWRXIyeldXTDJRNTNMZ2QxVG1jMVBEb2Q3S3BVM3pSb1B4c21ObFRCenI1NmdvcllfOEhnQmdlbFR1NmNpbnNtUV81TE80bW5NZEM2eHZvNkQxUkFfUTZyR056TE8tS01CVGtfTk1Xc3N3OXB3T2gzUzlsdmotdWpIc1RELWFGNFdLT1dMb1R4M0Flbk9qVnJXOEk0SVdl?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tTjgxeHpTMWdUcENGX0V6bDhOZ05xVy1hekJ3Y2pBaXZtdzRSYnFxRjgwOU1UMV9FREpZMHNDanczVEZON21MOVdCcUhfZWRNaUVQREY5QkZ6UVBjUkgtaHhqaFAzdEJIRTFpcGUxLWstRFFJaGttZG04c1B4ekU?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFI2X2liSW1rLWp6aFlhMGw2cTZBS3pmZVpINzFxb2hxSERQV1JHbFdma0E5dFFiS0llTWsyWVFYUUFUVFhPNDZnd1Rua2N0bGhLOF9ZNW1vNHdHb0NBeXktYzJadk5HN0NuYnNrczFPTkxKT3RoQ2Vabk1JODVqTA?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONUNNUTNEMkNMRVkwYU9HUlFYOVdEV084QUR3dFNJN29ZeUNoT05UdWI2QTJseWxlZW1fRERqcVdlVzQtOUQza3BKVE1fTm1PMnNkYXQteGxFcEdybnpyMWQ2TWFGY0JxMjRBWlVsWDZKS3dWSVJrelhZX1JLVHNvX1VqTlZUeTVrdXVUY2x3YkUxU0NJUGl2Z05yaExXSkladVMtZVBGNVg4NUxvN2NyajM0WkdSdjBNUnAybTQtdHpnNENRQ1F3Mw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1268,6 +1268,14 @@
     {
       "title": "트럼프의 대중국 반도체 규제 가능성 부각에 따른 비트코인 하락세",
       "summary": "- 트럼프 전 대통령이 중국을 겨냥한 강도 높은 반도체 규제를 시사하면서 시장 내 지정학적 리스크가 고조되고 있습니다.\n- 대외 정책 불확실성이 커지자 투자 심리가 위축되며 비트코인 가격이 4만 8500달러 선을 하회했습니다.\n- 반도체 등 핵심 산업에 대한 보호무역 강화 기조가 위험 자산 전반의 투자 매력도를 낮추는 요인으로 작용하고 있습니다."
+    },
+    {
+      "title": "미국 가상자산 관련주, 비트코인 약세에 동반 하락",
+      "summary": "- 비트코인 가격이 하락세를 보이면서 스트래티지, 서클 등 주요 가상자산 관련 기업들의 주가가 3%대 하락을 기록했습니다.\n- 가상자산 시장의 변동성이 개별 기업 주가에 직접적인 영향을 미치고 있어 투자자들의 주의가 요구됩니다.\n- 거시 경제 상황과 비트코인 시세 흐름이 가상자산 관련주 투자 심리를 결정짓는 핵심 변수로 작용하고 있습니다."
+    },
+    {
+      "title": "비트코인 채굴 난이도, 2009년 네트워크 출범 이후 첫 연간 하락세 기록 전망",
+      "summary": "- 비트코인 네트워크의 채굴 난이도가 연간 기준으로 첫 하락을 앞두고 있어 채굴업계의 수익성 압박이 완화될 가능성이 제기됩니다.\n- 이는 지난 4월 반감기 이후 효율성이 낮은 채굴기들이 대거 가동을 중단하면서 네트워크 경쟁이 줄어든 결과로 분석됩니다.\n- 채굴 난이도 하락은 비트코인 가격 상승 시 채굴 수익성을 극대화할 수 있는 환경을 조성하므로 투자 관점에서 긍정적인 신호로 해석될 수 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-28-23"

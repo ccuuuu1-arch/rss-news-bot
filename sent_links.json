@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlZWtnTmoyc0J6eGYtb2FHR3EyRnZLM2xTRGNmajludW9UOXViQWtOZmFZX2pRb3VUSnQ0eERxREtEU3Z5eUdyeFBBRDBxcXFkOGlTY3VGUTdBdjJTU1YyNjhSdnhkeGx3TDFuMjdR0gFyQVVfeXFMTXU1ZF9BR1NEcDl2NUc5emJ6Q1pJR01YeUpiZjlZeEI4bmhqTU5BZEVFSTU4Ukc0ZkVJY2VtekhIREZuRTh0U05MNXp1cGt0ckR3RTVlTWYySXZ3VW1uYVV1d2w3TlgzNk9zckJuSEdaOVVn?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OZV92Q0pCX3E5NFUyMGlCUXZkakFOaDhnbjE1MURELUNKMXNiQXhuMUg3SkJvb1N3TFhJMVpQaUlSZmFVcEtQQTR0T2VEeS15aEhUN3loMEJxR0RmS3FneE9TR3dPSE5kMEZ1RjhYUzg?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SnFkSTZlc2J3Znc1Q3BYdjk4YzhrRE9NcDM4ZVkwSkg3aFZBb2kxd0hZMUt2ZVBwb0hkLXdYenFzcms5ME9mdzFlOFNXclRO?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvZV9UbUwxckhtOHg4MGNVdGFLQ0c0dkhWc1c5QldFcWl4WTU3NExVMm1MQ0plbE9DdWpkQ1JPTm02UFVXMjRZRFUtNmpoVnVLMVh3OG8zMVbSAV5BVV95cUxOZVNreVB3Wk4wWVhtVjY0aU4wS21rYXFLUm9DQ2lUbEM2RjB0NXIyUkRKcF9WR2t6Z2pYLU1COVhiaGlLWjZBWFRUNVVlY3EtTEVYYm9jbzIwQi1CTFZn?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCWkpJUGxoZThZRFFzUlFQdFQ0b1h5UXpPSnRDRDhnZFl2UTJnaE00ekhHUVpqbG5iSWhvSnRzb2VmNlI1bnJiYXBpeXdHand6?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sSTZLbHRxY1FoNnNTVWxaY01NYUVUazBwR1BLWEFnVEdTQnlTOE13MDdxSmEwWkZiNXZMX2lWUDNGV2hEZU56TGpvVzlidGZuQWw5YjEzaHBRbUZUajhKTkxhRURSdw?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uclZyTnhkVGEtYzVlRTBEQjlPeTNPcFE1ZHFDOFRQU1A3dFplYUN4STNHaDBscTJ0UXNFb3pmcUhRRHVOLXVaLUk5NVZmU19CNGdHemdicmRVT0hURnRFb2x1bWUzZzJJT05vOA?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBPdmRMZDJiUEdnT0ZkaFhvTkY3eklyM2ZoYWRyTlJyUjdwVGEydkh5WTZoRktnYUNneG80enlFWFJLNnIycHoyS2xLY3pEcDdRZFdOcUMxMkFHV0V1Nm9VVmRzeEROVjZjNEdoVTV6eTVoUQ?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ZWRqdFFTTGlrQzRpTVIzM2Itc0RkVFhVZmE3UnBpNDRzaEJsWnZtdnR4Mnlwci05SGpzQ2k3VG1tSWxoVjBBRERVX292Q2RZQlhQdXFvZVB1OUNycnluQ2FfcjVvYzdPX0ZjNi1EY0s?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vQ2hwcDRiRzZDSUdNVk1MWTk5aXNFaWJWUFMwSG1EYUxvblVBQUVMTEVWdi1CZlJ1ZGhSRjRfYzdNbUUzcGlrOVJRRXVENUtadzhVOXNuYS1CeFd5VHYySE5Ocm0xbkg5?oc=5"
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vQ2hwcDRiRzZDSUdNVk1MWTk5aXNFaWJWUFMwSG1EYUxvblVBQUVMTEVWdi1CZlJ1ZGhSRjRfYzdNbUUzcGlrOVJRRXVENUtadzhVOXNuYS1CeFd5VHYySE5Ocm0xbkg5?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pa0dMejlXdGVhLWdteEhmbm4zOWt5MXFQOG5fWTJtMFZQUDRuVWNhZF85RV9HaDV1dzd0emxxakRYWVRnT0tiZ0FEVENjT0JPVUZJb1NLdm5nSnduaU90TkZxb2lBNGFPa0h1RW4wcw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRUVtWG1Sdi14dkxQVlFaZDFEU1pUcUNwYk5RZ3hfRDQwNUgwdlRnTkVmYTliSk02Z0lUckpwbG9KNkFnREk5VVg5c0xObW45dnZKcno3X3p1MExtN211OEFYR1U?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1QjR0ZWFCS0g1REhRZEJOTjBwR1ZXb0RuMDdYNHZxNTRIWWswZ2J1azQtM3FTQ1BuN0NYbUI2QkNqZjFGRl9lN3E1Qjl4TVJlZ0hidHppbnRKQQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1244,6 +1244,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "가상자산 사업자 4곳, 해킹 협박 메일 8건 수신",
+      "summary": "- 국내 가상자산 거래소 및 사업자 4곳이 해킹을 빌미로 금전을 요구하는 협박 메일을 총 8건 수신했습니다.\n- 보안 위협이 현실화됨에 따라 해당 기업들의 정보 보호 체계 점검과 함께 투자자들의 각별한 주의가 요구됩니다.\n- 이번 사건은 업계 전반의 사이버 보안 리스크를 부각하며 투자 심리에 부정적인 영향을 줄 가능성이 있습니다."
+    },
+    {
+      "title": "디지털엑스 \"내년 디지털자산 시장, 금리·AI가 핵심 변수…비트코인 우위 지속\"",
+      "summary": "- 내년 가상자산 시장은 금리 인하 여부와 인공지능 기술의 발전 속도가 성장을 결정짓는 핵심 변수가 될 전망이다.\n- 비트코인은 독보적인 시장 지배력을 유지하며 투자자들에게 여전히 가장 안정적인 자산으로서의 가치를 증명할 것으로 보인다.\n- 거시 경제 환경 변화와 AI 산업의 확장에 맞춰 디지털 자산 포트폴리오를 전략적으로 운용해야 할 시점이다."
+    }
+  ],
   "last_briefing_slot": "2026-12-28-08"
 }

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVktuRnhMbGdUX0Nxb2ZVQnJOaDFnaUgybUpoRVgwYXJVS2R0MEhyVWZpS1VScUVZa2xzb3JBUER4MlpnVmhqN0pwdzF0cG1LaDh2cTJFUkotMVQxcC1fa09rTlRhM3NoeWJJenA5c01wNmtha3R1UU1iVENPNTlaWXVkYlVobjQ3UmtZLWgzaWxrazlibmNueHd6NGdSaVJfNmNESHVBOTh5MkJ0U2NFTXAzSGFmZG9SdmVCaVJuT3FxRE5YNVZ6czk0blFYV3lzRWRZSEhiMm0zX19JaURjTldR?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKV2oxRVJVaS1GVHo3V1QtN1N1MmVUekpuOTlEb3FEOTlpRjB0RFJFMzhoOUc5Ylh4U1VhVi15RWNNR0R1WURqVHFRVTNGMzBhUlM3bGotb2sxRkdabl96SWNBenRqdWZGNW9DVjl3RE0?oc=5",
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcGtXTDFTRU94M2t2N05rc3RnNGE4Q1NQVzh2dHFLWjA4MnRwWDlob1VfRXZrNDhZS1ROSVFwT2lJYWZKX3BiVGdFUlA2V2x5bXRreTlTZjJPVW04ekdZNmh3QVIzb1RLS1FMN2ZHNDNWRGRkOXBYck5FOE5UZXhnWDU2V0JaaEkyWU1XSGIyUEJCajJMZ3U2MDN6cDN5TjExWG9VdDZ3V1JHYXdqY1hMRTdYVHItN3ZEQmNMQW1SZUNiSDF3YUpya3lRQXNJRVlLQTFDTjh3UQ?oc=5",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1bXNCeTRPUU5qTWV4NWR0T2czalFfZlU3QWZGTGJsWWhxbzRSa3dOS1ZESEIwdEhqVlU2c3dPUnppZG5tbVhmbmNRMA?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lYXlQdkZhLTFpUmRKb0lsNHpYWDc1X0o4anJ5UjI4aXFya09jSjFIcG9aazByRlltYUt0V2p0ZVVVVHJvelJKdl9nSEozTjZr?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OUkY1ejZYUjVMX1FFSEo4UWdvM3Utb21LNjF2V3l2T3otWi1DVGg4RDhwN2NTVHVwMGlvSXpkTFBVaHJSdUtfSnpGaUU1c2hFbFNCY2U5UUg0MEZBTkhRcm02bldQNFM1QWRjd3E4a2piTmxSc1NWRg?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sV3RzQ2xETnNmT0ZaZG95NlluVnVxeUVnOW1VWDRwOVBWS1dXMlRpT2ZrR3UzYWxJZTRzc1c2UG9UQ05qUUhDaGthd2tXckpwRjBJRWh1a0liRUJCendMMk1abU5nNDFadXd6YlA4eTI?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5QNEUwOFZUVjdpQk9ZcmtMX0ktN1o1WmFheXhYNnJ4eGt3czktbC1iLTRja2pxSzJrZlE4NDEwWUgwZmYydGFjSHpR?oc=5",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IeE5LQng3ckptalM4eF9xTk1PdGJMSWVTVm52aGZHM1ZMY05sVXk5UE9iMDhRY0N0ME1yOUF5NFdNMDZUSV90ck9zT2RwWlNuMktJOFdvZkZiYkZ5Vlgta2JnM3lyeUxzUHdLU3JEdXNEYmwt?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wRFJfdlZGN1pEU3B0aUVPM2dwM1hYZkp4QzYzTnpNRTBTeE5KNGFGdFV1VzlKcFhWTmdGWDF6WERsNzVQdzk5MkdoZ1JzeVNtd3dhUUFLajJWdmxpYkNSaUlMOHRPdlFuVDE4MDJYSdIBc0FVX3lxTE1kM3JaTnhlNzgwdzA4T1NZNXFDNkFma2lUOUQ4WGVyMlN5VXgwZGJLUEZidXpnd3VEbzJOYnFwZERoSUY5RzVjeVd1TXZ6RnJ4eEM4dGZlZkRKZDNpbGFjUVFZVTRTV09yOFA2OEs2YzBTQmM?oc=5"
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wRFJfdlZGN1pEU3B0aUVPM2dwM1hYZkp4QzYzTnpNRTBTeE5KNGFGdFV1VzlKcFhWTmdGWDF6WERsNzVQdzk5MkdoZ1JzeVNtd3dhUUFLajJWdmxpYkNSaUlMOHRPdlFuVDE4MDJYSdIBc0FVX3lxTE1kM3JaTnhlNzgwdzA4T1NZNXFDNkFma2lUOUQ4WGVyMlN5VXgwZGJLUEZidXpnd3VEbzJOYnFwZERoSUY5RzVjeVd1TXZ6RnJ4eEM4dGZlZkRKZDNpbGFjUVFZVTRTV09yOFA2OEs2YzBTQmM?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYjR5SW50dGlmODF5UmxBWEgzNURDa2NjMHhEenhQSDNqVXNhTUJFallUWVAtZEdIalpaaEM1Zmd2SDJNYjVEV0Z6X1B4LXkwTjJLNTR6QmZPTGVVYmRmMXhwd2VKdWtaT0tYbDB6d0FDeHEtZmhsYzN1QzhHSlN5WmhiQVVRNUNNS3hN?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeEhJel96Mi1JUW85alRLM3dja2VHVjNfell1czNQOTlIZW9ZMFQ5cTNHTlpkYTNRYml4NHZWRDNGSGRMVVF0N1B3UkFOZFFBUFcwaFdUN1dOYmtNaC1mR2JtWVVwQ2M1SUNiUDE2YmRKbjE4ZEhzdHJtN3p4amxjV3BPX3dBbzgyaGRHdmlqdHZnc21jeVdOQnNoNkJlTUdybUdRNlFMNFBfNTNfcjc0RGhyM2V0OVdROEY4RA?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByZFVkMjRGTDkyd253ZTlTZVVTR25vWVA1VWhXZDlHQ0wxZ2llOWc4UkNDRXB6T2NXNEpOaUNCN3oyc05EZFlGWVZRNDZsOTJzR2d0dnBVaWJrZUs0VldwVw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1252,6 +1252,14 @@
     {
       "title": "NHN KCP, 토큰증권 제도 시행 대비 디지털 자산 검증 블록체인 특허 확보",
       "summary": "- NHN KCP가 토큰증권 시장 활성화에 대비해 디지털 자산의 유효성을 신속하고 안전하게 검증하는 블록체인 기술 특허를 취득했다.\n- 이번 기술은 분산 원장 기반의 데이터 검증 효율을 높여 향후 토큰증권 발행 및 유통 과정에서 핵심적인 인프라 역할을 할 것으로 기대된다.\n- 결제 시장에서의 기술적 우위를 바탕으로 토큰증권 사업 추진을 본격화하며 신성장 동력 확보에 나선 것으로 평가된다."
+    },
+    {
+      "title": "파산한 거래소 마운트곡스, 6개월 만에 16억 달러 규모 비트코인 이동 재개",
+      "summary": "- 과거 파산한 거래소 마운트곡스가 보유 중인 16억 달러 상당의 비트코인을 외부 지갑으로 이체하며 자산 이동을 다시 시작했다.\n- 이번 자산 이동은 6개월 만에 이루어진 조치로, 채권자들에 대한 자산 반환 절차가 본격화될 가능성을 시사한다.\n- 시장에서는 대규모 물량이 매도 압력으로 작용할 가능성을 경계하며, 향후 분배 과정이 암호화폐 시장의 변동성에 미칠 영향을 주시하고 있다."
+    },
+    {
+      "title": "미국 쿠바 공격 여파에 달러 강세 및 비트코인 3%대 하락",
+      "summary": "- 지정학적 긴장감이 고조되면서 시장 내 안전자산 선호 심리가 빠르게 확산하고 있습니다.\n- 달러화가 강세를 보이는 반면 위험자산으로 분류되는 비트코인은 3% 이상 급락했습니다.\n- 중동 및 중남미 지역의 불확실성이 투자 심리를 위축시키며 당분간 변동성 장세가 이어질 전망입니다."
     }
   ],
   "last_briefing_slot": "2026-12-28-23"

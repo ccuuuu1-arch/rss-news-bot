@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YVGx1M3pzRjEtSE5CZzBBTlNrWHpZekxJQldQQVpvbEpRUWRxUUJEdFRXVUZmWHhqWVJMMVFscGl1aC05ODZVOEdERDJlVkZSMGsxVmo2WFpUUkllR1hWZXBYRU1ya2swaUNKYg?oc=5",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PRTgyMDdzLTRvNXpfSUJnNFl0ZmlUcmdoSk91UkV0XzNwaE9DbFVPSm1wdzFQLUJ1NmdEZjhJUmtsVFRyUWZURUU4d3hscENsaUVXSEVqMDZZNjdjQVdvQmdNVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JcGZldndQbktXX3IxRzVmMTFhSjM2dzNWblNZNW1WVndsbENjcG81NWFJTmczb1hqS25XUUJnaGRLOU9mOXBqZ3pWQUJhS1RkbW1zVFNBTkpvUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93cW1zNWg5NHl2c0VkcEU5MDM1TWlNcVFpdEJNcW5NZ0hNclY1aUlUamk0UDRPT1lCVndaUjl3SkJfeldvRWk4bHNsXzZaZFZi?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOVlhVjVWVzNJNnktX21KWnV0ZnJZRURTc3hmSDZBTzdaNmJmdlpJTnJhVWNqbE5MOWpnWjctSFA3TDlDVjRmTkN5V2R4NTJOM3UyV0Jua29lZ0ZFREhmcDVwWEFJbV9uU2otM2ZGOTRLdG40WGVCZ2NlaEJVbXF1ddIBlAFBVV95cUxQYTV6aG1jUzlqQUhUcjZJUU5USFJRcHU1Qm9EYmp0ODU3RVJUYldBaXBnRVZfa3JEMEFXR3phNE8weFRzMUVIaTM3bHQ0UHBKVmUxUmlTMXVHRzdDTUlfRXVBMk52cElQQUU0OGE4ZUxmTWRCYS1nM0FNcEpFNkV0dUZvb2lESmJKUHo3dHFBcWY3czdk?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TWnZrZ2t4WVI3TjNNZElfdVFyNFFPbjJBUHRCelo0QXZvcXBNMzBGU2lLVnlBbUVjM2pzdXlaWmNsbUJxMVIyNlJDazRTSlRBM3dlMEVqMVUzTVplM25LbTJ3d2o2V1J5bF9NQ1ljV28?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nRDkyVzZPYVc5ektlSzdVU1hnZGVIWXEwOFRVNFdMUjJQOW4tWE5mTHFINWFRODF6b1E3RkZURTIxcUY2cVhNVXJuaHJxRmZ6SnQ0XzVuY3hpZ28?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XeXRyaEpIRVFhQXhmTHZQb0ttNXFzWDFZclc2R01MQ1BLTUY2MElvNkh1UHhzUXU2OXFub2pJUUNmRGwwY2x3S0NEVUVOc1ZFa2EzLXNsV3d6XzBQSTNIV2tPbDNMdw?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGNG9ha1JNTU9KVkZrbElKTTlSZGU4bWtPY0hIbzdoS2JQSlg3c0tnMlFBRktRdzZRamgzbXNDR0QyZTduUm1aNXJ6WlMyS1ItWmZ5WmFCcVFoMXN2WDk2V0E1dVc?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxa0RIS2J1LUc5cEZ6X25LQ24xYkpPNEY0ZmNnMzRSSk1QcjQ2MnNNWkN1aHBqZzNhMDVoWnQ3aHd1V3I1OWh6UXdySFFsM3NUOUhiWGRpTGRPNHVRdG5FcHB1a2w2dw?oc=5"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxa0RIS2J1LUc5cEZ6X25LQ24xYkpPNEY0ZmNnMzRSSk1QcjQ2MnNNWkN1aHBqZzNhMDVoWnQ3aHd1V3I1OWh6UXdySFFsM3NUOUhiWGRpTGRPNHVRdG5FcHB1a2w2dw?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50Ym5YbWFLOFpCazhhdG9vTld5X21SMEFWZnZhX0VMVWl4ZnRsc3FyQ2gwODJTVi1uX0dycmxxNUpsNlZvTWZNSURId2l5MHV0cjFFeU1GNzE?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzTThNRFNwR3RmdGVEUGQ2WDBBdlNfY0JCX0tEblRuRjhtblhESHNDMjZmUDRqWlNNVWFaaG1XTmtodm1WOXczc05aMXVzakR1ZFh2LUp6VHhxYWPSAWBBVV95cUxQZTlOTUljc215YTQ5Slo1VUFxNUFUZkVIMTR3Q2RxVVBfeXhRNE9VOWJ1Yks4OHJsUjJCc2pja1pqV3pVMnl4SGloUGFLTVEtaVhyU1FnSFloNUpaQzNyaWs?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41QmF0S3lMZWpITlF2QkFxVDViZVU5Ti0xOUFESWFILWN1dE5GSUZreXJMQUhuNGZyQkdCYzBRSTZQWXo0SmlieHV3amE1azA5Sk5qUEh0Nmh6eHZDZ0hfU3lhXzFNTVRX?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1260,6 +1260,14 @@
     {
       "title": "닥사, 해외 가상자산거래소 알선업자 등 9곳 수사 의뢰",
       "summary": "- 디지털자산거래소 공동협의체 닥사가 국내 이용자를 대상으로 미신고 영업을 하던 해외 가상자산 거래소 알선업자 9곳을 수사 기관에 의뢰했습니다.\n- 이번 조치는 특정금융정보법상 신고 의무를 위반하고 국내에서 불법적인 가상자산 영업을 지원하는 행위를 차단하기 위한 목적입니다.\n- 가상자산 시장의 규제 강화 기조가 뚜렷해짐에 따라 미신고 사업자에 대한 단속이 본격화되면서 관련 시장의 리스크 관리 필요성이 커지고 있습니다."
+    },
+    {
+      "title": "가상자산 거래소 고팍스, 한 달 만에 입출금 및 매도 서비스 정상화",
+      "summary": "- 고팍스가 시스템 점검 등을 이유로 중단했던 가상자산 입출금 및 매도 주문 기능을 약 한 달여 만에 재개했다.\n- 이번 서비스 정상화로 투자자들의 자산 유동성이 회복되었으며, 시장의 불안 요소가 일부 해소될 것으로 보인다.\n- 다만 여전히 경영권 매각 등 근본적인 사업 정상화 과제가 남아 있어 투자 시 신중한 판단이 요구된다."
+    },
+    {
+      "title": "NHN KCP, 토큰 증권(STO) 제도 시행 대비 디지털 자산 권리 검증 기술 확보",
+      "summary": "- NHN KCP가 토큰 증권 시장 개설에 발맞춰 디지털 자산의 소유권과 권리를 안정적으로 검증할 수 있는 핵심 기술을 확보했습니다.\n- 이번 기술 도입을 통해 향후 토큰 증권 거래 과정에서 발생할 수 있는 데이터 위변조를 방지하고 투자자 보호와 거래 신뢰도를 높일 수 있게 되었습니다.\n- 결제 솔루션 기업으로서의 기존 경쟁력에 디지털 자산 인프라를 더함으로써, 향후 성장하는 토큰 증권 시장에서 새로운 수익 모델을 창출할 것으로 기대됩니다."
     }
   ],
   "last_briefing_slot": "2026-12-28-14"

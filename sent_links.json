@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56V2dFN0NaRC10QzdVUzZzU3BabGVjVFpsZV9yQWhDOWlRakRKY1JJN05CdGpLeFZqMWtwNDZRTVR4RXFyNFJ4YWpnZk5vNFpmajliSTNXbw?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Iak5YMUs3eDNmUzFzMjV4cnFZdnlvTkNfbVdQOW9PRlZtUjFaZE5YUzRUejJhU3doRGxWNzZaZDNpUC1CUG5pZ0hoallncUdvRzBMYTVYNU1oYkNMZ19pb2tITGNWM0pGTlgweldBNXk?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XcHY4TWpHeWdKajVnbHp0QjZMNm9JbmlSSnc1Q0dCNEN4UnlmeFFpOEN5cVFwZTFZU0lmcEZQMFBfSzEydFRXVGVpdWxKNkNuOFpZbFhxdTJubkdsNzJzWjRDMHhUTndVTGNfTE1JONIBc0FVX3lxTE9OYVZ3YlNhbnk3ZDJGRUFwd1k4YWJfVHdRMmZPRWhET1VZbzdTWHN0M0NyR2E5Wk00bHVyUEF3dEU3RnBEdzVLU2dhb0E2NWdhYzkzZ1NYaTdjZk52QjJuaWZKM0xHazZreHMzaU5rNTl0SzQ?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YVGx1M3pzRjEtSE5CZzBBTlNrWHpZekxJQldQQVpvbEpRUWRxUUJEdFRXVUZmWHhqWVJMMVFscGl1aC05ODZVOEdERDJlVkZSMGsxVmo2WFpUUkllR1hWZXBYRU1ya2swaUNKYg?oc=5",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PRTgyMDdzLTRvNXpfSUJnNFl0ZmlUcmdoSk91UkV0XzNwaE9DbFVPSm1wdzFQLUJ1NmdEZjhJUmtsVFRyUWZURUU4d3hscENsaUVXSEVqMDZZNjdjQVdvQmdNVQ?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JcGZldndQbktXX3IxRzVmMTFhSjM2dzNWblNZNW1WVndsbENjcG81NWFJTmczb1hqS25XUUJnaGRLOU9mOXBqZ3pWQUJhS1RkbW1zVFNBTkpvUQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UbzBnV3hqaUxvQV9oQWFHb0dKUi1ETnVoOWN2VHA1cTRrMWRfYklFLU9GbkROM2wtMm1xbERRZ1g2d2ZzVjV4TGlxTDM3ZHg5ZWc?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ydm53bVRISktiX2ZLUkx6SXZwdW9vM25qMWRSMlpFckFUZUJYRDFGS2VZbExRdzlyWVJURHoyZVFNeXRZQjJUTnU2eUJrZDlNWjZRZmNndVV1bUdnTnlHSQ?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41YS1xY3hMSS1hdXB6eDk1NWpuZFRqN2hCbDkycXEtaHY0aGpqWUU3SkVWZmdrWU9DYnFuV2xPNkNfbWo4ZVlDZzlDNkd1NHljcGk5VTJ5a1Z2cUXSAWBBVV95cUxOaDZEQ2JQcmZfdmQycmZDaDdkR1hZcUZYenY1NHlLTWZVQnA4UmVjYWhIV01YWDZ5N21keFdvTFpoQWhNWWNCOHdXLWRHb0w4R2k3b1M4UjBQakhKNDNrNXA?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nRDkyVzZPYVc5ektlSzdVU1hnZGVIWXEwOFRVNFdMUjJQOW4tWE5mTHFINWFRODF6b1E3RkZURTIxcUY2cVhNVXJuaHJxRmZ6SnQ0XzVuY3hpZ28?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nRDkyVzZPYVc5ektlSzdVU1hnZGVIWXEwOFRVNFdMUjJQOW4tWE5mTHFINWFRODF6b1E3RkZURTIxcUY2cVhNVXJuaHJxRmZ6SnQ0XzVuY3hpZ28?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XeXRyaEpIRVFhQXhmTHZQb0ttNXFzWDFZclc2R01MQ1BLTUY2MElvNkh1UHhzUXU2OXFub2pJUUNmRGwwY2x3S0NEVUVOc1ZFa2EzLXNsV3d6XzBQSTNIV2tPbDNMdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGNG9ha1JNTU9KVkZrbElKTTlSZGU4bWtPY0hIbzdoS2JQSlg3c0tnMlFBRktRdzZRamgzbXNDR0QyZTduUm1aNXJ6WlMyS1ItWmZ5WmFCcVFoMXN2WDk2V0E1dVc?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxa0RIS2J1LUc5cEZ6X25LQ24xYkpPNEY0ZmNnMzRSSk1QcjQ2MnNNWkN1aHBqZzNhMDVoWnQ3aHd1V3I1OWh6UXdySFFsM3NUOUhiWGRpTGRPNHVRdG5FcHB1a2w2dw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1252,6 +1252,14 @@
     {
       "title": "고팍스, 한 달여 만에 가상자산 입출금 및 매도 서비스 재개",
       "summary": "- 고팍스가 시스템 정비 등을 이유로 중단했던 가상자산 입출금과 매도 주문 기능을 약 한 달 만에 다시 정상화했습니다.\n- 서비스 재개에 따라 이용자들은 그동안 묶여 있던 자산을 인출하거나 보유한 가상자산을 매도할 수 있게 되었습니다.\n- 이번 조치로 그간 거래 제한으로 불편을 겪었던 투자자들의 유동성 문제가 일부 해소될 것으로 보입니다."
+    },
+    {
+      "title": "NHN KCP, 디지털 자산 권리 검증을 위한 블록체인 기술 공개",
+      "summary": "- NHN KCP가 디지털 자산의 소유권과 진위 여부를 투명하게 검증할 수 있는 자체 블록체인 기술을 선보였습니다.\n- 이번 기술 도입을 통해 향후 결제 시스템의 보안성을 강화하고 디지털 자산 거래의 신뢰도를 높이는 기반을 마련했습니다.\n- 신사업 영역인 디지털 자산 시장에서의 기술적 주도권을 확보함으로써 향후 결제 플랫폼으로서의 경쟁력 확대가 기대됩니다."
+    },
+    {
+      "title": "닥사, 해외 가상자산거래소 알선업자 등 9곳 수사 의뢰",
+      "summary": "- 디지털자산거래소 공동협의체 닥사가 국내 이용자를 대상으로 미신고 영업을 하던 해외 가상자산 거래소 알선업자 9곳을 수사 기관에 의뢰했습니다.\n- 이번 조치는 특정금융정보법상 신고 의무를 위반하고 국내에서 불법적인 가상자산 영업을 지원하는 행위를 차단하기 위한 목적입니다.\n- 가상자산 시장의 규제 강화 기조가 뚜렷해짐에 따라 미신고 사업자에 대한 단속이 본격화되면서 관련 시장의 리스크 관리 필요성이 커지고 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-28-14"

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Uc1hCNGEyUXFZU0M5dWx0SC1uRUV2eUNqZWhwWUg5UkJ6SzVGN2tSR3JOSm4ycVdoRmI1ZU1GdkJwR1htTmNEUFR4Smg2TTVMdFJaR2NYeGbSAV5BVV95cUxOX3BFWUY2YVdMU21kZmFTQ2tPN0RBeHJPaHNZM1E5eDVVZDU3QnJCZWlrX2pCX2lEVlotbzliUVVkMDExUmdGay1lYktISEdfSktfTVZwdmtyWTZkaGlR?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0w3Nk1yTDB4NFFocW0zMHZxV1FuTEJSSl9KbDBubDlSSHpMNmpNc0ZpQm5veF9oQmpCUV9ZRGNwbUtpU19md3RQNkVkYXlZcElYTGgxSVVrN2NqVW9GZ3g3TVRRQmxDNmhjNVpEQzNzMHlEeVlGelhqU2hGeXM1Mg?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LbVRoWlc2dzRCQmJMTXAtZERsMDBZbzBDWXBBaGlLcTlYeHBCajk5Wm9wRS05MTRRd3ktQXdQc01sRFVvQUh4S2hXaVdoODdK?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaV9Mb3lYRW9reWRDaVlaVEVUd0hMa2JJamh5MWhyaWxhZk5qa3VNbzFId0ItZHBnVkZ0M0tQOXJ0eHo3dTF5ZXBmeVh4dnhVMFVQQnptR2V0V09FZUdPeVN6LVJQY2REMldWSUR0b3B0c2JqeGY4WFVxQ2RXWFJxMtIBlAFBVV95cUxQdDRLX05HQXBOd2czRjVublg2ZzVnUGo4NUdfN2g5TG1oT29hUDBLdXlsNUJhX0h2RWNLcFkyZUFfUVFlaVBPOVZkTmlBdTNfVldJdDFTb1BUWkNlVVZvNmNQOE4wX3E4ZlllQWdRR1BoUFF6UVc4ZHBuTHVIMWNNMHA2YlpIdF9fV1JxN2RKSlZzVHZa?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE16R01GQlVqanRhWHNvNmZyUmQxdW4tUnBxeVN3UEozU1YzTE95UF9JNl83M1kxWGpoMnp0S0lTX2ZhTHRuVzZsTmJn?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tT1daeVZrRzdKcmt0R0FjaDdBa0RlVy13UG5HZ2Z2bDgyQlBIem04cVg1dWo0VVlfZko0eW5qSHNnNGdXUU9xeHRfWGo0LW02eDU0WUN0VEUxVjExNVFpemlHN1RhcG8?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vVjgwZGE1ZUF0THFReWdmMDVqRjRYaHBKWTI3YWR0a19UWFFrNE5VbXBIMkxSX28zLXVYUmJQb0JJc1RwN1VYOHFVZmlEa2xK?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51cTFZZ0d3TG9ocXlHajR3NEtVWFFxMXJIbWR0ZXBlQi01XzBqSXBNbkZNZ3lMeG9IaHMtZVhwdTJoZDZxQ29UTEVaaXZVN2d5N3oyZ0lMb2g?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82MlVRXzU3aGNVWm45RmFnalNlNUFVQ3o5ZTlUUGdIVEdpNy1VRTNuY3VkU2dIdHFvSENHWllxNUdFVzlzOXY5N3ktbHg2enFj?oc=5",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuWDhWZ01wWUtFRWI1d0ZtV1F3ekIzSzQ3bkRpWWxtVXg3YUhsX3RubGZERkVZd3F3S1cxYkIxS3ZQNVdSSW9pdFp5RENnZ1RoLTZnOTVlMHIyVVRRYzhhNnBn?oc=5"
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuWDhWZ01wWUtFRWI1d0ZtV1F3ekIzSzQ3bkRpWWxtVXg3YUhsX3RubGZERkVZd3F3S1cxYkIxS3ZQNVdSSW9pdFp5RENnZ1RoLTZnOTVlMHIyVVRRYzhhNnBn?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Vng0aHdnam9tNWptakdnb0VrUWExcjBBYmFnZUpLSkpMa3A5OVVwTEw5NmJlbG5EaXUtQk9ERE5CbW1RMW5NNFdNdUtPODYzcWJvQ2NITEliRDRLM19tb1prbUIwRkRxUXhiTA?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9DbFByR1lBbWVZaE94LTJWdV92dV9PMm05Z203SWdoTkZXZV9hNnhoZUswdTBMWWU3eVNuVkRmbjlmekFQZGNLSF93?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yNnZfdjRkYkxsR1Awc0ZRTGFkd0FTSGRweWFxd2Y1SHkyZm5VcGxiQWt0Y2RNUnNCbThpUWZXQl9MZjFPM0Q4MmNxc0didkNUSFZuaThXOS1TUTBnbTVjdmFSX3E0aGltdXhxUHU1c2lPeWZOZVHSAWZBVV95cUxPeUtLM20zMlNxUVVCWFpwcDRRTnA3OExNTnVfNkhzZkZ2Sk1zX2c0SVNUeG9ZYkpkNV9ocGJ3UzlWRkNSTzlfWkdqNnpBbzFPdXlQMUtEc2N2c1RYSVJhVWRNMFhmWkE?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1292,6 +1292,14 @@
     {
       "title": "금융권, 양자컴퓨터 해킹 대응 위해 암호체계 전면 개편",
       "summary": "- 금융위원회는 양자컴퓨터 발전에 따른 보안 위협에 대응하고자 은행과 카드사, 가상자산 사업자의 암호체계를 양자내성암호로 전환합니다.\n- 기존 암호체계의 무력화 가능성에 대비해 금융 보안 인프라를 전면 재구축함으로써 금융 데이터의 신뢰성과 안전성을 확보하려는 전략입니다.\n- 이번 정책 추진으로 차세대 보안 기술을 보유한 사이버 보안 관련 기업들의 시장 진출과 기술 개발 기회가 대폭 확대될 것으로 전망됩니다."
+    },
+    {
+      "title": "비트코인 4만 9천 달러 아래로 하락, 마이크로스트래티지 매수세 중단",
+      "summary": "- 비트코인 가격이 6,586만 원 수준까지 떨어지며 4만 9,000달러 선을 하회하는 약세를 보이고 있습니다.\n- 비트코인 최대 보유 기업인 마이크로스트래티지가 최근 공격적인 매수세를 멈추면서 시장의 상승 동력이 다소 약화되었습니다.\n- 단기적인 매수세 실종과 가격 하락으로 인해 투자자들의 관망세가 짙어지며 변동성이 커질 가능성이 있습니다."
+    },
+    {
+      "title": "미국 쿠바 공격에 따른 달러 강세로 환율 1340원 돌파 및 자산 시장 하락",
+      "summary": "- 지정학적 리스크 확산으로 안전 자산인 달러 가치가 급등하며 원달러 환율이 1340원대를 넘어섰습니다.\n- 환율 급등과 불확실성 증대에 따라 외국인 자금 이탈 우려가 커지며 국내 주식 시장이 하락세를 보이고 있습니다.\n- 위험 자산으로 분류되는 비트코인 역시 투자 심리 위축으로 인해 동반 하락하며 시장의 변동성이 확대되었습니다."
     }
   ],
   "last_briefing_slot": "2026-12-28-23"

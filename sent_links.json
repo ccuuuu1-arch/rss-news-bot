@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBody1fWFVHdGI4OTFtTlRial9nenMtZmN3MHVOQXBxQXNNSDVzZEU0eXZkNHg2a21zRGhNYnJGQWdaZklxZi1iYlNzU0NRLXRSbEtKand3RUZkekdDRU44WTZGMHpRdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4waHhYLW1laGxEOEl5YmdzVjlrR1JkdzV4a1JybUZwT3lmWUxwQ04tTUNtTUVDdF9VYjBQOGh2RlhjZDRPNmlkcm8tbF9GUUc0bnlyQ3NhYUF6ZGM?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DT1FocTAxR2VYeGdDNGJKTUVHUmhlOWpxZWRXdnEwbkpuVUl0dFhGbmhmSkFnYjVTMEk5Q1VwSVFCM2txdXZ3Y2JzUTVLdEZYZE8zdTJuUVBnRHc?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zYW9ENExOZW44Z0hISktsMDdnV3ZIWk0zODRObWpIZU9STnIwZGhFSUx4S0xLT0xOUWxfNXA0dXdvR0hMa1M2QkpkUmdxd25i?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zWDAxb0Z1dDE4VV9TUFNvb0RwYTg5MmVlclpuSHNPem9zODhDc3RqazhTNFhRdGVWRlVuaFd4MWdwV1lRanNMdTh6THAxOFktZmdCSlVxSEVTZmd3Y3JMaGpLMzZFams?oc=5",
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTWZiYWJFWFZQSzB1WEw1anYxcWVlZ09sT2lhcUF5TmdHSVRuRFdGTHZBS2xRY3VoTGVHb1EwVHBsQzV4bDJTZXBaRXhSY1ZkRy1LWC05VGI0NUZvMV9vVmh5NTJJVzNzRUNlXzNrUVRlQU5FNkduMFU4Q0VrajUzaXU1MlM3bDRZUXN4UTF0dGlIYVo5bXFtM2taU2QyS3hfckt4d1RQVURfdVJXLU1SeGFEOTFiT2RWamRBRElCZw?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd3Y4anlocllYVjBVNUV1ZlQ4SHlzRzloRXJWRXIyeldXTDJRNTNMZ2QxVG1jMVBEb2Q3S3BVM3pSb1B4c21ObFRCenI1NmdvcllfOEhnQmdlbFR1NmNpbnNtUV81TE80bW5NZEM2eHZvNkQxUkFfUTZyR056TE8tS01CVGtfTk1Xc3N3OXB3T2gzUzlsdmotdWpIc1RELWFGNFdLT1dMb1R4M0Flbk9qVnJXOEk0SVdl?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tTjgxeHpTMWdUcENGX0V6bDhOZ05xVy1hekJ3Y2pBaXZtdzRSYnFxRjgwOU1UMV9FREpZMHNDanczVEZON21MOVdCcUhfZWRNaUVQREY5QkZ6UVBjUkgtaHhqaFAzdEJIRTFpcGUxLWstRFFJaGttZG04c1B4ekU?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFI2X2liSW1rLWp6aFlhMGw2cTZBS3pmZVpINzFxb2hxSERQV1JHbFdma0E5dFFiS0llTWsyWVFYUUFUVFhPNDZnd1Rua2N0bGhLOF9ZNW1vNHdHb0NBeXktYzJadk5HN0NuYnNrczFPTkxKT3RoQ2Vabk1JODVqTA?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONUNNUTNEMkNMRVkwYU9HUlFYOVdEV084QUR3dFNJN29ZeUNoT05UdWI2QTJseWxlZW1fRERqcVdlVzQtOUQza3BKVE1fTm1PMnNkYXQteGxFcEdybnpyMWQ2TWFGY0JxMjRBWlVsWDZKS3dWSVJrelhZX1JLVHNvX1VqTlZUeTVrdXVUY2x3YkUxU0NJUGl2Z05yaExXSkladVMtZVBGNVg4NUxvN2NyajM0WkdSdjBNUnAybTQtdHpnNENRQ1F3Mw?oc=5"
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONUNNUTNEMkNMRVkwYU9HUlFYOVdEV084QUR3dFNJN29ZeUNoT05UdWI2QTJseWxlZW1fRERqcVdlVzQtOUQza3BKVE1fTm1PMnNkYXQteGxFcEdybnpyMWQ2TWFGY0JxMjRBWlVsWDZKS3dWSVJrelhZX1JLVHNvX1VqTlZUeTVrdXVUY2x3YkUxU0NJUGl2Z05yaExXSkladVMtZVBGNVg4NUxvN2NyajM0WkdSdjBNUnAybTQtdHpnNENRQ1F3Mw?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tOG5NakNBUUh4dUxqY0p2TFNRVXJ2ajY0ckJUQWRDbDFCcFRfeUVBcUN0cTU5TFFybTBIaVgxWnA2ZEhoLXBvNVhmSXpyVE1HMnlaYmdiMGtsSklqbmNsbDVsSjVBVGxodW5nSFprU1poODg?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81MTVZYnp6T1FaZlNkVkFfLWhIak9mZjJ0Wndxb25tckRFRnMxZ3B1UFdoTG5QUVdyTk55TkFraDlYTWlnckdmblBJWjFJUWZD?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vVjgwZGE1ZUF0THFReWdmMDVqRjRYaHBKWTI3YWR0a19UWFFrNE5VbXBIMkxSX28zLXVYUmJQb0JJc1RwN1VYOHFVZmlEa2xK?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1276,6 +1276,14 @@
     {
       "title": "비트코인 채굴 난이도, 2009년 네트워크 출범 이후 첫 연간 하락세 기록 전망",
       "summary": "- 비트코인 네트워크의 채굴 난이도가 연간 기준으로 첫 하락을 앞두고 있어 채굴업계의 수익성 압박이 완화될 가능성이 제기됩니다.\n- 이는 지난 4월 반감기 이후 효율성이 낮은 채굴기들이 대거 가동을 중단하면서 네트워크 경쟁이 줄어든 결과로 분석됩니다.\n- 채굴 난이도 하락은 비트코인 가격 상승 시 채굴 수익성을 극대화할 수 있는 환경을 조성하므로 투자 관점에서 긍정적인 신호로 해석될 수 있습니다."
+    },
+    {
+      "title": "비트코인 현물 거래량 7월 대비 74% 급증…매도 압력은 여전",
+      "summary": "- 8월 비트코인 현물 거래량이 7월 대비 74% 급증하며 시장의 활성도가 크게 높아졌습니다.\n- 거래량 증가는 투자자들의 활발한 시장 참여를 의미하지만, 동시에 여전히 강력한 매도 압력이 시장에 존재함을 시사합니다.\n- 높은 변동성 속에서 매도 세력이 강하게 대응하고 있어 향후 가격 방향성을 결정할 추가적인 수급 유입이 중요해 보입니다."
+    },
+    {
+      "title": "2026년 가상자산 시장 영향력 1위는 미국…일본·EU 이어 북한 4위",
+      "summary": "- 미국이 전 세계 가상자산 시장에서 압도적인 영향력을 유지하며 1위를 차지할 전망입니다.\n- 일본과 유럽연합이 그 뒤를 이어 시장 내 주요 거점으로 자리 잡을 것으로 예측됩니다.\n- 북한이 가상자산 시장 영향력 4위에 오르며 불법적인 자금 조달 등을 통해 글로벌 시장에서 상당한 변수로 작용하고 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-28-23"

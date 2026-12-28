@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DdjZQR181M1JIU0NtWVdtOS0xcTZMeEcwbE5BcEdSWTdlb09KQmRnejlmRER1T3NQNDl4WWFwV1VWdzRSRm4zRloxbUJ4elF6?oc=5",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92T2VzSlJseE95T184OTRTY3Q3QUlrcnVGQzNiLUxFUElnejlvZDBGRjVOSjdFX3owVjJiNnBMZE1EMWUwbXZEYWxxLVJFVS01aTNuUGxxaUtQZzVuWjh3?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KQ3hWY0F2VTFuRlZrT18wMWMyZVpEZ0NENDNjNzhRdHhmNHBsMFA3eHE2aEpzVFM2VWlmUGoyQ3RlbjI4TzBMWGxrRGF5bFhD?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XeXRyaEpIRVFhQXhmTHZQb0ttNXFzWDFZclc2R01MQ1BLTUY2MElvNkh1UHhzUXU2OXFub2pJUUNmRGwwY2x3S0NEVUVOc1ZFa2EzLXNsV3d6XzBQSTNIV2tPbDNMdw?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9nQmowNExRTTQ2bk5Nck00N19oRFBicGlWZXExUFVLQnZiNjAtYUxBczlRQW1DQWd3aERHTUo5SlhtZzZSV1RRZEhVdUxjUkNBa0VZUXczUkJ2Y1JubWJZczdkZHNVOEx1ejd4M2tMVzBZUQ?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYjAzVXRiQjVXazhGZndSeWxzZHFiZkZoUFhzdXdqdkIyMzFYak1HMm90eVBuaVQ2TUI3WGx4MW4tc3A4M1ZMS1pCUXNiSDd1M25mZWc1M1JXUGxwVFRvUnNWT1ZfZGRhcklfei1FamppVzk5ZXFVdGlXTzR0UmJXXw?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOU9peFdmWmViMW9rZzkzT1BnYVNwSS10SjhlbGFDVzh4V25YYXRWWjltaUdzSEZnUzNLcVNHSmowWHJ6cHlmRGZOdWJheDY0bXRPVDhuSWlQSjZCYWc2WGNUTVNlNTJPTEZmRmtPc3JFS3RsYWVfTkd4RW5BYm1aLdIBlAFBVV95cUxQUFF4bjJCUEE0Y1BTclpobDlHTzFhMVRGOVVIaExjZjNXSTh2eWl2ZnRaSXJULTR6RE1HbjdndkJTTUlvemNJR1J1ZXJxd29PcXpPdk11ZXB6SEdtOHo5S0hja0g3TnlROVJjSzRtSUU4QWwzb2w2QmsyN29MNEtwZzM0UXhRaE9VWktqSGF6b3RJQWtX?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRFBEVFV0SnppNFhYVXY4V1dBRlJKdzU0enpXMmhHRktIZHA1ekRQWFFhb3BuNFo4RktOWlVHQ0QxejVTNnZfYndQVnFDWFVIR2QyazhybldmWTN2VkdRVlNaZDdMeVotbVl1NUhRejNwSVdnU0RFMjhPMml5NHc1bdIBlAFBVV95cUxPMHVJbGNka2xyUzR5V3JMUnE1YTQwUTM2VXBXdDFQUWdveWhCNWttT1NjVzNweHlnX1VhS0pINVVvZlZIaGtabnpfaEM5NnNPS1YxVFF3ZlRhejJVVFZVdF8yT2c3c0I4bjQ5dmhtRW42aHlaZlhKNnN1TTFtS1pZZXp5c19PZ1VjSTlBSVA3VFQtdTJG?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00d0NYWTJWTUFmRWNJcWpmTkhrN2hlaTBvdlBrX2xPX0I5VjhyNG5pb1JMR3k5OHVaSGNhN01pWURSLUxfRWw0NmczVmk4R1RNRXNORzZXUWVzbEXSAWBBVV95cUxOYmNNcVA0Znp2cWR0Nm5qUzRxRC00UW9reDc3Q0VuakZnYXh3akNZN1p1R1ItWUJzaVZMWmVUV05YZk52elU1X0lXbDc4R2FGQ3dSMEg5dGYybDJTY2JRems?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91NG0xS0xOZUJaQlU2ek9vaEgyLVFjanU4UTZNX3R0elRaN3RQakZ5ZXlhcHhYQURORndYQ2hEOFNueG1YbHVNZmpvQkxBYVItX2M0ZWNB?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91NG0xS0xOZUJaQlU2ek9vaEgyLVFjanU4UTZNX3R0elRaN3RQakZ5ZXlhcHhYQURORndYQ2hEOFNueG1YbHVNZmpvQkxBYVItX2M0ZWNB?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VTHh1X25sOGU0el9ERFY0anpJcEhQZVB0RjhFWGxjclYwWWNPMEVQb25KWXRHaWxqYTRfVEFQa3BjWkhuQ1ZMQmlydWNRQjJ5?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUcU1uRDN5bUVwN0JmM0ljZnpNUXdCUk1QaGE0QjBpUHl4bGdGbkt5Z1NvSjZkSnp0dDhvMlBDSmdmRXp5QVk0TUlTZ0FhY1dqemRNdjB6ak83NHc5eUhEVDl6b0Q0dw?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UbzBnV3hqaUxvQV9oQWFHb0dKUi1ETnVoOWN2VHA1cTRrMWRfYklFLU9GbkROM2wtMm1xbERRZ1g2d2ZzVjV4TGlxTDM3ZHg5ZWc?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1244,15 +1244,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "고팍스, 한 달여 만에 가상자산 입출금 재개…매매는 아직",
-      "summary": "- 고팍스가 시스템 점검 등을 이유로 중단했던 가상자산 입출금 서비스를 약 한 달 만에 재개했다.\n- 다만 이번 조치는 입출금 기능에 한정된 것이며, 가상자산의 실제 거래 및 매매 서비스는 아직 복구되지 않았다.\n- 거래소 운영 정상화 시점이 불투명한 상황이라 투자자들의 자산 유동성 확보는 여전히 제한적인 상태다."
-    },
-    {
-      "title": "비트코인 5만 달러 돌파 여부, 미국 연준의 금리 정책이 핵심 변수",
-      "summary": "- 비트코인 가격이 5만 달러 고지를 넘어설 수 있을지에 대한 시장의 기대감이 커지고 있습니다.\n- 향후 가격 향방은 미국 연방준비제도의 금리 정책 변화와 그에 따른 거시 경제 환경에 따라 결정될 전망입니다.\n- 투자자들은 연준의 추가 금리 인상 여부가 자산 시장 전반의 유동성에 미칠 영향을 예의주시해야 합니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-28-11"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-28-14"
 }

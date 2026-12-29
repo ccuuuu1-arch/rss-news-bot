@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbmpzREpiVzJSZEllam1lMXdLd2Y5Z1k0TklrYUhlWVIteXA1V2dZaF9zSFQ4TWlaZzJQR0VpNkdkMmhrMkZJUXhpSHUyWGg0T1NOMFFGakRrTzhkb0JqRUhDZGhybmdmcUZMaXBSZWdDQUZlS2stOU8xWHpnUkg3ZzBlYy1VM2lsT09iSkVmOFhYVDdCcHU2X0tNVWl3d0E2M1pFcWZhNnFKLXRIYnozZGhtR2ktZENVV2tpTw?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3a0R4ekhGNklGVmlGbUZqU1lfVzd5ZVJkX2ZMNm41YnJuMjhfS3VJRURGVElOQ3BmTnlDRlM4bzZwMlZuX0NnU2k3NlE0bk9FSkliMEphRlFNdHE5cUZIN3A5Tl90VEZCZWlZTHRxdjRwT3M?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lcXlZeVhZMVVEMDBmMWlfS0RMVzAwbVpmR0ZDZjFMQWd4aGgtOGk3RTdEWTdzSzR0anBEV3kyV05hNXN0TXpTTGtn?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iLXE4N2RUOUF0VUphT3hqMmlwd09hTE1YbXRVNEw2QVBSZFFvMzgtaXhXR1BxOTZyb0lUS0FQT3Q2MHY5N3FiY1VRWG5MWklY?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyV1NoVEdHN2l1LURlUjBTcFpkVHlFeWxsaFQ3RmdzMkR6S3Fqc2FmSVVjTHUtNUp2aXVZcHlKUWpZU2ZEUWNxbHJEeFRiNUs4ZWluTjlYU1ZncElteWRvRngyR3Q?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE4tclViZmNWZ1l5TDl6VTNyR2hlNG5SME9pVHloeFhoZkNQdWxtX3NkaUdQNGE5Q0oxUVVsMVQ2SVRmeVJsZ1ZwY3hXU01UYnZqTV9WNkJSRzZoNkJaOGJrTFdGUDZnaXR4UVVoLTc1S2tKZw?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRWkNYYlV1ZXBzelRubU5DaWp3aVlZdnF1cGVfOFB2NmlvY0xfN3hrTzR2dnE4MVAwUzB5eDFreFRFMlVMOXV3T3A3bGVRdTYw?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1paHFJc2JzREJNZ0E3ZVkwejhPR0I2eEl3RjZuTlhRYWNoejAxSEYySlNmVnRoc3FUcVhLcTZrSW1kMEhqLWY3SHhUSGFFM1B2?oc=5",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa1BKRVdSQS05ZExNckstYVZBX19hajI3ZnRRakxoYUhZRnl3QWNMTl81RkhwZGd5T2tOX09LYUlDRXp6em9YYWV4bVhyRDhDSkJEZ2FsYmRrNjVQYlZLR3hMQlRCeDg4M0NPRUxUZTdzc21SSl9yVE91Y19wSjNCUDZSNGo0b0toWlptV1FoMlFnTXZSa2xra0xwUG02WHgxYnZoaWtGRWdtejkwX093OTNwNkt0Z21SRWVtS0hOQnlHOXZ6dmNMcFpIQzM?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3aWRCZDFQU1pObmdnempDdDZCZWxrQzNwdkR2c0kxZ05kb2xjUHM5QUxQWGN6dmI1eWx2MkRLM3lib3VxNFV6ZFl3VFZVTjFo?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3aWRCZDFQU1pObmdnempDdDZCZWxrQzNwdkR2c0kxZ05kb2xjUHM5QUxQWGN6dmI1eWx2MkRLM3lib3VxNFV6ZFl3VFZVTjFo?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaSDJENHJPdTlCcldrdXFEZnMyN1ZzTGY4Q3ZKU1JvR1ctTnhuWFZ4ZzhnU3NIUDAyZXFXdlJXc01rc2xPbzhfaTV3SXNnQnFz?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tWkZKY0IxWm9rNTVUZFhoQWhxRlRBUHV3ZENvMVJOdVNla0pkZTlJQlpXSzg3TmRUOWNhY2FuR3NDMmRsNUk0cnZPZUstemJ4RXFKRGtQR1FyTXR1R1FrOFFZYU8zZlNSX2lzZDNrS2rSAXRBVV95cUxOdXE0bTJILWEwRHUxVEh5TEV0ZTFnTkVLdFAwRm5BUXJSOVJmOGRTQ0VVVlJPa2ZKWUlrdmR6TDZvcWp0RmZvRHlyRDQtWG1lb0ZodlA3aWVOVXpURVRDUDZMY0FkOUxJTXp0ZWlwX3VObXVRaA?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TRXBPbW1RT3RsUjBIczZWOW5DZVdJblRRbHVNTmJJUEttcm9VY25XcXdONnIyNE16ZjBZNVdmd25Va3h5M3FKOTh4ZGRERXJ2dXoyVkxIcV9qMFhfOHYw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1313,6 +1313,14 @@
     {
       "title": "가상자산 담보 대출 시장 규모 530억 달러 돌파하며 21% 성장",
       "summary": "- 가상자산을 담보로 자금을 빌리는 시장 규모가 전 분기 대비 21% 급증하며 530억 달러를 넘어섰습니다.\n- 가상자산 시장의 활성화와 함께 자산을 보유한 투자자들의 유동성 확보 수요가 지속적으로 늘어나고 있습니다.\n- 대출 시장의 가파른 성장세는 가상자산 활용도가 금융 전반으로 확장되고 있음을 보여주며 시장 성숙도를 높이는 요인으로 작용합니다."
+    },
+    {
+      "title": "2026년 비트코인 급락과 가상자산 시장의 위기",
+      "summary": "- 2026년 한 해 동안 비트코인을 비롯한 주요 가상자산 가격이 큰 폭으로 하락하며 투자자들의 불안이 가중되고 있습니다.\n- 시장 변동성이 극대화되면서 가상자산의 자산 가치 저장 수단으로서의 신뢰성이 다시 한번 거센 시험대에 올랐습니다.\n- 규제 강화와 매크로 환경 변화가 맞물리며 향후 가상자산 시장의 회복 가능성과 생태계 생존 여부가 불투명해졌습니다."
+    },
+    {
+      "title": "가상자산 과세 2029년으로 2년 유예 및 손실 이월공제 도입",
+      "summary": "- 가상자산 투자 수익에 대한 과세 시점이 당초 2025년에서 2029년으로 4년 추가 유예되었습니다.\n- 투자자의 세 부담을 완화하기 위해 가상자산 투자 손실을 최대 3년간 이월하여 공제받을 수 있는 제도가 새롭게 마련됩니다.\n- 이번 세법 개정으로 가상자산 투자자는 과세 도입 전까지 장기적인 자산 운용 전략을 재정비할 수 있는 여유를 확보하게 되었습니다."
     }
   ],
   "last_briefing_slot": "2026-12-29-23"

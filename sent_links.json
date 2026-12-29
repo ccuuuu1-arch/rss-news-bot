@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BVDI3aGplOWU4bGdXNm9jdzFPNTZsR01sX2VCS2JEci1wOFhiY1pMVFJ1TU0tdHdPajgzbzJZOVk3NUJpcmg2cUc4WDY4cDctU0lZS0dB?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lQ1NxRVRXWXFWYlJxbUtUeWtpeVBLM1FYOUZ5cjhhUkY1YnBDcmhHTUFYcEF3a0VoVFhvSWpHSHF4MXpXUWd0dDZfOGRhOUZtckRNOG13?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGLWJDcnd0dmdWa3dXMUdaWUkzRVpVMmstcFE1THpQbTBtVlgxR3o2MHZhZTlMOFlGWW1EUmgwT0FWWDJDTnZmWFFBRlFKN19hRF83QUkxLTdvUQ?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5kcTA0ZVFzT2lPcVkwNlpxUHVEVnBndkFobGQzMFFuTXBMbVdfRi12bW1mbWJucy1VSUg3dGRsNjlJNmVtVC1XamI4OFFkbURFLW5EWlB3WS1sT0xDOXkteFJGQ3BtQUpEY2JsQkFLMUlEdw?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVlAzRG1UcU1ib0gxUXFidG16cVVHWkloZW1WaEh0M3dOcDUyUllTTGhfam95eXRrNkd4S3ZabjJQdGxHWWl2aE5hUEdCaThXZzREM091ZWtSbHdJdC1zemRXNG1DenU1UWhiYzZlQ1dUenRDc2fSAWZBVV95cUxNZHduMnlUSjBGeHVpd0NyS3pKbXRjZFJodW9YZ0JRWEIwcDFYTVFBMTVMTS10cnlYR2piWktrbmN0TlNfYlIxWmhvTHJCX0lxUmhCREhqVnh0dTZ1bHRkdkIxSDNjcEE?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEZTctejhRSjgyVmFFaHdzc2pqanhXTTB6MktZRVNuRVNQZXZqczNMQ2M0R2Z5YlBHWGcxUTFMRlM0TlhucHU5SG9GQ3BpdUJzeEliVThuR2xuZ3JoMFZiNlIxc29Ec1Vj?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Nd0xjM0RQY0p0WXFlbWhSMC15NlV0c193bExOcXY3bGNFQ08xS3FqWGF3S09FcEhsZ202MHU5N1lLN0Y2S2QwcGllcXdncHVB?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aMXo5cVNRcHNiS0JrNl83aTZOWXVodlhqeml6cHJPWjlhVkZyUnVnT0I2LVhkZTJzNk9QMFZiWlhYN2xyTG5NbzBTUnpSTU5VWGdHXzRfUTlLUVlMbThDd0tfTTFhcEU?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RSmNaUWxZaWdPV3ZvdjZtYzc4Z3N2MjRid2FjcXA2bDNVekVQcnNOWmhweEk2clRvd1czWXJ2T3h6Q0d3b094OFpnY01hMWpK?oc=5",
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZWpTa3RIYWZhWFJRTHJ1ZlJCc2t6SWlQOXo4XzlOOU5mb2o5RXVOUGd4V19sNzFnaTdleFVpNWNNSWJJYWZ0b1hkZUVseDVmcEYtVGZPWjRsaWdacnBhUHNUdVdzWTdhVllpcUhRZzNjNERjS3dyb3EtYjVzUGRlNjBkd1llaG1ReGhWYUxhLUJJVlhvMnlrZmVXdXZVVWpCQUtlMXRxRHc0UklVcUtFMWhNSHBIVVpUd19waHI5S29FVUxVc25j?oc=5"
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZWpTa3RIYWZhWFJRTHJ1ZlJCc2t6SWlQOXo4XzlOOU5mb2o5RXVOUGd4V19sNzFnaTdleFVpNWNNSWJJYWZ0b1hkZUVseDVmcEYtVGZPWjRsaWdacnBhUHNUdVdzWTdhVllpcUhRZzNjNERjS3dyb3EtYjVzUGRlNjBkd1llaG1ReGhWYUxhLUJJVlhvMnlrZmVXdXZVVWpCQUtlMXRxRHc0UklVcUtFMWhNSHBIVVpUd19waHI5S29FVUxVc25j?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9adEd0SUZSWVFURzVzalJDSUo4ZVVHVXVpcXJ5NDUxM293cTJvYmtRdDdweTRQcVBsTEE4eFdiaEY1Zzc1SDNadkVIdG1HT0tQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2V1pYbXlxUE1vcFJqTkZvRDBPVms1STBoXzlxaGp4YnJvRFBndVZFdWtveXRGYlZqX0N0QVJIUlZjYk51U21za2ZjWFlZY1BfdWtFdGtlTmZ6WDZVdHJ1UGtZS2dSMXM?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk9WUUxlT25pSThPZk1yTUtjOFN2c0p5U0NJTTdaREx0R1FMbHpCZDBvWklpZHRhcXZQdXcydV9CRFlkN3liWHYxbTdnUEVVdkVXUXc1UEw2Z291UFFqY2tVZm51VG9lWlRubmVfd0JDZ0JkRS1SQkdqd2YtNjlZc2xQY2ZPQ0otSUotWmIycV9GdkJqaGxQM0dTUGpaZVhIRFpEWE9wbjZTQ1Bndm5fNw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1289,6 +1289,14 @@
     {
       "title": "챗GPT 사칭 암호화폐 채굴 악성코드, 클로드 코드와 커서까지 공격 범위 확장",
       "summary": "- AI 개발 도구를 표적으로 삼는 악성코드 유포 캠페인이 고도화되면서 개발자 생태계와 AI 플랫폼의 보안 리스크가 커지고 있습니다.\n- 기존 챗GPT 외에도 클로드 코드나 커서와 같은 인기 개발 툴의 로그인 정보를 탈취하려는 시도가 확인되어 기업 데이터 보안에 각별한 주의가 요구됩니다.\n- AI 도구 도입이 가속화되는 환경에서 관련 플랫폼의 보안 취약점은 직접적인 재무적 피해 및 정보 유출로 이어질 수 있는 투자 환경의 핵심 위험 요소입니다."
+    },
+    {
+      "title": "미 국채금리 5.1% 돌파에 비트코인 4만 8,000달러 하회",
+      "summary": "- 미국 국채금리가 5.1%를 넘어서는 급등세를 보이면서 위험자산인 비트코인 가격이 4만 8,000달러 선 아래로 밀려났습니다.\n- 고금리 기조가 장기화될 수 있다는 우려가 시장에 확산하며 암호화폐 투자 심리가 전반적으로 위축되는 모습입니다.\n- 투자자들은 향후 통화 정책 방향성을 가늠하기 위해 연방준비제도 의사록 공개를 앞두고 관망세를 유지하고 있습니다."
+    },
+    {
+      "title": "비트코인 양자 컴퓨터 위협 대응을 위한 지갑 표준화 초안 공개",
+      "summary": "- 비트코인 네트워크가 미래의 양자 컴퓨터 공격에 대비하기 위해 양자 내성 암호화 기술 도입과 관련된 지갑 운용 규칙의 첫 초안을 마련했습니다.\n- 이번 조치는 향후 양자 컴퓨팅 기술 발전에 따른 보안 취약성을 선제적으로 차단하여 비트코인의 자산 가치 안정성과 신뢰도를 장기적으로 보호하려는 목적입니다.\n- 투자자들은 비트코인의 기술적 진화가 네트워크 보안 강화로 이어져 장기적인 생태계 존속 가능성을 높이는 긍정적인 신호로 해석할 수 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-29-23"

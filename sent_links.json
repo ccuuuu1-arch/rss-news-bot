@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lQVlmSVhVaXFyN1FNbTBWdzNmcE80WGgyUzU0aXJocHVwcW4xdTJWd0dWZ19OaDQybmNJSFZrcXpvYzFoVmY0bS1R?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04OE5MLUs4SFduWmxQNVhzS3h3YnJPSnhMd2ctUUV0U3U2SzFlRVhjbW0zLVZnVHl1UG1ZRTBKdHRRRzQ3bVdCeVZ2V0ZkRzM3?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Jdi0xUERMVEtyeXVjVzQtVWJQaHJDNGEwMlozNlVnUkpzd0JVZWREaU03Y1lybTY3ZmRwUEpkbjdzRzd2alZnSjNB?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iWjJjRl9BTHY3M0Y3YmRBX3FZMjBUUF82dnRiZ0dzQy1UVVVOTFdkMUxHY3BXNFIwcjE1dUxMeGhJSkZLbmc5N1lB?oc=5",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CSUNzUkRCZ2hWbFBBTTJYbkZhS2xtTFA4NnpzSkk4dEp3YWxBYXpUa0c3aDhqalYxdGZ5ZHRoU2dMc3ZWemVaMHAydmRmWmRrbFVoZnczdEtDUU1i?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5samszTG4zYTlIWEtvWW1icTRIdlBfd0ZYbm94d3p0VFNzR0k2UVJMXzJIYnJxWG5vSng0RTNQYTY2STBYQ0dJV0E1Um1lNGV0S0VQdDRPdzRIelZzWFNSZV9vQkttTVZsSmgxb0FkNG0?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOajgwUG5wUHBFeGFhLVhqU0hrSUV1RGVkQkxUNHJMMG5iaHVQOWdxTGQyTjQyRDA5M1V3b2RUTFlWalZxTlV1VlYzem1Va2wtS0xUWTY1OFd6Yzg3dUtjOUhJMi1aczExRmlsT2dVcFV6dFYwdGd5SlA0bkx0b2JNX3E3eTY?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMVJzUDhqTVotUnNGN3dxdUhzWjZSVWJwQjFONTlKeDlwWDRxT0NQQmgtOGowdjFyTmlOU0x2VVN0S1ZoSXc5THFzRXpfSzN4ZXBKS2RoMEZUQVhKdFVZWWRobjVWSFJxbjN2b0EwSEZQWVlhUmZEMG1wTmhxUVY0c2g0WUQ2c1MzdWtyZ0dzN2R5b0xN?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ueVU2OHZwRF80TlZLUTQ1RFRXMWNkODdseUY5YUZlWWk4aWc0VUlPT05xZWw0cDJMWHhuNjM4aDlEUUtYZUVtVG43dTVpR20tZTl1cFR1cm93OVhDZnl5QmhwcmRtS2s0bkhoSGdn?oc=5",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15NGhsY3VsMEd4LUlDdnRfTFlMeVpWamMwM0w2dEZ1NkY2NTNtY0tZR3dqRGE1XzZGSXVzbEJray1zZmdVeWpwNVVaMjBxR1d4Q3cxS0RfRFhnZWd6?oc=5"
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15NGhsY3VsMEd4LUlDdnRfTFlMeVpWamMwM0w2dEZ1NkY2NTNtY0tZR3dqRGE1XzZGSXVzbEJray1zZmdVeWpwNVVaMjBxR1d4Q3cxS0RfRFhnZWd6?oc=5",
+    "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9NZUF1dk9rZHZDcE5qMUh4T0Y1WnNoX1NFeEU2Y2Z0cmtuV0w0M3ZkWmZYUUMwS1pYcHBQQXNKbTBaOFZ3STllUA?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wR2RxZF9mVnBkMkZRb29JVGVOU3BRcTBTNGlvMm5hNGJuQVR0MHN2SWlycmszT2F5QUM0ak9jbHJ2YjF3TVdGMzVhazRSNGF5NnQ5RFFWZTBHVDlMSU9PTERpalpsVFRRaU9SNXlNN3VHdUk?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZWGhBeFFDT1kxeUxfN2dkTHJ4R0M4OEdWVkhud2w3OUI2aXRuN2U2SVg4UDRqd01TS0tfUURoSWJSazZMYVAtYXhVOUN6cEluZExCYm41Wndzd3FzQkw5Zw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1273,6 +1273,14 @@
     {
       "title": "비트코인, 4만 8천 달러대로 하락 및 채굴 난이도 사상 첫 연간 감소",
       "summary": "- 미국 국채 금리가 5% 수준까지 상승하면서 위험 자산인 비트코인에 대한 투자 심리가 위축되어 가격이 조정받고 있습니다.\n- 비트코인 네트워크의 채굴 난이도가 사상 처음으로 연간 기준 하락세를 보이며 시장 내 공급 및 채굴 환경의 변화가 감지되고 있습니다.\n- 금리 상승에 따른 시장의 불확실성이 지속되는 가운데, 주요 가상자산의 가격 변동성이 커질 가능성이 있어 투자자의 주의가 요구됩니다."
+    },
+    {
+      "title": "비트코인, 아시아 증시 반등으로 4만 9천 달러 회복했으나 현물 수요는 여전히 저조",
+      "summary": "- 아시아 증시의 회복세에 힘입어 비트코인 가격이 4만 9천 달러 선을 일시적으로 돌파했다.\n- 가격 상승에도 불구하고 시장 내 실질적인 현물 매수세는 크게 뒷받침되지 않아 신중한 접근이 필요하다.\n- 거시 경제 상황에 따른 변동성이 여전히 큰 만큼 매수 동력이 지속될 수 있을지 추가 확인이 요구된다."
+    },
+    {
+      "title": "2026년 ICT 결산: 가상자산 시장의 침체와 제도적 불확실성 지속",
+      "summary": "- 가상자산 시장이 지속적인 침체기를 겪으면서 투자 심리가 위축되고 자산 가치가 불안정한 흐름을 보이고 있습니다.\n- 시장의 신뢰를 회복하고 투자자를 보호하기 위한 법적 제도화 논의가 여전히 지연되면서 업계의 성장이 정체된 상태입니다.\n- 규제 당국의 명확한 지침이 부족한 상황이라 향후 가상자산 관련 사업의 불확실성이 투자 리스크로 작용할 전망입니다."
     }
   ],
   "last_briefing_slot": "2026-12-29-14"

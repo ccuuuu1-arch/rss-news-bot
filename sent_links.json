@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5kcTA0ZVFzT2lPcVkwNlpxUHVEVnBndkFobGQzMFFuTXBMbVdfRi12bW1mbWJucy1VSUg3dGRsNjlJNmVtVC1XamI4OFFkbURFLW5EWlB3WS1sT0xDOXkteFJGQ3BtQUpEY2JsQkFLMUlEdw?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVlAzRG1UcU1ib0gxUXFidG16cVVHWkloZW1WaEh0M3dOcDUyUllTTGhfam95eXRrNkd4S3ZabjJQdGxHWWl2aE5hUEdCaThXZzREM091ZWtSbHdJdC1zemRXNG1DenU1UWhiYzZlQ1dUenRDc2fSAWZBVV95cUxNZHduMnlUSjBGeHVpd0NyS3pKbXRjZFJodW9YZ0JRWEIwcDFYTVFBMTVMTS10cnlYR2piWktrbmN0TlNfYlIxWmhvTHJCX0lxUmhCREhqVnh0dTZ1bHRkdkIxSDNjcEE?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEZTctejhRSjgyVmFFaHdzc2pqanhXTTB6MktZRVNuRVNQZXZqczNMQ2M0R2Z5YlBHWGcxUTFMRlM0TlhucHU5SG9GQ3BpdUJzeEliVThuR2xuZ3JoMFZiNlIxc29Ec1Vj?oc=5",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHaTc5R2NhelZoa1cyMjdSLWFyZWJkN0djUGtfeTh6aHNXU2pTZWlxSGZ1SC1nTHJxNEZoNWZ3X195VWp1dFZyUzBVM0I3UTA4U1I0YzVTYTdYZ1NiM3VjaDd3?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQalhoTjRjU1BCdDUwTTJCTGNaU0hmLXNYMXRlMU93WE5lZm4xa2JjNHpNQWxYd1BKUXFsTHN1UDhfYW5oVEtMbUJ5X0g1R3BFdFpkd0dBQWVkRk1GQ1FNaEdYTjc1SnJTZ2s1MTZkMkQ4bmxuWkdqTVZ6aHlMNFFzXw?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oNDdncmJ2a1M5c2JwdlE5U1YwcDdLblNjem9raFFZbDZBYWlWZlprejl5dEpkSXBGd1pMNXBuV2djRmJBXzVJRlk3eGtYZlFyNFA3T190dVRsUXJNNTRtZjZZQUo2LVJl?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZWpTa3RIYWZhWFJRTHJ1ZlJCc2t6SWlQOXo4XzlOOU5mb2o5RXVOUGd4V19sNzFnaTdleFVpNWNNSWJJYWZ0b1hkZUVseDVmcEYtVGZPWjRsaWdacnBhUHNUdVdzWTdhVllpcUhRZzNjNERjS3dyb3EtYjVzUGRlNjBkd1llaG1ReGhWYUxhLUJJVlhvMnlrZmVXdXZVVWpCQUtlMXRxRHc0UklVcUtFMWhNSHBIVVpUd19waHI5S29FVUxVc25j?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9adEd0SUZSWVFURzVzalJDSUo4ZVVHVXVpcXJ5NDUxM293cTJvYmtRdDdweTRQcVBsTEE4eFdiaEY1Zzc1SDNadkVIdG1HT0tQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2V1pYbXlxUE1vcFJqTkZvRDBPVms1STBoXzlxaGp4YnJvRFBndVZFdWtveXRGYlZqX0N0QVJIUlZjYk51U21za2ZjWFlZY1BfdWtFdGtlTmZ6WDZVdHJ1UGtZS2dSMXM?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk9WUUxlT25pSThPZk1yTUtjOFN2c0p5U0NJTTdaREx0R1FMbHpCZDBvWklpZHRhcXZQdXcydV9CRFlkN3liWHYxbTdnUEVVdkVXUXc1UEw2Z291UFFqY2tVZm51VG9lWlRubmVfd0JDZ0JkRS1SQkdqd2YtNjlZc2xQY2ZPQ0otSUotWmIycV9GdkJqaGxQM0dTUGpaZVhIRFpEWE9wbjZTQ1Bndm5fNw?oc=5"
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk9WUUxlT25pSThPZk1yTUtjOFN2c0p5U0NJTTdaREx0R1FMbHpCZDBvWklpZHRhcXZQdXcydV9CRFlkN3liWHYxbTdnUEVVdkVXUXc1UEw2Z291UFFqY2tVZm51VG9lWlRubmVfd0JDZ0JkRS1SQkdqd2YtNjlZc2xQY2ZPQ0otSUotWmIycV9GdkJqaGxQM0dTUGpaZVhIRFpEWE9wbjZTQ1Bndm5fNw?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QR28xbzZZaC1SenJpODZfZFlaZmFQc0FsYlM5UFV5VXY4RjZyNmdGRG9ya0p6T3JjZmlYejQ2NTFTVGljZnVJWnpnWG9TQVVGMDJjczFlSmlvczNYTS1IdkVQNENyejRXSy1SVllfejE4R3VyZWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiaDJVYm11b2FEUUJPeEJuQmxPQ1p3ckVfUEtVSFRNa2Nob1ZpdWtYMWp2T0VOb1BDTk9oeW9IX1U1TGN3RjJ2VWcyWmtqT081S1gxcUkzZVNiakg0dzZxT0tPamduUW8?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRWkNYYlV1ZXBzelRubU5DaWp3aVlZdnF1cGVfOFB2NmlvY0xfN3hrTzR2dnE4MVAwUzB5eDFreFRFMlVMOXV3T3A3bGVRdTYw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1297,6 +1297,14 @@
     {
       "title": "비트코인 양자 컴퓨터 위협 대응을 위한 지갑 표준화 초안 공개",
       "summary": "- 비트코인 네트워크가 미래의 양자 컴퓨터 공격에 대비하기 위해 양자 내성 암호화 기술 도입과 관련된 지갑 운용 규칙의 첫 초안을 마련했습니다.\n- 이번 조치는 향후 양자 컴퓨팅 기술 발전에 따른 보안 취약성을 선제적으로 차단하여 비트코인의 자산 가치 안정성과 신뢰도를 장기적으로 보호하려는 목적입니다.\n- 투자자들은 비트코인의 기술적 진화가 네트워크 보안 강화로 이어져 장기적인 생태계 존속 가능성을 높이는 긍정적인 신호로 해석할 수 있습니다."
+    },
+    {
+      "title": "가상자산 거래소 CEX.IO, 비정상 활동 감지에 따른 입출금 전면 중단",
+      "summary": "- 가상자산 거래소 CEX.IO가 시스템 내 비정상적인 활동을 감지하고 보안 조치의 일환으로 모든 입출금 서비스를 즉각 중단했습니다.\n- 해당 거래소는 이용자 자산 보호를 최우선으로 고려해 이번 결정을 내렸으며, 현재 정확한 원인 파악을 위한 점검을 진행 중입니다.\n- 거래소 이용자는 자산 동결 조치가 취해진 만큼 플랫폼의 공식 공지를 지속적으로 확인하고 투자 리스크 관리에 유의해야 합니다."
+    },
+    {
+      "title": "글래스노드 \"비트코인, 과거보다 빠른 회복세…3개월 내 저점 재시험 가능성\"",
+      "summary": "- 비트코인이 과거 사이클 대비 가파른 가격 회복세를 보이며 시장 심리가 빠르게 개선되고 있습니다.\n- 다만 단기적인 급등 이후에도 3개월 이내에 이전 저점을 다시 테스트할 가능성이 여전히 존재합니다.\n- 투자자는 현재의 회복 흐름을 긍정적으로 평가하면서도 향후 나타날 수 있는 시장 변동성에 대비한 리스크 관리가 필요합니다."
     }
   ],
   "last_briefing_slot": "2026-12-29-23"

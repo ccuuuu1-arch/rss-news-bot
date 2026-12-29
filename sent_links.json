@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1paHFJc2JzREJNZ0E3ZVkwejhPR0I2eEl3RjZuTlhRYWNoejAxSEYySlNmVnRoc3FUcVhLcTZrSW1kMEhqLWY3SHhUSGFFM1B2?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pR3RxQmdwNTNPWEJIQ3c1WE15VlZpd0NSUll3VzdUR3NUWW95S0dDRW5HdTlsNlpUX1VCYm5JbzFhYU5rVTFMTzFHalRlazFE?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE85NzVMQ3ZFYi10U1dIdGRIcF9kR2xLTEZUSmNSTHlhS1pDcmhoNTNNaWp4SnFzc0JpOWFudV9DR3daTlF1NTF5RGRSaGdHUlNaUUo2SFR1dURZcEZ0OC02SkNXdUNwY083TjBzdWUtQXZteXh5Zk1KLQ?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BVDI3aGplOWU4bGdXNm9jdzFPNTZsR01sX2VCS2JEci1wOFhiY1pMVFJ1TU0tdHdPajgzbzJZOVk3NUJpcmg2cUc4WDY4cDctU0lZS0dB?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lQ1NxRVRXWXFWYlJxbUtUeWtpeVBLM1FYOUZ5cjhhUkY1YnBDcmhHTUFYcEF3a0VoVFhvSWpHSHF4MXpXUWd0dDZfOGRhOUZtckRNOG13?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGLWJDcnd0dmdWa3dXMUdaWUkzRVpVMmstcFE1THpQbTBtVlgxR3o2MHZhZTlMOFlGWW1EUmgwT0FWWDJDTnZmWFFBRlFKN19hRF83QUkxLTdvUQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zekFDVmJJQk1hUkgyMy01UThIV3RQTHF0M0xBaUpuVWM3LW5vc3VPZ20wUm1tN08xd2xGcS12SkxQNV9PdjQ5Q3Y3MUxhWG9wWGQ0NGtGcHl5VGxJdWR3dFNlUEVUYVE?oc=5",
     "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxY2ZuTEZNaHVRNDBjSzlkWWtPUDZSaTRKNVN2enhPbm1rYXJfQzVCZXFydmdiVlRFS0xRcU9wYkR5MVN4aF80cw?oc=5",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY0c2VXQtdXh0T0VrYml6M3d1UHhxUGZldWpPRmRlbnpEa181aTlYbUNCMFYtN3hzZ3M3Z0NrMm40cWtEaU9lSWdxS3pLdWtqUmF2SDU4SjhuTkRTVGJvZzktc2hYQkxpWExfTzJRQm1CTDhjRXRUcHBOZF9hZXl6TVNVWXY0eHk1ODNWUF9yY2ZoVHptVEFqWlhnUTBULXExcHA5UlVoblJ0V1pLckhtRTRMQTliNnpZM1l6Y1U1d3A1TDlqOG9vU21vekF5aWo4?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Nd0xjM0RQY0p0WXFlbWhSMC15NlV0c193bExOcXY3bGNFQ08xS3FqWGF3S09FcEhsZ202MHU5N1lLN0Y2S2QwcGllcXdncHVB?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Nd0xjM0RQY0p0WXFlbWhSMC15NlV0c193bExOcXY3bGNFQ08xS3FqWGF3S09FcEhsZ202MHU5N1lLN0Y2S2QwcGllcXdncHVB?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aMXo5cVNRcHNiS0JrNl83aTZOWXVodlhqeml6cHJPWjlhVkZyUnVnT0I2LVhkZTJzNk9QMFZiWlhYN2xyTG5NbzBTUnpSTU5VWGdHXzRfUTlLUVlMbThDd0tfTTFhcEU?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RSmNaUWxZaWdPV3ZvdjZtYzc4Z3N2MjRid2FjcXA2bDNVekVQcnNOWmhweEk2clRvd1czWXJ2T3h6Q0d3b094OFpnY01hMWpK?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZWpTa3RIYWZhWFJRTHJ1ZlJCc2t6SWlQOXo4XzlOOU5mb2o5RXVOUGd4V19sNzFnaTdleFVpNWNNSWJJYWZ0b1hkZUVseDVmcEYtVGZPWjRsaWdacnBhUHNUdVdzWTdhVllpcUhRZzNjNERjS3dyb3EtYjVzUGRlNjBkd1llaG1ReGhWYUxhLUJJVlhvMnlrZmVXdXZVVWpCQUtlMXRxRHc0UklVcUtFMWhNSHBIVVpUd19waHI5S29FVUxVc25j?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1281,6 +1281,14 @@
     {
       "title": "가상자산 개인 보관 시대, 향후 10년 생존할 수 있을까…시드 문구 대체 필요성 부각",
       "summary": "- 가상자산 시장에서 개인이 자산을 직접 관리하는 방식이 확산되고 있으나 복잡한 보안 체계가 대중화의 걸림돌로 지목되고 있습니다.\n- 현재의 시드 문구 방식은 분실이나 해킹 위험이 커서 사용자의 진입 장벽을 높이고 있으며, 이를 대체할 기술적 대안 마련이 시급한 상황입니다.\n- 향후 가상자산의 생태계가 지속적으로 성장하려면 보안성과 편의성을 동시에 확보한 차세대 개인 자산 관리 솔루션이 시장의 핵심 경쟁력이 될 것입니다."
+    },
+    {
+      "title": "브라질 가상자산 거래소, 해킹 사고로 운영 중단 및 90억 원 규모 자산 유출",
+      "summary": "- 브라질의 한 가상자산 거래소가 해킹으로 의심되는 보안 사고가 발생하여 현재 서비스 운영을 전면 중단했습니다.\n- 이번 사고를 통해 유출된 가상자산 규모는 약 90억 원에 달하는 것으로 추정되고 있습니다.\n- 중앙화 거래소의 보안 취약성이 다시 부각된 만큼, 투자자들은 자산 보관 및 거래소 이용 시 보안 리스크를 더욱 각별히 주의해야 합니다."
+    },
+    {
+      "title": "챗GPT 사칭 암호화폐 채굴 악성코드, 클로드 코드와 커서까지 공격 범위 확장",
+      "summary": "- AI 개발 도구를 표적으로 삼는 악성코드 유포 캠페인이 고도화되면서 개발자 생태계와 AI 플랫폼의 보안 리스크가 커지고 있습니다.\n- 기존 챗GPT 외에도 클로드 코드나 커서와 같은 인기 개발 툴의 로그인 정보를 탈취하려는 시도가 확인되어 기업 데이터 보안에 각별한 주의가 요구됩니다.\n- AI 도구 도입이 가속화되는 환경에서 관련 플랫폼의 보안 취약점은 직접적인 재무적 피해 및 정보 유출로 이어질 수 있는 투자 환경의 핵심 위험 요소입니다."
     }
   ],
   "last_briefing_slot": "2026-12-29-23"

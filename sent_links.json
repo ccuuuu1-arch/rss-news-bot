@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iWjJjRl9BTHY3M0Y3YmRBX3FZMjBUUF82dnRiZ0dzQy1UVVVOTFdkMUxHY3BXNFIwcjE1dUxMeGhJSkZLbmc5N1lB?oc=5",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CSUNzUkRCZ2hWbFBBTTJYbkZhS2xtTFA4NnpzSkk4dEp3YWxBYXpUa0c3aDhqalYxdGZ5ZHRoU2dMc3ZWemVaMHAydmRmWmRrbFVoZnczdEtDUU1i?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5samszTG4zYTlIWEtvWW1icTRIdlBfd0ZYbm94d3p0VFNzR0k2UVJMXzJIYnJxWG5vSng0RTNQYTY2STBYQ0dJV0E1Um1lNGV0S0VQdDRPdzRIelZzWFNSZV9vQkttTVZsSmgxb0FkNG0?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRRVhuQlpIQ190THlCSEp1bDR0akRqOXpsR0IycWVYRjVNSzgyaldjdFNXMjc1S1Zac1JnY2lGOFJidVBXZHhFdEtZenhKR1lUZFHSAVNBVV95cUxPZlJvX0pWdnZFZklPcC1Ucks2Q0VqelhBYUNENTd2V0RNQS11Yzl6ekdPNXFzSkRrUmxjWFBZdDdrSm9vX24zTVlPeU9sem1LbzY4dw?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBXMm1MZ1dMclNRdkstRTJqOGpBZ3JrVElOeXpHM1JvV21yMjd1bVAzOFF6LXBPZzFwbEVHems1VzI3U005a21Wb1BnLXd5NzVVUUQ0dDB0OEVGdjdlUUhaZmEyOTBoNFRFSXpacmpGVDVZZw?oc=5",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aQnRJUE44LWY3RVFyNC1MenNxdmkzNVZUWUE0cG9fYU9nUEpOVmFXNE51LXBjUjRMR2tZWkotdDlrOXItdHZ1V1d2aVpaTEZMd2t1eUV4Q2J0Vml2cllueHBB?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15NGhsY3VsMEd4LUlDdnRfTFlMeVpWamMwM0w2dEZ1NkY2NTNtY0tZR3dqRGE1XzZGSXVzbEJray1zZmdVeWpwNVVaMjBxR1d4Q3cxS0RfRFhnZWd6?oc=5",
     "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9NZUF1dk9rZHZDcE5qMUh4T0Y1WnNoX1NFeEU2Y2Z0cmtuV0w0M3ZkWmZYUUMwS1pYcHBQQXNKbTBaOFZ3STllUA?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wR2RxZF9mVnBkMkZRb29JVGVOU3BRcTBTNGlvMm5hNGJuQVR0MHN2SWlycmszT2F5QUM0ak9jbHJ2YjF3TVdGMzVhazRSNGF5NnQ5RFFWZTBHVDlMSU9PTERpalpsVFRRaU9SNXlNN3VHdUk?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZWGhBeFFDT1kxeUxfN2dkTHJ4R0M4OEdWVkhud2w3OUI2aXRuN2U2SVg4UDRqd01TS0tfUURoSWJSazZMYVAtYXhVOUN6cEluZExCYm41Wndzd3FzQkw5Zw?oc=5"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZWGhBeFFDT1kxeUxfN2dkTHJ4R0M4OEdWVkhud2w3OUI2aXRuN2U2SVg4UDRqd01TS0tfUURoSWJSazZMYVAtYXhVOUN6cEluZExCYm41Wndzd3FzQkw5Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52OVdZSkI5ZWVPdnd2SWlTUnROVTdOQjFvUEswX0VTWDRzUzdOYnIwQmtkd3ZsMGZKTUt1Vnc2Z0JhV2QtVmV1NU51cko1cGU5?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmg1X3ZTM2RmeXppV1BFU1pQTExIMm1uaExvUUpwOHlaSjBoLWhscm05VkI3Z29fY3VGVFk2djF4cm9XUFgyaHN6eW9NVmctQ2pGTzBkZ0s5RUxnand0dmlhc1A0T0VMbV9Zd2dhcmdZcFJOTVRRX2JTRDRGWVpLMkdVbzJ4Z9IBmgFBVV95cUxOMmJxcDJXV3ROZUZxZDFCSkQ3clJXOGtHU0stUDNPVWhqMlFobXE0Nm8xMGd5bnJFQUR4NVVoVGpUNUVuYmRXOXQwcC0xaFpZcTZVQXRuSzVKWGp4YlhkSlV0R3RRR3Q2cTZsdV9iWnJGYXUtVDEySFN2WXJzV2w2Z1NzUzVKWXNfYjdMNDRGOEVReXhCOU90LVRB?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE85UWZCU2JyNkZoTUhuRk5LcWdWTHlZM185OEowaFNMVDg2XzRzMjRpbHJQQU0teTFNYWt1T2pXOUlFRTVSOXo5ZUNva1VKbXJjRGYza184UTRCNUpiN3Z2N2pFcDlRSU1fTzRXWS1tczU?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1249,39 +1249,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "미국 쿠바 공습 소식에 비트코인 5만 달러 하회하며 시장 변동성 확대",
-      "summary": "- 지정학적 리스크가 발생함에 따라 안전 자산 선호 심리가 강해지며 위험 자산인 비트코인 가격이 5만 달러 선 밑으로 급락했다.\n- 이번 하락세는 전통적인 주식 시장보다 가상화폐 시장에서 더욱 두드러지게 나타나며 투자자들의 불안 심리가 반영된 것으로 보인다.\n- 중동이나 중남미 등 글로벌 분쟁 상황이 암호화폐 시장의 단기적인 가격 변동성을 극대화하는 주요 변수로 작용하고 있다."
-    },
-    {
-      "title": "국정원 \"북한 올해 가상자산 9.3조 탈취…내년 AI 사이버 위협 변곡점\"",
-      "summary": "- 북한이 올해 가상자산 거래소와 금융기관을 대상으로 약 9.3조 원 규모의 자금을 탈취하며 국가 차원의 조직적 사이버 범죄가 심화하고 있습니다.\n- 내년부터는 생성형 AI를 활용한 고도화된 해킹 기법이 본격화될 것으로 예상되어 금융 및 보안 산업 전반의 방어 체계 강화가 필수적입니다.\n- 국가 핵심 기반 시설을 겨냥한 북한의 사이버 도발이 가속화됨에 따라 관련 보안 솔루션을 제공하는 기업들의 중요성과 시장 수요가 더욱 커질 전망입니다."
-    },
-    {
-      "title": "베트남, 국가 최초 가상자산거래소 승인 및 암호화폐 시범사업 착수",
-      "summary": "- 베트남 정부가 자국 내 최초로 합법적인 가상자산거래소 운영을 인가하며 디지털 자산 시장을 제도권으로 편입하기 시작했습니다.\n- 이번 시범사업은 그동안 규제 불확실성이 컸던 베트남 암호화폐 시장의 법적 토대를 마련하는 중요한 전환점이 될 전망입니다.\n- 제도권 거래소 도입을 통해 투자자 보호 체계가 구축됨에 따라 향후 베트남 내 가상자산 관련 금융 서비스와 투자 활동이 더욱 활성화될 것으로 보입니다."
-    },
-    {
-      "title": "2026 가상자산 결산: 식어버린 코인 열풍과 가상자산 거래소의 위기",
-      "summary": "- 가상자산 시장의 투자 열기가 급격히 식으면서 거래소들이 수익성 악화와 성장 정체라는 심각한 경영 위기에 직면했습니다.\n- 시장 참여자 감소와 거래량 급감으로 인해 다수 거래소들이 생존을 위한 비즈니스 모델 재편과 체질 개선을 강요받고 있습니다.\n- 투자자들은 가상자산 거래소의 불확실성이 커진 만큼 관련 기업의 리스크 관리 역량과 향후 지속 가능성을 면밀히 살펴야 하는 시점입니다."
-    },
-    {
-      "title": "토큰화와 스테이블코인 활용 확대로 내년 디지털 자산 시장의 새로운 국면 예고",
-      "summary": "- 실물 자산의 토큰화가 가속화되면서 금융 시장 내 디지털 자산의 실질적인 활용도가 크게 높아질 전망입니다.\n- 스테이블코인의 결제 및 송금 기능이 확대됨에 따라 기존 금융 시스템과 디지털 자산 간의 연계성이 더욱 강화될 것으로 보입니다.\n- 제도적 정비와 함께 기술적 성숙도가 맞물리면서 내년은 디지털 자산 시장이 투기적 자산에서 실사용 중심의 시장으로 재편되는 전환점이 될 것입니다."
-    },
-    {
-      "title": "비트코인, 4만 8천 달러대로 하락 및 채굴 난이도 사상 첫 연간 감소",
-      "summary": "- 미국 국채 금리가 5% 수준까지 상승하면서 위험 자산인 비트코인에 대한 투자 심리가 위축되어 가격이 조정받고 있습니다.\n- 비트코인 네트워크의 채굴 난이도가 사상 처음으로 연간 기준 하락세를 보이며 시장 내 공급 및 채굴 환경의 변화가 감지되고 있습니다.\n- 금리 상승에 따른 시장의 불확실성이 지속되는 가운데, 주요 가상자산의 가격 변동성이 커질 가능성이 있어 투자자의 주의가 요구됩니다."
-    },
-    {
-      "title": "비트코인, 아시아 증시 반등으로 4만 9천 달러 회복했으나 현물 수요는 여전히 저조",
-      "summary": "- 아시아 증시의 회복세에 힘입어 비트코인 가격이 4만 9천 달러 선을 일시적으로 돌파했다.\n- 가격 상승에도 불구하고 시장 내 실질적인 현물 매수세는 크게 뒷받침되지 않아 신중한 접근이 필요하다.\n- 거시 경제 상황에 따른 변동성이 여전히 큰 만큼 매수 동력이 지속될 수 있을지 추가 확인이 요구된다."
-    },
-    {
-      "title": "2026년 ICT 결산: 가상자산 시장의 침체와 제도적 불확실성 지속",
-      "summary": "- 가상자산 시장이 지속적인 침체기를 겪으면서 투자 심리가 위축되고 자산 가치가 불안정한 흐름을 보이고 있습니다.\n- 시장의 신뢰를 회복하고 투자자를 보호하기 위한 법적 제도화 논의가 여전히 지연되면서 업계의 성장이 정체된 상태입니다.\n- 규제 당국의 명확한 지침이 부족한 상황이라 향후 가상자산 관련 사업의 불확실성이 투자 리스크로 작용할 전망입니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-29-14"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-29-20"
 }

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHaTc5R2NhelZoa1cyMjdSLWFyZWJkN0djUGtfeTh6aHNXU2pTZWlxSGZ1SC1nTHJxNEZoNWZ3X195VWp1dFZyUzBVM0I3UTA4U1I0YzVTYTdYZ1NiM3VjaDd3?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQalhoTjRjU1BCdDUwTTJCTGNaU0hmLXNYMXRlMU93WE5lZm4xa2JjNHpNQWxYd1BKUXFsTHN1UDhfYW5oVEtMbUJ5X0g1R3BFdFpkd0dBQWVkRk1GQ1FNaEdYTjc1SnJTZ2s1MTZkMkQ4bmxuWkdqTVZ6aHlMNFFzXw?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oNDdncmJ2a1M5c2JwdlE5U1YwcDdLblNjem9raFFZbDZBYWlWZlprejl5dEpkSXBGd1pMNXBuV2djRmJBXzVJRlk3eGtYZlFyNFA3T190dVRsUXJNNTRtZjZZQUo2LVJl?oc=5",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbmpzREpiVzJSZEllam1lMXdLd2Y5Z1k0TklrYUhlWVIteXA1V2dZaF9zSFQ4TWlaZzJQR0VpNkdkMmhrMkZJUXhpSHUyWGg0T1NOMFFGakRrTzhkb0JqRUhDZGhybmdmcUZMaXBSZWdDQUZlS2stOU8xWHpnUkg3ZzBlYy1VM2lsT09iSkVmOFhYVDdCcHU2X0tNVWl3d0E2M1pFcWZhNnFKLXRIYnozZGhtR2ktZENVV2tpTw?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3a0R4ekhGNklGVmlGbUZqU1lfVzd5ZVJkX2ZMNm41YnJuMjhfS3VJRURGVElOQ3BmTnlDRlM4bzZwMlZuX0NnU2k3NlE0bk9FSkliMEphRlFNdHE5cUZIN3A5Tl90VEZCZWlZTHRxdjRwT3M?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lcXlZeVhZMVVEMDBmMWlfS0RMVzAwbVpmR0ZDZjFMQWd4aGgtOGk3RTdEWTdzSzR0anBEV3kyV05hNXN0TXpTTGtn?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk9WUUxlT25pSThPZk1yTUtjOFN2c0p5U0NJTTdaREx0R1FMbHpCZDBvWklpZHRhcXZQdXcydV9CRFlkN3liWHYxbTdnUEVVdkVXUXc1UEw2Z291UFFqY2tVZm51VG9lWlRubmVfd0JDZ0JkRS1SQkdqd2YtNjlZc2xQY2ZPQ0otSUotWmIycV9GdkJqaGxQM0dTUGpaZVhIRFpEWE9wbjZTQ1Bndm5fNw?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QR28xbzZZaC1SenJpODZfZFlaZmFQc0FsYlM5UFV5VXY4RjZyNmdGRG9ya0p6T3JjZmlYejQ2NTFTVGljZnVJWnpnWG9TQVVGMDJjczFlSmlvczNYTS1IdkVQNENyejRXSy1SVllfejE4R3VyZWc?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiaDJVYm11b2FEUUJPeEJuQmxPQ1p3ckVfUEtVSFRNa2Nob1ZpdWtYMWp2T0VOb1BDTk9oeW9IX1U1TGN3RjJ2VWcyWmtqT081S1gxcUkzZVNiakg0dzZxT0tPamduUW8?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRWkNYYlV1ZXBzelRubU5DaWp3aVlZdnF1cGVfOFB2NmlvY0xfN3hrTzR2dnE4MVAwUzB5eDFreFRFMlVMOXV3T3A3bGVRdTYw?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRWkNYYlV1ZXBzelRubU5DaWp3aVlZdnF1cGVfOFB2NmlvY0xfN3hrTzR2dnE4MVAwUzB5eDFreFRFMlVMOXV3T3A3bGVRdTYw?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1paHFJc2JzREJNZ0E3ZVkwejhPR0I2eEl3RjZuTlhRYWNoejAxSEYySlNmVnRoc3FUcVhLcTZrSW1kMEhqLWY3SHhUSGFFM1B2?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa1BKRVdSQS05ZExNckstYVZBX19hajI3ZnRRakxoYUhZRnl3QWNMTl81RkhwZGd5T2tOX09LYUlDRXp6em9YYWV4bVhyRDhDSkJEZ2FsYmRrNjVQYlZLR3hMQlRCeDg4M0NPRUxUZTdzc21SSl9yVE91Y19wSjNCUDZSNGo0b0toWlptV1FoMlFnTXZSa2xra0xwUG02WHgxYnZoaWtGRWdtejkwX093OTNwNkt0Z21SRWVtS0hOQnlHOXZ6dmNMcFpIQzM?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3aWRCZDFQU1pObmdnempDdDZCZWxrQzNwdkR2c0kxZ05kb2xjUHM5QUxQWGN6dmI1eWx2MkRLM3lib3VxNFV6ZFl3VFZVTjFo?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1305,6 +1305,14 @@
     {
       "title": "글래스노드 \"비트코인, 과거보다 빠른 회복세…3개월 내 저점 재시험 가능성\"",
       "summary": "- 비트코인이 과거 사이클 대비 가파른 가격 회복세를 보이며 시장 심리가 빠르게 개선되고 있습니다.\n- 다만 단기적인 급등 이후에도 3개월 이내에 이전 저점을 다시 테스트할 가능성이 여전히 존재합니다.\n- 투자자는 현재의 회복 흐름을 긍정적으로 평가하면서도 향후 나타날 수 있는 시장 변동성에 대비한 리스크 관리가 필요합니다."
+    },
+    {
+      "title": "미국 입법 공백에도 2027년 가상자산 및 예측시장 규제 본격화 전망",
+      "summary": "- 미국 의회의 공식적인 입법이 지연되는 상황에서도 연방 규제 기관들이 2027년까지 가상자산과 예측시장에 대한 포괄적인 규제 체계를 마련할 것으로 보인다.\n- 정책 입안자들은 시장의 투명성과 소비자 보호를 위해 기존 금융 법안을 적극적으로 적용하거나 행정적 가이드라인을 강화하는 방식으로 규제 공백을 메울 예정이다.\n- 투자자들은 향후 규제 당국의 개입이 가상자산 시장의 제도권 편입을 가속화하는 동시에 특정 플랫폼에 대한 법적 리스크를 높일 수 있음을 유의해야 한다."
+    },
+    {
+      "title": "가상자산 담보 대출 시장 규모 530억 달러 돌파하며 21% 성장",
+      "summary": "- 가상자산을 담보로 자금을 빌리는 시장 규모가 전 분기 대비 21% 급증하며 530억 달러를 넘어섰습니다.\n- 가상자산 시장의 활성화와 함께 자산을 보유한 투자자들의 유동성 확보 수요가 지속적으로 늘어나고 있습니다.\n- 대출 시장의 가파른 성장세는 가상자산 활용도가 금융 전반으로 확장되고 있음을 보여주며 시장 성숙도를 높이는 요인으로 작용합니다."
     }
   ],
   "last_briefing_slot": "2026-12-29-23"

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZWNXMEhGSXdDb0pCZjQ2LS11NzdoRDdnOVh6LWp6Y1ZRcFJobmNtYjJUcTY4X1dQZDVON1RFaW5tOEVITkQ1N3BiOGFIM2FhZjNGSlM0dDVTMVUtX2hmOUUwQzBHZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QN1Q4Y0YwcE51bDhfUzVZdl9wMlliQ3czZE5RZWYyV2dneW1nUEdsMy1uaV95empMRHl5bldNWmg3YTFhQWp3T3Bqd2FPOEt2UkpKcWhCdXFyaVhS?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wZUNLNTU2d0hhcS1haDNPOHY5U09CYWQzZ1Z5WU8wQnBIV0JVaUJUcC1Pbjk4TWJFVEhJUjhiOXJuRndGdTlIY1RpdjZYcGh0?oc=5",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcUZRckNFdXVvaVllbWctOHo1VExETG9zd25aTnFuaTdTRVBPejg0VXR2UHRxYktDWFVyX2ZPTXFFNzZqdmRlLTkzdHNZQTZra19ORV9zaEFhUEZYTjJtcV9abklkR0hURmNWcnpGd2NyVHBqaUM2R1Y0MlptTFRvc29oZw?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9CamowYTdGUFE3akNDRmREYUtEbGJuT3pEM2t0bkxlNmpqUXBQVjNqbWt6a2s3YW51WXFwbU5aVWVoV1Bja0U1Rm85ZFY2OW9BUXp6eVJRcUhFeUtEVGY3cUNEd2NOaFIwT0dkLVBjUGVhQQ?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpNEpheU1kMmduQ1RJa25hS1FRRkxLdlZYcTFEMHdPSVZzTHZGdG5RbEV1TzROSWZXVThYbm0zcmI4bzR2N2JmR25RUndRd3lwd3pBUjZPc3UtLWlPN3JUMUdmRmlaU1c5N2VWLS1pUDhsY0U?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEZ5OUF0bVp5RlhrR2h0d0tBLWZyUlNEclk1QnhkQVl5MmNnWVlJWUthek82TDRHbzNvTUxHZjNBRFJiWjQ0dlBacDJRNVZvZ0tuSHRuUFdkc3BhcTVvUFF0dFNXSEI2bHdxUUN2UFk3TUFvdFREeG1CUkFsSjJmaNIBlAFBVV95cUxNNDl5dVRwTXhTMXd6U3k1NHg1cE5iUUp3NU44VzhrQWhxZ3VqNDZ5YmVUYS1pbGN3T0Y2Q3NxUXNOcGZaX21NZDI0dl9XdHFvcUdxWHpTMGdaV1EwTUNBYy1DQVpjWllhcjJXRzliOEpaa1RKZ1F0SGFQcGx2RjlLSFR0Ylk5ZGoyZlYzWDg1NjJ0Q2xC?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNkhlcEsyMHppMTZsNFQ0ekJTdVlqeERHNHRNQ3JIdGswWGIyWjdsQ0ZHanJXUmd2MEdXa3RINE5rU0JFbk0wQ3lUNER0ZEhCckw1MjBQUFg5WllUTV9YYVJFQ3ZvTS1LNm9adE9VNEx1dy0xNWNXOVd3aVJhV3YzYtIBlAFBVV95cUxOc0xVWlctc2lrZEtPUFBHSU5fQmU4S1ZmUko5R215UWpLX3hsbGJYMXlSRFQtN2J4VnNrbVc1Uy0zMmx1MDlFaXBqVUtIVXpDTDlTTmRKaWRYRW1KQzZQdlV0bVM2V0lMbmR3Zjc5R2NJNU5CMEJuTWJMVzEyWGM1U0dBcVU2cm5fcVBfZzFfaG9pZXk1?oc=5",
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KZHcyRDVpMGlOcmFhSEhtY3J6blhwbXRSdDl1eDA4aHp2UTNwUXZUZUtRQ2p6LVptSW5lOVRtcm51TkJDeWVIUGI0dTFKdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcWk4RlFzd3pWeFpvaVNZYmRtS0VOb0F2UVk1QWZsUmNRNTJqaUcyb3R2ZkY3R0NKSWVCRGJvS3dvUkNkdDQwSVVqTFhJZmp5Qk1QbjVNN3AyVUhwLXZzLXRlR3FKX3NDc0kwYUJVZk9GRUJiNUNUTlVGZGtsTU9iQzhn?oc=5"
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcWk4RlFzd3pWeFpvaVNZYmRtS0VOb0F2UVk1QWZsUmNRNTJqaUcyb3R2ZkY3R0NKSWVCRGJvS3dvUkNkdDQwSVVqTFhJZmp5Qk1QbjVNN3AyVUhwLXZzLXRlR3FKX3NDc0kwYUJVZk9GRUJiNUNUTlVGZGtsTU9iQzhn?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaV9Mb3lYRW9reWRDaVlaVEVUd0hMa2JJamh5MWhyaWxhZk5qa3VNbzFId0ItZHBnVkZ0M0tQOXJ0eHo3dTF5ZXBmeVh4dnhVMFVQQnptR2V0V09FZUdPeVN6LVJQY2REMldWSUR0b3B0c2JqeGY4WFVxQ2RXWFJxMtIBlAFBVV95cUxQdDRLX05HQXBOd2czRjVublg2ZzVnUGo4NUdfN2g5TG1oT29hUDBLdXlsNUJhX0h2RWNLcFkyZUFfUVFlaVBPOVZkTmlBdTNfVldJdDFTb1BUWkNlVVZvNmNQOE4wX3E4ZlllQWdRR1BoUFF6UVc4ZHBuTHVIMWNNMHA2YlpIdF9fV1JxN2RKSlZzVHZa?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80d2U1VVZOamlMX05wSWRJQ19wSDQzcXhDUnFXSlhQNVNyWHg3c0hWSTlmWklwTUZaQWluRndwVVA2LXlTWlZHSVdlbUg1TTVLY1p1YmR1ZnF1Y1HSAWBBVV95cUxQRmUzdmpqZDNORE5acU1fcHhKcXR3eUdSNV9OQUFoU3dIaUVOU3lycWdnVGVHQ01mVWRreUhYX1liQ0Z6VTNidmN4WjZ5S3JWT3hiVjBqU180OHhBRmlVSGo?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TU244bmxPMHFxd2s1VTF2R05UWklIbENPZnoyVk90bVFyaTBfa1NSRVFycjZGd2I2NkN4QnFPRzlrenpsNXMyWHZ5cDByY3Z3d3kyWU5QQlhlb3A0aExuVXJkekp2bVd1Z1M5cmJBYw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1252,6 +1252,14 @@
     {
       "title": "2026년 12월 29일 화요일 비트코인 시장 동향",
       "summary": "- 연말을 맞아 비트코인 가격 변동성과 시장 참여자들의 거래 패턴을 분석한 결과입니다.\n- 주요 이동평균선과 기술적 지표를 바탕으로 단기적인 시장의 지지선과 저항선을 점검했습니다.\n- 기관 투자자와 개인 투자자의 심리 변화를 통해 향후 비트코인 시장의 주요 변수와 전망을 제시합니다."
+    },
+    {
+      "title": "미국 쿠바 공습 소식에 요동친 비트코인, 낙폭 80% 회복",
+      "summary": "- 지정학적 긴장 고조로 비트코인 가격이 한때 급락했으나, 시장의 불안감이 진정되며 낙폭의 80%를 빠르게 회복함.\n- 비트코인 가격이 대외적 악재에 즉각적으로 반응하는 높은 변동성을 보였으나, 단기 급락 후 매수세가 유입되는 흐름이 나타남.\n- 지정학적 리스크가 암호화폐 시장의 단기 투자 심리에 여전히 큰 영향을 미치고 있어 투자자들은 관련 뉴스에 주의가 필요함."
+    },
+    {
+      "title": "미국 쿠바 공습 충격 삼킨 비트코인, 4만9000달러 턱밑 복귀",
+      "summary": "- 지정학적 리스크로 인한 급락세를 빠르게 회복하며 비트코인이 4만 9000달러 수준으로 재진입했습니다.\n- 시장의 우려를 극복하고 반등에 성공함으로써 비트코인의 가격 방어력과 투자자들의 매수 심리가 여전히 견고함이 확인되었습니다.\n- 지정학적 불안 요인이 시장에 미치는 영향이 일시적일 수 있음을 시사하며 향후 추가적인 가격 회복 탄력에 주목할 필요가 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-29-08"

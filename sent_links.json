@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ObWliV0hvVFMxcktKZThDU1hfWTNLdDBvamRXYUEyajFmWUxhT0Y0YzRHRkh2RkVEYzVpaXZqOVI5OFVzOGZ2NUpGQXlvUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zZEdZVHc1Vi1qY0FzdFZJb2pnV092QlJzM29WR01tcm5mbnljbFBZUU1WU0l1NXJRaUlCYzhObFVfTEEyd19fMExmRG9DSE8yenk1RXkwVDJzeGZaS0pnWTZ4M183eDA?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkdF9ZdldEc0pKV3ZsTTdnaXVUNUx1MXl5MkhLTkVaYWJoazN1VkhkTmZVbVVpUE4zeWRQZUJZQUgyWExjaXA3MGxvSEkwR2lUSEFRaFg5Vk5iX2lKZFHSAWNBVV95cUxQbzhRMUdhdENqVHpXOUw3SkE4a3pKaFpsb2pkWWpjMmNROENsa0NHdkNfaHRZYlVVY2QyTnAwWF9ZOFVLenp6SnA5eHJ6NjIwU3lQLVd4QlF2YVpXaWtSU2tSR1U?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iVjYwX0VQWmp0dVBsTTViWGxzY1Jub1Y1cWNuUjRDWlB3Tm9tTzhXUnhIOC11WDBERkJWRnVOYVlKeDhsdC1EUXNKZFB0akYyMngzbzRMLXdDNDJ0a0VxWjNUQlVDUzg?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMEtab0w3ZUNDS3NoNFpSSWRVS3FqRG5NZ05iejNWcHdkOEtvUGYtZzZwUHdKU1B4LWRReDFORjY0Mm5qczBHRjg3bU5yaTRlOVdMMlc0VVBrQm9BYzVkbl9WWXp4Y0pONkVJanVwLV9RaGR5YjdodTh4dGpzYzhKZNIBlAFBVV95cUxQNHBKV0E3OVhwVGhZMTItOXFJSjFEcWJqNUN4Z3lhYWVhWUgzbGRybUlHXzBOSEI5blc4UXBReElEMDBWS0hvZDJVZV9OVjhLSEJFdC1uZnlYMGwzZGJmRkc3dWVNUmllU2dhWEFVM1JPZDNpY2Yxc1AtVk9fY1JGVGU4ek9Ja3A3dF9lWDNIaDFoTExB?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DMHdSeVVYUm03cTZ0S09HX214YUFXalFYenU2bE9ZSTd0XzQ2c2JmU1VsdzVkejJXQkRPb1c0MVh2Z2hQU05DSC0zMVgwcmdfRXFSYVA0R3UzaWVfcEZ1eg?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QaWVRTjY5Z28xbUxGUWNKOE02SWlRR2p3ZXd4RUh6UGF6LVVWV3F0V2djekJQVEVNQUVvWlo4Vk41aHY4XzJmWU93cDBqbzZG?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE56djVVdFo5aENRU1J6WndLYzBZSmFNRmxILUo4RE0tTnc1UlgwQzA5LWN2eVVKaWFxemVYRmhmQjFRVGR6OVpEalRkYXFZNkpsT2EtMXBTVUVtUDZ5dmtjdHZYVTc5a041Mnc?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HSy1UTU5PaW1EeERaXzcwWWpIUFV2Q3JqSnlrZ0lMUF9BNllfbjloRWpiWkJZeGNMdmVJMGxySlJfU3NKbVE1TThrSXJpUllaVlJpNF93enFKajDSAWBBVV95cUxNR3Z2NGM1WGI5a01WX2wzVWRzYmtFeVhMV3ZoLWc1UkdNNXpiRFNjc1FYakIxdTlJODhveF9sTWExZ3BVdEcwd2JWMkJoVlh0OHFjcm1HcllFbnFvQzhmUEM?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OZzRVWFNkSWhTaHV2YjhuRDU0NDB3UGpjZDBMYURERWx2MjcwOGxnRThMMlc1TXhVclRwdS1neTNzSkdNZDJyaXVBd0xpTEVO?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OZzRVWFNkSWhTaHV2YjhuRDU0NDB3UGpjZDBMYURERWx2MjcwOGxnRThMMlc1TXhVclRwdS1neTNzSkdNZDJyaXVBd0xpTEVO?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mclRlQXZVV0VkX2stb19CSnZQSjhRWTk2c0Rpc1FUZTVVM1NDYmg2ZEw3bnNRMkc0UUV5NEdNV0JiNGloRnJHWE1sTVdKVndP?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LeGl0eHBjT0tqZEI3c2hfZHFQRzBHOWtpd0hNSWRackxNSHZWUXZHN29jdFNlYjlMY1d4Sk5Sb1Y4dUlPaFh2MDNEWHVsTnRQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TbU9aT1gyd0d3cG9FRkcwLWtGcDhyQXVvZlRzN2xtSlNvck5ScWhGZXg0Sk83NC1IajJSU1N0QWxBQWF4R0VxcklDRmp3enJt?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1313,6 +1313,14 @@
     {
       "title": "원금 보호형 비트코인 ETF의 반등 문턱…초기 투자자 수익 내려면 72.5% 상승 필요",
       "summary": "- 해당 ETF는 원금 보호를 위한 하방 방어 전략을 취하고 있어, 비트코인 가격 상승에 따른 수익률이 제한적인 구조를 가지고 있습니다.\n- 현재의 상품 구조상 초기 투자자가 손익분기점을 넘어 실제 수익을 기록하기 위해서는 비트코인 가격이 향후 72.5%가량 급등해야 합니다.\n- 자산의 안전성을 중시하는 투자자에게는 적합할 수 있으나, 높은 수익을 기대하는 공격적인 투자자에게는 비효율적인 투자 수단이 될 수 있습니다."
+    },
+    {
+      "title": "비트코인 시장 유동성 회복세, 선물 순매수 9억 달러 돌파",
+      "summary": "- 비트코인 선물 시장에서 순매수 규모가 9억 달러를 넘어서며 시장 내 유동성이 본격적으로 살아나고 있습니다.\n- 대규모 선물 매수세 유입은 투자자들의 강한 시장 참여 의지와 함께 향후 가격 변동성에 대한 기대감을 반영합니다.\n- 시장 유동성 확대는 전반적인 암호화폐 투자 심리 개선과 자금 흐름 활성화를 뒷받침할 긍정적인 신호로 해석됩니다."
+    },
+    {
+      "title": "이더리움 재단, AI 활용한 암호 해독 기술 공개…지갑 보안 체계 변화 예고",
+      "summary": "- 이더리움 재단이 AI를 활용해 암호 해독 속도를 획기적으로 높이는 기술을 개발하며 가상자산 보안의 새로운 국면을 맞이했습니다.\n- 강화된 암호 해독 성능은 기존의 암호화 방식에 의존하던 가상자산 지갑 보안에 잠재적인 위협 요인으로 작용할 수 있습니다.\n- 이번 기술 발전으로 인해 향후 가상자산 업계는 더 강력한 보안 표준 도입과 관련 인프라 재정비가 요구될 전망입니다."
     }
   ],
   "last_briefing_slot": "2026-12-30-23"

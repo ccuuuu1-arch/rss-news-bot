@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tbXVLRGd6czl2TDVNRnM4bml6VXJQaHczaUF0WlVKekxhR1hoOVNnYUpEbExyc0I0cm9Oc0RVcjY2MmlXTEo2UkxXVkREaWdj?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LUldONVdPdXliZ1dLTGpjVFdVclpjNlM2V2l4aEM3bnl4YkZqbHZ0cnEzWGNkaEhJOUNpM21KS0g4cWdIcF9MUGtTcGFza2xYVlBOdHA0NTkzYVNIMDkwMGgxUW9McGdz?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRk1raXRhejN2bmVWZnk1RnJMaklYbEpwV29MSDJWYmk5TEVYWU9OTVpNSVFqem95ZnFSR2RyWjYxX1FIUUV6TEpOZTNYMnJueEhqbDlSa2NBTkFJbkJfT3UzbU9EVHV5ZFNidGRwX0ltVG9PbXc2cXJVMEJPY0ZVN0JjT3ZXOFh0c1lZMURQai1iZllsN0lsb3dDYXg2elJqMTVsVkRBdkJxbjVlNEN6eHZrMGxxcEVLXzdMcw?oc=5",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZVFGM20tSGhBeHkyVjR1cnNrSzZOU3BJakZVN3FPbmEyYjBTenpiekpmTzMzSW1mdFljb0NUV1YzenZLZkpndHkxaFhjV0s5SVJLVDdxbFltcVRndncyZHF2MUpTa0xKZm9zRjRWRUh3RXF4NUUzdDFDNzBobzRwVWNOUmRLUHdMT3ZyN1ZCNnkzd1l1QjUyRDRmX19xSWZrZVExbUpERG4wbUNuOVR5Z2NLYWxQZ1E0VnNFbFNQX04xS3d1U29Zag?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50dFFCZnlzXzBiNHpmR19WNzNpU0RrUXZZcnVEQ1NQU2RjRkdocFhta0w4bnVnbHc1Qnhkenc5c2RaWVowVUlRLU9tVmJ3Vm5hNWdaQUwwLUlhc0R2WFpVaE92V21wcDQ?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NNDdpQVp1d0U2YUIxTy1KU3FRdjk2MjY4dWtDVDZ3eWxjRTlneWdnTFdyanV0Y0xOdWhDSkpseVBQYU5sWXdieUJZX2tGdlVR?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kQ19wZUN6WGxsdFRSTXM3elIxLWpnSHM5NFlWRVdzeTliVXJBQWYzUXlSWHUwYm9PZjFpQWlMUldCVlZSZHVJb2U3cTdBQkpPeVpsTHRueGJ3OWZj?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYzlyX0pBWU1WeU9hYlpNeGdOelZuSzFWSjczVFdaMEVZVHhVemVSc2ZZbWtRRk9ucmJmX0lQNTlOdHNXOFBqbEhzMmJZeXZjTU1JcHJPRThmNHFMVmx0RHRPWWJvX040a3dLOGdXQVJERlVlbFFTMm9rdGRYNHhmNQ?oc=5",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUE1RVJuQjlDUXBNeWdtUzlYNGM1YkppdTdOaTNEUEFpNlE5ZDB3SXA4T294T2ItTkh0dDh0WGFfcHQzYlV4UU5pd2VRX3k3SmNoSjRoQjZ2b0hDTnB2bmpxSGpnNjBENDNvRlNvaDdMT3RnT1o0VXpRblR4Tm1sdGJCVEJNSXFuS3doMVlwVG45VXprVjRJUHRkbVVCWTV0V1RpVVI0NzhBZFpXX28zaFBCcnpfdU0ta2c?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2MkJ1a2FtckE4aGQyTENuSDRsQlVpbWlVbDZ6ZlZtNGpmVU1QSVFNUnRKTUlHYWI0MXN2ckhRRVFxOG1UZ3dqV2FsYTNMYlBpTldxVF9n?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2MkJ1a2FtckE4aGQyTENuSDRsQlVpbWlVbDZ6ZlZtNGpmVU1QSVFNUnRKTUlHYWI0MXN2ckhRRVFxOG1UZ3dqV2FsYTNMYlBpTldxVF9n?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBfZ1R0MnBPbVVEbklDdlpPLWh4aTF0dm5PQlFqaEJ2a19ZRWI0YTdEUVk3TV92OW1FMHc0WEFjZ1BFMWhXS21zRFBVdGIzX05yWC1SX0hWU2xXcHVxRnM2Mzg0ZkN6Y1ByN1RWWm9USGJHZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wOTRmOGdDWUdzZDZaOU9EQy1uNXRSdTNCd1Y5MW1HeXlveVF6clBQX18wbU5DZkpkdVN5Ny1tbHJ6VkFiSE9nQ09ZMnVwVzF3OFhfOGJTc19IVHM?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uMENsenBIMjdQMk1FYjQyYUstRWw3SWw5a0RGZ2hjaHNHWFN5X1p1U0pPODRoWmsyVEhnMkpCRzJoLWFaWUl0VHF4S0lxNUxiWnRESUtTSFlnNXZV?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1257,6 +1257,14 @@
     {
       "title": "인기협 \"네이버·두나무 합병 불허, 디지털자산 시장의 새로운 성장 동력 상실\"",
       "summary": "- 공정거래위원회의 네이버와 두나무 계열사 간 합병 불허 결정이 디지털 자산 시장의 혁신을 가로막는 장애물이 되었다는 평가가 나오고 있습니다.\n- 이번 조치는 빅테크 기업 간의 시너지를 통한 서비스 고도화와 글로벌 시장 경쟁력 확보 기회를 차단했다는 투자자들의 우려를 낳고 있습니다.\n- 관련 업계에서는 규제 리스크가 여전한 상황에서 국내 플랫폼 기업들의 블록체인 및 가상자산 서비스 확장 전략에 제동이 걸릴 것으로 보고 있습니다."
+    },
+    {
+      "title": "아파트에 마약 숨기고 비트코인 챙긴 30대 항소심도 실형",
+      "summary": "- 마약 판매 대금을 가상화폐인 비트코인으로 결제받아 자금 추적을 피하려던 범죄 사례가 적발되어 실형이 선고되었습니다.\n- 불법 자금 세탁이나 마약 거래 수단으로 가상화폐가 악용되는 사례가 늘면서 관련 범죄에 대한 사법부의 처벌 수위가 강화되고 있습니다.\n- 암호화폐를 활용한 불법 거래가 범죄로 규정되는 만큼 향후 관련 규제 강화 및 거래소의 자금세탁방지 시스템에 대한 경각심이 요구됩니다."
+    },
+    {
+      "title": "비트코인, 4만8000달러선 회복…과거와 같은 급등세는 제한적 전망",
+      "summary": "- 비트코인 가격이 4만8000달러 수준을 회복하며 반등세를 보이고 있습니다.\n- 시장 전문가들은 과거와 같은 가파른 폭등장이 재현되기보다는 완만한 흐름이 이어질 것으로 예상합니다.\n- 투자자들은 시장의 변동성이 줄어들고 안정화 단계로 접어들고 있는 점에 주목해야 합니다."
     }
   ],
   "last_briefing_slot": "2026-12-30-17"

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFAtbmd2czlvVWhlaUhDUjU4S0xHX0J2d1RPSXBOZWhsY19oNW5FTnA0d3REcE51LUV3NmRlS0pUU1JVN242NlFxT2xYMnRMTV9GUGstQnQ2NmtnTGJsLS13S19rTWgzVURxMERwSFJzcWJEQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wYUlmc1ZqMHgwMW5hRTVTdGU1QXhkZGg2NGN4TDFsTGdZV3lxWnFBN2MxTGJnekJvU0dmcV9zenZOajhZOVJzcUVOSDZvM3d6?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ING11U3FNY21uYnRCZ3U2Q2tsUVBtdWdmV0t2WmFUR3pVdFJDSndMS3V1dTRUcC1mMHJ1WnRvLUVKUzdkZFQ5RjhKZnBidFFNbFl1MEpYLTFiUjV1Y0twRm5kc2taZVcx?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZWk94SkNRczZjbUpuUm5NVlRxSWVheFZfSFUzb1NVSTBjajAzaUgzbWN3ckRKNDlPTTRUT2gyYkdoQWtCWENvUTNpbFhYY2VPNnV5bGtLZnZyMWZtb3FVbURsaE1wMnczTUhMbVdZUlF6UQ?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE56djVVdFo5aENRU1J6WndLYzBZSmFNRmxILUo4RE0tTnc1UlgwQzA5LWN2eVVKaWFxemVYRmhmQjFRVGR6OVpEalRkYXFZNkpsT2EtMXBTVUVtUDZ5dmtjdHZYVTc5a041Mnc?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBOHdHeklibzd6NlNwZ0JsMUlIYkVHeVktMWpjdGxJWjQ4aU1fejdZcVBxNE5YTFIwRkJ5WGxwemlpV2h2Zk94X213WDdjMkpaN0JwV3pSa1o3S3N1MTVlZXNRWFZPc1U?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVzk4aDNQY2duaGFmeDlDVFQ1N3FCaHVkZ3Z6b3ZoOTVMMVJsVjVJNDRhYlg5MDdZYVhDdndNTDFVcFljdUxXdGIzRDVqNWphQnhydDhTc1EzcjRQUi0tNDlobWliNDFwNzZqRHZ6N3BOakRMZldFZlNtXzdLcU82R2VnMHR1RXdkem0wdGVkNzFDTmh6TjdYVFk3c2tTZks4N2s2YUZjRWZaY1YtLVhzb3IzRDYzSWZIVm1SU1V6Ym1XUzJxRHk5VDZGUkwycE50Um9aN0JR?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBody1fWFVHdGI4OTFtTlRial9nenMtZmN3MHVOQXBxQXNNSDVzZEU0eXZkNHg2a21zRGhNYnJGQWdaZklxZi1iYlNzU0NRLXRSbEtKand3RUZkekdDRU44WTZGMHpRdw?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFRE9xand5Z0t4dXRuSEVrc0FLOFVLam1oMHR0UlRnRUhuSVBlLWdhaUJKV0I1NzZQMlN0SGJoNk5oZllEZG50QjdHUjVYNUh3?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tcnI5UldYanNpRWNoeFJKbUJOSThQR3lYbmlESWxrOElxWExsRjZaYnNucWhPRTRqNVhIRVdiYTNINkF0ejJtdWM0RUhnMkZldFYzRVZfV0ZOTmUtNWRUR3gwMWJzb1E?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tcnI5UldYanNpRWNoeFJKbUJOSThQR3lYbmlESWxrOElxWExsRjZaYnNucWhPRTRqNVhIRVdiYTNINkF0ejJtdWM0RUhnMkZldFYzRVZfV0ZOTmUtNWRUR3gwMWJzb1E?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZW1ZRFN6dlhUdFYxbzhMeU1BbGNXdUFOYUFfZGg2NTc3LS1VU0x3Z2dNWl9kT2dWYlhsT2w5UlRLOVNZTmJ3RmZaUnlOSzBEbEpVa3hGNDloOFJNWlQ0WlpOSFoxQUptUzlXYXJPZTBtNTBjT0NPclYtSllyREkxd9IBlAFBVV95cUxObTJGYjRpV2dFNDNqeG1lZmx6OXV5UjhDQ00wdko1ZG1hVEVwd19NSF9KVUpBdjc2OVYtUWRQbDdTOWJsYXdIUHVZMWEyd3Azd0djZE03empQLW9ock9rUDZtV1JveVBCdHliN3BLRWVKTTctbzJETUZTQVFrVFRNNVdvMzV6dE1Id0ZRVEJPdlhuMmhQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTFFqQU42ZmdmaUxEbEtPX09qLWNZek93OW1oeUpPemhtUUxqZnVoZTJuU1RMVVZHaDhFVHl3cVI5QndxV0lpa0NMbzBnSW54SkxrTU03R1FMSzJmT0pDNWR6NTdsYmYwTERMVUtyZl9FdVYxVjNHNHZrbnJWb1B2MS1mQlJlaWlYaWF1cThGbldNMk5faTVCWTN2OV8tdG0wSnp3dmxQZWoycHhD?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93NllRUTBQRHRvdDd0Nm9ocjFEUmJ1YWFDT3ROYWtlVUZESy1IdVZEYm95ek5jQ0hoOTRaOUtaU0JtNzMtd2NwYVZVWlFHcmFU?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1289,6 +1289,14 @@
     {
       "title": "CME 비트코인 무기한 선물은 스왑으로 분류, 코인베이스 청산 파트너 확보 과제",
       "summary": "- 미국 상품선물거래위원회 규정에 따라 비트코인 무기한 선물 계약이 스왑 상품으로 분류되면서 거래소들의 규제 대응이 중요해졌습니다.\n- 코인베이스 등 주요 거래소는 이러한 상품을 취급하기 위해 규제 기준을 충족하는 별도의 청산 파트너를 반드시 확보해야 하는 상황입니다.\n- 이번 조치는 가상자산 파생상품 시장의 제도권 편입 과정에서 투명한 청산 체계 구축을 요구하는 규제 당국의 의지가 반영된 결과로 풀이됩니다."
+    },
+    {
+      "title": "뉴욕주, 새로운 스테이블코인 규제 프레임워크가 지니어스법 기준을 충족한다고 발표",
+      "summary": "- 뉴욕주 금융서비스국이 마련한 스테이블코인 발행 및 운영 규정이 연방 의회의 지니어스법안에서 요구하는 엄격한 기준을 준수함을 공식 확인했습니다.\n- 이번 조치로 뉴욕주 내에서 사업을 영위하는 스테이블코인 발행사들의 법적 불확실성이 해소되었으며, 향후 관련 시장의 제도권 편입이 더욱 가속화될 전망입니다.\n- 규제 당국의 명확한 입장 표명은 관련 기업들에게는 안정적인 사업 운영 환경을 제공하고, 투자자들에게는 신뢰할 수 있는 투자 환경을 조성하는 계기가 될 것입니다."
+    },
+    {
+      "title": "트럼프 \"푸틴, 전쟁 종식 및 평화 원해\" 발언에 비트코인 4만9000달러 회복 및 유가 하락",
+      "summary": "- 도널드 트럼프 당선인의 우크라이나 전쟁 종식 관련 긍정적 발언이 지정학적 긴장감을 완화하며 시장의 위험 선호 심리를 자극했습니다.\n- 해당 발언 직후 비트코인 가격은 4만9000달러 선을 회복하며 가상자산 시장의 투자 매수세를 다시 견인하고 있습니다.\n- 전쟁 리스크 완화 기대감으로 인해 에너지 공급 차질 우려가 줄어들면서 국제 유가는 하락세를 나타내고 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-30-23"

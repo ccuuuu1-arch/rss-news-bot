@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96ODBHTEtxSjg2V1Q3TllGTkxkUFJzVEhVb2NENzhWQmVDWEtOUWJZcHd6TzE2N2NrZFpmVzRaUEVTT2d0X3RNNTlJVUZ4TXBPdVJ4MDNR?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBveWx1YnRJdFA2OFhpN0dHVGRSX2xJMzRtbFd1d25DeFBYQi1EbTNHTEF2dF9tWXRwcUNCWU9DZ3ZxOW0ybjNreHRLbHRlWjhkWWJ1SWFqSUU4UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8waVpVd3E5YjFxb3k5aVB3Q3R6U3p2VGUycjNnajk1ams5NXZTZHM2cXJUc3lkMDR5c0FrblRNMjdCQ01JZVJQZnNkdmNaM09GUngwYW1zVVhHZmVob0NYQXR1MzQ1NFVG?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxONU9WUTlGbV8yWDRLTEJ4dVRrWUR4S0NRVkdDaTBFbWw0SGhHczJycGhLUDNQenUzSWN1MlVGZVVhRHZ0a180enNaU01UdUtDQU9LdHlrREtwaU1wd3g1YlFKWktOVlVsaEtJVWc5UFJULTBfYmpGT2RKdW1lb1FwZFBBTU45QnhxSHFOWUlxTWpyTGhOdzQyVW1KUGZOU28tb01SVXhyTDl5bXpZLUNwbFlTR3k0UQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4QXh6eDlEcy16MGFSdW1zak02T2YtbGduemVSdGdiRWV0d29lNi1Za08tZk12M2VzaW8yWkZrV1dWeWZQTlFHekZVcG5rY3RyTVZuN3hxMEstY1FVMkZHZ2VUNzJSeDQ?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qaDdqVTQwc1JCR0dFUVJyY2o3R1RMVzFGa20weU1HQlpXY1U0czhxR1EtbjRaZGNLV3ZfNWxsdWU0QUVRa1BLLW8ya1NQcGdxZHpTclZyQ29JTkZFVjBFckxBREc4N09vZVoyVE5lbWNqeEUwd2tBVw?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TRXBPbW1RT3RsUjBIczZWOW5DZVdJblRRbHVNTmJJUEttcm9VY25XcXdONnIyNE16ZjBZNVdmd25Va3h5M3FKOTh4ZGRERXJ2dXoyVkxIcV9qMFhfOHYw?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRRVhuQlpIQ190THlCSEp1bDR0akRqOXpsR0IycWVYRjVNSzgyaldjdFNXMjc1S1Zac1JnY2lGOFJidVBXZHhFdEtZenhKR1lUZFHSAVNBVV95cUxPZlJvX0pWdnZFZklPcC1Ucks2Q0VqelhBYUNENTd2V0RNQS11Yzl6ekdPNXFzSkRrUmxjWFBZdDdrSm9vX24zTVlPeU9sem1LbzY4dw?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT1NVS2FNckNqSXduYTFpTlhlUE5DejMwcGwtRG5sc1A0c2RVQTdJN29hUGdTRXJzdjZfc0dHeENMU2U0dHpOWDdPel9YTXpycUVvRG05VlFHeVpLUTBGeU4xUmZPUHRHODcyWWZVZndERVV5emFSdjd6OUNaS2ZrZNIBlAFBVV95cUxPY1ZWc2IycDMta0NKR1c0SmpGcXp0MWp2aWtiR2ZrbzNYMC0zNW5YOFZocEg4aTRodms1Z3ZlTEY3LVBYOHFOMFdzTTY1VkVSWUJaamppakNnUmF0R0x4UlYwb1lUUUhEQlVpY2I5SHFOSXhaQkFrOHRvN2E0WGpIMTJUd0pyUVkwODFGSWpQYktPem9Z?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrU3V5b05aNTdEVUo2Sy0xcVdPOXdkRnEwTlA2RWdYU3BqZ19lM2FzblhHZFZETHc3YlhST1YwTm90VmNiWHRPME5pRDU4Y296MXRwbS1janNyQ0pSTk9yZmZBX1pNS1lH?oc=5"
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrU3V5b05aNTdEVUo2Sy0xcVdPOXdkRnEwTlA2RWdYU3BqZ19lM2FzblhHZFZETHc3YlhST1YwTm90VmNiWHRPME5pRDU4Y296MXRwbS1janNyQ0pSTk9yZmZBX1pNS1lH?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lcXlZeVhZMVVEMDBmMWlfS0RMVzAwbVpmR0ZDZjFMQWd4aGgtOGk3RTdEWTdzSzR0anBEV3kyV05hNXN0TXpTTGtn?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6STN2V2NEV2VqVmpfd0FyTGxZbkcxRFdOVF85TlBRR3I2YWZvbjNYdzJtX19IRzVIWmFWdFY1TmJuN1N3Y1NXdU1kc2lDR3lNSmFoZTNjYlJvYlJaZVlQeQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zVFlhd3Y4UkI3eF9GYUQ0cDdiQzY1WnpxSVJqajVaWV93clhZUXU0Zl82UGk3QjNOcGVXRkhDRHVEM09wZHQzQlFBdWxLMTlDUHIzbWR6MGNPeDF3cFltQ3dJTERsckxD?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1249,6 +1249,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인 6480만원대 유지, 미 국채금리와 달러 강세 영향",
+      "summary": "- 비트코인 가격이 6480만 원 선에서 거래되며 횡보세를 보이고 있습니다.\n- 미국 국채 금리와 달러화 가치가 동반 상승하면서 가상자산 시장의 투자 심리를 압박하고 있습니다.\n- 거시경제 지표의 강세가 이어짐에 따라 향후 위험 자산인 비트코인의 가격 변동성에 주의가 필요합니다."
+    },
+    {
+      "title": "가상자산거래소 지분 제한 법안, 입법 과정부터 난항 예상",
+      "summary": "- 가상자산거래소의 대주주 자격 요건을 강화하고 지분 보유를 제한하려는 입법 시도가 초기 단계부터 국회 설득과 산업계 반발로 인해 난관에 봉착했습니다.\n- 특정금융정보법 개정안 등을 통해 거래소의 투명성을 높이려는 움직임이 있으나, 규제 형평성과 시장 위축 우려로 인해 실질적인 법안 통과까지는 상당한 진통이 예상됩니다.\n- 투자자들은 향후 규제 당국의 지분 구조 관련 가이드라인 변화가 거래소의 경영권 및 시장 점유율에 미칠 잠재적 영향을 면밀히 주시해야 합니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-30-08"
 }

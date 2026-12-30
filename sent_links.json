@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wSmh6elpFOUdGOVlRZ0ZrWlE0TGR4Smp6SFBtMUdvYUpja0pDbjVrMWpOc2R2cmFzbE9xUExMb0VydHhRaEFHZjh2VFpNb0hDWklwaEg4X2duSnM1UlRWLUh3?oc=5",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tc211Um5MOWNBRUw3enJhWnMta09NenFWYWs0eS0wMkFEcmNlX091dHhJWG56WWM0SnBaNFp1V2pyOXlkd1M4NW9aMHBaa0d3NmJ4Sg?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12RmxiZ3FTX3BTdlphQ0UxalNTeGg0VGk5YmxtM2tOYnNIay15Xy0wM09aZWNGREVwM3FBamI1Xzkya2RkWVdrQnc4NURfQ0RJRm1qXzk4azRZV1k?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5WVo1ZFJSR3hweDB0aWxYeVo5amNySWhFejgybW5EMnlYLW1BeDA5RFdPejFXa0NpNklEN2o4RHVNNW5wVmJrZVVYLVE1U2JXdjR4VG9sX213aVIzdThDRVU0TWc4LTA?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE80Ums0WVo5NjRyXzAyckhHZjE3Z0MxOW81MElDbTJQRnhCUHY2cmlmUGRCdTFHZnZGY1F3MlFBaXdralNxV3lKU0NyalFQdEtOVzBJRmlJV3U3dHh4NTFjRlRXZloxbzdsMnJaQ0hB0gFyQVVfeXFMTnJ5ajZ4dVlYU1ZsOUozTUozTjdKaDFieENGYndlYVo5YndjeFE2aFdFaTVtcUdhLTBTX3pGVy1pTlpIaUFTOUw1cW85ekdad09nOEZOVXZEaktIcmdkbXp0bEFaUy1OVEZ2X0R1M2hNbElB?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwUTk4cUM5RGhmUkFYUU5pTmlWZHpNd092Szg5TEhnQzdZTjJoYTR2TDl4bk1uUW1xR3ZZcmg2Y2FoZEtpZ0tWakZFTDRvNE9PZVM3dUFqc0RTdw?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxOckpRT2Vmamt5OExiVkFpZ09ZcEhwV3Ntcm4tcy1ZLW8xTG1tcUNqWWdTcmpIclUtcG5oa3daTXVkTmR2RUxXcFQ4cWphNE9nb3llOEUzMzVMeDFVZ3k0MEtqUmNON0pmSktsWm9pYS1EblRTeEpleXVhRE9BYlZSNThfUmxHMGFKTjl3ZGpyYUd6WUx4X2YxRUo2VHJEdGt0c0pucDJVWTBTYjRydG52ZThicW9Va05jR00zYUJtOA?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGSXlsbjRwTG01UkhoOVhfclItajhsSW1HT3dRU3owYmRma1pvSnRWZGw4VGhxM2I2Q0dOX19iaGpfWW1fUFpIYkpHeGpJUmFwUF9qbmhjXzJGXy1MLVN0Ni1aNVdrakRZQXBF0gFvQVVfeXFMTi1Ub0dLTDQ3N0pnb0FWMDFtVnlrVDAzSnhIcThfUHMzOU5DRjdrVV8tWnNVbllZTzh0Y2drak8tM05WSmtIZGRwZ1lhZWZOeEtRUzJiWmRQeGNUTUlWa0NhbUI4R09jd2lnTUhpM1Fv?oc=5",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjVvNXRYMkVfY2RJQ0lOY28yNDhwWWJvMmV5ZGVvUG0wT01hMUQ4VFdrazNHM3lFckxrb3REWkk1M25SUFVWaE1QLUdOYnJOMGVIblgydUJLNEt2NTBsZTBCdmRUNmF0RkFJc21hVUYydlk0S3BwTnJGLXVUalNqMUVsZ3JsbTI0RHhLT2tWN05ZTVRRek5FVGxGcmZNeFhIdlJ0Z2NLaXZrLXZCakgwZ0JfcjhPYWNmV1dhYU05SG91Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FbENRMUJjOERmSXRna1ltSG4wbzd6YTFOLUJQTmhsem5IdTZGLVJjQkQtcmRtR0Exd2tnOExCQlRYbW5LVWQtLVZ3NU55NXFZVHBtWWlWaDRjTnpGOW8xelNoLVpXQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FbENRMUJjOERmSXRna1ltSG4wbzd6YTFOLUJQTmhsem5IdTZGLVJjQkQtcmRtR0Exd2tnOExCQlRYbW5LVWQtLVZ3NU55NXFZVHBtWWlWaDRjTnpGOW8xelNoLVpXQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wTlV1cS0yUTJ1M2oydmYxRXdGOEhKQVJIM01QVVBLTnJReW9hSzdONVJ5VEcwOEp2QjlTbUlNcUdRd1B6cWdNMU9PaXhmUkxnWnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53UkZCRWVkMjVOYnA2cXVDWjhWMS1WS052ZkRWazlrZXB6SndyYjJxUFIwQzAwbzd0UEdyUWNpSnp1VllYUWR5czNxSnY5Ukc3dEpLVHdDNXBTZHpLbFB0Y2xXYXQtaWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83Vy1LM1ZSLXdfSjk2eGpudG42SU4tdGgxQ0RBbFZOSFVzZ2FVSEJZMGU0eTNOak1reUdoYmt2dnNXZXZWeDQ3N0J3T0hBLXhQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1249,6 +1249,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인 44% 하락한 해에도 알트코인 4개 중 1개는 시장 수익률 상회",
+      "summary": "- 비트코인 가격이 44% 급락한 부진한 시장 상황 속에서도 전체 알트코인의 25%는 비트코인보다 높은 수익률을 기록했다.\n- 특정 알트코인들은 시장 전반의 하락세와 무관하게 개별적인 성장 동력이나 자산 가치를 입증하며 방어력을 보여주었다.\n- 시장 전체가 위축되는 시기에도 선별적인 종목 선택이 포트폴리오의 손실을 방어하거나 초과 수익을 창출하는 핵심 전략이 될 수 있음을 시사한다."
+    },
+    {
+      "title": "미국 암호화폐 관련주 일제히 상승세 기록",
+      "summary": "- 비트코인 시장의 긍정적인 흐름에 힘입어 미국 증시 내 암호화폐 관련 종목들이 동반 상승하고 있습니다.\n- 특히 비트마인이 4퍼센트 이상의 높은 상승률을 보이며 시장의 투자 심리를 견인하는 모습입니다.\n- 가상자산 관련 기업들의 주가 강세는 전반적인 암호화폐 시장에 대한 투자자들의 기대감이 회복되고 있음을 시사합니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-30-23"
 }

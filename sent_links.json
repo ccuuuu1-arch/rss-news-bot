@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iVjYwX0VQWmp0dVBsTTViWGxzY1Jub1Y1cWNuUjRDWlB3Tm9tTzhXUnhIOC11WDBERkJWRnVOYVlKeDhsdC1EUXNKZFB0akYyMngzbzRMLXdDNDJ0a0VxWjNUQlVDUzg?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMEtab0w3ZUNDS3NoNFpSSWRVS3FqRG5NZ05iejNWcHdkOEtvUGYtZzZwUHdKU1B4LWRReDFORjY0Mm5qczBHRjg3bU5yaTRlOVdMMlc0VVBrQm9BYzVkbl9WWXp4Y0pONkVJanVwLV9RaGR5YjdodTh4dGpzYzhKZNIBlAFBVV95cUxQNHBKV0E3OVhwVGhZMTItOXFJSjFEcWJqNUN4Z3lhYWVhWUgzbGRybUlHXzBOSEI5blc4UXBReElEMDBWS0hvZDJVZV9OVjhLSEJFdC1uZnlYMGwzZGJmRkc3dWVNUmllU2dhWEFVM1JPZDNpY2Yxc1AtVk9fY1JGVGU4ek9Ja3A3dF9lWDNIaDFoTExB?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DMHdSeVVYUm03cTZ0S09HX214YUFXalFYenU2bE9ZSTd0XzQ2c2JmU1VsdzVkejJXQkRPb1c0MVh2Z2hQU05DSC0zMVgwcmdfRXFSYVA0R3UzaWVfcEZ1eg?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xRURKNUU3TkxORHBwNHdNMDVBWGQ5aGJ3TkFHM1cyVzYzRFJuV285MzJ4eElscU9kUlVFczYtX2VvSXViS0xEMjNjQ290SWc2?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tQTVXRE1GUlBwTC0xQW1VN184M3c0bzJJR2RCenFDNUF0aUtCSkZ4WjVxemlybmJVMUxKRFlJQmJZUEw2Ymt4MXJqMms1X01U?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BSFpLRUtBQ0lUQ1p1ZEV0bXpEck5WeXI2NU9BSDEtNlFvUTVwdkRfOGltbFVNOHoyLTZETnFVTGdqbFBYQllITlFrQThodE02WEdJOU1NUmYxTDJ5X0FMdzlxbzFlSW5n0gFuQVVfeXFMT3JKOGZVZ2VQMktBcjlEMUhkTTc2MF9kaTV6RE02aUpTWno4VmJfTm9MZUh1S2szNDlQdE5FdXBsSHBJMDdLSVVsRkdjNWVqcEhaVGJfYlkxeEJhSUVXZHhieEV4b2FnTkdMUWlQRWc?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OZzRVWFNkSWhTaHV2YjhuRDU0NDB3UGpjZDBMYURERWx2MjcwOGxnRThMMlc1TXhVclRwdS1neTNzSkdNZDJyaXVBd0xpTEVO?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mclRlQXZVV0VkX2stb19CSnZQSjhRWTk2c0Rpc1FUZTVVM1NDYmg2ZEw3bnNRMkc0UUV5NEdNV0JiNGloRnJHWE1sTVdKVndP?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LeGl0eHBjT0tqZEI3c2hfZHFQRzBHOWtpd0hNSWRackxNSHZWUXZHN29jdFNlYjlMY1d4Sk5Sb1Y4dUlPaFh2MDNEWHVsTnRQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TbU9aT1gyd0d3cG9FRkcwLWtGcDhyQXVvZlRzN2xtSlNvck5ScWhGZXg0Sk83NC1IajJSU1N0QWxBQWF4R0VxcklDRmp3enJt?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TbU9aT1gyd0d3cG9FRkcwLWtGcDhyQXVvZlRzN2xtSlNvck5ScWhGZXg0Sk83NC1IajJSU1N0QWxBQWF4R0VxcklDRmp3enJt?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2NVhnLWUyci0tdmpvRmE1ZXN3enMxaHJSLTRTN2g2Z3hqU3dhdmVQd2d1eGo4Z2hmLWFoU3EzMVZqNnRGNUJPc01nYlRZaHBwZ09Ud0piS2VORDRnUHl1UUN3UEI0N1RLcU5ScU9n?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3VHJSZ2NlN2ZmMy1LVWxYVUxFWW5fSFJuNzNfelk4WDZ3OG1LTnpqVnFmVVRvTjUyR0J0b2UtMTdaT0lscGl5RE43YmZVR3R5aWNTUzA5QjYtclFYZ2RqZXRDam9uZkc0RXJJNkU5bUpwOWM?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sNGMwMFJhSUFXQlpVT0duMk0xSU5zbFh5SVlQeFl4Qkl1TEJFOUlXX0ZPUlU4SkNYbVZLVXJOYTFxNEJjVU5HcUliWUpZTjhQbHM1YWFvNHN3Zw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1249,79 +1249,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "비트코인 44% 하락한 해에도 알트코인 4개 중 1개는 시장 수익률 상회",
-      "summary": "- 비트코인 가격이 44% 급락한 부진한 시장 상황 속에서도 전체 알트코인의 25%는 비트코인보다 높은 수익률을 기록했다.\n- 특정 알트코인들은 시장 전반의 하락세와 무관하게 개별적인 성장 동력이나 자산 가치를 입증하며 방어력을 보여주었다.\n- 시장 전체가 위축되는 시기에도 선별적인 종목 선택이 포트폴리오의 손실을 방어하거나 초과 수익을 창출하는 핵심 전략이 될 수 있음을 시사한다."
-    },
-    {
-      "title": "미국 암호화폐 관련주 일제히 상승세 기록",
-      "summary": "- 비트코인 시장의 긍정적인 흐름에 힘입어 미국 증시 내 암호화폐 관련 종목들이 동반 상승하고 있습니다.\n- 특히 비트마인이 4퍼센트 이상의 높은 상승률을 보이며 시장의 투자 심리를 견인하는 모습입니다.\n- 가상자산 관련 기업들의 주가 강세는 전반적인 암호화폐 시장에 대한 투자자들의 기대감이 회복되고 있음을 시사합니다."
-    },
-    {
-      "title": "미네소타주, 가상자산 ATM 31일까지 전면 철거 및 고객 자산 반환 명령",
-      "summary": "- 미네소타주 당국은 주 내 모든 가상자산 자동입출금기(ATM)를 31일까지 강제 철거하도록 조치했다.\n- 운영 업체는 기한 내에 기기에 보관된 고객의 현금과 가상자산을 모두 반환해야 한다.\n- 이번 규제 조치는 가상자산 관련 소비자 보호 강화와 불법 금융 거래 차단을 위한 강력한 행정적 대응으로 풀이된다."
-    },
-    {
-      "title": "위기 상황에서 나스닥 기술주와 동조화되는 비트코인의 투자 성격",
-      "summary": "- 비트코인이 시장 변동성이 커질 때 나스닥 기술주와 유사하게 위험 자산으로 분류되어 투자자들의 매도 1순위가 되는 경향이 뚜렷해지고 있습니다.\n- 거시 경제의 불확실성이 증대될 때 비트코인은 더 이상 안전 자산이나 독자적인 가치 저장 수단이 아닌 기술 성장주와 같은 흐름을 보이며 투자자들의 심리에 민감하게 반응하고 있습니다.\n- 기관 투자자의 유입이 늘어나면서 암호화폐 시장이 기존 주식 시장과 밀접하게 연동되고 있어 향후 금리 변화나 경기 침체 이슈가 비트코인 가격에 직접적인 하락 압력으로 작용할 가능성이 큽니다."
-    },
-    {
-      "title": "코인베이스, 비트코인 무기한 선물 스왑 재분류 위기…청산소 확보 및 증거금 부담 가중",
-      "summary": "- 미국 상품선물거래위원회가 코인베이스의 비트코인 무기한 선물 상품을 스왑으로 재분류할 가능성이 커지면서 규제 리스크가 확대되고 있습니다.\n- 해당 상품이 스왑으로 규정될 경우 코인베이스는 별도의 청산소 확보가 필수적이며, 이에 따른 운영 절차와 비용 부담이 크게 증가할 전망입니다.\n- 강화된 증거금 요건 등 새로운 규제 체계가 적용될 경우 자본 효율성이 저하되고 거래소 수익성에 부정적인 영향을 미칠 수 있어 투자자들의 주의가 필요합니다."
-    },
-    {
-      "title": "작년 최하위였던 원유, 올해 투자 수익률 1위 등극",
-      "summary": "- 지난해 수익률이 가장 낮았던 원유가 올해 들어 가장 높은 수익률을 기록하며 시장의 주도주로 올라섰습니다.\n- 반면 금과 은, 비트코인은 가격 변동성과 약세 흐름을 보이며 관련 투자자들에게 실망스러운 성과를 안겨주었습니다.\n- 원자재 시장의 급격한 흐름 변화는 글로벌 경기 상황과 수급 여건이 자산별로 다르게 작용하고 있음을 시사합니다."
-    },
-    {
-      "title": "한국 금융당국, 네이버의 업비트 모회사 두나무 인수 불허",
-      "summary": "- 한국 금융당국이 113억 달러 규모의 두나무 지분 인수 건에 대해 사실상 불허 결정을 내리며 네이버의 가상자산 시장 진출이 가로막혔습니다.\n- 이번 결정은 거대 정보기술 기업의 금융시장 지배력 확대에 따른 독과점 우려와 규제 당국의 엄격한 금융 서비스 통제 기조가 반영된 결과로 분석됩니다.\n- 네이버의 전략적 사업 다각화 차질로 인해 두나무와 네이버 간의 시너지를 기대했던 투자자들의 성장 전략 수정이 불가피해졌습니다."
-    },
-    {
-      "title": "세금 신고 기한 임박…가상자산 거래소, 유럽 이용자에 거래·출금 제한 경고",
-      "summary": "- 유럽연합의 가상자산 규제인 미카(MiCA) 시행에 따라 현지 거래소들이 규정 준수를 위해 미승인 가상자산에 대한 거래 및 출금 제한 조치를 강화하고 있습니다.\n- 세금 신고 및 규제 준수 기한이 다가오면서, 이용자들은 자산 동결이나 서비스 이용 제한을 피하기 위해 신속하게 자산을 이전하거나 관련 지침을 확인해야 합니다.\n- 이번 조치는 규제 미준수 자산을 보유한 투자자들에게 유동성 위험을 초래할 수 있어, 유럽 내 가상자산 투자자들의 포트폴리오 관리에 주의가 요구됩니다."
-    },
-    {
-      "title": "비트코인 블록 사용률 격차의 원인, 증인 데이터(Witness Data)가 핵심",
-      "summary": "- 비트코인 네트워크에서 동일한 거래 건수를 처리하더라도 세그윗 도입 여부와 증인 데이터 활용 방식에 따라 블록 공간 사용률이 38%에서 100%까지 크게 차이 날 수 있음.\n- 증인 데이터는 블록 크기 효율성을 최적화하는 핵심 요소로, 이를 효율적으로 사용하는 거래는 더 적은 공간을 점유하여 네트워크 처리량과 수수료 측면에서 유리함.\n- 투자자들은 온체인 데이터를 분석할 때 단순 거래 건수뿐만 아니라 블록 내 데이터 구성 방식을 살펴봄으로써 네트워크의 실질적인 효율성과 확장성을 파악해야 함."
-    },
-    {
-      "title": "CME 비트코인 무기한 선물은 스왑으로 분류, 코인베이스 청산 파트너 확보 과제",
-      "summary": "- 미국 상품선물거래위원회 규정에 따라 비트코인 무기한 선물 계약이 스왑 상품으로 분류되면서 거래소들의 규제 대응이 중요해졌습니다.\n- 코인베이스 등 주요 거래소는 이러한 상품을 취급하기 위해 규제 기준을 충족하는 별도의 청산 파트너를 반드시 확보해야 하는 상황입니다.\n- 이번 조치는 가상자산 파생상품 시장의 제도권 편입 과정에서 투명한 청산 체계 구축을 요구하는 규제 당국의 의지가 반영된 결과로 풀이됩니다."
-    },
-    {
-      "title": "뉴욕주, 새로운 스테이블코인 규제 프레임워크가 지니어스법 기준을 충족한다고 발표",
-      "summary": "- 뉴욕주 금융서비스국이 마련한 스테이블코인 발행 및 운영 규정이 연방 의회의 지니어스법안에서 요구하는 엄격한 기준을 준수함을 공식 확인했습니다.\n- 이번 조치로 뉴욕주 내에서 사업을 영위하는 스테이블코인 발행사들의 법적 불확실성이 해소되었으며, 향후 관련 시장의 제도권 편입이 더욱 가속화될 전망입니다.\n- 규제 당국의 명확한 입장 표명은 관련 기업들에게는 안정적인 사업 운영 환경을 제공하고, 투자자들에게는 신뢰할 수 있는 투자 환경을 조성하는 계기가 될 것입니다."
-    },
-    {
-      "title": "트럼프 \"푸틴, 전쟁 종식 및 평화 원해\" 발언에 비트코인 4만9000달러 회복 및 유가 하락",
-      "summary": "- 도널드 트럼프 당선인의 우크라이나 전쟁 종식 관련 긍정적 발언이 지정학적 긴장감을 완화하며 시장의 위험 선호 심리를 자극했습니다.\n- 해당 발언 직후 비트코인 가격은 4만9000달러 선을 회복하며 가상자산 시장의 투자 매수세를 다시 견인하고 있습니다.\n- 전쟁 리스크 완화 기대감으로 인해 에너지 공급 차질 우려가 줄어들면서 국제 유가는 하락세를 나타내고 있습니다."
-    },
-    {
-      "title": "2026 북한의 사이버 범죄 전략: 가상자산 탈취 및 위장취업 확대",
-      "summary": "- 북한이 국가적 차원에서 가상자산 탈취와 위장취업 등 사이버 범죄를 외화벌이의 핵심 수단으로 적극 활용하고 있습니다.\n- IT 인력들이 해외 기업에 신분을 위장해 취업한 뒤 탈취한 자금을 불법적인 자금줄로 전환하는 방식이 고도화되고 있습니다.\n- 국제사회의 제재와 고립 속에서 가상자산 시장을 타깃으로 삼는 북한의 사이버 공격은 향후 보안 위협과 투자 리스크를 심화시킬 전망입니다."
-    },
-    {
-      "title": "비트코인 4만9000달러 돌파 및 김치프리미엄 0.75% 기록",
-      "summary": "- 비트코인 가격이 4만9000달러 선을 넘어서며 상승세를 보이고 있습니다.\n- 국내 암호화폐 시장의 해외 대비 가격 격차인 김치프리미엄은 0.75% 수준을 나타내고 있습니다.\n- 시장 전반의 활력과 함께 자산 가격 상승에 따른 투자 심리 개선이 관찰되고 있습니다."
-    },
-    {
-      "title": "코인베이스에서 유출된 USDC, 1시간 만에 96% 전환",
-      "summary": "- 코인베이스 지갑에서 대규모로 유출된 USDC 자금이 약 1시간이라는 짧은 시간 안에 96%가 다른 자산이나 형태로 전환되는 정황이 포착되었습니다.\n- 이러한 급격한 자금 이동은 시장 변동성을 높이는 요인이 될 수 있으며, 특정 세력의 대규모 자금 운용 가능성을 시사합니다.\n- 투자자들은 대규모 자금의 이동 경로와 자산 전환이 시장 유동성 및 가격 흐름에 미칠 영향을 면밀히 주시해야 합니다."
-    },
-    {
-      "title": "원금 보호형 비트코인 ETF의 반등 문턱…초기 투자자 수익 내려면 72.5% 상승 필요",
-      "summary": "- 해당 ETF는 원금 보호를 위한 하방 방어 전략을 취하고 있어, 비트코인 가격 상승에 따른 수익률이 제한적인 구조를 가지고 있습니다.\n- 현재의 상품 구조상 초기 투자자가 손익분기점을 넘어 실제 수익을 기록하기 위해서는 비트코인 가격이 향후 72.5%가량 급등해야 합니다.\n- 자산의 안전성을 중시하는 투자자에게는 적합할 수 있으나, 높은 수익을 기대하는 공격적인 투자자에게는 비효율적인 투자 수단이 될 수 있습니다."
-    },
-    {
-      "title": "비트코인 시장 유동성 회복세, 선물 순매수 9억 달러 돌파",
-      "summary": "- 비트코인 선물 시장에서 순매수 규모가 9억 달러를 넘어서며 시장 내 유동성이 본격적으로 살아나고 있습니다.\n- 대규모 선물 매수세 유입은 투자자들의 강한 시장 참여 의지와 함께 향후 가격 변동성에 대한 기대감을 반영합니다.\n- 시장 유동성 확대는 전반적인 암호화폐 투자 심리 개선과 자금 흐름 활성화를 뒷받침할 긍정적인 신호로 해석됩니다."
-    },
-    {
-      "title": "이더리움 재단, AI 활용한 암호 해독 기술 공개…지갑 보안 체계 변화 예고",
-      "summary": "- 이더리움 재단이 AI를 활용해 암호 해독 속도를 획기적으로 높이는 기술을 개발하며 가상자산 보안의 새로운 국면을 맞이했습니다.\n- 강화된 암호 해독 성능은 기존의 암호화 방식에 의존하던 가상자산 지갑 보안에 잠재적인 위협 요인으로 작용할 수 있습니다.\n- 이번 기술 발전으로 인해 향후 가상자산 업계는 더 강력한 보안 표준 도입과 관련 인프라 재정비가 요구될 전망입니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-30-23"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-31-08"
 }

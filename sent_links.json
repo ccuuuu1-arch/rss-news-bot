@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxMFBSWUUxZEVubjk4bnJ6Z1kzeG5rZWVtWlpPTHpSWFNrbnAxUFRWVmVXa014ZVBRQzlzWURFaFA1anQtZVlGYkFLLUpGZjVs?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9lQk5JT3ZJRUZJNUFMb3JFSVFiWE5LTUxOeFM3MGNBbjBtQ0hSSVNZRkpOWW92X0JZeGM1bFlTZzFsWWpRWl9vU2NiT0ZUTnVuXzR4dndvS1V1WW0wQi1HN18wUEZpZXBWVHI3V0pIZDljZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BS0pIdzFzLVFuUERCanFFNWlGc1BpOERzYWwzWHRSWXpGX3pJT19uSGpSZEhhY09VS1F0THhCQUZMakV6aC1tOUp1b2VRS2Zh?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJRGRJYnNMeGw0bWotVUxjT0FEODlqbUhrdTNGYmxoVWVvYnZCeWpyblQ1QkJNTm5GNG1oNWd3eFRRcGJDcXN6TDQ1OFJHeS15VVVJRU40UUZrLU9LVUl1YTlzdnlYa29lUzhuTGo0UjdzWUE?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PcmtGVFQyQUpLRU9lMDNGbXp5NXpVM05wb3VuNnBGcnFSX1Vqei1aSE9KVFg5cXY4LWlOWmlJbnlkYUtoc1YteFhzWjhqWUFrb2VVRDl6U2hMRUxwNWdwT05RaFVlVUJP?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oc1pEQndRU0wyQkkzYzgwal9fZmp5OUx1M1dubEg1d2NETG5IZ2hyY3BWTFF3T3o1VE9RcjB6U25yUWZTV3FIbHVRSXp5bWh5YXQzcGxR?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fTm1Bd0J5SDJid2tqemY4QVlhbElqbHg1QTJmSkFpV0lJT1lfQUlHbnBIU2dOODgyNmxnQlpmTXNQR0dVeFZJUE1ZMGF5Qi1z?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZQjdnNWJ2ZnpLTlB6YVMzNG9ubWtqbE9SaDZYRlF2WHlBUG1RbkNZaFFaVERQTmpwUGlkc0w1MnRVLV9CRFlfMUh2QnRMS0hzdE5LdVZ2TGdTc2PSAWBBVV95cUxOeGlWYjhSRFV1N0Jib1NDY2hHcXhhY2kzb19QM1VDR2JNU190d3QxUmh6X0cxelhOdnhjcm93ZTh6Z0E1djlWSFZYYjgwZ3FMMG90Vi1nTmQySUNjamQ5X0E?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Bb2YwRnRNREU1V0ZKTGh2MlRhSzM1MmU3UmVPX3JHQ0djVzAya3F0UU9JSzh4bV82c2JRcndKY3M1c1VYY2JYdGxMOVJlTDdWTjg0bTRwUjhMd9IBX0FVX3lxTFBCLUxyYTZTSnNxd25WSnh6VHhNd1d0NHNFaDZnb0w1REhYLUFBeFNfVTB6dUZENURhejNsYzFBNExuRmFXU3dOVzdhMk1Wd0pxVmozY2lZbEl0M3RWeDA0?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lYi0wWk9DeC11TkhGTHlPVkFiNTl5Z1hDSnljcG95dkdLVDNzTkNvbFNob2RPQ2xFOEdQNk9QWVFxN3lGXzBJR2hqN0tGXzNXM2xqVWdUVDRhR29FeXFUa0F0bGM?oc=5"
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lYi0wWk9DeC11TkhGTHlPVkFiNTl5Z1hDSnljcG95dkdLVDNzTkNvbFNob2RPQ2xFOEdQNk9QWVFxN3lGXzBJR2hqN0tGXzNXM2xqVWdUVDRhR29FeXFUa0F0bGM?oc=5",
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOY3RBdnlVQTU5THZxVmN5eks4MmJLaDgzRFVMcE1QNnVKQjNWdkZhaTc3eW5yRFJmUVhuTU5rT0NtU2RwQkRSRUxCWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mME1KMHF0N25XYVBzX0k5elRlNGFaak0tSi1ybzJnanVsLVhLbm9sNW9VUzBWemU4b0xXQ3N6RWFUamNnSHVndkJBc0hqZEtQZ0pyUGFXRzgzS0ZiTW0zWkFOeHZWekl6T3F0Yw?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS1VMS21fSGFoaUQ4OGdxOVh3OW5WX1JkZ3V2djZ0cjVoOUJyRmVQMGNRbVcxdWRPQ2Rpd29aYjFNVllLWEVYUDRnT0otLU9DbUdETmM3bXBSZXM3OFR5UnpBcDVFTUY0czh5TmJYZHhNUjRyZ0dYT2JLRmlMRExkTjNUWQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1249,6 +1249,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "2026년 가상자산 결산: 급락한 가격과 시장 재편 속 신뢰 위기",
+      "summary": "- 2026년 가상자산 시장은 가격이 반토막 나는 극심한 침체를 겪으며 자산 가치 하락과 투자자 신뢰 위기가 동시에 발생했다.\n- 혹독한 크립토 윈터가 지속됨에 따라 경쟁력을 상실한 업체들이 도태되고 시장 구조가 근본적으로 재편되는 과정에 있다.\n- 투자자들은 현재 시장의 불확실성을 주시하며, 단순 투기를 넘어 산업의 본질적인 기술적 가치와 제도권 편입 여부를 냉정하게 평가해야 하는 시점에 직면했다."
+    },
+    {
+      "title": "네이버와 두나무의 일본 내 가상자산 합작 사업 무산",
+      "summary": "- 네이버의 일본 자회사 라인과 두나무가 약 1년간 추진해 온 일본 가상자산 사업 협력이 최종적으로 무산되었습니다.\n- 이번 결정으로 두나무의 글로벌 시장 진출 전략에 차질이 생겼으며, 일본 시장 내 관련 사업 확장에 제동이 걸렸습니다.\n- 일본 현지에서는 암호화폐 결제 서비스가 확산하는 등 시장이 활성화되고 있어 이번 무산은 국내 기업의 기회 상실이라는 평가가 나옵니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-30-14"
 }

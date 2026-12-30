@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Zek9lLVBVOXFkUmpOMHVWamx0X2ctWlM2WW43MnVVYno4NzhnOWFuZGdIZ2ZrWmF6a0FERGV0RWJmLU9LTHFMY1FlOVlGV0NF?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NTmZGT0llc1ZQaUxYcFl1a3FvRkJRaHh1V3R0dDc1c1RSYzY2MzRzUURBLVZfUDRwbkxuVU8wOG43cDM3Ui1kRWF1NXhMTVp5anZXaTdlS21ZZTI1QVQxeVljREJ0b01QUFA5eWdUeHBwdWwxRVBfeS1QMjc1ZjA?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tSmxFX2taM1RQSktYRVFuZ3BBU3U3NGU2WXJaUlRsU2gzU0FMQ19PdUZ6blptNVlOSTZpZzFmWG1lNlBNNm1mVHowaURETWNT?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CYUVJQkNwYzZZaWJUZVBBUGlaWXdoN2x5RUh5T2NRUklWRG5qY2d4UzM2YVIwVzBWT2xrblhnOXNkS0ZyZVQzLWdmcW5IVnVv?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBfZ1R0MnBPbVVEbklDdlpPLWh4aTF0dm5PQlFqaEJ2a19ZRWI0YTdEUVk3TV92OW1FMHc0WEFjZ1BFMWhXS21zRFBVdGIzX05yWC1SX0hWU2xXcHVxRnM2Mzg0ZkN6Y1ByN1RWWm9USGJHZw?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Cb3BxVUpxcENuQkZGTVl5dVJZcnlWeWFwb2ttMno0Qnd5Y1VQNUN4Tm43S3pfZUIzZmo5cThJS1E1QkVpLV9tMkVpNF9Zc1Jx?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS1VMS21fSGFoaUQ4OGdxOVh3OW5WX1JkZ3V2djZ0cjVoOUJyRmVQMGNRbVcxdWRPQ2Rpd29aYjFNVllLWEVYUDRnT0otLU9DbUdETmM3bXBSZXM3OFR5UnpBcDVFTUY0czh5TmJYZHhNUjRyZ0dYT2JLRmlMRExkTjNUWQ?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JREpwR2pPN21SU1kwQnZOcmo4XzhMTUk4WXAyazlKRkYxc1c3M1V2VWtOejluMmNVWlZldEp0Z3VTdVo4Z1BqN2hoMUY4M0pKWGoxY0JUZl9rX2pWN1pRbDJIcUtKdWJ1bF8zbXRpaTPSAXRBVV95cUxObkRTb0YwT1VxREVneUJLVm1zVXI3QjNvYWRzR2xXN2gtV0ZFTE9tbTg1ZGk0NXVWZHBtUUt1clNnRzF6elFDOG96VzhFSFhmV3Uxa1N6V3JXTl9GSXdIanF4TC1uUjBCNE9oaGR3OXpzdzVGZg?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NTVE5NUR0TTZPaHhlWmFUa2RLNEVUWW9ULXNjMVZzM2hIOHVORU8xRVlCVUJvUmR6SmxHay1hQko2R3lXYU03Q056ZFgtTHNrQXZ6bkpMZGlQWlHSAWBBVV95cUxOZEVaUDBYYzdMUHhCSEFrODZCUk1HcnFQcWdaSGZ1cGZYMF9jdzlVSXdQMzZOT3oydVNZaTRkV1dEUkpvX0F6VEVCVV84UG83ajRWMUhVRm45bVlmdjBJLTY?oc=5",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kckJvWmlST1VLRGlSMGdXRW1KTUtKTjNzemJpNXQzak9iZjRDNXVPaHR2SGdGUWx5RVhDQ0JOWEFIM3ZjSXZ3c3RVRlBLSklCNWxWTFFvVkJmZmNZcXdB?oc=5"
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kckJvWmlST1VLRGlSMGdXRW1KTUtKTjNzemJpNXQzak9iZjRDNXVPaHR2SGdGUWx5RVhDQ0JOWEFIM3ZjSXZ3c3RVRlBLSklCNWxWTFFvVkJmZmNZcXdB?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBydTdGRmxVTFljYTFkWWU2VTFKc2RONjdBNF9PTUNNWWc1XzFqamE1ZHhMNW0tZkRWQTJvdnNPQndSaGthZTVGWHNlc05JZG9s?oc=5",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UVW4zLXdKMXZ6WmtvVmlSd3VseUI2V3lFZGc0V0hHNGt1THE3R3hrU0NXQ2tKNDZMTzVpWTlsWGNxZXRleHJycGFTT19LVTFwYTNMeg?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kQ19wZUN6WGxsdFRSTXM3elIxLWpnSHM5NFlWRVdzeTliVXJBQWYzUXlSWHUwYm9PZjFpQWlMUldCVlZSZHVJb2U3cTdBQkpPeVpsTHRueGJ3OWZj?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1249,23 +1249,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "2026년 가상자산 결산: 급락한 가격과 시장 재편 속 신뢰 위기",
-      "summary": "- 2026년 가상자산 시장은 가격이 반토막 나는 극심한 침체를 겪으며 자산 가치 하락과 투자자 신뢰 위기가 동시에 발생했다.\n- 혹독한 크립토 윈터가 지속됨에 따라 경쟁력을 상실한 업체들이 도태되고 시장 구조가 근본적으로 재편되는 과정에 있다.\n- 투자자들은 현재 시장의 불확실성을 주시하며, 단순 투기를 넘어 산업의 본질적인 기술적 가치와 제도권 편입 여부를 냉정하게 평가해야 하는 시점에 직면했다."
-    },
-    {
-      "title": "네이버와 두나무의 일본 내 가상자산 합작 사업 무산",
-      "summary": "- 네이버의 일본 자회사 라인과 두나무가 약 1년간 추진해 온 일본 가상자산 사업 협력이 최종적으로 무산되었습니다.\n- 이번 결정으로 두나무의 글로벌 시장 진출 전략에 차질이 생겼으며, 일본 시장 내 관련 사업 확장에 제동이 걸렸습니다.\n- 일본 현지에서는 암호화폐 결제 서비스가 확산하는 등 시장이 활성화되고 있어 이번 무산은 국내 기업의 기회 상실이라는 평가가 나옵니다."
-    },
-    {
-      "title": "아파트 곳곳에 마약 숨기고 비트코인 챙긴 '드로퍼' 2심도 실형",
-      "summary": "- 마약을 특정 장소에 몰래 두고 비트코인으로 대가를 받는 일명 드로퍼 방식의 범죄가 법원으로부터 엄중한 처벌을 받았습니다.\n- 이번 판결은 비대면 마약 거래가 비트코인 등 가상자산을 통해 은밀히 이루어지는 구조를 차단하겠다는 사법부의 의지를 보여줍니다.\n- 투자자 관점에서는 가상자산을 이용한 불법 거래 리스크가 지속적으로 법적 제재를 받고 있음을 확인하고, 관련 산업의 규제 강화 가능성을 주시해야 합니다."
-    },
-    {
-      "title": "전쟁과 금리 인상이 금과 비트코인 시장에 미친 9가지 주요 영향",
-      "summary": "- 지정학적 위기 상황에서도 금 가격이 하락하는 등 과거의 안전자산 인식과는 다른 시장 흐름이 나타나고 있습니다.\n- 고금리 기조가 유지되거나 금리가 인상되는 국면에서도 비트코인 가격이 상승하는 이례적인 상관관계가 확인되었습니다.\n- 거시경제 환경 변화가 금과 가상자산의 전통적인 가격 결정 요인을 흔들고 있어 투자 전략의 재검토가 필요한 시점입니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-30-14"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-30-17"
 }

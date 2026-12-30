@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TZndnQUhWaXc4cHZlc0ROdjREamNWNnNOMllid2ZMU2p5bmozQ0VsSVhqMmVjODQzWTVmTXBIT084TUg4NDV0N3c3d1dmTFdfMGfSAVNBVV95cUxOWG9iSkFmNjhtcHFzZzg5Zzl5X1VHMVcyTjExQ1RQV1o0alNfMlRUWEdNTzI2UFU1ZFdoQWRkUElteFF4MktUN1R6SHBzTWFhUEZSaw?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxRHBDaGRLc2l5bWhOOEEtODNQNGtlbmd2OF9xcFhsWFhDR1JnWXF1Szg2RjJlbS1PT2lCbHV0ZU1NYkpNYldQVTdoUzZUWTM3ZkVIREtrMWlVZw?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtakNmNWgzOGxWRXZETUE2UW04YWstX3M1OTNDODktRHZVTGl0eEZBX3BUNnc0T1VXanVYMmpQZVB0cUhtY2t3NkI2STAwZ3dTanJYeFZ6U3UzSF9XczhxQmhlTG5UOFl0VDlZR2tWRXnSAXRBVV95cUxPWDBXYVFqODJaQTNibmQ2Z0NiR19SeERqX3pLN0VKRERoUHVFWDJpTjRiUDhwSkRiYVNBUzVwbXZDaE40R0FrUVB6N2hDeWkzUWotM0pUR25oaEU5VU5LWk53d0ViTHFnYndLbXFaOGJBUzNyOQ?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV01vWWpLN0pCY2pVUkM0bXVlLXFjUlNBYVR1YmxNSnNSY0ZCc1doV096SncxazRfdkJTSXZzR2Q3bm5UNVlGWks4T3RqZFZsZFZXZzdmZE9UMDFtYVFHaGxLT3dJbFF0dzVDbUJGend6M2hzUXhfOENBZTE4U0lXXw?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZW1ZRFN6dlhUdFYxbzhMeU1BbGNXdUFOYUFfZGg2NTc3LS1VU0x3Z2dNWl9kT2dWYlhsT2w5UlRLOVNZTmJ3RmZaUnlOSzBEbEpVa3hGNDloOFJNWlQ0WlpOSFoxQUptUzlXYXJPZTBtNTBjT0NPclYtSllyREkxd9IBlAFBVV95cUxObTJGYjRpV2dFNDNqeG1lZmx6OXV5UjhDQ00wdko1ZG1hVEVwd19NSF9KVUpBdjc2OVYtUWRQbDdTOWJsYXdIUHVZMWEyd3Azd0djZE03empQLW9ock9rUDZtV1JveVBCdHliN3BLRWVKTTctbzJETUZTQVFrVFRNNVdvMzV6dE1Id0ZRVEJPdlhuMmhQ?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE51Q1UtcTg3OW5GakhEMWFNUWttRU1zTjFpbFFZbmF4XzM3Y0VNUDRCREg3T1lwczRTc0xENXdocXg4R3dmcXQtc0p3ZTlMMk1LMWlEaDRYSmZGYm9ULWtvWWQtdDNDM2lfR1pyaGNR0gFzQVVfeXFMUF84U0FBQno5aE5OWHZvaGljb291ODRGclFDbTBvRUlNYkZ5YklIR1dnRm1QUjdBZTVKZ0RnREhpbWVNejdOZFNrWHFjQ1JYdTJxei1mcXl4NmtHYjN3bTVMZTZkbHNNWDJHeURUeU4wVXh3WQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rTzk5d0VFN09QVDM3YmVRTVFvZm44R3NOQlVIc3BueDRRbk1BQnZwUlBTdk4zZGY5Qy0wOHJ4cWhzQ1Vtc09xZHVyNlNya0NqYmgteFZyX2I2U1Q3V2h1dtIBeEFVX3lxTFBaTkRnWWswN3FveXJpX1lXeHdFYWtvaTRLRWdhRGcta0RUaGZNY3lXSHV4M1FSWi1tOHloVjhzLTRrb2lKc1YwejlzN0t3RG9RVGJNaXBpRUMwU3dnQU1abFdwSk5oTmI0OENZREVpQWZQbUczZHJHNw?oc=5",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tc211Um5MOWNBRUw3enJhWnMta09NenFWYWs0eS0wMkFEcmNlX091dHhJWG56WWM0SnBaNFp1V2pyOXlkd1M4NW9aMHBaa0d3NmJ4Sg?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoNERZS2tFZVVBT0ljLXZPam5HS1lCZ001aEdkRG1LaWYtOXFYYm9jdEVOVTJFZWlyNExIZFdRelgyenpLWG5ldkxJZ2hDMFha?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVRXVTdJR3lKNlNNejlsc3Y2SEtxUEtJSF9qSjhIR2RhajJPaU9vUkNtdUdoZnpYZkNHTXN1M2s5b24zc3paME5rMkkxX2hURXNjaDh1UXdLZw?oc=5"
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVRXVTdJR3lKNlNNejlsc3Y2SEtxUEtJSF9qSjhIR2RhajJPaU9vUkNtdUdoZnpYZkNHTXN1M2s5b24zc3paME5rMkkxX2hURXNjaDh1UXdLZw?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iT3BMa3ZSaHcxVFk5VTdtclkxUTg1VmlMMXR6WEg4YzFiMXBRQ0xlVzdPU1hqNk12TDlkSXloZlVkZmoycUVIX0MxYUJNRHYxOHlvQWdqMFhGR1B3dC02OUl2QU5uTGNNV2Fv?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZWdqMkxBLV9iUmhKbGNTOEkxb0lQWGxvRHR0MWNwYmRXYWxla3dTS1N1bElYZGZxX0VuSk02cW44WThWSklMYUJTS2lCWmxBaWk5dkRlaXp4aUJCaTV0dXNjQ1JoOENxQi13eW5IN0x6MEJNN3A0Tlc2Z3l0SXdGc1hjSEI2Z05SQi1BOFhIU1ctTHRPWGhWblc2cHdGQ2VuaHBVYV9hMGpmSFRWMmRDcE0wd0l5T2Z1QW9scWlsbmxCVVBOZ256aDU2WmpyUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVzk4aDNQY2duaGFmeDlDVFQ1N3FCaHVkZ3Z6b3ZoOTVMMVJsVjVJNDRhYlg5MDdZYVhDdndNTDFVcFljdUxXdGIzRDVqNWphQnhydDhTc1EzcjRQUi0tNDlobWliNDFwNzZqRHZ6N3BOakRMZldFZlNtXzdLcU82R2VnMHR1RXdkem0wdGVkNzFDTmh6TjdYVFk3c2tTZks4N2s2YUZjRWZaY1YtLVhzb3IzRDYzSWZIVm1SU1V6Ym1XUzJxRHk5VDZGUkwycE50Um9aN0JR?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1273,6 +1273,14 @@
     {
       "title": "작년 최하위였던 원유, 올해 투자 수익률 1위 등극",
       "summary": "- 지난해 수익률이 가장 낮았던 원유가 올해 들어 가장 높은 수익률을 기록하며 시장의 주도주로 올라섰습니다.\n- 반면 금과 은, 비트코인은 가격 변동성과 약세 흐름을 보이며 관련 투자자들에게 실망스러운 성과를 안겨주었습니다.\n- 원자재 시장의 급격한 흐름 변화는 글로벌 경기 상황과 수급 여건이 자산별로 다르게 작용하고 있음을 시사합니다."
+    },
+    {
+      "title": "한국 금융당국, 네이버의 업비트 모회사 두나무 인수 불허",
+      "summary": "- 한국 금융당국이 113억 달러 규모의 두나무 지분 인수 건에 대해 사실상 불허 결정을 내리며 네이버의 가상자산 시장 진출이 가로막혔습니다.\n- 이번 결정은 거대 정보기술 기업의 금융시장 지배력 확대에 따른 독과점 우려와 규제 당국의 엄격한 금융 서비스 통제 기조가 반영된 결과로 분석됩니다.\n- 네이버의 전략적 사업 다각화 차질로 인해 두나무와 네이버 간의 시너지를 기대했던 투자자들의 성장 전략 수정이 불가피해졌습니다."
+    },
+    {
+      "title": "세금 신고 기한 임박…가상자산 거래소, 유럽 이용자에 거래·출금 제한 경고",
+      "summary": "- 유럽연합의 가상자산 규제인 미카(MiCA) 시행에 따라 현지 거래소들이 규정 준수를 위해 미승인 가상자산에 대한 거래 및 출금 제한 조치를 강화하고 있습니다.\n- 세금 신고 및 규제 준수 기한이 다가오면서, 이용자들은 자산 동결이나 서비스 이용 제한을 피하기 위해 신속하게 자산을 이전하거나 관련 지침을 확인해야 합니다.\n- 이번 조치는 규제 미준수 자산을 보유한 투자자들에게 유동성 위험을 초래할 수 있어, 유럽 내 가상자산 투자자들의 포트폴리오 관리에 주의가 요구됩니다."
     }
   ],
   "last_briefing_slot": "2026-12-30-23"

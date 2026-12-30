@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lM2RRYWZBRWlQcUZvTmJVNXByZ0xpcElVRFJCaTNvWnJjbTF6RHo0V1dHWFlqM2JKZEw0SHhRV0wtWWZEcmVBbjB0NTlZMzZ5c09CSzRrTjdSZ1VMd3ptcHI2TmxqV19RdWdIampYc9IBc0FVX3lxTE11UmNkUjc1eDM2V0VlclV6eC02SFVaOV9CbFZsaW5HS3hMSk82YU15d1REdEE3bHY0RjhaTjRCdm1LamZkSi1KWnZvdWtrMTQ0OE15bFJPNUItTUpsUjVFNDJRbllHdFUtaDR5LVBqRmJmT2M?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mclRlQXZVV0VkX2stb19CSnZQSjhRWTk2c0Rpc1FUZTVVM1NDYmg2ZEw3bnNRMkc0UUV5NEdNV0JiNGloRnJHWE1sTVdKVndP?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrTEw4R1pFQ0dUOFJxV3R6STE3WDVySmM4N3kxYmpIS0RSazVXUkYwU25jakFkWHg0N1hIbUtRTThXMXd1UGNlY3VRV1ZJNXV4VEZtOW9HRXBwdHQza3lvLUdDNTV3czVvTlJZRUxZVlZESDZnRGfSAWZBVV95cUxNYzg3SWdIMXJCWjljVk55NVIxNDEwbGt5bHppSmxZU3cwZWhmMHo3OUNtUHJsejZfYjR4cGdMWWpOdll1RkQ3ZmtKb0lwSEJ5akhfNlVIX2ZzYVZTbGk0a0FfZW5KZHc?oc=5",
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ObWliV0hvVFMxcktKZThDU1hfWTNLdDBvamRXYUEyajFmWUxhT0Y0YzRHRkh2RkVEYzVpaXZqOVI5OFVzOGZ2NUpGQXlvUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zZEdZVHc1Vi1qY0FzdFZJb2pnV092QlJzM29WR01tcm5mbnljbFBZUU1WU0l1NXJRaUlCYzhObFVfTEEyd19fMExmRG9DSE8yenk1RXkwVDJzeGZaS0pnWTZ4M183eDA?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkdF9ZdldEc0pKV3ZsTTdnaXVUNUx1MXl5MkhLTkVaYWJoazN1VkhkTmZVbVVpUE4zeWRQZUJZQUgyWExjaXA3MGxvSEkwR2lUSEFRaFg5Vk5iX2lKZFHSAWNBVV95cUxQbzhRMUdhdENqVHpXOUw3SkE4a3pKaFpsb2pkWWpjMmNROENsa0NHdkNfaHRZYlVVY2QyTnAwWF9ZOFVLenp6SnA5eHJ6NjIwU3lQLVd4QlF2YVpXaWtSU2tSR1U?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93NllRUTBQRHRvdDd0Nm9ocjFEUmJ1YWFDT3ROYWtlVUZESy1IdVZEYm95ek5jQ0hoOTRaOUtaU0JtNzMtd2NwYVZVWlFHcmFU?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wYUlmc1ZqMHgwMW5hRTVTdGU1QXhkZGg2NGN4TDFsTGdZV3lxWnFBN2MxTGJnekJvU0dmcV9zenZOajhZOVJzcUVOSDZvM3d6?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSVl1XzlpNmtCV1IwS0xPdjJ3NXRRZzAtRHBMUEtoa2JTamkwVVhSQ3ZBNnptUGlwcFhFakN1ZzFfemQzZ2xxTDd6X05LMWNVZGVNLUdzYXd1Yk85UVVYTURIZkxqczktMFUzaVJadTRVYUM4NDdzcWxtVlcwZVo4cHVpQk9qQ3gzdmlDTWFZSzhhUk8zMmxSS1V6enhRYTNm?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QaWVRTjY5Z28xbUxGUWNKOE02SWlRR2p3ZXd4RUh6UGF6LVVWV3F0V2djekJQVEVNQUVvWlo4Vk41aHY4XzJmWU93cDBqbzZG?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QaWVRTjY5Z28xbUxGUWNKOE02SWlRR2p3ZXd4RUh6UGF6LVVWV3F0V2djekJQVEVNQUVvWlo4Vk41aHY4XzJmWU93cDBqbzZG?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE56djVVdFo5aENRU1J6WndLYzBZSmFNRmxILUo4RE0tTnc1UlgwQzA5LWN2eVVKaWFxemVYRmhmQjFRVGR6OVpEalRkYXFZNkpsT2EtMXBTVUVtUDZ5dmtjdHZYVTc5a041Mnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HSy1UTU5PaW1EeERaXzcwWWpIUFV2Q3JqSnlrZ0lMUF9BNllfbjloRWpiWkJZeGNMdmVJMGxySlJfU3NKbVE1TThrSXJpUllaVlJpNF93enFKajDSAWBBVV95cUxNR3Z2NGM1WGI5a01WX2wzVWRzYmtFeVhMV3ZoLWc1UkdNNXpiRFNjc1FYakIxdTlJODhveF9sTWExZ3BVdEcwd2JWMkJoVlh0OHFjcm1HcllFbnFvQzhmUEM?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OZzRVWFNkSWhTaHV2YjhuRDU0NDB3UGpjZDBMYURERWx2MjcwOGxnRThMMlc1TXhVclRwdS1neTNzSkdNZDJyaXVBd0xpTEVO?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1305,6 +1305,14 @@
     {
       "title": "비트코인 4만9000달러 돌파 및 김치프리미엄 0.75% 기록",
       "summary": "- 비트코인 가격이 4만9000달러 선을 넘어서며 상승세를 보이고 있습니다.\n- 국내 암호화폐 시장의 해외 대비 가격 격차인 김치프리미엄은 0.75% 수준을 나타내고 있습니다.\n- 시장 전반의 활력과 함께 자산 가격 상승에 따른 투자 심리 개선이 관찰되고 있습니다."
+    },
+    {
+      "title": "코인베이스에서 유출된 USDC, 1시간 만에 96% 전환",
+      "summary": "- 코인베이스 지갑에서 대규모로 유출된 USDC 자금이 약 1시간이라는 짧은 시간 안에 96%가 다른 자산이나 형태로 전환되는 정황이 포착되었습니다.\n- 이러한 급격한 자금 이동은 시장 변동성을 높이는 요인이 될 수 있으며, 특정 세력의 대규모 자금 운용 가능성을 시사합니다.\n- 투자자들은 대규모 자금의 이동 경로와 자산 전환이 시장 유동성 및 가격 흐름에 미칠 영향을 면밀히 주시해야 합니다."
+    },
+    {
+      "title": "원금 보호형 비트코인 ETF의 반등 문턱…초기 투자자 수익 내려면 72.5% 상승 필요",
+      "summary": "- 해당 ETF는 원금 보호를 위한 하방 방어 전략을 취하고 있어, 비트코인 가격 상승에 따른 수익률이 제한적인 구조를 가지고 있습니다.\n- 현재의 상품 구조상 초기 투자자가 손익분기점을 넘어 실제 수익을 기록하기 위해서는 비트코인 가격이 향후 72.5%가량 급등해야 합니다.\n- 자산의 안전성을 중시하는 투자자에게는 적합할 수 있으나, 높은 수익을 기대하는 공격적인 투자자에게는 비효율적인 투자 수단이 될 수 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-30-23"

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CYUVJQkNwYzZZaWJUZVBBUGlaWXdoN2x5RUh5T2NRUklWRG5qY2d4UzM2YVIwVzBWT2xrblhnOXNkS0ZyZVQzLWdmcW5IVnVv?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBfZ1R0MnBPbVVEbklDdlpPLWh4aTF0dm5PQlFqaEJ2a19ZRWI0YTdEUVk3TV92OW1FMHc0WEFjZ1BFMWhXS21zRFBVdGIzX05yWC1SX0hWU2xXcHVxRnM2Mzg0ZkN6Y1ByN1RWWm9USGJHZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Cb3BxVUpxcENuQkZGTVl5dVJZcnlWeWFwb2ttMno0Qnd5Y1VQNUN4Tm43S3pfZUIzZmo5cThJS1E1QkVpLV9tMkVpNF9Zc1Jx?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tbXVLRGd6czl2TDVNRnM4bml6VXJQaHczaUF0WlVKekxhR1hoOVNnYUpEbExyc0I0cm9Oc0RVcjY2MmlXTEo2UkxXVkREaWdj?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LUldONVdPdXliZ1dLTGpjVFdVclpjNlM2V2l4aEM3bnl4YkZqbHZ0cnEzWGNkaEhJOUNpM21KS0g4cWdIcF9MUGtTcGFza2xYVlBOdHA0NTkzYVNIMDkwMGgxUW9McGdz?oc=5",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRk1raXRhejN2bmVWZnk1RnJMaklYbEpwV29MSDJWYmk5TEVYWU9OTVpNSVFqem95ZnFSR2RyWjYxX1FIUUV6TEpOZTNYMnJueEhqbDlSa2NBTkFJbkJfT3UzbU9EVHV5ZFNidGRwX0ltVG9PbXc2cXJVMEJPY0ZVN0JjT3ZXOFh0c1lZMURQai1iZllsN0lsb3dDYXg2elJqMTVsVkRBdkJxbjVlNEN6eHZrMGxxcEVLXzdMcw?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kckJvWmlST1VLRGlSMGdXRW1KTUtKTjNzemJpNXQzak9iZjRDNXVPaHR2SGdGUWx5RVhDQ0JOWEFIM3ZjSXZ3c3RVRlBLSklCNWxWTFFvVkJmZmNZcXdB?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBydTdGRmxVTFljYTFkWWU2VTFKc2RONjdBNF9PTUNNWWc1XzFqamE1ZHhMNW0tZkRWQTJvdnNPQndSaGthZTVGWHNlc05JZG9s?oc=5",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UVW4zLXdKMXZ6WmtvVmlSd3VseUI2V3lFZGc0V0hHNGt1THE3R3hrU0NXQ2tKNDZMTzVpWTlsWGNxZXRleHJycGFTT19LVTFwYTNMeg?oc=5",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kQ19wZUN6WGxsdFRSTXM3elIxLWpnSHM5NFlWRVdzeTliVXJBQWYzUXlSWHUwYm9PZjFpQWlMUldCVlZSZHVJb2U3cTdBQkpPeVpsTHRueGJ3OWZj?oc=5"
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kQ19wZUN6WGxsdFRSTXM3elIxLWpnSHM5NFlWRVdzeTliVXJBQWYzUXlSWHUwYm9PZjFpQWlMUldCVlZSZHVJb2U3cTdBQkpPeVpsTHRueGJ3OWZj?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYzlyX0pBWU1WeU9hYlpNeGdOelZuSzFWSjczVFdaMEVZVHhVemVSc2ZZbWtRRk9ucmJmX0lQNTlOdHNXOFBqbEhzMmJZeXZjTU1JcHJPRThmNHFMVmx0RHRPWWJvX040a3dLOGdXQVJERlVlbFFTMm9rdGRYNHhmNQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUE1RVJuQjlDUXBNeWdtUzlYNGM1YkppdTdOaTNEUEFpNlE5ZDB3SXA4T294T2ItTkh0dDh0WGFfcHQzYlV4UU5pd2VRX3k3SmNoSjRoQjZ2b0hDTnB2bmpxSGpnNjBENDNvRlNvaDdMT3RnT1o0VXpRblR4Tm1sdGJCVEJNSXFuS3doMVlwVG45VXprVjRJUHRkbVVCWTV0V1RpVVI0NzhBZFpXX28zaFBCcnpfdU0ta2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2MkJ1a2FtckE4aGQyTENuSDRsQlVpbWlVbDZ6ZlZtNGpmVU1QSVFNUnRKTUlHYWI0MXN2ckhRRVFxOG1UZ3dqV2FsYTNMYlBpTldxVF9n?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1249,6 +1249,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인 및 XRP 약세 지속과 향후 시장 전망",
+      "summary": "- 비트코인과 XRP를 포함한 주요 암호화폐가 최근 하락세를 보이며 투자 심리가 위축되고 있습니다.\n- 시장 분석가들은 현재의 가격 조정이 기술적인 매도 압력과 거시 경제적 불확실성에 기인한 것으로 보고 있습니다.\n- 향후 자산 가격의 반등 여부는 주요 지지선 유지와 함께 시장 전반의 거래량 회복에 달려 있을 것으로 예상됩니다."
+    },
+    {
+      "title": "인기협 \"네이버·두나무 합병 불허, 디지털자산 시장의 새로운 성장 동력 상실\"",
+      "summary": "- 공정거래위원회의 네이버와 두나무 계열사 간 합병 불허 결정이 디지털 자산 시장의 혁신을 가로막는 장애물이 되었다는 평가가 나오고 있습니다.\n- 이번 조치는 빅테크 기업 간의 시너지를 통한 서비스 고도화와 글로벌 시장 경쟁력 확보 기회를 차단했다는 투자자들의 우려를 낳고 있습니다.\n- 관련 업계에서는 규제 리스크가 여전한 상황에서 국내 플랫폼 기업들의 블록체인 및 가상자산 서비스 확장 전략에 제동이 걸릴 것으로 보고 있습니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-30-17"
 }

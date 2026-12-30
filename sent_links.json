@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5WVo1ZFJSR3hweDB0aWxYeVo5amNySWhFejgybW5EMnlYLW1BeDA5RFdPejFXa0NpNklEN2o4RHVNNW5wVmJrZVVYLVE1U2JXdjR4VG9sX213aVIzdThDRVU0TWc4LTA?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE80Ums0WVo5NjRyXzAyckhHZjE3Z0MxOW81MElDbTJQRnhCUHY2cmlmUGRCdTFHZnZGY1F3MlFBaXdralNxV3lKU0NyalFQdEtOVzBJRmlJV3U3dHh4NTFjRlRXZloxbzdsMnJaQ0hB0gFyQVVfeXFMTnJ5ajZ4dVlYU1ZsOUozTUozTjdKaDFieENGYndlYVo5YndjeFE2aFdFaTVtcUdhLTBTX3pGVy1pTlpIaUFTOUw1cW85ekdad09nOEZOVXZEaktIcmdkbXp0bEFaUy1OVEZ2X0R1M2hNbElB?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwUTk4cUM5RGhmUkFYUU5pTmlWZHpNd092Szg5TEhnQzdZTjJoYTR2TDl4bk1uUW1xR3ZZcmg2Y2FoZEtpZ0tWakZFTDRvNE9PZVM3dUFqc0RTdw?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OdS0tTkRDT2JGcGwwUklzeDRpa25TSUFQV0tjTE5XTTgxVE5TUDNuZUk3U0NBX3B2aC1tOEExMjZfRlpETTdWQUJYTzl0ck9fZnc?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JUWI5dWo2bVhIYVJHSmZzSktBZ3EyZDl3WHFTTTh1dFc5dFR4RHMyeXZDbTdSZnNDUGF5alFza3UyTTMxOVZJMk4zeVlmMzh3Z05EZTREV2zSAV5BVV95cUxPQk5tSi1oV2ZQalhwbmJaeDg3QktNRzA5eFhiMXN4VnprR2lOd19DbTI3VlNZYTFLLWlLbGhRMDB2UkFybWZFMDNMUU0yaWZvRUdYanl3aVQwWXhIeXdB?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzdWY0WnlEUElwSkR5NHZNRXU2Q3h4eF85Y2RvT2ZTT0ZONkI5VkdRTklxdnNCTkdCX05YcWYtc1R0QThlaG9lcWdVQmVTODhGVi1EcUlaQWlpNHfSAWBBVV95cUxPSWFrU2VzNVQ5ZWdFZGgxMm54Qmpod3FiZHhYWGpjN2VUWHEyR2RJZ3lKQWF3XzZya092czd4RWhoTXktNzFJSkVmMVNxSWhjbFhwQ201VFlPemEtTEtLMmU?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FbENRMUJjOERmSXRna1ltSG4wbzd6YTFOLUJQTmhsem5IdTZGLVJjQkQtcmRtR0Exd2tnOExCQlRYbW5LVWQtLVZ3NU55NXFZVHBtWWlWaDRjTnpGOW8xelNoLVpXQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wTlV1cS0yUTJ1M2oydmYxRXdGOEhKQVJIM01QVVBLTnJReW9hSzdONVJ5VEcwOEp2QjlTbUlNcUdRd1B6cWdNMU9PaXhmUkxnWnc?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53UkZCRWVkMjVOYnA2cXVDWjhWMS1WS052ZkRWazlrZXB6SndyYjJxUFIwQzAwbzd0UEdyUWNpSnp1VllYUWR5czNxSnY5Ukc3dEpLVHdDNXBTZHpLbFB0Y2xXYXQtaWc?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83Vy1LM1ZSLXdfSjk2eGpudG42SU4tdGgxQ0RBbFZOSFVzZ2FVSEJZMGU0eTNOak1reUdoYmt2dnNXZXZWeDQ3N0J3T0hBLXhQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83Vy1LM1ZSLXdfSjk2eGpudG42SU4tdGgxQ0RBbFZOSFVzZ2FVSEJZMGU0eTNOak1reUdoYmt2dnNXZXZWeDQ3N0J3T0hBLXhQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXRzdqMUdpMHVFMENEaUsxNEVxbmx4QW5KalFrNW5oVUpOTi1adV83MjlXUGFLV0xlNmFHRFlDNzdCc2FmVE1nRXNWRE02RFRDalNvN1NfR3oxclZ3cEJEbmoxb1F2ZEE?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpeWhnVjBabGpoTnE4c2lMWUpxbWZPMXU2OV91UHBjbk52RVBSMEt0VVRvWnRNZVJSUTNidFZQYWU4MnNRdnM0b3pscHp3R1RwUGdjcFJaaGl2ZkxWaGgxYkFfR0hpcDg?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rTzk5d0VFN09QVDM3YmVRTVFvZm44R3NOQlVIc3BueDRRbk1BQnZwUlBTdk4zZGY5Qy0wOHJ4cWhzQ1Vtc09xZHVyNlNya0NqYmgteFZyX2I2U1Q3V2h1dtIBeEFVX3lxTFBaTkRnWWswN3FveXJpX1lXeHdFYWtvaTRLRWdhRGcta0RUaGZNY3lXSHV4M1FSWi1tOHloVjhzLTRrb2lKc1YwejlzN0t3RG9RVGJNaXBpRUMwU3dnQU1abFdwSk5oTmI0OENZREVpQWZQbUczZHJHNw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1257,6 +1257,14 @@
     {
       "title": "미국 암호화폐 관련주 일제히 상승세 기록",
       "summary": "- 비트코인 시장의 긍정적인 흐름에 힘입어 미국 증시 내 암호화폐 관련 종목들이 동반 상승하고 있습니다.\n- 특히 비트마인이 4퍼센트 이상의 높은 상승률을 보이며 시장의 투자 심리를 견인하는 모습입니다.\n- 가상자산 관련 기업들의 주가 강세는 전반적인 암호화폐 시장에 대한 투자자들의 기대감이 회복되고 있음을 시사합니다."
+    },
+    {
+      "title": "미네소타주, 가상자산 ATM 31일까지 전면 철거 및 고객 자산 반환 명령",
+      "summary": "- 미네소타주 당국은 주 내 모든 가상자산 자동입출금기(ATM)를 31일까지 강제 철거하도록 조치했다.\n- 운영 업체는 기한 내에 기기에 보관된 고객의 현금과 가상자산을 모두 반환해야 한다.\n- 이번 규제 조치는 가상자산 관련 소비자 보호 강화와 불법 금융 거래 차단을 위한 강력한 행정적 대응으로 풀이된다."
+    },
+    {
+      "title": "위기 상황에서 나스닥 기술주와 동조화되는 비트코인의 투자 성격",
+      "summary": "- 비트코인이 시장 변동성이 커질 때 나스닥 기술주와 유사하게 위험 자산으로 분류되어 투자자들의 매도 1순위가 되는 경향이 뚜렷해지고 있습니다.\n- 거시 경제의 불확실성이 증대될 때 비트코인은 더 이상 안전 자산이나 독자적인 가치 저장 수단이 아닌 기술 성장주와 같은 흐름을 보이며 투자자들의 심리에 민감하게 반응하고 있습니다.\n- 기관 투자자의 유입이 늘어나면서 암호화폐 시장이 기존 주식 시장과 밀접하게 연동되고 있어 향후 금리 변화나 경기 침체 이슈가 비트코인 가격에 직접적인 하락 압력으로 작용할 가능성이 큽니다."
     }
   ],
   "last_briefing_slot": "2026-12-30-23"

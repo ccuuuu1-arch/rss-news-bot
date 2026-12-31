@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTYWJaM0FpbUFMSVRCYjIzZDdaMUI5VkxvSFI3ZUNrcnNOa3h3RVpaUlBwY0JjdGVRSWloa1NPZ2U1UURnb3Mzb0R5OEtBR1hv?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qTFE4ZHJ3SWY1QVpfaW5kUGxqR3BCdTQ4aHVvSy1NSmZpVml6N0NHUnlhOGZoOG9MMVNxQV9JR0pVc3k5M0xua3BVUDRBTnpI?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWkhoODFFQkRuSjVvT3BSVkh4Q0pHeGpxQWlzc1hRMi1KbDRwTU9QQXZCeFdTV3VoOGtCV2EwRlN6NmRBSE0tN3E3S0V0RmM0dDcydjE3X0c2a0ZKMFpQTDRncUk1Qy1maTJjblFyQzZaUkJOZmlzTnJScG4xU293a9IBlAFBVV95cUxONThkWGNoMkZtOGh0eVlYcDBGVVRDTzA5cTRleDh6aXNGc1RhTVFkbXViczBZcVd0bF9nZUdSTVhhT1NDLUIwNDlvZ1hCci1jbURBdXpSOHhPZzA0ay1PZ1hHeUdLRDJNa0kzNlYxWDNMekFlM3dFbDJkVU9aX3hmTWlWU0hHVHlQS2wwM05HQVYxSFVn?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Cb09vU05RRUlYZTlScHpWLWt1Q2dQU2Q4MzRaY2I2SGJfMGc0cmpibXU2bWFZYldIcHVNeURJMGRYbEVMZUxzTXphTFJDejA1?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vNXc5UDhoVjNUM1R4Qm1PbTNkbklKOUl1emVOZlhpaDhIS2RNOTUtY3l0NW5rckJJODJXNU8tbG5GTlhhRzhfLVJiWEhNUXJ0?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkRG05WTFPLWxqWjYtT3BoR2Mzb1ZMZkJpcERZTEt5c3JEQkVzdlRhVXJqRElrbWx2dlhuOFpXa01uQ1F4eG1HMVhiMUlDd205?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOEZlNHlCZXVYVWhQek9XbXRpYUY1bm8tMDlmck1TOVozbVBKaFUxUTlBWUkxeU5CZHhpc3paSkNadG9WVjJHdEc0TGFYVmJVZjk5akxzcHluUzlVclF3RVplajdrbW8tZjdpT21yaUJicHFQYVVPWU5VVFY4SWlaNdIBlAFBVV95cUxOMDdqdHhaeXg3R2lyZXdsYkRDSlRJc3hKSUZsX0NSZTd4NjYxWGxicmQ4YzJwSDdIa2Y3RlAybmJ2b2JkY0ZqZzUxYzRNTk1GT19WcnVERGFuYXQzT1NfVHljMlhHYVhpSDFDbm5VUjdFQlVMVmUtcVJxMUFfbjdidzVXWFZCY3loWDZCRnVRRzdVTUxU?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4YzhwZlNZb0FBX0plVlBCTXFWc3NLV0IxQkI0dDcwN2lRSGVWSldVQUJ0bV9zR3VockZLaXB0ZTNBNXJFdmYyLUJMMXRfN05IV2swNERHdmotM1ZJVTBxOExXb3pFYkM5WGJ1VdIBcEFVX3lxTE1VMTN3elFPSmVvYVRVbTdvNVlWU2x4YTlDZF91X1RqNTBKa3RRc1M4NVVXTF9kUndxQkVTZ2docDd4YXo4b1Y3NkFfZmVLNE1YdGJCTkZrQkV2NkQ4aFFLWjJaQ3BySGdsWWhmYUVHSWg?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XSnJURTlIcndsaDg4Vm9zb2JmVEIzekhVTFBIU2FEdG0xcVhkYjBxaExCU1FxQWxaWUxuWTkwcWJBVDVCM2xFSjhoTTlONFB4WDU5UXo2NlhCY3NvbVFQU3BpcFlfYVp1eW1tQg?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50Z3lBcWFMLVU4RnBoUVlwbjJENWV6UVNkZ2hpWThyanUzRUo0dzVxQnJoZ0tMcHIyOS0ySVBlOE54aGtNaTRacXRoQW5RT1N2QUhhWHp5eENLOG44LVdZbm8zUU9fRkk?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50Z3lBcWFMLVU4RnBoUVlwbjJENWV6UVNkZ2hpWThyanUzRUo0dzVxQnJoZ0tMcHIyOS0ySVBlOE54aGtNaTRacXRoQW5RT1N2QUhhWHp5eENLOG44LVdZbm8zUU9fRkk?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFA2U0E5Rm9NVzZuQVE2MDMyVElCdXdrVDE1SklZRXM3Ti1EQ3otNEVlVWZ5WjBYMHZDVG85dE56U2kzNFg5b2tidkRNbFJYT3RFdTllTXUzRTFCc093emh3dEVOU0xST05scGs5NjRuX2hrUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TbUNtNTlyWGVoU3JVXzJTWjVneVJyMmxvYWdaMEdyUllHLW5DT1JYZDRBSjVwcXVBdHR5Ql9DRV9yNEdiMFRZeElzYm0xdF96NnRmN09pbEFiWTDSAWBBVV95cUxPV3ppTWluQXdpNllYU293OXBrN0g2RHdyeDdPeGdQYjhObWtsd0VncjYwSjl0eXdyaGpFMGZuSS12Z0t4a3dIRXI4X2RoU0lMNEFaLXN2WVN2OGVvZ2V2cE0?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlcF9LcXpwLUNiT2t3SWU3SHdtRDY4N2QxM0hIQUs5UUZ6ZzE1V2VPSWtSX01tSmlMN0ZaMEhiZTZoTVcxN2loRDVYNy1Mc0dJdWE3WXljQVhBVHVmV09PaGNYX3VqcmlWTVVnbEFjUy1Zbkg5?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1263,6 +1263,14 @@
     {
       "title": "비트코인 5% 넘게 급등, 양자컴퓨터 대응책 마련에 5만 달러 회복",
       "summary": "- 비트코인이 양자컴퓨터의 위협을 방어할 새로운 기술적 절충안이 제시되면서 시장의 불안감이 해소되어 5% 이상 급등했다.\n- 이번 가격 상승으로 비트코인은 심리적 저항선인 5만 달러를 다시 회복하며 투자자들의 매수 심리가 회복되는 모습을 보였다.\n- 양자컴퓨팅 기술 발전에 따른 보안 리스크 우려가 완화됨에 따라 비트코인의 장기적 자산 가치에 대한 신뢰가 다시 강화되고 있다."
+    },
+    {
+      "title": "비트코인 5%대 급등하며 5만 달러 선 회복, 양자 컴퓨팅 위협 대응책 마련",
+      "summary": "- 비트코인 가격이 5% 이상 급등하며 투자 심리 개선과 함께 5만 달러 고지를 다시 탈환했습니다.\n- 양자 컴퓨팅 기술 발전에 따른 보안 위협에 대응하기 위해 암호화폐 업계가 구체적인 기술적 절충안을 제시했습니다.\n- 기술적 불확실성이 해소되는 과정에서 비트코인의 자산 가치 안정성에 대한 시장의 신뢰가 다시 높아지는 추세입니다."
+    },
+    {
+      "title": "올해 비트코인 시장 흐름과 투자자 관점의 성적표",
+      "summary": "- 비트코인은 올해 변동성이 축소되는 국면을 보이며 과거 대비 하락세의 폭은 줄어들고 기간은 길어지는 안정화 경향을 보이고 있습니다.\n- 시장 내 매도 압력이 점차 완화되면서 급격한 시세 이탈보다는 완만한 조정기가 지속되는 흐름이 나타나고 있습니다.\n- 투자자들은 큰 폭의 하락 가능성이 낮아진 점을 긍정적으로 평가할 수 있으나, 여전히 뚜렷한 상승 동력이 부족한 횡보 국면에 유의해야 합니다."
     }
   ],
   "last_briefing_slot": "2026-12-31-14"

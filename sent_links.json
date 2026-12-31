@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BSmN2U21sNEhQTkxXZThsRGthQlhqYWlKVk1YOGRrRkxUd3lGSHJIMzBqN1Y2b1NxbTJPYmN4czBmd1RhVFROZUpZZGluT05RT3hfQktwWWdSUy1SZHM1d2J5LW14WFZkc1VqODFnRHFWNGM5VC1sNkFoSEw2N00?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfUUtoSEUyT0ExUU5ZS3dPYUJ4S2h3VERYeWpNaGJCc0Q5ZHdFMWJYYzlQQXFwdFpEVmZmVHdXSXFyVTVZVnRoRnR4bk5VU0ZJeGtQY09udWhFTmhtNDJIWU5SR3hUSTA?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zYUdCODJKWTdKZTJLelFvZGdIMk56dzdzazNDWkp1YUFvR2FWaDFXdnVCZDBHRzJRWTVSRnpaZ3c2UTNoVUVUX1pKT1FxV0JqN0Zxb0M0empuSjjSAWBBVV95cUxQaU1nTW9BWFRvLTBVdHpVaWQySlJQeF9wTTB0NWgwNWd0cjFWRVJnX09Ib0VGV3pBSjlSdzg5dW9HaWZwN2xFUENtWU5sMnRJWl9PUzNaQ0gtTWpNbTdvU2M?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBraGlnNUhHTk1FSTlBaldDMjdLT0NqVUVPcUpmVi02ZFN0YldnVG94LW9WQXYtTldVWVlqeGtxaFVuNUtBbzhSN2Q5N2VkbDNHSUpGaElJTkYzYmZJT2pPMQ?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHc0huWWlISFI2aVpXLXZwQ3V0X1FJQTRDS19PZ29pYmtXeF95dVNXOXpCY2hwWVZVTnpUYVQ3VmVlZlB4dGlUYVRZdnA0MGpFZDZ0bEtKdHJPSlkteERvQl9VcnZlZ2diaTVJUEFCUjNXM28?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxaXd6OGxjcWxjVFpTeDNhem1EbENNT1ZGUW5qMDYxOFFFUnpGQzBabm9WcUJiOG52YThNWmJnOGFnTXJXZ0JsWUxPSzNTdm5tQ2toa0psN3g1OHZkTUFBRFNoN21vQQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE44YUZhNjREbHhhWGpGUkJSVlFvVTV4OS1CcThKXzNOeE13cTlTNXpBS0FnM1lqdWVFTjRjblg5QkNNaC02X2lVbGd3cnBMVThOTXZmRGlINFN6OFRyT3VnZEpjandsOHp1dVVLblBVMlhiV1RNRFE?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5raFpMVEhLZHJLWmVZSmJZOGJ0RFRhWGpWOE5aTG0xTnc4OWhpYmdEcFA5dkl5V21CeVF5TEF4NW8tWi0wb1RoSTFGZjhsSmd1SkRjaHZ1Q1cxdDFiM2RCWdIBZkFVX3lxTE10V3FNZXBRMmNKdXpqajE0OE1HRXEwV3hGbkFNTGVfMnhQamg2Mll3UV9iUVNLOVdmNmFTR3BnWUltMS1DTnR4TTgzQWxMN0d1QjJIYWVneXY5dENudDhydUpFWDJBZw?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9rdWNOdVJXNHNrTmZfWVFiNkVwdmdiendXZDZEOWQyN3ItNy1BbTM0bGJBVDAxVHpGY20zRlVMU0JkV0RoSDB3YTBNV2lGQmxKeFFmcng1M0t6bk95NDlSbFBhRFd0di1KM0hCV2t1UnlkUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9hb2MweXVJNC1BOWE2QzVuTmk2THAwMVV1OGFJVzlBWGhpRXozUXZRTXpIVG9lbjI5WUx6emlmZnRrSGlQN01McExiT0xBUWNoeDJCLWVudVlDVUNyeHVpcFJGakUwNnJsSVRNOUhPSkJ5Zw?oc=5"
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9hb2MweXVJNC1BOWE2QzVuTmk2THAwMVV1OGFJVzlBWGhpRXozUXZRTXpIVG9lbjI5WUx6emlmZnRrSGlQN01McExiT0xBUWNoeDJCLWVudVlDVUNyeHVpcFJGakUwNnJsSVRNOUhPSkJ5Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CM3ZVNTUyZC1hY1Q2cTFsQmd4emN0VVhhLVA0RlZrSzF2dVBySnhJUEt6Ymd3cmdqWi1jYk5TcUIwYXBPN1JwX3MwNUNHWk9Sdnhpb2ZsdGFtRDBVR09iV0JxOUhPaWI2?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpdFR4Zm1pWEJTaGF4ZDBCTkFzMFRIakR5R2d5eXh2MmczLUdCMEZwd3c5SUVjTllCZUF0Si0weHVaY20xemJFUW9vcW93ckxv?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02dnBuTGtNNzl6c0wyUDdrMVVrdndHMEUyQ2hIcDlRMWdfS0NPVk1FVWdBQmhEQXhJLVdBUjZWZEdBSjBpWVVjdElkSThwclBh?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1295,6 +1295,14 @@
     {
       "title": "법원, 채무자 가상자산에 대한 재산 조회 추진",
       "summary": "- 법원이 채무자의 은닉 재산을 찾기 위한 재산 조회 대상에 가상자산을 포함하는 방안을 추진합니다.\n- 기존에는 제도적 미비로 가상자산 확인이 어려웠으나, 이번 조치로 채무자의 가상자산 보유 현황을 파악하여 회수할 가능성이 높아졌습니다.\n- 채권자의 권리 구제가 강화되는 한편, 가상자산이 법적 압류 대상으로서의 실질적인 재산 가치를 더욱 명확히 인정받게 되었습니다."
+    },
+    {
+      "title": "미국 비트코인 현물 ETF, 5320만달러 순유입 전환하며 피델리티가 매수 주도",
+      "summary": "- 미국 비트코인 현물 ETF 시장이 5320만달러 규모의 순유입을 기록하며 다시 투자 심리가 회복되는 흐름을 보였습니다.\n- 이번 유입세는 피델리티의 비트코인 펀드인 FBTC가 매수세를 강력하게 주도하며 상승 동력을 제공했습니다.\n- 시장 내 유동성이 유입되면서 비트코인 현물 ETF에 대한 기관 투자자들의 관심과 매수세가 여전히 견고함을 입증했습니다."
+    },
+    {
+      "title": "미국",
+      "summary": "제목: 미국"
     }
   ],
   "last_briefing_slot": "2026-12-31-20"

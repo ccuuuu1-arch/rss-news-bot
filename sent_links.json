@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xRURKNUU3TkxORHBwNHdNMDVBWGQ5aGJ3TkFHM1cyVzYzRFJuV285MzJ4eElscU9kUlVFczYtX2VvSXViS0xEMjNjQ290SWc2?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tQTVXRE1GUlBwTC0xQW1VN184M3c0bzJJR2RCenFDNUF0aUtCSkZ4WjVxemlybmJVMUxKRFlJQmJZUEw2Ymt4MXJqMms1X01U?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BSFpLRUtBQ0lUQ1p1ZEV0bXpEck5WeXI2NU9BSDEtNlFvUTVwdkRfOGltbFVNOHoyLTZETnFVTGdqbFBYQllITlFrQThodE02WEdJOU1NUmYxTDJ5X0FMdzlxbzFlSW5n0gFuQVVfeXFMT3JKOGZVZ2VQMktBcjlEMUhkTTc2MF9kaTV6RE02aUpTWno4VmJfTm9MZUh1S2szNDlQdE5FdXBsSHBJMDdLSVVsRkdjNWVqcEhaVGJfYlkxeEJhSUVXZHhieEV4b2FnTkdMUWlQRWc?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFAtem9qZmYxV3ktNFd4NThsWjdWdUNkeVFEcHp0NkJ5aVdFdUtoTTdZTW94akhZNEsyejJBY19iZUFQaDM5SWpOSkNncWk2Y1cwWUlNVjhmaS1aNzZEN2owbjUyWFdCd2pqc0ZMNnRHVkxzUQ?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iQzN4NTM3SVRGeGd1c3NZLUhWRGtsMGxDenpYTHZmTmU1VVFOMVBlNThQN0t0cDU5cmw2cmMxRGJrUHZaaDZHbUVVQ3VhSXhudExnbmZlRlctZTFTNkg0bkx4VjlXMzZyeVFZcUlVSF8?oc=5",
     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaWNNN05rbHF1YnNDbU5VOVoyY05xYzZJWExMVnpub2Z2X2NIZWdnMDJNZUhpMHNhMElfcFV2NFM3eGlvSUFGMHlGcVNhc3NWX2l4cHMtb3FzNGVsd24tNjJHelVQbkx4WWhWWHZUb0t5MmhMTzdDTGdOYzhnN3FlTkEzcFBUMHE2dFJqMzd4bHJyRVRSOVpLOVB5NHFDYkNvZ2ZlQUwweUJqUFkxY1RVaG9hbGF3X2hIQ3d3RTNvc19ZY0RfcWUyV20xRWhROU5IY19CNTFKQQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TbU9aT1gyd0d3cG9FRkcwLWtGcDhyQXVvZlRzN2xtSlNvck5ScWhGZXg0Sk83NC1IajJSU1N0QWxBQWF4R0VxcklDRmp3enJt?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2NVhnLWUyci0tdmpvRmE1ZXN3enMxaHJSLTRTN2g2Z3hqU3dhdmVQd2d1eGo4Z2hmLWFoU3EzMVZqNnRGNUJPc01nYlRZaHBwZ09Ud0piS2VORDRnUHl1UUN3UEI0N1RLcU5ScU9n?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3VHJSZ2NlN2ZmMy1LVWxYVUxFWW5fSFJuNzNfelk4WDZ3OG1LTnpqVnFmVVRvTjUyR0J0b2UtMTdaT0lscGl5RE43YmZVR3R5aWNTUzA5QjYtclFYZ2RqZXRDam9uZkc0RXJJNkU5bUpwOWM?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sNGMwMFJhSUFXQlpVT0duMk0xSU5zbFh5SVlQeFl4Qkl1TEJFOUlXX0ZPUlU4SkNYbVZLVXJOYTFxNEJjVU5HcUliWUpZTjhQbHM1YWFvNHN3Zw?oc=5"
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sNGMwMFJhSUFXQlpVT0duMk0xSU5zbFh5SVlQeFl4Qkl1TEJFOUlXX0ZPUlU4SkNYbVZLVXJOYTFxNEJjVU5HcUliWUpZTjhQbHM1YWFvNHN3Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OeTJMTjNtLTNubi1DX0dHT3FrNDJQUC1aOUgyY0xBaHhjaUo3TlhWVzhibXpQQmU3Um1SaHNHekRFcTZNcFpndnhZZWdvWmprRnE0TGhJOTdyaWh6Y2RrNjZhOHB3dVdNdkhZ?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRWHJSOXgxVkZSZUNKN3VDMmR1YTd2VC1MNzhhZFU4MzV3WVVGN05LVGhMb3ZleldwOVdnSkZsYXBZck9xTlRvQnBTNEwxd2JZNDNTWW43djN2d9IBX0FVX3lxTE95cmhmWXh5M1FYWEs2c2lEVGc1bEMxN05VNm11SkFTUHJfcVRaSnpTc3NjWXhrNVhSSUdabmV0ZGhHNjZpNlJ5aVNCUUNxbzJOc1NBOGh2QTg5cW94OGFV?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RSzZlWkhRcDlWTFhCVVZZaVM3UHNYekEwT3cxUlpBZHVwY1kxNU1ZajNMdGQ5VTRpeklEWXB2d0hpN19UMFlfZ2oyQm9fN0p0ZWc?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1249,6 +1249,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "캄보디아에서 1조원대 비트코인 자금 세탁 혐의로 체포된 20대 북한 국적자",
+      "summary": "- 북한 국적의 20대 남성이 캄보디아에서 불법 자금 세탁 혐의로 체포되었으며, 피해 규모가 1조원대에 달하는 대형 가상자산 범죄 사례입니다.\n- 범인은 라오스 위조 여권을 사용하는 등 조직적으로 신분을 위장하여 국제적인 가상자산 세탁망을 운용한 것으로 드러났습니다.\n- 이번 사건으로 인해 북한발 가상자산 자금 세탁 의혹에 대한 국제적인 규제와 감시망이 더욱 강화될 것으로 예상됩니다."
+    },
+    {
+      "title": "캄보디아에서 온라인 사기 행각을 벌인 북한 남성 구속, 비트코인 1.6조 원 거래 포착",
+      "summary": "- 북한 국적의 남성이 캄보디아에서 온라인 사기 조직을 운영하며 1.6조 원 규모의 비트코인을 불법 거래한 혐의로 현지 당국에 구속되었습니다.\n- 해당 사건은 가상자산이 북한의 불법적인 자금 조달 및 자금 세탁 창구로 악용되고 있음을 보여주며, 글로벌 규제 당국의 암호화폐 감시 강화 가능성을 시사합니다.\n- 가상자산 시장의 익명성을 악용한 범죄 사례가 지속적으로 적발됨에 따라, 관련 프로젝트 및 거래소에 대한 법적 규제와 자금세탁방지 정책이 더욱 엄격해질 것으로 전망됩니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-31-08"
 }

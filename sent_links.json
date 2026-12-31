@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hT0NYOGpsSHpaRUU0RTY0Q01lQnktN2huQ3V5LWVQd0JCcWJ6a2VTbUZ3anhYbU9TbnVLeGFERllnRmI5TTZlYzlTRWlRMjhNTkE?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzRUR5NjJOZnlBcDAtR2lWYS02Y0NEYmZDdjZaTGluQWtOZm84dnU3OFVRd3JTRzJuNHY2SlJJWGk0QkdqRno2MklFQ054Ty1URHVkUkN5MDVURWVwUEZkTtIBeEFVX3lxTE9uY2FTTTUzeHRqN3RGeEkxTjVGMW9MVWQ0Ri1qTUpOelhUQTA0c2RYMjZlaXRnMlpWNGF3cFZPUVViai1NYUIwbUViYl9tUVlON0FKTnN5NU84dWV1ajI4LWh5UGl6akVXWlFDLVBmSTVPemFJa2N4Vw?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mc2RFNzVKLWEtbDV5WlEtT0VqOU53cmFoclIzNmM5aVUzT3VUcFc2cWhHVXJQWW1VaktXNmRPRFlyNU83N21JcWg4bHdfMWd0?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZbVVRaThZbVFfUUZKcXVoNk5pU0dBS29BYW9UT2k5QzNnZTFRTFc0R1hLYTIxSVdpYjZUR2h4ZmoyV1lYMVhXOFNjX0dib3d5aUhVN0lIMXdMSTTSAWBBVV95cUxOX3VCLVQ0Y0VrWFRGTEFEWlFjaVk1U0JraWNxczY3R0dTalhxWFlvUnlBZ2p4LUgtcEZGdXZXdzhNYjQ3RmFMX2IzdlNUbXFJUWxkeUQ2RnlhdlVVNS13Vkg?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QOEI5b0c3OWZDWjV6ZGwxOVZYSWs4OEEyXzdRbktaTzBHQVZjLWQ2aUZrY3BrbTJZYms1aFRuQWszS0NSY0tiWkdpazh4U1BhaGtYN25ySTNacFU?oc=5",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pbHhfLUhOS2pwcWVEY0V3eXNMamRObkctVktZUk5DZmVZb1JKbWhGZ29fakJ4T2IyNHdGcEdQSVZVSU05d1Q0bDUxTXFMWk9fbUxxUS13NnFHSjNfcWo2aTVGc2p1QXJjNDNidXk2WlNNNnVW?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92WkFfRi14S3oybWdSdk1hcFpKTUUtRFlwTHk3cFNjQVlsaE5Gb0xzZG9TQXZ5YjlyY2NjMGs4MVJ6enA4UHdGMzhadFFmdmphTDhxcDdVNW54Zw?oc=5",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlbHNRbHVjNkZoa3dIeEpIZDdwOXJPTDdZVzhkS3NWSTcteW9QeWFNRUYyMDZUbTMwY0FHbWNkUEZfenRtb0xMUlRRWUZmeEZGUUNWVA?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQZEg1VXNYQXBQNmM0S1NTSGVaU2xSUzhkTlhjTzkzMTN6S3JTdEg1NnZpd2Q4RTBfQWF6eHV6dG9VLWl0R2llZHVCeXczNmd3VUdwX0hEWl9BUXlfTkpXd054ektOTEU1WUE?oc=5",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM1ZaUlFoSk5qVUF2eGVLanZrN1RKcF9XYW5RY0o1QWxGWjlOU1RvYlExRk52NEJGcVlJNGtyZko2ZEVUTEhTdksxUWE0QzBLdTZvNXRpODdNUVJjaEVUS2ZpUzZpZ1UtZHdLTm9yOWJHYjhWQWt0OTNhbUNValdXVEh3?oc=5"
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM1ZaUlFoSk5qVUF2eGVLanZrN1RKcF9XYW5RY0o1QWxGWjlOU1RvYlExRk52NEJGcVlJNGtyZko2ZEVUTEhTdksxUWE0QzBLdTZvNXRpODdNUVJjaEVUS2ZpUzZpZ1UtZHdLTm9yOWJHYjhWQWt0OTNhbUNValdXVEh3?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FSlNES2g0aGhaUjg3a05tTG1lVFZxVEl4eFZpTHMxMXlsVjNLYkJsYWk4TWppdjcwS3NiV1l4WU1EXy0yVkVDX1dqV1ZrYTlM?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wUG1BWWp3eTFRX2ZEc3N1amhqYmZwVWVvVmlwRVYyN2JhQXBTdERXQ0p2cU12dnZpbXhnVUlzRV9UeW83OFRfOTNKQXlRSjJ3WTJGelVZUWQ5ZWvSAWBBVV95cUxQQ3IxZWl3Z1ZIcllXVjN4Ty1sUGNZTURXdVlPdXdqX1RIcTY3bTBfUGlUdlZrOTF1am9RYzQzNUVud3VOZW0zaVBWSXBfVTFkM1dXRUw4Z3FhSGFCOEhIc0I?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NcTdpSkpuWjkwTHhZZHBIZ3psMmx4MmpFZk44dnFtSTIxd3EzMkRpQk5YTHV3Tm84cVZ1WWZiQy02eDN5ZHpZSkoxZDF4OVBiZDh5MzFmTmw0Y0XSAWBBVV95cUxNc3g0NHRqb0VmaGdPRDFfQkVmbWJfRFo1eXc2MzJhbjZ5LUp6WWRRMlJtZ0hOaUxqQ0NHeUNLNGRST1lDeGJSMEhHZEVGWWl4RWdaNEN6dW5kV3VBMEVrc0k?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1263,6 +1263,14 @@
     {
       "title": "2026년 12월 31일 목요일 비트코인 시장 동향",
       "summary": "- 2026년 연말을 맞아 비트코인의 주요 가격 흐름과 시장의 기술적 지표를 분석하여 향후 투자 방향을 점검했습니다.\n- 시장 참여자들의 심리와 기관 자금 유입 추이를 바탕으로 연초 시장 전망과 투자자가 주목해야 할 핵심 변수를 제시했습니다.\n- 연간 수익률 결산과 함께 다가오는 2027년 시장에서 발생할 수 있는 주요 리스크 요인 및 전략적 대응 방안을 정리했습니다."
+    },
+    {
+      "title": "법원, 채무자 가상자산도 재산조회 대상에 포함 추진",
+      "summary": "- 법원이 채무자의 은닉 재산을 찾기 위해 가상자산을 재산조회 대상에 정식으로 포함하는 법 개정을 추진한다.\n- 그동안 가상자산은 압류나 조회 절차가 까다로웠으나, 이번 조치로 채권자의 채권 회수 가능성이 높아질 전망이다.\n- 가상자산 거래소와 협력 체계가 강화됨에 따라 관련 시장의 투명성이 제고되고 채무 회피 수단으로서의 가상자산 활용은 크게 위축될 것으로 보인다."
+    },
+    {
+      "title": "캄보디아에서 1.6조 원 규모 비트코인 거래한 북한 남성 구속",
+      "summary": "- 북한 국적의 남성이 캄보디아에서 온라인 사기 범죄에 연루되어 구속되었으며, 약 1조 6천억 원 상당의 비트코인을 거래한 정황이 드러났습니다.\n- 해당 사건은 북한이 국제사회의 제재를 우회하여 암호화폐를 통해 불법적인 자금을 확보하고 있음을 보여주는 사례로 투자 시장의 보안 리스크 요인이 될 수 있습니다.\n- 이번 구속 수사를 통해 암호화폐 시장을 겨냥한 북한의 불법 사이버 활동과 자금 세탁 경로에 대한 국제적 감시와 규제가 더욱 강화될 전망입니다."
     }
   ],
   "last_briefing_slot": "2026-12-31-20"

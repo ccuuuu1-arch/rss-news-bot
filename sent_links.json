@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Cb09vU05RRUlYZTlScHpWLWt1Q2dQU2Q4MzRaY2I2SGJfMGc0cmpibXU2bWFZYldIcHVNeURJMGRYbEVMZUxzTXphTFJDejA1?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vNXc5UDhoVjNUM1R4Qm1PbTNkbklKOUl1emVOZlhpaDhIS2RNOTUtY3l0NW5rckJJODJXNU8tbG5GTlhhRzhfLVJiWEhNUXJ0?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkRG05WTFPLWxqWjYtT3BoR2Mzb1ZMZkJpcERZTEt5c3JEQkVzdlRhVXJqRElrbWx2dlhuOFpXa01uQ1F4eG1HMVhiMUlDd205?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxallhSk9GalZFNnZCaEN4WjJWc0cyNjI2czlXRUFfcy1HVmFudm42dF83VktYdEJVYW9PbFE2d1g3d1h4cjM0QnFVaV9senVCNU9IcnhISDVkX3F0aUJLa0xWWFdYYUU?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1yYXRxaGRzU1BHSTdGeTA3VkJWbkhWX1pOaWlqN1puMUxZZDlhd1ZSUFdRVW5FUmx2Z0lfNzNGZm52X0Z0RWdpdGJuNzAwUEVrd2NhYTllNVhCMGdZZXlPVHdJSnVSWUhTeEJkVVZHejJHdw?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TX2N3NG5VWmhSbWVDSDB2YVc1aDZ0eVpZSzlmVlo3d3N0bFdLUXhLbFFkeXpPUWxCXzNUN3F5eHdjcTU5WHpPdmE3Mks3Q3czRnc?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50Z3lBcWFMLVU4RnBoUVlwbjJENWV6UVNkZ2hpWThyanUzRUo0dzVxQnJoZ0tMcHIyOS0ySVBlOE54aGtNaTRacXRoQW5RT1N2QUhhWHp5eENLOG44LVdZbm8zUU9fRkk?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFA2U0E5Rm9NVzZuQVE2MDMyVElCdXdrVDE1SklZRXM3Ti1EQ3otNEVlVWZ5WjBYMHZDVG85dE56U2kzNFg5b2tidkRNbFJYT3RFdTllTXUzRTFCc093emh3dEVOU0xST05scGs5NjRuX2hrUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TbUNtNTlyWGVoU3JVXzJTWjVneVJyMmxvYWdaMEdyUllHLW5DT1JYZDRBSjVwcXVBdHR5Ql9DRV9yNEdiMFRZeElzYm0xdF96NnRmN09pbEFiWTDSAWBBVV95cUxPV3ppTWluQXdpNllYU293OXBrN0g2RHdyeDdPeGdQYjhObWtsd0VncjYwSjl0eXdyaGpFMGZuSS12Z0t4a3dIRXI4X2RoU0lMNEFaLXN2WVN2OGVvZ2V2cE0?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlcF9LcXpwLUNiT2t3SWU3SHdtRDY4N2QxM0hIQUs5UUZ6ZzE1V2VPSWtSX01tSmlMN0ZaMEhiZTZoTVcxN2loRDVYNy1Mc0dJdWE3WXljQVhBVHVmV09PaGNYX3VqcmlWTVVnbEFjUy1Zbkg5?oc=5"
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlcF9LcXpwLUNiT2t3SWU3SHdtRDY4N2QxM0hIQUs5UUZ6ZzE1V2VPSWtSX01tSmlMN0ZaMEhiZTZoTVcxN2loRDVYNy1Mc0dJdWE3WXljQVhBVHVmV09PaGNYX3VqcmlWTVVnbEFjUy1Zbkg5?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ibGs5V0NYdExOUW45ZktCOFUzcGxpaVVHeEthdnlYb1M4UFpJNFFRR0RuNXBieWJjeEtpOXVyNGtfdFQ3R284OFVpaGZobXFKMEI5RzVKZ0RTQm00cDh4eVVzSWhhMFk?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CZkdScTZKME1uT2tBZHZGMjB2VjNkZ2FZeGpNUVNhOHMwXy0tel9DOWZMTVpWTzlydGZ6MUdNQVMwNzhlaUNnVlFXcGZuakluMURRNU9OZ01WeDTSAWBBVV95cUxPRU94bFh6SllkNGFSYWpacUFmczdYSkNVeGc0MzctcDVLMllySGdBVFRkdmVHQl9VVGRVRUd3Z0JIVFJFYkt0amhieWFyRXNtX0l3TVM3di0yLVcyem9EVTU?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41TjFjaGZiTmk4V2YwYm5HZzdwMWxmeVNKLTBaS3hCbWFqeHV3RVk0STBkVWRhWWh5N2tzV0EzVlJJMnh0bW50SWhzV1lZX2hHblE?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1271,6 +1271,14 @@
     {
       "title": "올해 비트코인 시장 흐름과 투자자 관점의 성적표",
       "summary": "- 비트코인은 올해 변동성이 축소되는 국면을 보이며 과거 대비 하락세의 폭은 줄어들고 기간은 길어지는 안정화 경향을 보이고 있습니다.\n- 시장 내 매도 압력이 점차 완화되면서 급격한 시세 이탈보다는 완만한 조정기가 지속되는 흐름이 나타나고 있습니다.\n- 투자자들은 큰 폭의 하락 가능성이 낮아진 점을 긍정적으로 평가할 수 있으나, 여전히 뚜렷한 상승 동력이 부족한 횡보 국면에 유의해야 합니다."
+    },
+    {
+      "title": "올해 비트코인 성적표는 하락세 지속과 변동성 축소",
+      "summary": "- 비트코인 가격이 장기적인 하락 흐름을 이어가고 있으나 이전과 비교해 급락세는 진정되는 모습입니다.\n- 시장의 변동성이 줄어들며 하락폭이 완만해진 것은 자산의 가격 조정이 성숙기에 접어들고 있음을 시사합니다.\n- 투자자들은 강한 상승 동력이 부족한 시장 상황에서 점진적인 바닥 다지기 과정이 계속될 가능성을 염두에 두어야 합니다."
+    },
+    {
+      "title": "중국의 비트코인 채굴기 제조 및 판매 금지 조치가 비트코인에 미치는 영향",
+      "summary": "- 중국 정부가 자국 내 채굴기 제조와 유통을 강력히 규제하면서 비트코인 네트워크의 탈중앙화가 더욱 가속화될 전망입니다.\n- 과거 사례처럼 중국의 강경한 규제는 단기적으로는 시장 충격을 줄 수 있으나, 장기적으로는 비트코인의 생태계를 견고하게 만드는 요인으로 작용할 가능성이 큽니다.\n- 채굴 거점이 다변화되면서 특정 국가의 정책 리스크에 대한 비트코인의 내성이 강화되어 결과적으로는 자산 가치 방어에 긍정적인 영향을 줄 것으로 보입니다."
     }
   ],
   "last_briefing_slot": "2026-12-31-14"

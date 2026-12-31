@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lTEVvc3ZOWERUejhlMldJejRxR0pCU2FkRzZGUG03MDZMbXBTUFR0UVl3TE00Q3JMZmJsc2p1X0lGTDJBVDZoRWpwOFdWYTVSdEZxVmNvam15QdIBX0FVX3lxTE12aFB5WDVWUlBNSEx6Qm1SbV9wSXkyNXYtNG1GRDFNMWhwYzZBOEVJSkMwb0tlaXkxLVFodzR1RmI2blk2OXBFMV9FMlFZS3RMMmlsc241QTNKd3lMN1Nz?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwalc1NllEQ2hBMlZ6T0hCQXhTZktsaGhEOXgwQzc0UGNUN0RJMXhXbzZrSldLU1M2cGVoR3J1VEpPa05GTDJvY0dZWTBNRkFO?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54RFNvdlVPVlpwbG9pcFFNUHNVcEtma2NXc3NEcWJHTmpqbDR5cWFUNXo1U0o0QVotZ1ludmFidk5nR2FRR3BROXN2NUdXc2xo?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTYWJaM0FpbUFMSVRCYjIzZDdaMUI5VkxvSFI3ZUNrcnNOa3h3RVpaUlBwY0JjdGVRSWloa1NPZ2U1UURnb3Mzb0R5OEtBR1hv?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qTFE4ZHJ3SWY1QVpfaW5kUGxqR3BCdTQ4aHVvSy1NSmZpVml6N0NHUnlhOGZoOG9MMVNxQV9JR0pVc3k5M0xua3BVUDRBTnpI?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWkhoODFFQkRuSjVvT3BSVkh4Q0pHeGpxQWlzc1hRMi1KbDRwTU9QQXZCeFdTV3VoOGtCV2EwRlN6NmRBSE0tN3E3S0V0RmM0dDcydjE3X0c2a0ZKMFpQTDRncUk1Qy1maTJjblFyQzZaUkJOZmlzTnJScG4xU293a9IBlAFBVV95cUxONThkWGNoMkZtOGh0eVlYcDBGVVRDTzA5cTRleDh6aXNGc1RhTVFkbXViczBZcVd0bF9nZUdSTVhhT1NDLUIwNDlvZ1hCci1jbURBdXpSOHhPZzA0ay1PZ1hHeUdLRDJNa0kzNlYxWDNMekFlM3dFbDJkVU9aX3hmTWlWU0hHVHlQS2wwM05HQVYxSFVn?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZeGdsV1ZYN1JKREN6Z2tTU2hCa1dHaHJlc0pkMTZUMnpEUFkzc2VMVkRUck5wZDFBQ281cFlRSWlTbEprakhSb3NkdXM0UmcwRjk0NDM3clF5S2twbHFnOXU5aGFTbUhuSl9QV3JVbVE?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xQzROM1FzQWwzTTNDSzNaZi1GV2V6dzc1Z3gzaUVKb2Utb3BpR3ZmYmZlQjUtSTBWUTVXQ0gwSDRFdER4eG1mV0QwWEJhZFBpWmhrcHdB?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15dFJiam0wbzJkdGRQQzNCTkxVZjRVZU9MLVZXSjdxNnR0dVlqNHVOYmhubHVsam1lVU1zMDdfd0oxdDJzOVVwSThwMWdmRXRLalduRHhIM0JvaHVrNHo5UlhwRXhYbnM?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOEZlNHlCZXVYVWhQek9XbXRpYUY1bm8tMDlmck1TOVozbVBKaFUxUTlBWUkxeU5CZHhpc3paSkNadG9WVjJHdEc0TGFYVmJVZjk5akxzcHluUzlVclF3RVplajdrbW8tZjdpT21yaUJicHFQYVVPWU5VVFY4SWlaNdIBlAFBVV95cUxOMDdqdHhaeXg3R2lyZXdsYkRDSlRJc3hKSUZsX0NSZTd4NjYxWGxicmQ4YzJwSDdIa2Y3RlAybmJ2b2JkY0ZqZzUxYzRNTk1GT19WcnVERGFuYXQzT1NfVHljMlhHYVhpSDFDbm5VUjdFQlVMVmUtcVJxMUFfbjdidzVXWFZCY3loWDZCRnVRRzdVTUxU?oc=5"
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOEZlNHlCZXVYVWhQek9XbXRpYUY1bm8tMDlmck1TOVozbVBKaFUxUTlBWUkxeU5CZHhpc3paSkNadG9WVjJHdEc0TGFYVmJVZjk5akxzcHluUzlVclF3RVplajdrbW8tZjdpT21yaUJicHFQYVVPWU5VVFY4SWlaNdIBlAFBVV95cUxOMDdqdHhaeXg3R2lyZXdsYkRDSlRJc3hKSUZsX0NSZTd4NjYxWGxicmQ4YzJwSDdIa2Y3RlAybmJ2b2JkY0ZqZzUxYzRNTk1GT19WcnVERGFuYXQzT1NfVHljMlhHYVhpSDFDbm5VUjdFQlVMVmUtcVJxMUFfbjdidzVXWFZCY3loWDZCRnVRRzdVTUxU?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4YzhwZlNZb0FBX0plVlBCTXFWc3NLV0IxQkI0dDcwN2lRSGVWSldVQUJ0bV9zR3VockZLaXB0ZTNBNXJFdmYyLUJMMXRfN05IV2swNERHdmotM1ZJVTBxOExXb3pFYkM5WGJ1VdIBcEFVX3lxTE1VMTN3elFPSmVvYVRVbTdvNVlWU2x4YTlDZF91X1RqNTBKa3RRc1M4NVVXTF9kUndxQkVTZ2docDd4YXo4b1Y3NkFfZmVLNE1YdGJCTkZrQkV2NkQ4aFFLWjJaQ3BySGdsWWhmYUVHSWg?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XSnJURTlIcndsaDg4Vm9zb2JmVEIzekhVTFBIU2FEdG0xcVhkYjBxaExCU1FxQWxaWUxuWTkwcWJBVDVCM2xFSjhoTTlONFB4WDU5UXo2NlhCY3NvbVFQU3BpcFlfYVp1eW1tQg?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50Z3lBcWFMLVU4RnBoUVlwbjJENWV6UVNkZ2hpWThyanUzRUo0dzVxQnJoZ0tMcHIyOS0ySVBlOE54aGtNaTRacXRoQW5RT1N2QUhhWHp5eENLOG44LVdZbm8zUU9fRkk?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -450,6 +450,7 @@
     "USDT-HUMA",
     "USDT-WIF",
     "KRW-WLFI",
+    "USDT-USDGO",
     "KRW-UP2",
     "KRW-TOKAMAK",
     "USDT-COOKIE",
@@ -489,6 +490,7 @@
     "KRW-JTO",
     "USDT-DIA",
     "KRW-HYPE",
+    "USDT-POPCAT",
     "BTC-DKA",
     "USDT-BIGTIME",
     "BTC-HAEDAL",
@@ -623,6 +625,7 @@
     "BTC-ALLO",
     "KRW-PLUME",
     "KRW-ESP",
+    "BTC-POPCAT",
     "KRW-CC",
     "KRW-NEO",
     "KRW-ETC",
@@ -722,6 +725,7 @@
     "BTC-GRAM",
     "KRW-ARB",
     "KRW-RSR",
+    "USDT-TURBO",
     "KRW-POL",
     "KRW-CVC",
     "KRW-T",
@@ -1116,6 +1120,7 @@
     "BTC-ESP",
     "BTC-BARD",
     "USDT-VANA",
+    "KRW-USDGO",
     "USDT-SC",
     "BTC-OP",
     "BTC-AXL",
@@ -1246,9 +1251,19 @@
     "USDT-SYRUP",
     "BTC-IRYS",
     "USDT-SOMI",
+    "BTC-USDGO",
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "캄보디아에서 1조 6천억 원 규모 비트코인 자금세탁 적발, 25세 북한 청년 구속",
+      "summary": "- 북한 연계 자금으로 추정되는 1조 6천억 원 규모의 가상화폐 불법 자금세탁 조직이 캄보디아에서 적발되었습니다.\n- 이번 사건은 암호화폐가 국제적인 제재를 회피하고 불법 자금을 운용하는 수단으로 악용되고 있음을 보여주며 규제 강화의 필요성을 시사합니다.\n- 가상화폐 시장에 대한 국제 사회의 자금세탁방지 감시가 더욱 엄격해질 것으로 예상되어 관련 자산 운용 시 주의가 요구됩니다."
+    },
+    {
+      "title": "비트코인 5% 넘게 급등, 양자컴퓨터 대응책 마련에 5만 달러 회복",
+      "summary": "- 비트코인이 양자컴퓨터의 위협을 방어할 새로운 기술적 절충안이 제시되면서 시장의 불안감이 해소되어 5% 이상 급등했다.\n- 이번 가격 상승으로 비트코인은 심리적 저항선인 5만 달러를 다시 회복하며 투자자들의 매수 심리가 회복되는 모습을 보였다.\n- 양자컴퓨팅 기술 발전에 따른 보안 리스크 우려가 완화됨에 따라 비트코인의 장기적 자산 가치에 대한 신뢰가 다시 강화되고 있다."
+    }
+  ],
   "last_briefing_slot": "2026-12-31-14"
 }

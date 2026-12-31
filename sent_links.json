@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43bW5Uc2VMXzJQYUQyS3Q3czhlb3Z2cGxNeEY0ZlVsWnFGLWpZVFFrTWVwd2JISDA2VVh1V1c0RktsQnZCWnlQOXktZ2x1TnVVYklfalJwbm1Da3BYeTJ3QlBpdEJqZw?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQVh3OEo4ZHlaWlJJV0FBZ002czZPX1pCME1hclFQUmZnRlJfNFNjRE50OVkzcXNoeTJ5c0xuVEZyZDN1bDZubmE2V0dtdjZfY2hXVl83WlVrVkMxbGdnWkh6b2g3SExUOGtaVU1SbWdfc1NTd2tIcDM1SVpzTk5oWXZBQVdqblotdU1uYzRLbzY4TUczX2UtMHpaMnItd1NQbDN3M0p2dThzX2NNSXBZcl9Ic2pQeklMLWFXRw?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYNjA2NzRtemw3a2V3QmVXdnN1aGJMMGt2V0NvTnphWG5yV1ZtdHFYWWk2aWdyQmhWc3lUaHpTWE9rOFNaMmNpSWIzdWk4ZnJrU3p6LTRQLUhXbTdjZy1GQk1fRFRPQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EeERsejk3QVpkQktUYTlaRDJsTnk3bHI0WTI3cHJxRVNUN1R4SUdTTnJ5WEhHcF80SzJVdGV3Y2E2U0xTa0Z2ZDNIX1V4RTB3bEhvekFVTGUwRXRRZWx0eml1bDNLOFE?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9CZ1p2QVRoMTV4QUFieDJybWN0cTRsYWJMV1k0R1ZueWMwQ3QzMFh5QTVBd1ZLUWpTVVJLQk9rUTBSTXJFSnFtMWJ3?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zYklXNjNwR0FmZWpuV1JQRUhnZE50aG9pdnRjZDgwSGsycUo4Tms3R3B4SXZCS1BDRnFCUkN3aDUyNl9kUkN2RDloLW9jNnNKQUczTndxMWxQaHl2SHVQNDBqalg?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NcTdpSkpuWjkwTHhZZHBIZ3psMmx4MmpFZk44dnFtSTIxd3EzMkRpQk5YTHV3Tm84cVZ1WWZiQy02eDN5ZHpZSkoxZDF4OVBiZDh5MzFmTmw0Y0XSAWBBVV95cUxNc3g0NHRqb0VmaGdPRDFfQkVmbWJfRFo1eXc2MzJhbjZ5LUp6WWRRMlJtZ0hOaUxqQ0NHeUNLNGRST1lDeGJSMEhHZEVGWWl4RWdaNEN6dW5kV3VBMEVrc0k?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1hbFB4bXc1MUtaVzlNSTZvV3dyRnpXRTlrREQ4Vkw4Yk50c1BVWElSdnVWTHE5cUhicF85QnloanNDbUkwblZzVlBn?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOT29SSjJoQ1FlWXpGc3JNeUpYYU1WWndnejNRa0p0UkxaRkVBM1JSUlZwUUw1dXJZMmVYRTk4RkhVZUZkN3IxOTg4OU1fZmFHLUxBY2VhWEQ4UVgxQkNsbFFaSUo3S1dnVUpmMEZrTVU?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQT1llYzQ3cmRzX1hpN1ozSTU0RmN6S3VOQmk1X1Z4enRpZGZiekEwQUdkTWs1OXp0c3hRc3AzaWhoYlBkMFlzRFU5TERYNnRDaFVlV2ZSV1h3eUs2ZHJLbTJSWXVHTnc?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQT1llYzQ3cmRzX1hpN1ozSTU0RmN6S3VOQmk1X1Z4enRpZGZiekEwQUdkTWs1OXp0c3hRc3AzaWhoYlBkMFlzRFU5TERYNnRDaFVlV2ZSV1h3eUs2ZHJLbTJSWXVHTnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WRjEtejJ4VkRQbFFaa2I0MmM1djd3R25qaHZGeDBOUTVFRURPOFJCdV9SeEhQLXFnRGpCbENGWkxWVy10ZW9fTFQ5NldZZUVmOFBPSE5aUHFRZw?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVRTSThDN3B0S0tXNE11UzRUS1ZYeG5nX1pVekl3NFRabUV6bmhlNUwxRnZUSjJ3cXljUHh3cG93cnNjb3poWUN3VS16TzJDd2RVRTRNenJPSlpLVDFya19YZ1NhUG96R2V6SXF5N3A2SG1tNjRjLUNZVHBBNHJKTUJpNUdPNWJVOE9hekFsTktBcjBqejBMZlo2NFlOcmw1Y1VKdXZwcmJGWGlS?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE44YUZhNjREbHhhWGpGUkJSVlFvVTV4OS1CcThKXzNOeE13cTlTNXpBS0FnM1lqdWVFTjRjblg5QkNNaC02X2lVbGd3cnBMVThOTXZmRGlINFN6OFRyT3VnZEpjandsOHp1dVVLblBVMlhiV1RNRFE?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1279,6 +1279,14 @@
     {
       "title": "브라질 중앙은행, 1만 달러 초과 가상자산 해외 송금 시 24시간 보류 조치",
       "summary": "- 브라질 중앙은행이 자금 세탁 방지 및 금융 시스템 안정을 위해 1만 달러를 초"
+    },
+    {
+      "title": "비트코인 5만1000달러 돌파…ZEC·DASH에 이목 집중",
+      "summary": "- 비트코인 가격이 5만1000달러 선을 넘어서며 가상자산 시장 전반의 투자 심리가 개선되고 있습니다.\n- 비트코인 상승세에 힘입어 지캐시와 대시 같은 프라이버시 코인 계열 자산들이 투자자들의 주목을 받으며 동반 상승을 기대하고 있습니다.\n- 시장 전반의 온기가 확산됨에 따라 비트코인 외에 상대적으로 주목도가 낮았던 알트코인으로 자금이 이동할 가능성에 대비할 필요가 있습니다."
+    },
+    {
+      "title": "비트코인 5만 달러 재돌파 배경 분석",
+      "summary": "- 비트코인 가격이 5만 달러선을 다시 회복하며 투자자들의 기대감을 높이고 있습니다.\n- 현물 비트코인 ETF로의 지속적인 자금 유입이 시장의 매수세를 견인하며 가격 상승을 뒷받침했습니다.\n- 시장에서는 금리 인하 기대감과 반감기 이슈가 맞물리며 향후 가격 변동성에 주목하고 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-31-20"

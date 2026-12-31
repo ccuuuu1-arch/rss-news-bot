@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NWEh4UXpmMEE3aTNsQTRYamgyeW9Dd0E4ZWFBc3FabDUyMzNSaXMyckpWN0lUVXcySzl2TnNIbmszRW1QUW15RW9LN1hBM0hERmRyY01ORFBCdw?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KZHBNaHRqcjR6dGxJbzdCT0R3dFhwTXpVWTIzOWRkQ3Btei00anVRMWhXNUw3S1pGMFRiZkZLRUZicUNJVmxxcTZqZjA0RkZFcGw0WHpxNVlKVG1KanRRQ3JWcXB2WDNSVHdMS1owSm5QWVpTWnJTNGxBNNIBgAFBVV95cUxQWTM3MmotM0FBVnVmbHpOYWx3b0h1M1BMbTBVUEtseUs3SHJhdEM2ZWo1V2ktUTFTV1pWR3JuRk5qbFNwMkVkSllkV2lqMkhKZmpTWFBfa0VGeldfTEJyYjZMbHphYjRiZWZHMEFlN1hWNlJ2REc4S05QcWozSF92MQ?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oT3hRMXJQTXpjMF9YcGc0OGFoQXlpVUQ4a2ZMOE1laWVoQk9MbDFYTDJYZ3BGX3pnb20wUGJ5UW1Md3E4MVJINU5QUVVlQ0JoZ0dnakRyZEVjRWFjb3FLMXdscjZwZGV2cUdvZ1VJWGFKLVVnOUE?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4N1BLMU12QmEzSWhQd3ItWHgwSkI2cnJVZTF6anRkQUZTTVF2b3VIVVF0OUVZQklkOXBYTEJmYllCOTFSbFVZWF9IQnYwYzBqUjQ4bGVxU0tEaVBzVmtxN3puS0pacF9MSlNoVVU1TTE?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWkzcnJVMDkydEFTQThXY2NUVndWUVc3UzJOR3IyaWxaVWowR0tBbUcwOUswWk45RjAxTVlXc1JkSk1GWVpVRjZYQ21VMXEwNXBGY0tORkJ1MEtUTldoSmJWNkV6S2o3bGdwejZ4dHc5MnBvYWU0Nk1fczRZTi02TUwtVUJiVTRT?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84NDFjS3hJanU1d0ozdDhUcDQ1YTh5b19ySGxTTmVGd0ctZERGbGhPT1pHOG5WSURNdHZ1S1lvUllhN05vZHVKV2RyWkJKaDQyaW9DaGo1YXBqbVpKQmJ4VkZ1Rkd1a0k?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rQ3VDV014U0VxemdRYW9OZzVCY1JVRG45cVQ4OGxUQ0xfQjBUNVhOekdwdWtteTdCVFpkRThVZEZJaGtQMHFjbzZVQTlHMTU5?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ka3AzMlRsZUdXNm9zMnF3ZjU1YmdjV0VZOVB1OHJnb3RXUVR6LXhqLTA4Sm1TdDhqQkNBSEVJRGZmdzhEZXZaMVh4QzBSa0M2TE5oUENZY1ljdjk4dElkMlhoRkhrQk02ZFFnbWd1SXkwSXpvQ3FhdQ?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tR29tQ1NIbWtjbkF2aFlCMElDdnJXUEF3YnhHNkMyMDJDS0NWemZNblVLTkpEUFJ3SW0yOF9jcXdFbTNBMEU0bUFsLU8xdXAw?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JWkp3LTdGYjlXd1RUeTRId1VVc21hY3R3UWJQa1VIOVhCbEU0REZ0d0NkTzJNSll3bXRJN0xlZ1R6dUlrSTd2SFd3bDJhLUZ4c0JKYVduUTREbEtyMThmQ0ZVVEM?oc=5"
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JWkp3LTdGYjlXd1RUeTRId1VVc21hY3R3UWJQa1VIOVhCbEU0REZ0d0NkTzJNSll3bXRJN0xlZ1R6dUlrSTd2SFd3bDJhLUZ4c0JKYVduUTREbEtyMThmQ0ZVVEM?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hbnRTWlI1WWh3VlI1b1hZOWJIeF9CSEdhZTg1eVRScVlBSWlFODV4dE1WOWllTktqQUk5a3M3SDl0QUxDSjlRdjNFSDNtV1YtcHZvYVFOeXDSAV5BVV95cUxPMHBpcFlCaC15MXhRTFdXUW1aRWdXcG5JaVRObmlSakd2U3o3bllhbVg1Wkxla0Mya29DSnpocVJvU1NOYWJhQ2R3aXpVZEFlbElzMmhzWThER1RVeWl3?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pd2tHMWc2WmE5cHRTdThrSlJLTmVQb2trUmpxNVBDaTdmMmhrU25pLTVQbEg5NTZ6WUJ3SDJ2Y1lGSmhudl9QeUhDU1B4bW1DS0lsaFhjNE01TjE1WFBWYXJPeWRjZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jSlg3OHFtVEgtbU1hdjVWc0lDSl83SFJFaXJQRldqUTNiaHp5SktsWGVjaGpPeHdSSGlwbWZDaUZZaVJxWVoyRUVpTkYwR0Fa?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1319,6 +1319,14 @@
     {
       "title": "비트코인으로 3배 수익 낸 서동주, 부동산과 주식 투자에서는 손실 경험",
       "summary": "- 서동주는 비트코인 투자로 3배의 수익을 올렸으나, 미국 부동산과 한국 주식 투자에서는 큰 손실을 보았다고 고백했습니다.\n- 특정 자산군에서의 성공이 전체 투자 성과를 담보하지 않으며, 투자 대상에 따라 자산별 수익률 편차가 크게 나타날 수 있음을 시사합니다.\n- 투자 경험이 풍부한 인물이라도 시장 환경과 자산 성격에 따라 성패가 갈릴 수 있는 만큼, 다각적인 리스크 관리가 중요함을 보여줍니다."
+    },
+    {
+      "title": "월스트리트저널 비트코인, 결제 수단 및 안전 자산 역할 입증 실패로 평가",
+      "summary": "- 월스트리트저널은 비트코인이 화폐 기능을 수행하거나 시장 변동성 속에서 안전 자산으로서의 가치를 증명하는 데 실패했다고 보도했습니다.\n- 인플레이션 헤지 수단으로 주목받았으나 실제로는 거시 경제 상황에 따라 위험 자산과 유사하게 움직이며 가격 변동성이 해소되지 않고 있습니다.\n- 제도권 금융 편입 이후에도 실질적인 가치 저장이나 결제 수단으로서의 효용성이 여전히 시장의 신뢰를 얻지 못하고 있다는 비판적 시각을 견지했습니다."
+    },
+    {
+      "title": "비트코인, 양자 내성 업그레이드 '웨이스톤' 초안 공개…기존 보유분은 별도 이전 필요",
+      "summary": "- 비트코인 네트워크에 양자 컴퓨터 공격을 방어하기 위한 양자 내성 업그레이드 기술인 웨이스톤 제안이 공개되었습니다.\n- 이번 업그레이드는 향후 보안성 강화를 목표로 하지만 기존에 보유한 비트코인을 보호하기 위해서는 별도의 이전 절차가 요구될 수 있습니다.\n- 기술적 변화가 비트코인의 보안 자산 가치에 장기적으로 기여할지 여부와 구체적인 이전 과정의 편의성이 향후 투자 환경의 핵심 변수가 될 전망입니다."
     }
   ],
   "last_briefing_slot": "2026-12-31-20"

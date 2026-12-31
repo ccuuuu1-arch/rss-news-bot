@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBraGlnNUhHTk1FSTlBaldDMjdLT0NqVUVPcUpmVi02ZFN0YldnVG94LW9WQXYtTldVWVlqeGtxaFVuNUtBbzhSN2Q5N2VkbDNHSUpGaElJTkYzYmZJT2pPMQ?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHc0huWWlISFI2aVpXLXZwQ3V0X1FJQTRDS19PZ29pYmtXeF95dVNXOXpCY2hwWVZVTnpUYVQ3VmVlZlB4dGlUYVRZdnA0MGpFZDZ0bEtKdHJPSlkteERvQl9VcnZlZ2diaTVJUEFCUjNXM28?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxaXd6OGxjcWxjVFpTeDNhem1EbENNT1ZGUW5qMDYxOFFFUnpGQzBabm9WcUJiOG52YThNWmJnOGFnTXJXZ0JsWUxPSzNTdm5tQ2toa0psN3g1OHZkTUFBRFNoN21vQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6QUl6NDBQQ1I0SXViamxpN1VKVHM4ZkVIMVIydDY1QVNlUV91YXJpZ2V3MnU4MkV6cHlLajE0WkdBUWd6ZE1fS2owNzlzbWtEenFwQUN3?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1idWVVdU0zQXZxQ3BxTmd4SlhNNW9GbVdCZFIwQUU0ejBtaU1xb0FXMGwycGN3MU16MmZIWTZHenFlLUJvcFNmWjdBNTFmTGt3?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LN0RvWkF3Z0d0RzJOZkY2RW9CY1JFWVpnU1NwRm5LRkVYYTVsNGt1ZjJMOUstRWVFVWh2MFBqQWlWdGwtR3RmMXVYYmRBdU5WdGFwVjF1aTZIdzjSAWBBVV95cUxOR0xVS0xDNnpNRm9EeXFzaGg5dGNaSlpwNjE3V3lUbGdsOE9EVTRFeWZYX1hqeGhqeVc2QmZMeExlNkJNYUM5R3JNUWJiVFY1eFNmRFpySkdhemFIejMwa00?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9hb2MweXVJNC1BOWE2QzVuTmk2THAwMVV1OGFJVzlBWGhpRXozUXZRTXpIVG9lbjI5WUx6emlmZnRrSGlQN01McExiT0xBUWNoeDJCLWVudVlDVUNyeHVpcFJGakUwNnJsSVRNOUhPSkJ5Zw?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CM3ZVNTUyZC1hY1Q2cTFsQmd4emN0VVhhLVA0RlZrSzF2dVBySnhJUEt6Ymd3cmdqWi1jYk5TcUIwYXBPN1JwX3MwNUNHWk9Sdnhpb2ZsdGFtRDBVR09iV0JxOUhPaWI2?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpdFR4Zm1pWEJTaGF4ZDBCTkFzMFRIakR5R2d5eXh2MmczLUdCMEZwd3c5SUVjTllCZUF0Si0weHVaY20xemJFUW9vcW93ckxv?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02dnBuTGtNNzl6c0wyUDdrMVVrdndHMEUyQ2hIcDlRMWdfS0NPVk1FVWdBQmhEQXhJLVdBUjZWZEdBSjBpWVVjdElkSThwclBh?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02dnBuTGtNNzl6c0wyUDdrMVVrdndHMEUyQ2hIcDlRMWdfS0NPVk1FVWdBQmhEQXhJLVdBUjZWZEdBSjBpWVVjdElkSThwclBh?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zYklXNjNwR0FmZWpuV1JQRUhnZE50aG9pdnRjZDgwSGsycUo4Tms3R3B4SXZCS1BDRnFCUkN3aDUyNl9kUkN2RDloLW9jNnNKQUczTndxMWxQaHl2SHVQNDBqalg?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RZGNCTHdpNlYtZTItaENMSHJTZmFLX2QzeERhVDdXbXdDWE5yV05GaDZiNjFVdm5yOVpRNWkxNzVYcTViWkk4OEZnejEyNWtoS3IwakZxcjM?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rQ3VDV014U0VxemdRYW9OZzVCY1JVRG45cVQ4OGxUQ0xfQjBUNVhOekdwdWtteTdCVFpkRThVZEZJaGtQMHFjbzZVQTlHMTU5?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1303,6 +1303,14 @@
     {
       "title": "미국",
       "summary": "제목: 미국"
+    },
+    {
+      "title": "비트코인 20대 노트 2",
+      "summary": "- 20대 투자자가 비트코인 시장에 진입하며 느끼는 경험과 투자 철학을 공유하고 있습니다.\n- 시장 변동성에 대한 개인적인 대응 전략과 장기적 관점의 자산 축적 과정을 다룹니다.\n- 암호화폐 투자에 대한 20대의 현실적인 고민과 미래지향적 시각을 담은 투자 기록입니다."
+    },
+    {
+      "title": "비트코인, 내년 하방 압력 지속…미국 국채금리 상승 부담",
+      "summary": "- 미국 국채금리의 지속적인 상승세가 위험자산인 비트코인에 상당한 가격 하락 압력으로 작용하고 있습니다.\n- 고금리 기조가 유지될 것으로 예상되면서 비트코인 투자 심리가 위축되고 자산 매력도가 떨어지고 있습니다.\n- 거시경제의 불확실성이 해소되기 전까지는 내년에도 비트코인의 본격적인 반등을 기대하기 어려운 상황입니다."
     }
   ],
   "last_briefing_slot": "2026-12-31-20"

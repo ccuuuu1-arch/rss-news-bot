@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nX0lyX1pWOGluMmdPeWczLWhvdm9MYzd3UWVMX1JDeXRTQmwzM28zWk5vZC16SmRlUXVTOU82QzdoaHN0VGd3YlRhREhoZU81bFd1R09pVzBNYlhTMGgwVGRqRzBZbEg5QVZyejBxLUlUZmM?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81c05aUnYtSUo1N3lKZGdhbUVzbng2bWpPWWxPVjlvUENsUjNlR1BCSk5CMjJLUnNGcU8zOHo1RjRBdmpTNk1iRm1R?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ubXhZdm1Ka3RpcFZpcHRsZkdKY25DbzNvanZldWtkSnE4RzBDOHJOWWkwd3FsUG92b1VsaWY3QXdOX2xiZUhZV1FzUXhxSzIyWkE?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hT0NYOGpsSHpaRUU0RTY0Q01lQnktN2huQ3V5LWVQd0JCcWJ6a2VTbUZ3anhYbU9TbnVLeGFERllnRmI5TTZlYzlTRWlRMjhNTkE?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzRUR5NjJOZnlBcDAtR2lWYS02Y0NEYmZDdjZaTGluQWtOZm84dnU3OFVRd3JTRzJuNHY2SlJJWGk0QkdqRno2MklFQ054Ty1URHVkUkN5MDVURWVwUEZkTtIBeEFVX3lxTE9uY2FTTTUzeHRqN3RGeEkxTjVGMW9MVWQ0Ri1qTUpOelhUQTA0c2RYMjZlaXRnMlpWNGF3cFZPUVViai1NYUIwbUViYl9tUVlON0FKTnN5NU84dWV1ajI4LWh5UGl6akVXWlFDLVBmSTVPemFJa2N4Vw?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mc2RFNzVKLWEtbDV5WlEtT0VqOU53cmFoclIzNmM5aVUzT3VUcFc2cWhHVXJQWW1VaktXNmRPRFlyNU83N21JcWg4bHdfMWd0?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3bW0wOWVoT1ZvTHA3WXhWQXhGNlE4WVM3QU51UHJESm8zVTRpczJKdm5jTGVQd19HY0Z3dlNnbU9fX3M0b2h6X1dlLVdTSGotTFRZU2dLVHlZTEsyYTNJYjNEUVNYWndS?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFB6QnIyY2ZXYzJESGRKbjNLSS1OUnY5MFktbFpwUUY4a1NDMnpZSi05eWhzb2p2MlZUb2VIS3I0ZFF6YkstOWc5alhPTFNfMFlNRXR4ak40WnhxYU02S3daMTJsNE03eV9hTUc3TkYzYXVYQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xY2g4S1NQcXJCYWphVGo3Tnp2cHhXWUszQ3JmYlQ0VHpPVmE1NDB3eDM3S0lfMk50Um1xZXV6T1ZLdVhQVXktZEJLOEFkWVVyV2NxNWRUT1l2a00z?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92WkFfRi14S3oybWdSdk1hcFpKTUUtRFlwTHk3cFNjQVlsaE5Gb0xzZG9TQXZ5YjlyY2NjMGs4MVJ6enA4UHdGMzhadFFmdmphTDhxcDdVNW54Zw?oc=5"
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92WkFfRi14S3oybWdSdk1hcFpKTUUtRFlwTHk3cFNjQVlsaE5Gb0xzZG9TQXZ5YjlyY2NjMGs4MVJ6enA4UHdGMzhadFFmdmphTDhxcDdVNW54Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlbHNRbHVjNkZoa3dIeEpIZDdwOXJPTDdZVzhkS3NWSTcteW9QeWFNRUYyMDZUbTMwY0FHbWNkUEZfenRtb0xMUlRRWUZmeEZGUUNWVA?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQZEg1VXNYQXBQNmM0S1NTSGVaU2xSUzhkTlhjTzkzMTN6S3JTdEg1NnZpd2Q4RTBfQWF6eHV6dG9VLWl0R2llZHVCeXczNmd3VUdwX0hEWl9BUXlfTkpXd054ektOTEU1WUE?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM1ZaUlFoSk5qVUF2eGVLanZrN1RKcF9XYW5RY0o1QWxGWjlOU1RvYlExRk52NEJGcVlJNGtyZko2ZEVUTEhTdksxUWE0QzBLdTZvNXRpODdNUVJjaEVUS2ZpUzZpZ1UtZHdLTm9yOWJHYjhWQWt0OTNhbUNValdXVEh3?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1255,6 +1255,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "2026년 가상자산 시장 결산: 거래 감소와 규제 및 사고로 인한 삼중고",
+      "summary": "- 글로벌 경기 침체와 투자 심리 위축으로 인해 가상자산 거래량이 크게 줄어들며 시장 전반의 활력이 저하되었습니다.\n- 각국의 강력한 규제 도입과 더불어 대형 보안 사고들이 잇따라 발생하면서 투자자들의 신뢰도와 시장 안정성이 크게 훼손되었습니다.\n- 시장의 변동성과 불확실성이 커짐에 따라 투자자들은 고위험 자산에 대한 접근을 줄이고 보다 보수적인 자산 운용 전략을 취하고 있습니다."
+    },
+    {
+      "title": "2026년 12월 31일 목요일 비트코인 시장 동향",
+      "summary": "- 2026년 연말을 맞아 비트코인의 주요 가격 흐름과 시장의 기술적 지표를 분석하여 향후 투자 방향을 점검했습니다.\n- 시장 참여자들의 심리와 기관 자금 유입 추이를 바탕으로 연초 시장 전망과 투자자가 주목해야 할 핵심 변수를 제시했습니다.\n- 연간 수익률 결산과 함께 다가오는 2027년 시장에서 발생할 수 있는 주요 리스크 요인 및 전략적 대응 방안을 정리했습니다."
+    }
+  ],
   "last_briefing_slot": "2026-12-31-20"
 }

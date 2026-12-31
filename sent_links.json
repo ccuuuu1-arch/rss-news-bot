@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oQmFNandoS2tMaHVuV3VoWnN6YWp4OEI4OGltZFdVdUtmWXdlV3gwSVBDVGVpcV9VQ2hocWFKemJkVVVibWpNMFcydzV0THRieXJuVV96ZEY2cUVBRlRjME9LUF9zRFk?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE44dC1zNXVXUm5tS0ZFNkxBQlowc3N1WmtNelRsTzE4RGl3dEc2RklEOWJmMVExU1NIaU9lcng2TFJob3pzNUVvZndn?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZOUJoZGdna25FZXVtcThYa3RQQTlNSm5wNFVwZFNFVW1pN29iUElkS1NWMDZDZ0Nuc0dCR3F5ZVNDVWl3TEZwbFdsLWNLdXVn?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nX0lyX1pWOGluMmdPeWczLWhvdm9MYzd3UWVMX1JDeXRTQmwzM28zWk5vZC16SmRlUXVTOU82QzdoaHN0VGd3YlRhREhoZU81bFd1R09pVzBNYlhTMGgwVGRqRzBZbEg5QVZyejBxLUlUZmM?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81c05aUnYtSUo1N3lKZGdhbUVzbng2bWpPWWxPVjlvUENsUjNlR1BCSk5CMjJLUnNGcU8zOHo1RjRBdmpTNk1iRm1R?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ubXhZdm1Ka3RpcFZpcHRsZkdKY25DbzNvanZldWtkSnE4RzBDOHJOWWkwd3FsUG92b1VsaWY3QXdOX2xiZUhZV1FzUXhxSzIyWkE?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqMmhVb2Zfc2QxTnJxNFFFT1ZmdjJVemxOcDNkRHIxNC1QVDdPYUVQdTMydmdjU2NIX1BUUDFBcG1OLTdNczRsYkNlQXlPSTd2UHlyd1J0VDE3blBtYVJaZndiOERjTEU?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QU1RpcEFCVGNtVXVVNUlZakNZcHZja2xTZjBhdTJQd25ITVgwUlNtQk5Xdk16aWQ3MEJ1TW1CZWpaek9kRG9VY3JBQng3aVJF?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rX1ZiWjk3NEFvUmJmcThVMXZ2Y1RVS0hDZFRWVm9QMTl2SXBWenRPVWUtWjU4ZU5acnR5dFNzWnNfdXhsdm1yWDJaLWRHTHpYei00MFU1d2N5X3c?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3bW0wOWVoT1ZvTHA3WXhWQXhGNlE4WVM3QU51UHJESm8zVTRpczJKdm5jTGVQd19HY0Z3dlNnbU9fX3M0b2h6X1dlLVdTSGotTFRZU2dLVHlZTEsyYTNJYjNEUVNYWndS?oc=5"
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3bW0wOWVoT1ZvTHA3WXhWQXhGNlE4WVM3QU51UHJESm8zVTRpczJKdm5jTGVQd19HY0Z3dlNnbU9fX3M0b2h6X1dlLVdTSGotTFRZU2dLVHlZTEsyYTNJYjNEUVNYWndS?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFB6QnIyY2ZXYzJESGRKbjNLSS1OUnY5MFktbFpwUUY4a1NDMnpZSi05eWhzb2p2MlZUb2VIS3I0ZFF6YkstOWc5alhPTFNfMFlNRXR4ak40WnhxYU02S3daMTJsNE03eV9hTUc3TkYzYXVYQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xY2g4S1NQcXJCYWphVGo3Tnp2cHhXWUszQ3JmYlQ0VHpPVmE1NDB3eDM3S0lfMk50Um1xZXV6T1ZLdVhQVXktZEJLOEFkWVVyV2NxNWRUT1l2a00z?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92WkFfRi14S3oybWdSdk1hcFpKTUUtRFlwTHk3cFNjQVlsaE5Gb0xzZG9TQXZ5YjlyY2NjMGs4MVJ6enA4UHdGMzhadFFmdmphTDhxcDdVNW54Zw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1255,47 +1255,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "캄보디아에서 1조 6천억 원 규모 비트코인 자금세탁 적발, 25세 북한 청년 구속",
-      "summary": "- 북한 연계 자금으로 추정되는 1조 6천억 원 규모의 가상화폐 불법 자금세탁 조직이 캄보디아에서 적발되었습니다.\n- 이번 사건은 암호화폐가 국제적인 제재를 회피하고 불법 자금을 운용하는 수단으로 악용되고 있음을 보여주며 규제 강화의 필요성을 시사합니다.\n- 가상화폐 시장에 대한 국제 사회의 자금세탁방지 감시가 더욱 엄격해질 것으로 예상되어 관련 자산 운용 시 주의가 요구됩니다."
-    },
-    {
-      "title": "비트코인 5% 넘게 급등, 양자컴퓨터 대응책 마련에 5만 달러 회복",
-      "summary": "- 비트코인이 양자컴퓨터의 위협을 방어할 새로운 기술적 절충안이 제시되면서 시장의 불안감이 해소되어 5% 이상 급등했다.\n- 이번 가격 상승으로 비트코인은 심리적 저항선인 5만 달러를 다시 회복하며 투자자들의 매수 심리가 회복되는 모습을 보였다.\n- 양자컴퓨팅 기술 발전에 따른 보안 리스크 우려가 완화됨에 따라 비트코인의 장기적 자산 가치에 대한 신뢰가 다시 강화되고 있다."
-    },
-    {
-      "title": "비트코인 5%대 급등하며 5만 달러 선 회복, 양자 컴퓨팅 위협 대응책 마련",
-      "summary": "- 비트코인 가격이 5% 이상 급등하며 투자 심리 개선과 함께 5만 달러 고지를 다시 탈환했습니다.\n- 양자 컴퓨팅 기술 발전에 따른 보안 위협에 대응하기 위해 암호화폐 업계가 구체적인 기술적 절충안을 제시했습니다.\n- 기술적 불확실성이 해소되는 과정에서 비트코인의 자산 가치 안정성에 대한 시장의 신뢰가 다시 높아지는 추세입니다."
-    },
-    {
-      "title": "올해 비트코인 시장 흐름과 투자자 관점의 성적표",
-      "summary": "- 비트코인은 올해 변동성이 축소되는 국면을 보이며 과거 대비 하락세의 폭은 줄어들고 기간은 길어지는 안정화 경향을 보이고 있습니다.\n- 시장 내 매도 압력이 점차 완화되면서 급격한 시세 이탈보다는 완만한 조정기가 지속되는 흐름이 나타나고 있습니다.\n- 투자자들은 큰 폭의 하락 가능성이 낮아진 점을 긍정적으로 평가할 수 있으나, 여전히 뚜렷한 상승 동력이 부족한 횡보 국면에 유의해야 합니다."
-    },
-    {
-      "title": "올해 비트코인 성적표는 하락세 지속과 변동성 축소",
-      "summary": "- 비트코인 가격이 장기적인 하락 흐름을 이어가고 있으나 이전과 비교해 급락세는 진정되는 모습입니다.\n- 시장의 변동성이 줄어들며 하락폭이 완만해진 것은 자산의 가격 조정이 성숙기에 접어들고 있음을 시사합니다.\n- 투자자들은 강한 상승 동력이 부족한 시장 상황에서 점진적인 바닥 다지기 과정이 계속될 가능성을 염두에 두어야 합니다."
-    },
-    {
-      "title": "중국의 비트코인 채굴기 제조 및 판매 금지 조치가 비트코인에 미치는 영향",
-      "summary": "- 중국 정부가 자국 내 채굴기 제조와 유통을 강력히 규제하면서 비트코인 네트워크의 탈중앙화가 더욱 가속화될 전망입니다.\n- 과거 사례처럼 중국의 강경한 규제는 단기적으로는 시장 충격을 줄 수 있으나, 장기적으로는 비트코인의 생태계를 견고하게 만드는 요인으로 작용할 가능성이 큽니다.\n- 채굴 거점이 다변화되면서 특정 국가의 정책 리스크에 대한 비트코인의 내성이 강화되어 결과적으로는 자산 가치 방어에 긍정적인 영향을 줄 것으로 보입니다."
-    },
-    {
-      "title": "발 묶이는 가상자산 업계 경쟁력",
-      "summary": "- 엄격한 규제와 실명 계좌 발급의 어려움으로 인해 국내 가상자산 업계의 시장 경쟁력이 약화되고 있습니다.\n- 글로벌 표준과 동떨어진 경직된 제도 운영이 국내 기업들의 해외 이탈과 자본 유출을 초래할 우려가 있습니다.\n- 건전한 시장 육성을 위해서는 투자자 보호를 유지하면서도 혁신을 가로막는 불필요한 규제를 완화하는 균형 잡힌 정책 마련이 시급합니다."
-    },
-    {
-      "title": "비트코인 5.47% 급등하며 5만 달러선 회복",
-      "summary": "- 비트코인 가격이 5% 이상 상승하며 심리적 저항선인 5만 달러를 다시 돌파했습니다.\n- 시장 내 매수세가 유입되면서 자산 가치가 약 6,757만 원 수준까지 올라 투자 심리가 개선되는 모습입니다.\n- 주요 가격 지지선 확보에 따른 향후 추세 전환 여부와 시장의 추가 상승 동력에 주목해야 합니다."
-    },
-    {
-      "title": "비트코인 5만 달러 돌파에 따른 시장 기대감과 향후 전망",
-      "summary": "- 비트코인이 5만 달러 선을 회복하며 투자 심리가 빠르게 개선되고 있습니다.\n- 현물 상장지수펀드(ETF) 승인 이후 기관 자금 유입이 시장 상승세를 견인하고 있습니다.\n- 반감기 도래와 통화 정책 완화 기대감이 더해지며 내년 추가 상승 전망이 우세합니다."
-    },
-    {
-      "title": "2026년 주목해야 할 암호화폐 상승 및 하락 예상 코인",
-      "summary": "- 2026년 시장 환경 변화에 따라 성장 잠재력이 높은 3개 코인과 하락 위험이 큰 3개 코인이 분석 대상으로 선정되었습니다.\n- 투자자는 프로젝트의 기술적 발전, 시장 채택률, 규제 대응 상황을 면밀히 검토하여 포트폴리오를 구성해야 합니다.\n- 특정 코인의 변동성 확대가 예상되는 만큼 철저한 리스크 관리와 장기적인 시장 흐름 파악이 필수적입니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-31-14"
+  "recent_news": [],
+  "last_briefing_slot": "2026-12-31-20"
 }

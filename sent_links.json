@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4N1BLMU12QmEzSWhQd3ItWHgwSkI2cnJVZTF6anRkQUZTTVF2b3VIVVF0OUVZQklkOXBYTEJmYllCOTFSbFVZWF9IQnYwYzBqUjQ4bGVxU0tEaVBzVmtxN3puS0pacF9MSlNoVVU1TTE?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWkzcnJVMDkydEFTQThXY2NUVndWUVc3UzJOR3IyaWxaVWowR0tBbUcwOUswWk45RjAxTVlXc1JkSk1GWVpVRjZYQ21VMXEwNXBGY0tORkJ1MEtUTldoSmJWNkV6S2o3bGdwejZ4dHc5MnBvYWU0Nk1fczRZTi02TUwtVUJiVTRT?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84NDFjS3hJanU1d0ozdDhUcDQ1YTh5b19ySGxTTmVGd0ctZERGbGhPT1pHOG5WSURNdHZ1S1lvUllhN05vZHVKV2RyWkJKaDQyaW9DaGo1YXBqbVpKQmJ4VkZ1Rkd1a0k?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uci1kdGFJR3NNeUE2WHpiU0hrTzBRY05rUUVaZ3R0d3J1ZkcxWnpfcHpCMDhlM29rYkQzQVJoTzFhTkdzNl9uZUhJaTd6SXRETWp4d05mc0h6cFdyeXVyLVdqWUVuU3FPdzdFRzFXQUtaRDA?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPenRtVEM4WWFsRWdWM2NuSVpFLThnNUhGRFZtaVc4NElDUGZDQVZtM3l5RUlIWVV4dTVEeW5XT1BZRXk3bDJRSUtXTDFtNTBITWhEYTdCV3N5QTBSVERyejZfX3JWMkZDaVJyUWozNW9XRDJnRFBwMERpalNPQ3BpOUdLTl8?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mUGdjTmQ2bDhWTUotdk51M3dUNGZSSi13bm9nblh5V1RnbnhOOU9mUV9mbjhMa2hWMGIxOV9nZ21sWFc2Uk5LcFNZTklHZ1ZaYUM3aWhNSmFxejFldG43anBKbWktdk1k?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JWkp3LTdGYjlXd1RUeTRId1VVc21hY3R3UWJQa1VIOVhCbEU0REZ0d0NkTzJNSll3bXRJN0xlZ1R6dUlrSTd2SFd3bDJhLUZ4c0JKYVduUTREbEtyMThmQ0ZVVEM?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hbnRTWlI1WWh3VlI1b1hZOWJIeF9CSEdhZTg1eVRScVlBSWlFODV4dE1WOWllTktqQUk5a3M3SDl0QUxDSjlRdjNFSDNtV1YtcHZvYVFOeXDSAV5BVV95cUxPMHBpcFlCaC15MXhRTFdXUW1aRWdXcG5JaVRObmlSakd2U3o3bllhbVg1Wkxla0Mya29DSnpocVJvU1NOYWJhQ2R3aXpVZEFlbElzMmhzWThER1RVeWl3?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pd2tHMWc2WmE5cHRTdThrSlJLTmVQb2trUmpxNVBDaTdmMmhrU25pLTVQbEg5NTZ6WUJ3SDJ2Y1lGSmhudl9QeUhDU1B4bW1DS0lsaFhjNE01TjE1WFBWYXJPeWRjZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jSlg3OHFtVEgtbU1hdjVWc0lDSl83SFJFaXJQRldqUTNiaHp5SktsWGVjaGpPeHdSSGlwbWZDaUZZaVJxWVoyRUVpTkYwR0Fa?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jSlg3OHFtVEgtbU1hdjVWc0lDSl83SFJFaXJQRldqUTNiaHp5SktsWGVjaGpPeHdSSGlwbWZDaUZZaVJxWVoyRUVpTkYwR0Fa?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oT3hRMXJQTXpjMF9YcGc0OGFoQXlpVUQ4a2ZMOE1laWVoQk9MbDFYTDJYZ3BGX3pnb20wUGJ5UW1Md3E4MVJINU5QUVVlQ0JoZ0dnakRyZEVjRWFjb3FLMXdscjZwZGV2cUdvZ1VJWGFKLVVnOUE?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS05GaEdsR0JyYUJITU03UkktX2tnbGttdllubDBva0w5Nl80WVJIcHFHd0syOGllRW9xM2xnd3VSaUxTNzdMZnBFMzBON2VnaGJiYWpJU0Q1Nk5YUDVDWTEtdTJrY2pWMTdaczJ2NVZWaE1VWGNTVFNxendWeWZYQtIBlAFBVV95cUxQMTBmSHJjLWNISU5TVFkzQTB0YnRib01ZVVBaOHVmX3NTVVZfazFyMXh2Q0RON1NKSG9lX2pUWlBZQW5zdjhBSjVhQVRUYjB5VERnLXVmUnhaOE1KTWlYS0NDS3ZTTUhCV1p4TlhNWlRQOE9wNC0waUQ5YTMwaFU3azBJb0ZkTXRudEFMTzZrckdTRjc4?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84cklfbzZUWFVveEhuSEMtekw2U1hHMlR3ZlNvaUtGd2F3bXN6Z0wxb3NlZkhkNnZsdUh4UHRRZDFKMVZlaVdPNTFuRTk2My1uLWMweTQ2TFJseURCTE5CS1FSY0lzenM?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1327,6 +1327,14 @@
     {
       "title": "비트코인, 양자 내성 업그레이드 '웨이스톤' 초안 공개…기존 보유분은 별도 이전 필요",
       "summary": "- 비트코인 네트워크에 양자 컴퓨터 공격을 방어하기 위한 양자 내성 업그레이드 기술인 웨이스톤 제안이 공개되었습니다.\n- 이번 업그레이드는 향후 보안성 강화를 목표로 하지만 기존에 보유한 비트코인을 보호하기 위해서는 별도의 이전 절차가 요구될 수 있습니다.\n- 기술적 변화가 비트코인의 보안 자산 가치에 장기적으로 기여할지 여부와 구체적인 이전 과정의 편의성이 향후 투자 환경의 핵심 변수가 될 전망입니다."
+    },
+    {
+      "title": "제도권 편입되는 가상자산: 발행, 장외거래, 투자 자문까지 법적 규제 마련",
+      "summary": "- 가상자산 시장이 법적 테두리 안으로 들어오면서 발행, 장외거래, 투자 자문 등 다양한 영역에 대한 체계적인 규제와 관리 체계가 수립될 예정입니다.\n- 그동안 규제 사각지대에 있던 가상자산 관련 서비스들이 제도권으로 편입됨에 따라 시장의 투명성과 신뢰도가 높아질 것으로 기대됩니다.\n- 법적 근거가 마련되면서 가상자산 산업의 건전한 성장이 가능해졌으며, 향후 관련 기업들의 비즈니스 확장에 긍정적인 투자 환경이 조성될 전망입니다."
+    },
+    {
+      "title": "폴란드 가상자산 법안 도입 지연으로 인한 기업들의 유럽 내 거점 이전",
+      "summary": "- 폴란드 대통령이 가상자산 관련 법안을 세 차례 거부하면서 국내 제도화가 불투명해짐에 따라 관련 기업들의 사업 환경이 악화되었습니다.\n- 폴란드 내 규제 불확실성을 피하기 위해 현지 가상자산 기업들이 유럽연합의 통일된 규제 체계인 미카 인가를 받기 용이한 라트비아로 거점을 옮기고 있습니다.\n- 폴란드의 제도적 공백이 길어지면서 현지 시장의 경쟁력이 약화되고 자본과 기업이 인근 국가로 유출되는 투자 저해 요소로 작용하고 있습니다."
     }
   ],
   "last_briefing_slot": "2026-12-31-20"

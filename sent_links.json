@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxRHBDaGRLc2l5bWhOOEEtODNQNGtlbmd2OF9xcFhsWFhDR1JnWXF1Szg2RjJlbS1PT2lCbHV0ZU1NYkpNYldQVTdoUzZUWTM3ZkVIREtrMWlVZ9IBX0FVX3lxTFA5OVhHeXI2RGZnWGNsVmxBeVlFX2tscUhFZzdaN2FpOS13T0NlUzgtYkROdHI2UVFsUmhzME1EN2dpOGU5Y21rTm9KOXJmRjh4WnVmRV9XY2t6N0NfVVNJ?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4M2NOcEhZckJsOUItWDB6SXVCVjBUQ0tiX0NJZkxVU3AxZmJ2OWdGa1RmWGhkY1BJbGowZUtHbUEwUmpBV1dBLWxFcHNtT2JMeGM4M1pRZFg0ZXNPRzJJeNIBZkFVX3lxTE9TY285RzhmNVVwUnB6MnBHMFpWaVVkb0F6Qzk3YlpLaHU5UU5vMTFaR3Y5SUFlZWwybWZjVDA4UHlrOW1way1oakZvQ2NPSmpwVENESG96VWZ0eHNIT3ZWU0JseHdZdw?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOb0J2cVVsVHNLNjM2MWt4V0xvWlZ3bVVNSmpRY3U0c1hWWDRXT094SkZuWGZUdW1DN2I2aFhkYUdPQU1zYXpmTkY3cmdNZTlqbEFwS3pYZ1ZSeTZPUDlGS1lZRWZkVlk1VWZCYXl5REE?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rVm9vQktZbV9mS19WUUlNby1oZVJ3emp4Vzk4bGZBVGNQZVZ6RUtZQ0tDQmRmSnh6N0M2dFZrTmQ3QjQxSHFfcjY5ZVlTT21NbW1nRi1BTXlYYWhla3ktVDI3emcybVhidTFJV1pjTUZ4dHc?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pb3ZNdUhHdm42aWJQaEJrX3pCWXpmSEVjV0s2LWdDWXUtM1Ezb3Awc2ViY2trc0lLMmJObmh0RDRHaFVJV2EwU0lkTlZ4MUZMT0E0VlRSYXl3cHJmTGJraUFGYkVKdk92WGNxQU9zQXU1UGZXS1HSAWZBVV95cUxPOGZzUndRNmVOTTJBVVRnYnFaS29xSWFnSWM5d1Q4NmQySkpuOEIwMWc1TTBhSVVtLWh4eG1wc2dncTF5aFJXamhkVE5GMGh3ZVE0NEdBd096c1NxekFFTVcyQ3pYWXc?oc=5",
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uMjItcEViSWtXYVdTUWNud05KSWRzY0wxWVdYQWFnN2VMcjN5OGZ4dTFWV09OdmdkSEF0X2xvRmc1YnZKdlRCQmx0QXpaRTdQT1pmQkc1NzlfQ0J3NG5R?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vQURaelJQY3FVNkV5ZGs0RlFJSHFEUjFHTWxXTEVYUzZQbEFRbHRQdkczWWZpbWp6LUo2TmFyWmpnSF9HaGRpcnptYVhCQWI4?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54RFNvdlVPVlpwbG9pcFFNUHNVcEtma2NXc3NEcWJHTmpqbDR5cWFUNXo1U0o0QVotZ1ludmFidk5nR2FRR3BROXN2NUdXc2xo?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTm9OOS1VZlJzU1VwOF83REpZMjBnQUtTSVIzSVZsRFYwOHRUMUNSWm02bDZQTm5CenRINWU0ejFVM1hFeDNPUnpjRENUZkN0Y0dPSGwyWXFPaXRPbVlaMTkxb3IxdnJucEZwanQwQ0JqLWlZTlV2aF9iMVhGU1FLeXd3?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ycHR4OXl0RzBYeGl2MFdPbWpHMzlfNW5PRkhXQ3k5Q1E1RmFZTjRNX3Q5N1Q1c1NzT184SUpPVGJYSUhEcjBRbjdtVXh4M3JlN3B5SHp1RF9hajA0RG5mSUd2Qm1HYmdsX0htRw?oc=5"
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ycHR4OXl0RzBYeGl2MFdPbWpHMzlfNW5PRkhXQ3k5Q1E1RmFZTjRNX3Q5N1Q1c1NzT184SUpPVGJYSUhEcjBRbjdtVXh4M3JlN3B5SHp1RF9hajA0RG5mSUd2Qm1HYmdsX0htRw?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkRG05WTFPLWxqWjYtT3BoR2Mzb1ZMZkJpcERZTEt5c3JEQkVzdlRhVXJqRElrbWx2dlhuOFpXa01uQ1F4eG1HMVhiMUlDd205?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ULW5MTGRGUWthbUZRQWpGdDd2Mm9hYWp2bnlnVnNReWdwOFppMHhBbEVzdTBTYXk1ZWhvUWFTdEVqazYweVhqak1Va2pEaWdRRTJyOGRIc3pQcDFxcDBzRNIBYEFVX3lxTE1ULW5MTGRGUWthbUZRQWpGdDd2Mm9hYWp2bnlnVnNReWdwOFppMHhBbEVzdTBTYXk1ZWhvUWFTdEVqazYweVhqak1Va2pEaWdRRTJyOGRIc3pQcDFxcDBzRA?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OSHlyTkR6ckNJb3VlVjcxS3l5Zk5nemlleE42cS0zTFNrbWRUYVhhZ3dnZ2RhLWNQenltNUJVYmxTZEw0NDFITzE4ZHl1ZFRV?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1271,6 +1271,14 @@
     {
       "title": "비트코인의 생존 시험: 양자컴퓨터의 위협과 디지털 금융 안보의 부상",
       "summary": "- 양자컴퓨터의 비약적인 발전이 기존 암호화 알고리즘을 무력화할 수 있다는 우려가 커지면서 비트코인의 보안 체계에 대한 근본적인 검토가 요구되고 있습니다.\n- 현재의 암호화 방식은 양자 해독에 취약해 장기적으로 비트코인 자산의 안전성을 위협할 수 있으며 이는 투자자들에게 잠재적인 시스템 리스크로 작용할 전망입니다.\n- 향후 블록체인 업계는 양자 내성 암호 도입 등 기술적 대응에 나설 것이며 이 과정에서 발생하는 기술적 전환 비용과 보안 솔루션 관련 시장이 새로운 투자 지표로 부상할 것입니다."
+    },
+    {
+      "title": "작년 43% 하락한 비트코인, 올해 1억 원 돌파 가능할까",
+      "summary": "- 지난해 43%의 큰 폭락을 겪은 비트코인이 새해 들어 회복세를 보이며 1억 원 재돌파 여부에 시장의 이목이 집중되고 있습니다.\n- 비트코인 가격은 거시경제 불확실성과 금리 정책, 시장 유동성 변화에 따라 변동성이 커질 수 있어 투자 시 주의가 요구됩니다.\n- 전문가들은 비트코인 현물 ETF 승인 이후의 자금 유입과 반감기 이슈 등을 가격 상승을 견인할 주요 변수로 분석하고 있습니다."
+    },
+    {
+      "title": "비트코인, 4만9000달러 선 밑으로 하락",
+      "summary": "- 비트코인 가격이 4만9000달러를 하회하며 단기적인 가격 조정 국면을 맞이했습니다.\n- 시장 내 매도 압력이 지속되면서 투자 심리가 위축되고 변동성이 확대되는 모습입니다.\n- 주요 지지선 이탈에 따른 추가 하락 가능성을 경계하며 향후 시장 흐름을 신중히 지켜봐야 할 시점입니다."
     }
   ],
   "last_briefing_slot": "2027-01-01-20"

@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10RUVCU0ljcDZEU2JMWjdHVndvY09OY3pLSVBzdTBKTEg1U01vTUg1Q2lvY0ZBLVRSSGRVWnFOUExROUdZYXEtX2ZJcjdtVmJS?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNMy05SVBzaUJ3aExYeXNiNXZKazUwNkVRNjY3eWdlckxNQ1lrLVU2ZFM0ZFBmck1LeTR0d2V4Zlp1UU1EVTZfX1RWb0xCT2NONDk0QnJrWXZVbVU?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE0xeGVSWTFILTQ3VjRFSWZESE9taHU5T25lYTVVT2Jla2E5X25NbUg5ZGRna0xBdmNTQnNQM2c5UTRHQzZSYVVEcE8wLVdnY1VCalQtZ1RNcFRLTUZ1Tk5QYjJUY2dBZG8wblpiWEUzanM4UQ?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjeUJWdXRveXRlaDVJOUFKd2ZHNUpqc3ZMUGh0eE9zQXJPYl9tZ3hjaUZOUkF4M2J0Vk9GOUhkSVI1R1RZdC1OblFHczNXZmcwdlRubnR3bWpNZw?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4RDhqb3JXckNyTmI0ZUYyU2hRaDNtRDJ1dGlkaW42R2VmNnhENHFpcjVaTy1jRHNsTnJ3cG1QLW9YVHA1RHlfLV9XUENyNzRY?oc=5",
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92c0k2Z2FEZUpIT0lCdTNLTlJVUE4wTURnV3VabVIzQ084TXEwVTdnc0llNVh0bnJTVFQtbkpQdXFCYmRMWUVnVjRtekxkdw?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HUG5FVElvSkZSejUwYzFSQTExN1JtSXF1NHhLM2tqZVJaekd5ZDNlVXB0cHd5LXhHM2NpWW11VHczU2VRS0t5MGFQZUc5Z0RkSzhrU014bzhMazRleHJfMlhEVFF1QQ?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPXzZjMzBSUkVDSVJyVTFsdGhiLUhuUEpyOENVc2JpOW5nV1lyOVFCcHJFcU5XdUs3NmRzemRMMlQ5YVpjTV9YcDdRYXhIWk8xclJWTFRhM3hfc2JYd2k4Wmh3a1NZN2FQVVp4MGZZRzZ3VE5UckttelkycVIwVUtVdtIBlAFBVV95cUxNTWQ5UjN2OXRiUGNHU0JUdDdqWGl5MmxEOTBNSWg5U3hGVl9yVy1hN0o4NFo2TjF1SjFlZy14cnpSSUtlOWlwQnZ3SjBmMWh0UzRQc1lxMENVQ2xKckpzTnY4RG44SXZaaHNfcTZYdjVRRUZiaTluWkxfWWYydi1MZkZCWHJTbHFUTVJrdjhQeURybzZH?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVVFZ5VjFnUEMxUjJWajBTU0t2cmVUVU1qWTZUQVU1VmRMSnZhcHprWkFwNDBaeks3bl91UUQxMFMzMFdJU2dDS0phdHM3b09FTEE?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XQUN6cHZ4RVBJejI5dXdNUUNtazdRLVFpblhYbnFkYm1Nb3JnTHN3SW9QT3JmZldsVmNmdXR2bjIxTkZJYWk2RmYyRDBWdVMxSVVrVDBHZDhOTmJCU3EyRTZGZS1VQVRw?oc=5"
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XQUN6cHZ4RVBJejI5dXdNUUNtazdRLVFpblhYbnFkYm1Nb3JnTHN3SW9QT3JmZldsVmNmdXR2bjIxTkZJYWk2RmYyRDBWdVMxSVVrVDBHZDhOTmJCU3EyRTZGZS1VQVRw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zZEdZVHc1Vi1qY0FzdFZJb2pnV092QlJzM29WR01tcm5mbnljbFBZUU1WU0l1NXJRaUlCYzhObFVfTEEyd19fMExmRG9DSE8yenk1RXkwVDJzeGZaS0pnWTZ4M183eDA?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GNWNaWVZERTZTVUk1ZEdoVFhCanloMG9tMG5MRzNqVFVzdllXbVVLTW5mLXh3Y0pwUzdxQ0xreUhmOWFoN3ZzZ0lxSTZvQVd6bzZQc3lNVF93N3VtRlNvZXkweGFETUk?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qOWp2R0tURWFtWG55dlAxV2lBbkRxM0dPSm9iZHJrS2YyUkZ3eVh5dlNzaV8tcEowU29yOFNETFF5YURLUUhlS0NEclhNV0VnYk5GLXF4YUttT0JmSWpYZDkxaHJ6TUdScWc?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1255,111 +1255,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "2026년 가상자산 시장 결산: 거래 감소와 규제 및 사고로 인한 삼중고",
-      "summary": "- 글로벌 경기 침체와 투자 심리 위축으로 인해 가상자산 거래량이 크게 줄어들며 시장 전반의 활력이 저하되었습니다.\n- 각국의 강력한 규제 도입과 더불어 대형 보안 사고들이 잇따라 발생하면서 투자자들의 신뢰도와 시장 안정성이 크게 훼손되었습니다.\n- 시장의 변동성과 불확실성이 커짐에 따라 투자자들은 고위험 자산에 대한 접근을 줄이고 보다 보수적인 자산 운용 전략을 취하고 있습니다."
-    },
-    {
-      "title": "2026년 12월 31일 목요일 비트코인 시장 동향",
-      "summary": "- 2026년 연말을 맞아 비트코인의 주요 가격 흐름과 시장의 기술적 지표를 분석하여 향후 투자 방향을 점검했습니다.\n- 시장 참여자들의 심리와 기관 자금 유입 추이를 바탕으로 연초 시장 전망과 투자자가 주목해야 할 핵심 변수를 제시했습니다.\n- 연간 수익률 결산과 함께 다가오는 2027년 시장에서 발생할 수 있는 주요 리스크 요인 및 전략적 대응 방안을 정리했습니다."
-    },
-    {
-      "title": "법원, 채무자 가상자산도 재산조회 대상에 포함 추진",
-      "summary": "- 법원이 채무자의 은닉 재산을 찾기 위해 가상자산을 재산조회 대상에 정식으로 포함하는 법 개정을 추진한다.\n- 그동안 가상자산은 압류나 조회 절차가 까다로웠으나, 이번 조치로 채권자의 채권 회수 가능성이 높아질 전망이다.\n- 가상자산 거래소와 협력 체계가 강화됨에 따라 관련 시장의 투명성이 제고되고 채무 회피 수단으로서의 가상자산 활용은 크게 위축될 것으로 보인다."
-    },
-    {
-      "title": "캄보디아에서 1.6조 원 규모 비트코인 거래한 북한 남성 구속",
-      "summary": "- 북한 국적의 남성이 캄보디아에서 온라인 사기 범죄에 연루되어 구속되었으며, 약 1조 6천억 원 상당의 비트코인을 거래한 정황이 드러났습니다.\n- 해당 사건은 북한이 국제사회의 제재를 우회하여 암호화폐를 통해 불법적인 자금을 확보하고 있음을 보여주는 사례로 투자 시장의 보안 리스크 요인이 될 수 있습니다.\n- 이번 구속 수사를 통해 암호화폐 시장을 겨냥한 북한의 불법 사이버 활동과 자금 세탁 경로에 대한 국제적 감시와 규제가 더욱 강화될 전망입니다."
-    },
-    {
-      "title": "비트코인 5만 달러 돌파하며 5% 급등, 양자 컴퓨팅 위협에 대한 절충안 모색",
-      "summary": "- 비트코인 가격이 5% 이상 급등하며 심리적 저항선인 5만 달러를 회복했습니다.\n- 시장에서는 향후 양자 컴퓨팅이 비트코인 보안에 미칠 잠재적 위협에 대비해 기술적 절충안을 마련하려는 움직임이 가시화되고 있습니다.\n- 가격 상승과 더불어 기술적 안정성을 확보하려는 업계의 대응이 투자 심리에 긍정적인 영향을 미치고 있습니다."
-    },
-    {
-      "title": "브라질 중앙은행, 1만 달러 초과 가상자산 해외 송금 시 24시간 보류 조치",
-      "summary": "- 브라질 중앙은행이 자금 세탁 방지 및 금융 시스템 안정을 위해 1만 달러를 초"
-    },
-    {
-      "title": "비트코인 5만1000달러 돌파…ZEC·DASH에 이목 집중",
-      "summary": "- 비트코인 가격이 5만1000달러 선을 넘어서며 가상자산 시장 전반의 투자 심리가 개선되고 있습니다.\n- 비트코인 상승세에 힘입어 지캐시와 대시 같은 프라이버시 코인 계열 자산들이 투자자들의 주목을 받으며 동반 상승을 기대하고 있습니다.\n- 시장 전반의 온기가 확산됨에 따라 비트코인 외에 상대적으로 주목도가 낮았던 알트코인으로 자금이 이동할 가능성에 대비할 필요가 있습니다."
-    },
-    {
-      "title": "비트코인 5만 달러 재돌파 배경 분석",
-      "summary": "- 비트코인 가격이 5만 달러선을 다시 회복하며 투자자들의 기대감을 높이고 있습니다.\n- 현물 비트코인 ETF로의 지속적인 자금 유입이 시장의 매수세를 견인하며 가격 상승을 뒷받침했습니다.\n- 시장에서는 금리 인하 기대감과 반감기 이슈가 맞물리며 향후 가격 변동성에 주목하고 있습니다."
-    },
-    {
-      "title": "월가, 비트코인 상승세 끝? 2026년 대규모 ETF 자금 유출 가능성 제기",
-      "summary": "- 최근 시장 분석가들은 2026년까지 약 74억 달러 규모의 비트코인 현물 ETF 자금이 유출될 수 있다는 경고를 내놓고 있습니다.\n- 이러한 전망은 과거 비트코인 시장의 사이클 패턴과 기관 투자자들의 자산 재배분 가능성을 근거로 한 것으로 풀이됩니다.\n- 투자자들은 단기적인 시장 변동성과 더불어 대규모 자금 유출 시나리오가 자산 가격에 미칠 잠재적 하방 압력을 주의 깊게 살펴봐야 합니다."
-    },
-    {
-      "title": "법원, 채무자 가상자산에 대한 재산 조회 추진",
-      "summary": "- 법원이 채무자의 은닉 재산을 찾기 위한 재산 조회 대상에 가상자산을 포함하는 방안을 추진합니다.\n- 기존에는 제도적 미비로 가상자산 확인이 어려웠으나, 이번 조치로 채무자의 가상자산 보유 현황을 파악하여 회수할 가능성이 높아졌습니다.\n- 채권자의 권리 구제가 강화되는 한편, 가상자산이 법적 압류 대상으로서의 실질적인 재산 가치를 더욱 명확히 인정받게 되었습니다."
-    },
-    {
-      "title": "미국 비트코인 현물 ETF, 5320만달러 순유입 전환하며 피델리티가 매수 주도",
-      "summary": "- 미국 비트코인 현물 ETF 시장이 5320만달러 규모의 순유입을 기록하며 다시 투자 심리가 회복되는 흐름을 보였습니다.\n- 이번 유입세는 피델리티의 비트코인 펀드인 FBTC가 매수세를 강력하게 주도하며 상승 동력을 제공했습니다.\n- 시장 내 유동성이 유입되면서 비트코인 현물 ETF에 대한 기관 투자자들의 관심과 매수세가 여전히 견고함을 입증했습니다."
-    },
-    {
-      "title": "미국",
-      "summary": "제목: 미국"
-    },
-    {
-      "title": "비트코인 20대 노트 2",
-      "summary": "- 20대 투자자가 비트코인 시장에 진입하며 느끼는 경험과 투자 철학을 공유하고 있습니다.\n- 시장 변동성에 대한 개인적인 대응 전략과 장기적 관점의 자산 축적 과정을 다룹니다.\n- 암호화폐 투자에 대한 20대의 현실적인 고민과 미래지향적 시각을 담은 투자 기록입니다."
-    },
-    {
-      "title": "비트코인, 내년 하방 압력 지속…미국 국채금리 상승 부담",
-      "summary": "- 미국 국채금리의 지속적인 상승세가 위험자산인 비트코인에 상당한 가격 하락 압력으로 작용하고 있습니다.\n- 고금리 기조가 유지될 것으로 예상되면서 비트코인 투자 심리가 위축되고 자산 매력도가 떨어지고 있습니다.\n- 거시경제의 불확실성이 해소되기 전까지는 내년에도 비트코인의 본격적인 반등을 기대하기 어려운 상황입니다."
-    },
-    {
-      "title": "미국 CME 비트코인 선물 미결제약정 크리스마스 연휴 중 7% 감소",
-      "summary": "- 연휴 기간 동안 차익 실현과 포지션 정리로 인해 비트코인 선물 미결제약정 규모가 일시적으로 감소했습니다.\n- 전체적인 미결제약정은 줄었으나 시장의 방향성에 베팅하는 파생상품 거래는 오히려 활발해진 것으로 나타났습니다.\n- 투자자들은 연휴 이후의 시장 변동성에 대비하며 공격적인 포지션을 유지하려는 움직임을 보이고 있습니다."
-    },
-    {
-      "title": "비트코인으로 3배 수익 낸 서동주, 부동산과 주식 투자에서는 손실 경험",
-      "summary": "- 서동주는 비트코인 투자로 3배의 수익을 올렸으나, 미국 부동산과 한국 주식 투자에서는 큰 손실을 보았다고 고백했습니다.\n- 특정 자산군에서의 성공이 전체 투자 성과를 담보하지 않으며, 투자 대상에 따라 자산별 수익률 편차가 크게 나타날 수 있음을 시사합니다.\n- 투자 경험이 풍부한 인물이라도 시장 환경과 자산 성격에 따라 성패가 갈릴 수 있는 만큼, 다각적인 리스크 관리가 중요함을 보여줍니다."
-    },
-    {
-      "title": "월스트리트저널 비트코인, 결제 수단 및 안전 자산 역할 입증 실패로 평가",
-      "summary": "- 월스트리트저널은 비트코인이 화폐 기능을 수행하거나 시장 변동성 속에서 안전 자산으로서의 가치를 증명하는 데 실패했다고 보도했습니다.\n- 인플레이션 헤지 수단으로 주목받았으나 실제로는 거시 경제 상황에 따라 위험 자산과 유사하게 움직이며 가격 변동성이 해소되지 않고 있습니다.\n- 제도권 금융 편입 이후에도 실질적인 가치 저장이나 결제 수단으로서의 효용성이 여전히 시장의 신뢰를 얻지 못하고 있다는 비판적 시각을 견지했습니다."
-    },
-    {
-      "title": "비트코인, 양자 내성 업그레이드 '웨이스톤' 초안 공개…기존 보유분은 별도 이전 필요",
-      "summary": "- 비트코인 네트워크에 양자 컴퓨터 공격을 방어하기 위한 양자 내성 업그레이드 기술인 웨이스톤 제안이 공개되었습니다.\n- 이번 업그레이드는 향후 보안성 강화를 목표로 하지만 기존에 보유한 비트코인을 보호하기 위해서는 별도의 이전 절차가 요구될 수 있습니다.\n- 기술적 변화가 비트코인의 보안 자산 가치에 장기적으로 기여할지 여부와 구체적인 이전 과정의 편의성이 향후 투자 환경의 핵심 변수가 될 전망입니다."
-    },
-    {
-      "title": "제도권 편입되는 가상자산: 발행, 장외거래, 투자 자문까지 법적 규제 마련",
-      "summary": "- 가상자산 시장이 법적 테두리 안으로 들어오면서 발행, 장외거래, 투자 자문 등 다양한 영역에 대한 체계적인 규제와 관리 체계가 수립될 예정입니다.\n- 그동안 규제 사각지대에 있던 가상자산 관련 서비스들이 제도권으로 편입됨에 따라 시장의 투명성과 신뢰도가 높아질 것으로 기대됩니다.\n- 법적 근거가 마련되면서 가상자산 산업의 건전한 성장이 가능해졌으며, 향후 관련 기업들의 비즈니스 확장에 긍정적인 투자 환경이 조성될 전망입니다."
-    },
-    {
-      "title": "폴란드 가상자산 법안 도입 지연으로 인한 기업들의 유럽 내 거점 이전",
-      "summary": "- 폴란드 대통령이 가상자산 관련 법안을 세 차례 거부하면서 국내 제도화가 불투명해짐에 따라 관련 기업들의 사업 환경이 악화되었습니다.\n- 폴란드 내 규제 불확실성을 피하기 위해 현지 가상자산 기업들이 유럽연합의 통일된 규제 체계인 미카 인가를 받기 용이한 라트비아로 거점을 옮기고 있습니다.\n- 폴란드의 제도적 공백이 길어지면서 현지 시장의 경쟁력이 약화되고 자본과 기업이 인근 국가로 유출되는 투자 저해 요소로 작용하고 있습니다."
-    },
-    {
-      "title": "작년 43% 하락한 비트코인, 올해 1억 원 재탈환 가능할까",
-      "summary": "- 지난해 비트코인은 글로벌 긴축과 주요 거래소 파산 등 악재가 겹치며 연간 43% 급락하는 부진을 겪었습니다.\n- 올해는 비트코인 반감기 도래와 현물 ETF 승인 기대감이 가격 상승을 견인할 주요 변수로 주목받고 있습니다.\n- 다만 여전히 높은 금리와 경기 침체 우려가 공존하고 있어 투자자들의 신중한 접근과 변동성 관리가 요구됩니다."
-    },
-    {
-      "title": "토큰화 위클리: 암호화폐 산업의 중심지가 뉴욕으로 이동하고 있다",
-      "summary": "- 최근 미국 대선 결과와 정책 변화에 대한 기대감으로 뉴욕이 다시 글로벌 암호화폐 산업의 핵심 허브로 급부상하고 있다.\n- 자산 토큰화 시장이 빠르게 확장되면서 월가 금융기관들이 뉴욕을 거점으로 관련 인프라와 서비스를 대폭 확충하고 있다.\n- 규제 환경이 개선될 것이라는 시장의 낙관론이 확산되면서 기관 투자자들의 자본 유입과 관련 기업들의 뉴욕 진출이 가속화될 전망이다."
-    },
-    {
-      "title": "올해 비트코인 가격 6만~10만 달러 전망…금리와 AI가 핵심 변수",
-      "summary": "- 전문가들은 올해 비트코인 가격이 최소 6만 달러에서 최대 10만 달러까지 상승할 것으로 내다보고 있습니다.\n- 미국 연방준비제도의 금리 인하 여부가 유동성 공급에 영향을 미쳐 비트코인 가치 상승을 견인할 것으로 보입니다.\n- 인공지능 기술의 급격한 발전이 자산 시장 전반의 활기를 불어넣으며 가상자산에 대한 투자 심리를 개선할 것으로 예상됩니다."
-    },
-    {
-      "title": "비트코인 선물 베이시스 3.7% 기록, 미 10년물 국채 수익률에 밀려",
-      "summary": "- 비트코인 선물 베이시스가 3.7% 수준에 머물며 무위험 자산인 미국 10년물 국채 수익률보다 낮은 수익성을 보이고 있습니다.\n- 최근 77%의 거래일 동안 비트코인 선물 베이시스가 국채 수익률을 하회함에 따라 투자 매력도가 상대적으로 감소했습니다.\n- 시장 참여자들은 암호화폐 시장의 레버리지 투자 효율이 저하된 상황을 고려하여 자산 배분 전략을 재점검할 필요가 있습니다."
-    },
-    {
-      "title": "지난해 43% 급락한 비트코인, 올해 1억원 재돌파 가능할까",
-      "summary": "- 비트코인은 지난해 고점 대비 43% 하락하며 투자 심리가 크게 위축되었으나, 올해 반등 가능성에 대한 기대감이 공존하고 있습니다.\n- 시장 전문가들은 주요 거시 경제 지표의 변화와 기관 투자자들의 유입 여부가 향후 가격 흐름을 결정할 핵심 변수가 될 것으로 분석합니다.\n- 투자자들은 변동성이 여전히 큰 만큼 금리 정책과 시장 유동성 등 외부 환경을 면밀히 살피며 신중하게 접근해야 합니다."
-    },
-    {
-      "title": "비트코인 4만 달러대 복귀에도 시장 약세 지속",
-      "summary": "- 비트코인 가격이 4만 달러 선을 회복했으나 전반적인 시장의 하락세는 여전히 이어지고 있습니다.\n- 시장 내 여러 논의와 절충안이 제시되고 있음에도 불구하고 투자 심리가 완전히 회복되지 못하는 모습입니다.\n- 단기적인 가격 반등에도 불구하고 추가적인 상승 모멘텀이 부족하여 투자자들의 신중한 접근이 요구됩니다."
-    }
-  ],
-  "last_briefing_slot": "2026-12-31-20"
+  "recent_news": [],
+  "last_briefing_slot": "2027-01-01-11"
 }

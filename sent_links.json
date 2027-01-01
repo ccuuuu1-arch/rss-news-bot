@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxU0RUTW1OUzFaLUo1XzRJc0RVYlJ4RUUwbDV1cG5zdUNvTkYxQzBEZmphN3Fzd3IzV3N1Q09KZHhLREl2ZUl0eGZxQ1hyTVpOX2NoVHJ6NHFJYl91R3hkOFJGbEJVcjJfdFE?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3UE1hRkFXVHZCNkczRmZiUkVuaVZVMDVwV3pvZDBYWmtNMWIwZG95TUE0RXNTUEs0N3A0M3poQmExdmtjNnpVRnVCcmVOWnRDbkxVZGZfX1Rza1FrX01pTTVFUTdReFE?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9XRzBVUlJhb3ZheDNWUzZuZGRTYXhURGdjdml5VGl4V0cxdHZQZklVeEI0OTZIQTBEbHczX2tfdjdhUnhJVHY5Rjh3?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00N0JiYmh6UVd6UDQ5OTRjRWlGRGlMWlpFZy13UWRaRk5mZTRJaWNFNmN5NmdOcVY4REhWUDZzZG96UE5uU3BxQnhqclppd1VU?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXgtRjNzZ0lXS2hDRVlCSFhnVVdCaV95QThpRmx5S2I2aGlfT2JTRWlwdHJtM2ZwZGZmNmV4c3dGSE1MRi1WOGVsTFR0SW8wMXVUcmNR?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5LUnZZbm5DeUR5WTJVMXRDWXZQd1pSTHpabC14LVlFZjd2RHJWWmVxMndtclZfSEJPakgwaHExNVF0dXBYVi1rUUtB?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1X2YwVHFtek1tQy1VQ182WFZkUW5YLUNEb0txU3lFaVJDQlhFYTcxZDBlOFFMQnBVR050RC1tV2JCZDVlVFlHM0tCb051WGxh?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRFR2ZU4tN2U3c0QxTDc0VndaaWFnb21IV2I3OUxURk16T1F2NWZlREcyTGV4RDFBRk5BdE44dThFZ1hONlJwaUpmNUxxRDBqdHlEZkFsN1V6WFZOLUk5elFyNW40MmZ1NnJxU0NVZHBjUdIBdkFVX3lxTE9PdzVDVzlqWTlSbDAwd3B2TkotWEFmZWtFM1VRMGdxRDZuUnVrVkQ1TlZTTWJIeUM4NFdWa3FaMUZab3ZHTmt2Ym9xeVNNcEJUQm9LcEVCZGZkQW92eXc4LW5IN1hjcm50ZmZzQ2ozd3BvQ0ZaYWc?oc=5",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE56Z1B6dUNBQmx4ZWNNWEh1V0RYeE1fNzZCTFI4MTFhbFJJSmFHcE53S0pzcnpweHlvTldXRG4zREEtNnhFUG52b0h5VVU2U05CdnlzMG1wZjlmNm8waEZ4bl8wY1VfMkQ5LW5fQ2h2UlRHNXZm?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YRUxEUFJodF9oeFUxQkhZMXhsc0w2ajQ4WFVKV0Q3RnRjdUpvT0hxOFVsSmpXeDQ4Q3BDbTBKRVdBOXFSem1QTF85RFN4MU1Kd1hxZDB3Ym80ZXpva3BRN3BSZFdhbUs2QjRkV1p0dVLSAXRBVV95cUxNMlpLRThVLTY4NzRGZ1d3ZDV2NjQxUl9JTW1QSmpZNXFfbGpCU0J1OUJPMGJlVElLVE45T1U0Mk1INzUzUTlnZE1rN0k3Q3NNMzUtV3VmbWJfYm92UmhmZUh2alVhYXlRckxOZUtWUllfZW9McA?oc=5"
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YRUxEUFJodF9oeFUxQkhZMXhsc0w2ajQ4WFVKV0Q3RnRjdUpvT0hxOFVsSmpXeDQ4Q3BDbTBKRVdBOXFSem1QTF85RFN4MU1Kd1hxZDB3Ym80ZXpva3BRN3BSZFdhbUs2QjRkV1p0dVLSAXRBVV95cUxNMlpLRThVLTY4NzRGZ1d3ZDV2NjQxUl9JTW1QSmpZNXFfbGpCU0J1OUJPMGJlVElLVE45T1U0Mk1INzUzUTlnZE1rN0k3Q3NNMzUtV3VmbWJfYm92UmhmZUh2alVhYXlRckxOZUtWUllfZW9McA?oc=5",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pYnBfZ0ZzaWZ1WU1jVUxvMzJkNUxIZU9FdVB2Umw0dmJmR3REMDRoX3NoNk5xeWVXQWxjWGpYU1UteVFkWjgtaFEtaS1LZ3N5XzlmWVA1RQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT21ZY2x2LVBScFdNLU9ydnZfMHVzTHdoeVJXYW5EMlFzQUFpQnZpVlR1bXJWT2JpdlJLQ0ZrejQtYkQtUHFUZlAtVkozSEZicVVvdWh5QkhTVFNKM0lyRzZXanc4Qy16YzdIbDl0eUNtUE5PbVdpZldXMXZXYlVXN3BtVU1zVS1TNTJ0Y2JuTGR6b1FZUTVPS280QXBzRG11MEhzUHhVSHJGTDc5Y3JReEVjdW84YURuU2w1cnVtNy0xTTVqaWhqVncwSjVWY2lPQmhTd3NnU3dNZTB6ZkE?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uTXR3UklnOTRIRlIyb1l4ZjJJR3FmeEVscjZ4cEVQS0hsZDdfVkp6UDdVZFlTNWtqX3ViaTlRRkhDZ0lwTlVINHExN2FzdlNFTDd3VjRWTEhScExScGVqNDJFcEZlQnl2X2FCLWl2VXVCcDQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1271,6 +1271,14 @@
     {
       "title": "작년 암호화폐 해킹 피해 12조원 기록, 바이낸스 비중 압도적",
       "summary": "- 작년 한 해 암호화폐 해킹 및 사기 피해액이 약 12조 원에 달해 보안 리스크가 시장의 핵심 변수로 부상함.\n- 전체 피해액의 70%가 바이낸스에서 발생하며 특정 거래소에 집중된 보안 취약점이 투자 안정성을 저해하는 요인이 됨.\n- 대규모 해킹 사태로 인한 자산 손실은 플랫폼 신뢰도 하락과 함께 암호화폐 시장 전반의 변동성을 키우는 악재로 작용함."
+    },
+    {
+      "title": "비트코인 반감기란 무엇이며 가격에 어떤 영향을 미치는가",
+      "summary": "- 비트코인 반감기는 채굴 보상이 절반으로 줄어드는 주기적인 사건으로, 새로운 비트코인의 공급 속도를 늦추는 핵심 기제입니다.\n- 공급량이 감소함에 따라 희소성이 높아져 역사적으로 가격 상승 압력으로 작용해 왔으나, 시장 기대감이 이미 선반영될 가능성도 존재합니다.\n- 투자자는 반감기 전후의 변동성을 유의해야 하며, 단순한 가격 상승 기대보다는 전체적인 시장 유동성과 거시 경제 환경을 함께 고려해야 합니다."
+    },
+    {
+      "title": "2027년까지 이어질 금리 인상 공포로 5만 달러 선에 갇힌 비트코인",
+      "summary": "- 향후 수년간 지속될 것으로 예상되는 금리 인상 기조가 암호화폐 시장의 투자 심리를 크게 위축시키고 있습니다.\n- 거시경제의 불확실성이 해소되지 않으면서 비트코인 가격이 5만 달러 지지선을 회복하지 못하고 횡보하고 있습니다.\n- 시장 참여자들은 고금리 장기화에 따른 위험 자산 기피 현상을 경계하며 추후 방향성을 주시하고 있습니다."
     }
   ],
   "last_briefing_slot": "2027-01-01-14"

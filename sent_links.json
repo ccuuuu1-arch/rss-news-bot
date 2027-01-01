@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlZWtnTmoyc0J6eGYtb2FHR3EyRnZLM2xTRGNmajludW9UOXViQWtOZmFZX2pRb3VUSnQ0eERxREtEU3Z5eUdyeFBBRDBxcXFkOGlTY3VGUTdBdjJTU1YyNjhSdnhkeGx3TDFuMjdR0gFyQVVfeXFMTXU1ZF9BR1NEcDl2NUc5emJ6Q1pJR01YeUpiZjlZeEI4bmhqTU5BZEVFSTU4Ukc0ZkVJY2VtekhIREZuRTh0U05MNXp1cGt0ckR3RTVlTWYySXZ3VW1uYVV1d2w3TlgzNk9zckJuSEdaOVVn?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kOUYwdzVDdnlWM1Y0MkFJWmhVYnhuUDJ2bHctWVJxR0tjNG5XM0NvNGZwb012Q1Q2d1p0QjFfNDNUelhMRUpFeHBta05Cc1c2SnJPS1lXWlh6NDjSAWBBVV95cUxNMnZpdl9EbjQycTBJejFpQkZ4eW5ETzZyRmpZbnQwQ2VEVGxJUjF0Vk90Ry03RXBmS2RmUFdOemF4c1g4NGk3QnN3Rm1YRDJwWEsxblY0NDhjcUVzZDhNSVo?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOU9peFdmWmViMW9rZzkzT1BnYVNwSS10SjhlbGFDVzh4V25YYXRWWjltaUdzSEZnUzNLcVNHSmowWHJ6cHlmRGZOdWJheDY0bXRPVDhuSWlQSjZCYWc2WGNUTVNlNTJPTEZmRmtPc3JFS3RsYWVfTkd4RW5BYm1aLdIBlAFBVV95cUxQUFF4bjJCUEE0Y1BTclpobDlHTzFhMVRGOVVIaExjZjNXSTh2eWl2ZnRaSXJULTR6RE1HbjdndkJTTUlvemNJR1J1ZXJxd29PcXpPdk11ZXB6SEdtOHo5S0hja0g3TnlROVJjSzRtSUU4QWwzb2w2QmsyN29MNEtwZzM0UXhRaE9VWktqSGF6b3RJQWtX?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRFBEVFV0SnppNFhYVXY4V1dBRlJKdzU0enpXMmhHRktIZHA1ekRQWFFhb3BuNFo4RktOWlVHQ0QxejVTNnZfYndQVnFDWFVIR2QyazhybldmWTN2VkdRVlNaZDdMeVotbVl1NUhRejNwSVdnU0RFMjhPMml5NHc1bdIBlAFBVV95cUxPMHVJbGNka2xyUzR5V3JMUnE1YTQwUTM2VXBXdDFQUWdveWhCNWttT1NjVzNweHlnX1VhS0pINVVvZlZIaGtabnpfaEM5NnNPS1YxVFF3ZlRhejJVVFZVdF8yT2c3c0I4bjQ5dmhtRW42aHlaZlhKNnN1TTFtS1pZZXp5c19PZ1VjSTlBSVA3VFQtdTJG?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00d0NYWTJWTUFmRWNJcWpmTkhrN2hlaTBvdlBrX2xPX0I5VjhyNG5pb1JMR3k5OHVaSGNhN01pWURSLUxfRWw0NmczVmk4R1RNRXNORzZXUWVzbEXSAWBBVV95cUxOYmNNcVA0Znp2cWR0Nm5qUzRxRC00UW9reDc3Q0VuakZnYXh3akNZN1p1R1ItWUJzaVZMWmVUV05YZk52elU1X0lXbDc4R2FGQ3dSMEg5dGYybDJTY2JRems?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91NG0xS0xOZUJaQlU2ek9vaEgyLVFjanU4UTZNX3R0elRaN3RQakZ5ZXlhcHhYQURORndYQ2hEOFNueG1YbHVNZmpvQkxBYVItX2M0ZWNB?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kQ010SEdHby1JZS1BX3pfcHp5VHFCTnhfbmNxMTg4eDFya3dyWXV5eVNERHNkel80SEVtS1p1Z09yQ24xR0VObnZhcVdKLS1C?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWkhoODFFQkRuSjVvT3BSVkh4Q0pHeGpxQWlzc1hRMi1KbDRwTU9QQXZCeFdTV3VoOGtCV2EwRlN6NmRBSE0tN3E3S0V0RmM0dDcydjE3X0c2a0ZKMFpQTDRncUk1Qy1maTJjblFyQzZaUkJOZmlzTnJScG4xU293a9IBlAFBVV95cUxONThkWGNoMkZtOGh0eVlYcDBGVVRDTzA5cTRleDh6aXNGc1RhTVFkbXViczBZcVd0bF9nZUdSTVhhT1NDLUIwNDlvZ1hCci1jbURBdXpSOHhPZzA0ay1PZ1hHeUdLRDJNa0kzNlYxWDNMekFlM3dFbDJkVU9aX3hmTWlWU0hHVHlQS2wwM05HQVYxSFVn?oc=5",
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVmk0b2N5eGpoZmtycmh3eHJyYW1qYk42SVExVk5NNG11ckdPVUF1SGlHTUtxX3NVZ0w3Y2F2alBLSGtwTUVveHI0NUJPZE9rT3d2d0pPVEJNQlZNTzgtcGNxR3VoNUlsaXpBMXkza05jU0xnZjVXT08wQ0NBUUJBdjNqcTdLbmZ3ODVQVFN0U2pFclQ2OUZFRXdaSlNuMC1OOGdoR2JiQTluRVhudFNqUUV1bmpzQ0FUMEdYTEdvcnlzZHQyZkg3b1l6VkQxZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tNDZUQVRSVzVleXhac1JIT1oyOVlpdWltRWhOX0ZFXzR0WDhmNWVscnJrNnFPVmlYeFlrZDBEcHl0Mmp0WDJMOEZxaWtkUlFIQjZ4Vjh3RlY?oc=5"
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tNDZUQVRSVzVleXhac1JIT1oyOVlpdWltRWhOX0ZFXzR0WDhmNWVscnJrNnFPVmlYeFlrZDBEcHl0Mmp0WDJMOEZxaWtkUlFIQjZ4Vjh3RlY?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ubXhZdm1Ka3RpcFZpcHRsZkdKY25DbzNvanZldWtkSnE4RzBDOHJOWWkwd3FsUG92b1VsaWY3QXdOX2xiZUhZV1FzUXhxSzIyWkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoVy1LVEZQMnFhb0RhT3Jlci1XMllKcFRzSFpZZEdTN25Cbnd3WGMzdENNdGhqMzd3bGVIMFIzR2lVRVdHWWRzSkFQMF9HLWNZ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfWmo4bEJneUV2QUthYzU0amYxQTV5WGhRam9OREM2ZF9lQWRNcGRfbXR0TEZRQ2txOXVOMXlGejJqZktkYV96NXYxMUhNU3dnTGdkWnhOc1dOS1c1VWU2U2pPVGdPaFk?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1319,6 +1319,14 @@
     {
       "title": "비트코인 4월을 기대하라 MVRV가 가리키는 가격은?",
       "summary": "- 비트코인 MVRV 지표가 역사적 저평가 구간을 벗어나 상승 신호를 보내며 추가적인 가격 상승 가능성을 시사하고 있습니다.\n- 과거 데이터 분석 결과 4월은 비트코인 시장에서 전통적으로 강세를 보인 시기인 만큼 이번에도 긍정적인 흐름이 기대됩니다.\n- 투자자들은 현재 지표상의 가격 괴리율을 고려할 때 비트코인의 본격적인 반등 국면이 다가오고 있다고 판단하고 있습니다."
+    },
+    {
+      "title": "미국 법무부, 108억 원 규모 가상자산 몰수 추진…대부분 바이낸스에서 압류",
+      "summary": "- 미국 법무부가 범죄 연루 혐의가 있는 108억 원 상당의 리플과 비트코인 등 가상자산에 대해 공식적인 몰수 절차를 시작했습니다.\n- 압류된 자산의 89%가 글로벌 거래소인 바이낸스를 통해 확보된 것으로 나타나, 거래소의 자금 세탁 방지 및 규제 준수 역량이 다시금 주목받고 있습니다.\n- 이번 조치는 사법 당국이 가상자산 시장을 대상으로 자금 추적 및 강제 집행 수위를 높이고 있음을 시사하며, 관련 플랫폼의 운영 리스크가 커지고 있습니다."
+    },
+    {
+      "title": "도지코인 공개키 72% 노출 논란과 투자 시장 영향 분석",
+      "summary": "- 도지코인 전체 공개키의 72%가 노출되었다는 보안 경고가 제기되었으나 실제 매도 압력은 0.13% 수준에 그쳐 시장 충격은 제한적일 것으로 보입니다.\n- 공개키 노출 규모가 비트코인 대비 2.6배에 달해 보안 우려가 높지만, 이것이 곧바로 대규모 자산 유출이나 급격한 가격 하락으로 이어지지는 않을 것이라는 분석입니다.\n- 투자자들은 기술적 보안 리스크와 실제 유동성 영향 사이의 괴리를 인지하고, 과도한 공포 심리에 의한 투매보다는 데이터 기반의 신중한 대응이 필요합니다."
     }
   ],
   "last_briefing_slot": "2027-01-01-20"

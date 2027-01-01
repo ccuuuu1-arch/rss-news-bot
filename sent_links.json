@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BbDFZdFlMV0NNUnFKZFp4bTBPa1d6QTVoNHhWMGZva2pNWTBQRV9HN3FUVDF3MVA3OHFjcXUxRUN4aFJPbERCX3ZOdEFLb2dp?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NYjlyQWtvOGdseG52U2hxY1lacUtUT3B3N21rSVVkZ0xranJwMWd1TVBmUFliLUtfRjV5cEhFTi01WjJ3b1FrbFVzVkMzNWxmT2Y2SzdpcGI3OVMxUUN1MDBjUDJ6U1k?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yWHZVUklHQmFqbEZoOWRtNjREcW9jT0lha0tvYXNRMW5EcVFtLWwyM3V5S3pTWnhSTE5XOUVZb2lQZmNpNGdkczFFV00yM2NU?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aWkpiM3dlRmhwdVF3LTluLXdLM1lCVHJYeVh5TDNlWXF0c0VsUEdreHZMakg4aXQ3VkdWTVhkUExRYloxTXB1WVBBbDVDVmZXbW5nR2dJQ1RvYzdzc2dtV25iSWhKN25r?oc=5",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10alo3U3Z1R2ZwYlRXekNZQ3hPVHE5emtKSmhYMlpua1lXV2w2NVdGRjYxalBBTzRPckdkclJRVjZNdkJ4LUs1Umc5OHk5ZkgxcXVV0gFYQVVfeXFMT3FMVUNrWUxsdzdmMFlnenpPUzhDRWdMN3NZMzNyZTBfWFl3Y0VYUmJoRUdyRHJZdGtXLWpBcFgxR1FvU1ByM2o3ZGhSY3pVZWpsWTU1amRpTw?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3N0tvTWFFc3V2R3lJczJmd1hGWFhNLUFCSm9LSU5oN3Mxb2h5TWd1dGdORXAwU3JyXzlDOVhlUnFJX2xiSV9sM01RTHkzeHhZUUhaejdpT3RSbXRkVGZlT2NtYXAyQzFremZ0Tg?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aNGVNZXpCN1hKRExjQk9sZFhLUE15aGlWNHZnTzk4U0VjdnBZMmQyU3FuQ0h2WUV2VkxYVlNPbHIwejF2Z1RhbXRYc0VwMXBxT2Y4dW5Fa0Vza3Z4OFpJRkVScDdhSDcwWE5mREIyOA?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBURUFyNVJwLWlzbmpVdG1MMHQ0bV94R1JvTUh1aW8tQ3gzVlR0WWx5VGs5NVQ0WDVNN1lMdTIwanpYRHYtWE1QZTF3bFVScjR3a3ZaQ3NVSGQwdkHSAWBBVV95cUxQcTRHc1BsUEx2T3JiaTVIWl9UaWU0QXpMbWxHUHBZa1YxR2cwZWY4dkw1eWRtRGNWeFB2MElYa2pFUlZNNDdFTWtaYUQtTGZNNm14amxhazhxbFJEQW9SOE4?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wclpVd054eGdOeGJRTmRsR2ZfZS1CSjBiTlM2MjlqcE96eGZHbWYybElySDlnOUpKd1BhcXdjaEpiWHA4c3Y5czIzbU1WQTRsZ2hnSmRycVdQbm5Sbkp2X3Roa2NwNFdxOTFGOXkwbUV2QVk?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBsa1k3SnY4ZmpjS2tTZU1nNEpLMDJydHZVSWI4amt4cEhidkViOEMtcVpTSk9kTDZib2F0YzA2NmdjR1JyR3I2U3BwZTg5UlRQeVdwUUg0aGt1SVNHbXVlblNyd0VfQnV4X3V4bVA5cWw0UQ?oc=5"
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBsa1k3SnY4ZmpjS2tTZU1nNEpLMDJydHZVSWI4amt4cEhidkViOEMtcVpTSk9kTDZib2F0YzA2NmdjR1JyR3I2U3BwZTg5UlRQeVdwUUg0aGt1SVNHbXVlblNyd0VfQnV4X3V4bVA5cWw0UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMEtab0w3ZUNDS3NoNFpSSWRVS3FqRG5NZ05iejNWcHdkOEtvUGYtZzZwUHdKU1B4LWRReDFORjY0Mm5qczBHRjg3bU5yaTRlOVdMMlc0VVBrQm9BYzVkbl9WWXp4Y0pONkVJanVwLV9RaGR5YjdodTh4dGpzYzhKZNIBlAFBVV95cUxQNHBKV0E3OVhwVGhZMTItOXFJSjFEcWJqNUN4Z3lhYWVhWUgzbGRybUlHXzBOSEI5blc4UXBReElEMDBWS0hvZDJVZV9OVjhLSEJFdC1uZnlYMGwzZGJmRkc3dWVNUmllU2dhWEFVM1JPZDNpY2Yxc1AtVk9fY1JGVGU4ek9Ja3A3dF9lWDNIaDFoTExB?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnTzlHNnhiUHRaUmdMVU5qOGEzdTJDLWVyRVhpNWdybWhyMVlINnJWdFN5VS00S3c1VWsxNEx4djJxelRCOTJLTUdqX0RIX01j?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vQURaelJQY3FVNkV5ZGs0RlFJSHFEUjFHTWxXTEVYUzZQbEFRbHRQdkczWWZpbWp6LUo2TmFyWmpnSF9HaGRpcnptYVhCQWI4?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1255,6 +1255,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인, 역사상 처음으로 2년 연속 연간 하락세 기록",
+      "summary": "- 비트코인이 사상 최초로 2년 연속 연간 마이너스 수익률을 기록하며 장기적인 하락 국면을 이어갔습니다.\n- 거시 경제의 불확실성과 시장 침체가 맞물리면서 투자 심리가 크게 위축된 상태입니다.\n- 연속적인 하락세로 인해 자산 가치에 대한 우려가 커진 만큼 보수적인 투자 전략이 요구됩니다."
+    },
+    {
+      "title": "마이클 터핀 \"비트코인, 올해 말 9만달러까지 반등 가능할 것\"",
+      "summary": "- 암호화폐 투자 전문가 마이클 터핀이 비트코인 가격이 연말까지 9만 달러 수준으로 회복할 것으로 전망했다.\n- 최근의 시장 변동성에도 불구하고 비트코인의 장기적인 상승 추세와 자산 가치에 대한 긍정적인 시각을 유지했다.\n- 투자자들은 시장의 일시적인 하락보다는 향후 가격 반등 가능성에 주목하며 전략을 세울 필요가 있다."
+    }
+  ],
   "last_briefing_slot": "2027-01-01-20"
 }

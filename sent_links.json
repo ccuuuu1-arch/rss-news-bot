@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OZmJCNUpWRG1Qb0d2cm1GcGpDVmxSWTY0VnZmMlVoMl9felZ5LVdGVHI0T3JRbUJBTmNCLXVvMGhhX093TU9SdkJGM0NfRzU5?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YUUljQWc4OFJHSmZCeElMN2pkTE1lVjUyQzlMWmRCMGozcXAzWFFMcnJXNXFtNkpJTzM2OW5kSmJkRnliSGVVZlNDWS1xVXV0?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uclZyTnhkVGEtYzVlRTBEQjlPeTNPcFE1ZHFDOFRQU1A3dFplYUN4STNHaDBscTJ0UXNFb3pmcUhRRHVOLXVaLUk5NVZmU19CNGdHemdicmRVT0hURnRFb2x1bWUzZzJJT05vOA?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBPdmRMZDJiUEdnT0ZkaFhvTkY3eklyM2ZoYWRyTlJyUjdwVGEydkh5WTZoRktnYUNneG80enlFWFJLNnIycHoyS2xLY3pEcDdRZFdOcUMxMkFHV0V1Nm9VVmRzeEROVjZjNEdoVTV6eTVoUQ?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ZWRqdFFTTGlrQzRpTVIzM2Itc0RkVFhVZmE3UnBpNDRzaEJsWnZtdnR4Mnlwci05SGpzQ2k3VG1tSWxoVjBBRERVX292Q2RZQlhQdXFvZVB1OUNycnluQ2FfcjVvYzdPX0ZjNi1EY0s?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vQ2hwcDRiRzZDSUdNVk1MWTk5aXNFaWJWUFMwSG1EYUxvblVBQUVMTEVWdi1CZlJ1ZGhSRjRfYzdNbUUzcGlrOVJRRXVENUtadzhVOXNuYS1CeFd5VHYySE5Ocm0xbkg5?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51bXZjZURveG1zOXFEaE9RaFRfVkk2VXU4Q0NuS3hYcnJ6SUtuejBlZlFqM2NXc0hma1lsUzFWa3ZDdWpJazZsczhpUFdlY3NB?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT2pnMFJYZ1BZaEdaNlB4NGZtWnlubmRHaWFtLXVQaXRCSjZoa1ZqcGcxazgxMlRseUpkd0xZRVJHOG9DRHQ2ZDZMNW1zR2lkZDIwV3kwdHR3b3ZUdkxzMTl4ejV4eDYzcTRsWDBYNUg0V1RVU3RMRmFCS3dzakRvcm1MN0Vzb0pfOTBScDhEVktkb2R3U2NIXy0tSVdQZGtk?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yUjFYUnc1UE1BT3dvNFZXeEU2Y2lpXzU2RGc3bHdpNXNYM090ZF9nRk44SjNTZkdaWHpRUUpGTWtxSWt0anpubW5FWU5NaU5r?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tWTlRZjYzMjJMVnUzTllMS1lzX0xyNW5fQlZqbVc3TVpMUS13Nk9lSGU4WDJRRTI4bUFOS19zV2FmdkgtT09SbnRxeUN1QWkz?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tWTlRZjYzMjJMVnUzTllMS1lzX0xyNW5fQlZqbVc3TVpMUS13Nk9lSGU4WDJRRTI4bUFOS19zV2FmdkgtT09SbnRxeUN1QWkz?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zWXdNRVlkdUZFVHFNa053c2VfZ0NQODhHUkMwdm03VW5TN252b0k0bDJ5WHVETElZQTVrckJxSGkyOVlySVpHX0tUYXhIZmRLc1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tTkstVHpOUnRSU092REY1NUc2YlBuTU5HTTZfWU9oWmtMZWRIVi14LU9tVTVoVmxfRFBJOUVPX1prY0ZhMWFLQlpudy1QLTNr?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FY05MS0JmOGdMdUFoYzFwQjVMSEZxRFZKM3RIbEN4eklMdEJPOGtfV0hZdU82V0RsWVRISWI2QzNLSHk2OTAtV0hVVExWQktV?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1295,6 +1295,14 @@
     {
       "title": "비트코인 채굴 난이도 사상 첫 연간 하락, 채굴 기업들의 AI 전환 가속화",
       "summary": "- 비트코인 네트워크의 채굴 난이도가 역사상 처음으로 연간 기준 하락세를 보이며 채굴 산업의 수익성 악화가 가시화되었습니다.\n- 채굴 기업들이 저조한 수익을 만회하기 위해 인공지능 데이터 센터 사업으로 대거 전환하면서 기존 채굴 인프라의 해시레이트 회복이 불투명해졌습니다.\n- 채굴 경쟁력이 낮아진 중소형 기업의 도태가 예상되며, 향후 채굴 업계의 판도는 인공지능 전력 공급 등 부가 사업 역량에 따라 재편될 전망입니다."
+    },
+    {
+      "title": "마이크로스트래티지, 작년 전 세계 채굴량 능가하는 비트코인 매집에도 30조 원 평가손실",
+      "summary": "- 마이크로스트래티지가 공격적인 매집 전략을 통해 지난해 전 세계 비트코인 신규 채굴량을 상회하는 물량을 확보함\n- 대규모 비트코인 보유에 따른 자산 규모는 커졌으나 최근 비트코인 가격 하락으로 인해 약 30조 원 규모의 평가손실이 발생함\n- 비트코인 중심의 자산 운용 전략이 강력한 상승장에서는 큰 수익을 낼 수 있으나 시장 변동성에 따라 재무적 타격이 클 수 있음을 시사함"
+    },
+    {
+      "title": "미국 비트코인 현물 ETF, 출시 후 첫 연간 순유출 발생…작년 약 80억 달러 이탈",
+      "summary": "- 미국 비트코인 현물 ETF 시장이 출시 이후 처음으로 연간 기준 순유출을 기록하며 투자 심리가 다소 위축되었습니다.\n- 지난해 해당 상품들에서 총 80억 달러 규모의 자금이 빠져나가면서 자산 운용에 대한 주의가 필요한 시점입니다.\n- 투자자들은 자금 흐름의 변화를 면밀히 관찰하며 시장 변동성에 대응할 필요가 있습니다."
     }
   ],
   "last_briefing_slot": "2027-01-01-20"

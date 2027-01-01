@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pYnBfZ0ZzaWZ1WU1jVUxvMzJkNUxIZU9FdVB2Umw0dmJmR3REMDRoX3NoNk5xeWVXQWxjWGpYU1UteVFkWjgtaFEtaS1LZ3N5XzlmWVA1RQ?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE1fLTUyWmRuZlFPUnRJWTVmWVdUYU1DWTdVbDEyc01rYUpMWEF0WWdqd0xicUE1a1oxVFRxclBmTjJxOHctQl9fWENPZTBockQ2WjRaTDUyWEVURUF6bnFjT2NHUHlOczdyNnh4SlMxUlFJUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93NFFXVTQ2NlJCTGZfcGZvMTlIamcwMlhleFBBTlR1YTRHdHF4cHBMZ1ZCUmx0bG9PVmphUGZ5THVvTE96eU9Qc1dSNktoYmZ1UmlmYlYtY2QteG1ycHZaeGRBMGRfUGs?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxU0RUTW1OUzFaLUo1XzRJc0RVYlJ4RUUwbDV1cG5zdUNvTkYxQzBEZmphN3Fzd3IzV3N1Q09KZHhLREl2ZUl0eGZxQ1hyTVpOX2NoVHJ6NHFJYl91R3hkOFJGbEJVcjJfdFE?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3UE1hRkFXVHZCNkczRmZiUkVuaVZVMDVwV3pvZDBYWmtNMWIwZG95TUE0RXNTUEs0N3A0M3poQmExdmtjNnpVRnVCcmVOWnRDbkxVZGZfX1Rza1FrX01pTTVFUTdReFE?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9XRzBVUlJhb3ZheDNWUzZuZGRTYXhURGdjdml5VGl4V0cxdHZQZklVeEI0OTZIQTBEbHczX2tfdjdhUnhJVHY5Rjh3?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS05GaEdsR0JyYUJITU03UkktX2tnbGttdllubDBva0w5Nl80WVJIcHFHd0syOGllRW9xM2xnd3VSaUxTNzdMZnBFMzBON2VnaGJiYWpJU0Q1Nk5YUDVDWTEtdTJrY2pWMTdaczJ2NVZWaE1VWGNTVFNxendWeWZYQg?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYNjA2NzRtemw3a2V3QmVXdnN1aGJMMGt2V0NvTnphWG5yV1ZtdHFYWWk2aWdyQmhWc3lUaHpTWE9rOFNaMmNpSWIzdWk4ZnJrU3p6LTRQLUhXbTdjZy1GQk1fRFRPQQ?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XU0NjX3RrRXJHcy1KOWlwQnZSWU83SE85cVdGSnBycnVVTjdWSlJuQU9zVWstNlJncHZVTl9JdDdQZHNfMEJySFZHSXZ3SklpaUxzOXQwTEJhMS1ocFhzZjF1OWRjQllOaFh4ZTRR?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1X2YwVHFtek1tQy1VQ182WFZkUW5YLUNEb0txU3lFaVJDQlhFYTcxZDBlOFFMQnBVR050RC1tV2JCZDVlVFlHM0tCb051WGxh?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1X2YwVHFtek1tQy1VQ182WFZkUW5YLUNEb0txU3lFaVJDQlhFYTcxZDBlOFFMQnBVR050RC1tV2JCZDVlVFlHM0tCb051WGxh?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRFR2ZU4tN2U3c0QxTDc0VndaaWFnb21IV2I3OUxURk16T1F2NWZlREcyTGV4RDFBRk5BdE44dThFZ1hONlJwaUpmNUxxRDBqdHlEZkFsN1V6WFZOLUk5elFyNW40MmZ1NnJxU0NVZHBjUdIBdkFVX3lxTE9PdzVDVzlqWTlSbDAwd3B2TkotWEFmZWtFM1VRMGdxRDZuUnVrVkQ1TlZTTWJIeUM4NFdWa3FaMUZab3ZHTmt2Ym9xeVNNcEJUQm9LcEVCZGZkQW92eXc4LW5IN1hjcm50ZmZzQ2ozd3BvQ0ZaYWc?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE56Z1B6dUNBQmx4ZWNNWEh1V0RYeE1fNzZCTFI4MTFhbFJJSmFHcE53S0pzcnpweHlvTldXRG4zREEtNnhFUG52b0h5VVU2U05CdnlzMG1wZjlmNm8waEZ4bl8wY1VfMkQ5LW5fQ2h2UlRHNXZm?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YRUxEUFJodF9oeFUxQkhZMXhsc0w2ajQ4WFVKV0Q3RnRjdUpvT0hxOFVsSmpXeDQ4Q3BDbTBKRVdBOXFSem1QTF85RFN4MU1Kd1hxZDB3Ym80ZXpva3BRN3BSZFdhbUs2QjRkV1p0dVLSAXRBVV95cUxNMlpLRThVLTY4NzRGZ1d3ZDV2NjQxUl9JTW1QSmpZNXFfbGpCU0J1OUJPMGJlVElLVE45T1U0Mk1INzUzUTlnZE1rN0k3Q3NNMzUtV3VmbWJfYm92UmhmZUh2alVhYXlRckxOZUtWUllfZW9McA?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1263,6 +1263,14 @@
     {
       "title": "스테이블코인부터 AI까지, 올해 주목해야 할 가상자산 5대 핵심 전망",
       "summary": "- 스테이블코인은 결제 수단으로 영역을 확장하며 제도권 금융 내 영향력을 더욱 강화할 전망입니다.\n- 인공지능과 블록체인 기술의 결합이 가속화되면서 이를 활용한 새로운 투자 기회와 서비스가 등장할 것입니다.\n- 시장 환경 변화에 따라 가상자산의 자산군으로서의 가치가 재평가되고 기관 투자자의 유입이 더욱 활발해질 것으로 보입니다."
+    },
+    {
+      "title": "비트코인 하락세 지속, 새해 반등 위한 핵심 변수는 금리와 인공지능",
+      "summary": "- 미국 연방준비제도의 금리 인하 속도가 비트코인 시장의 유동성을 결정할 핵심 요인으로 작용할 전망입니다.\n- 인공지능 산업의 급격한 성장이 기술주 전반의 강세를 이끌며 가상자산 시장으로의 투자 심리 회복을 유도할 것으로 기대됩니다.\n- 현재의 하락 압력을 극복하고 추세 전환에 성공하기 위해서는 거시 경제 환경의 개선과 함께 실질적인 시장 수요 창출이 뒷받침되어야 합니다."
+    },
+    {
+      "title": "작년 암호화폐 해킹 피해 12조원 기록, 바이낸스 비중 압도적",
+      "summary": "- 작년 한 해 암호화폐 해킹 및 사기 피해액이 약 12조 원에 달해 보안 리스크가 시장의 핵심 변수로 부상함.\n- 전체 피해액의 70%가 바이낸스에서 발생하며 특정 거래소에 집중된 보안 취약점이 투자 안정성을 저해하는 요인이 됨.\n- 대규모 해킹 사태로 인한 자산 손실은 플랫폼 신뢰도 하락과 함께 암호화폐 시장 전반의 변동성을 키우는 악재로 작용함."
     }
   ],
   "last_briefing_slot": "2027-01-01-14"

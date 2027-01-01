@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vZ3p1TWlKUzA2WWU2b2RJN2FYanp0UGZiZTJ2MDJHS04yN0wteW42T3lNTnNoaGxpbnpWUmkwU3FRa3ZVMTloalJwTGh4d1NxV0Z6RlVoSXhOekpKcEd6WmpuRU4?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJcmJKX1gyaENFZ0FrQVVXYTduME8xa2NwVi1yNFp3NmJ2UWdVcGtXc3V3Z2t1TFczUDB1SVFvMEg5S2dzTUhkRmhldWxpU25ZR2p4X1Q1ZExRQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvM3VkX2VRNU5ZbldUNFNYeUlWODRGR3AtZlZrNF9yXzBlQXF2OVJCTEo1NGxPX1RvTXhNZEFsN3lxMHpPS3pINTJGTTFOUUJw?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pYnBfZ0ZzaWZ1WU1jVUxvMzJkNUxIZU9FdVB2Umw0dmJmR3REMDRoX3NoNk5xeWVXQWxjWGpYU1UteVFkWjgtaFEtaS1LZ3N5XzlmWVA1RQ?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1fLTUyWmRuZlFPUnRJWTVmWVdUYU1DWTdVbDEyc01rYUpMWEF0WWdqd0xicUE1a1oxVFRxclBmTjJxOHctQl9fWENPZTBockQ2WjRaTDUyWEVURUF6bnFjT2NHUHlOczdyNnh4SlMxUlFJUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93NFFXVTQ2NlJCTGZfcGZvMTlIamcwMlhleFBBTlR1YTRHdHF4cHBMZ1ZCUmx0bG9PVmphUGZ5THVvTE96eU9Qc1dSNktoYmZ1UmlmYlYtY2QteG1ycHZaeGRBMGRfUGs?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tdDJwSnZsMW5TWEhheHVTR3RwejYzMUtGaTNhZ3ZiZDBYdHBKSS15ZkViejVXUjYxM3ZxMzd3V2pkMDN2Mnlqc29sLVZfVndjUzJWSW90S3k1dTdSd19rR0tfRXZCUTQ?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KazNGSU1JUGMxTFFxSWhMWllPSnV2dEdUQVJvOUhCdmtMMEY1bFZSeGpjNHdyN0lERmMzZVFWUU1TOFVzZHNUN0JORnIybTBwM0FvdHM0SlE?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Gekk1NGF5RGlmdFRrWDdNb3lrLURmWlFaSzVWT1Bid1hkeVNNWkQ2dUJsRnhRNXdOLW1zaVVsWWlUY21PQ0JUY3NqVGViSE5VdGdXXzJtT2hPUEpqczQwUVl2UEdEQ0ZZYUE3eXFRR2VoNEU?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS05GaEdsR0JyYUJITU03UkktX2tnbGttdllubDBva0w5Nl80WVJIcHFHd0syOGllRW9xM2xnd3VSaUxTNzdMZnBFMzBON2VnaGJiYWpJU0Q1Nk5YUDVDWTEtdTJrY2pWMTdaczJ2NVZWaE1VWGNTVFNxendWeWZYQg?oc=5"
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS05GaEdsR0JyYUJITU03UkktX2tnbGttdllubDBva0w5Nl80WVJIcHFHd0syOGllRW9xM2xnd3VSaUxTNzdMZnBFMzBON2VnaGJiYWpJU0Q1Nk5YUDVDWTEtdTJrY2pWMTdaczJ2NVZWaE1VWGNTVFNxendWeWZYQg?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYNjA2NzRtemw3a2V3QmVXdnN1aGJMMGt2V0NvTnphWG5yV1ZtdHFYWWk2aWdyQmhWc3lUaHpTWE9rOFNaMmNpSWIzdWk4ZnJrU3p6LTRQLUhXbTdjZy1GQk1fRFRPQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XU0NjX3RrRXJHcy1KOWlwQnZSWU83SE85cVdGSnBycnVVTjdWSlJuQU9zVWstNlJncHZVTl9JdDdQZHNfMEJySFZHSXZ3SklpaUxzOXQwTEJhMS1ocFhzZjF1OWRjQllOaFh4ZTRR?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1X2YwVHFtek1tQy1VQ182WFZkUW5YLUNEb0txU3lFaVJDQlhFYTcxZDBlOFFMQnBVR050RC1tV2JCZDVlVFlHM0tCb051WGxh?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1255,6 +1255,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "비트코인 한 달째 박스권 유지…2027년 가상자산 시장의 변수는 미국 금리와 양자컴퓨터 보안",
+      "summary": "- 비트코인 가격이 한 달째 횡보세를 이어가며 뚜렷한 방향성을 찾지 못하는 박스권에 머물러 있습니다.\n- 2027년 가상자산 시장의 향방을 결정할 핵심 대외 변수로 미국 연방준비제도의 금리 정책 변화가 지목됩니다.\n- 미래 기술인 양자컴퓨터의 발전이 기존 블록체인 보안 체계에 가할 위협과 그에 따른 기술적 대응이 주요 리스크 요인으로 부상하고 있습니다."
+    },
+    {
+      "title": "스테이블코인부터 AI까지, 올해 주목해야 할 가상자산 5대 핵심 전망",
+      "summary": "- 스테이블코인은 결제 수단으로 영역을 확장하며 제도권 금융 내 영향력을 더욱 강화할 전망입니다.\n- 인공지능과 블록체인 기술의 결합이 가속화되면서 이를 활용한 새로운 투자 기회와 서비스가 등장할 것입니다.\n- 시장 환경 변화에 따라 가상자산의 자산군으로서의 가치가 재평가되고 기관 투자자의 유입이 더욱 활발해질 것으로 보입니다."
+    }
+  ],
   "last_briefing_slot": "2027-01-01-14"
 }

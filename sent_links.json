@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjeUJWdXRveXRlaDVJOUFKd2ZHNUpqc3ZMUGh0eE9zQXJPYl9tZ3hjaUZOUkF4M2J0Vk9GOUhkSVI1R1RZdC1OblFHczNXZmcwdlRubnR3bWpNZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4RDhqb3JXckNyTmI0ZUYyU2hRaDNtRDJ1dGlkaW42R2VmNnhENHFpcjVaTy1jRHNsTnJ3cG1QLW9YVHA1RHlfLV9XUENyNzRY?oc=5",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92c0k2Z2FEZUpIT0lCdTNLTlJVUE4wTURnV3VabVIzQ084TXEwVTdnc0llNVh0bnJTVFQtbkpQdXFCYmRMWUVnVjRtekxkdw?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtNEVHY1lka3RsWVBDMmNwcnNWNVk5eGY5NnJXM1BxcmN5ckhnOGt5bW1kSkRpLThtMXdfOWp2NnhtT3EzMVBtNlBuSVFxVXRKZ20yamI4QnAwam5EZGROdkdaTHd3aU9pNU5fcEctOXE?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FaUcxNGExU3BHeTlJY3pxUFIxNnF5WUlRSEpXTHNFOFBWVFZWdDdNbjg0S2xwZHRfRVBtbkZEaUNVZ0FXM0pPQTlxc0tTOWNNT29OeVVZVnczUFRKUGxPSEVFcjFiZw?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xU1hwT2FCcURlTE83a1JXZ3dNOVh5RFRiZlR6S1ptako0M2hfWTRtWUNoM3lFekVNOEM1MlZsb19rNGNBamt4alFLS0lYdEN4?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XQUN6cHZ4RVBJejI5dXdNUUNtazdRLVFpblhYbnFkYm1Nb3JnTHN3SW9QT3JmZldsVmNmdXR2bjIxTkZJYWk2RmYyRDBWdVMxSVVrVDBHZDhOTmJCU3EyRTZGZS1VQVRw?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zZEdZVHc1Vi1qY0FzdFZJb2pnV092QlJzM29WR01tcm5mbnljbFBZUU1WU0l1NXJRaUlCYzhObFVfTEEyd19fMExmRG9DSE8yenk1RXkwVDJzeGZaS0pnWTZ4M183eDA?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GNWNaWVZERTZTVUk1ZEdoVFhCanloMG9tMG5MRzNqVFVzdllXbVVLTW5mLXh3Y0pwUzdxQ0xreUhmOWFoN3ZzZ0lxSTZvQVd6bzZQc3lNVF93N3VtRlNvZXkweGFETUk?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qOWp2R0tURWFtWG55dlAxV2lBbkRxM0dPSm9iZHJrS2YyUkZ3eVh5dlNzaV8tcEowU29yOFNETFF5YURLUUhlS0NEclhNV0VnYk5GLXF4YUttT0JmSWpYZDkxaHJ6TUdScWc?oc=5"
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qOWp2R0tURWFtWG55dlAxV2lBbkRxM0dPSm9iZHJrS2YyUkZ3eVh5dlNzaV8tcEowU29yOFNETFF5YURLUUhlS0NEclhNV0VnYk5GLXF4YUttT0JmSWpYZDkxaHJ6TUdScWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10RUVCU0ljcDZEU2JMWjdHVndvY09OY3pLSVBzdTBKTEg1U01vTUg1Q2lvY0ZBLVRSSGRVWnFOUExROUdZYXEtX2ZJcjdtVmJS?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04d1hEZy1zaXkyc0tJMVplcXk5NW1PX1hHVWw2UFoyeHVwdFhFVG9KcVBveUdXVmFLRk9nZ0lYU184NV84ekg0bTNVSjFydndSeW1nZkZEX1pzbFdkVnozRNIBeEFVX3lxTE1jOE5ZX1dlNXNSay1lRDdFVXdITW8xZTBxMUNSS0NVNXg5NS1JbGs2bUFfcGd4UDRhNE9WOHE3MjF6cU9ZYkFjSk1QWnBsdVdrWFFBeUtlWWRmMDBvV3U0SzZJZ2FXNERrOHdNanZfanZtTzlkYjE4SA?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tdDJwSnZsMW5TWEhheHVTR3RwejYzMUtGaTNhZ3ZiZDBYdHBKSS15ZkViejVXUjYxM3ZxMzd3V2pkMDN2Mnlqc29sLVZfVndjUzJWSW90S3k1dTdSd19rR0tfRXZCUTQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1255,6 +1255,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "새해 첫날 비트코인 6600만원대 기록, 투자심리는 여전히 극단적 공포",
+      "summary": "- 비트코인 가격이 6600만원대에서 등락을 거듭하며 연초부터 횡보세를 보이고 있습니다.\n- 가격 변동성에도 불구하고 시장의 투자심리는 여전히 극단적 공포 단계에 머물러 있어 투자자들의 심리적 위축이 심화된 상태입니다.\n- 가상자산 시장의 불확실성이 지속됨에 따라 투자자들은 가격 회복 모멘텀과 시장 심리 변화를 예의주시해야 할 시점입니다."
+    },
+    {
+      "title": "비트코인 30일 실현 변동성 93.6% 기록, 2022년 7월 이후 최고치",
+      "summary": "- 비트코인의 최근 30일간 실현 변동성이 93.6%까지 치솟으며 2022년 7월 이후 가장 높은 수준을 보였습니다.\n- 가격 변동폭이 극심해짐에 따라 시장의 불확실성이 커졌으며 이는 투자자들에게 상당한 리스크 관리의 필요성을 시사합니다.\n- 높은 변동성은 단기적인 수익 기회가 될 수 있으나 급격한 가격 조정 가능성 또한 동반하므로 신중한 접근이 요구됩니다."
+    }
+  ],
   "last_briefing_slot": "2027-01-01-11"
 }

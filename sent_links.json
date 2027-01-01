@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5LVg1R1ZaUXpIUmpMQnJnZml6SGtfZWlzdWlpa2RoYTAzR1B4MVlsMlZ2WDRwTWtjRWtxTFZLRWV1V1M3U0YxZGpnallpS3dEdFo2RFdFRHVpalJvS19fUHF0VmRFSmxQVWtXQWV1a1hSR0RWRzl4Mg?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oaWZFVDJsZlEwU3pNOTBUTy1SOXpQaE1BcWxlZUlreTBQNkUwZDZhc3JfRHFhMGZPY0dWN1JiT0hocldQSnJhbHRZSmlKUFlZSGFjS0FIUkJjUlVyb3pVSGlxRl9vYTIwNVQxQw?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM1RmOU9WRTNjejhZLWlhRzNSRW43bS1HdkVuZTZBM3l5STVzenRHZ2R1WV8yZEp1RG1NaFZlQkZjQ2NoYnU4bzJSbXkzVmR0SFdIcnJxUnNuQ2dMLUZpWEhSbzJFaHI4ajBvWnhwX2Y0N3F5dFFMSGtlc1VINDNtY1dNWmlIYTFqb0g4Vlg3UQ?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMbk4tbjZVSnVUdzBicW5OT2kzX3lRMmhINzMyakYwR0hOeTlMdmprRUJLVktuQzM4d0VqUEtXWTBJVUE0b3Jvekw0TmUwUFN3UFkyR21PR1piOThuRmhtRDFpNUZpUjdqeGc?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFAyNTF6MjRxS2thYjFLS0gyVjdXaVE0QXpFUnMteVlnd1p2blRqcVpRQm1idEU5VnFxQzZiOTRRMnZ3YUdPVHhVeWZPcW9iRXYzdzFhcjNkU2dQclJPX0l5NVE5Y014UFJNUVZoVmFYOGJjZw?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QazlvaUhaZWNCTkNfaXhia09fZGlRRjNmczFrazFlZlFSYjZXcUVYclhhWHFxZU5lcW5oRXdwdFAtTEhJRGViSDlpZHZEN0xLTVRKV2dnYVlaYk9wT1B6Nmd4V3ctZlJodXZQN0VpTm5WaGM?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uTXR3UklnOTRIRlIyb1l4ZjJJR3FmeEVscjZ4cEVQS0hsZDdfVkp6UDdVZFlTNWtqX3ViaTlRRkhDZ0lwTlVINHExN2FzdlNFTDd3VjRWTEhScExScGVqNDJFcEZlQnl2X2FCLWl2VXVCcDQ?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxU0RUTW1OUzFaLUo1XzRJc0RVYlJ4RUUwbDV1cG5zdUNvTkYxQzBEZmphN3Fzd3IzV3N1Q09KZHhLREl2ZUl0eGZxQ1hyTVpOX2NoVHJ6NHFJYl91R3hkOFJGbEJVcjJfdFE?oc=5",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HcDVGRFVXbFlNZkFULWQ1WnlzcDdTYTNMUFRBLXl2RTBNNlRudk1Jb0ExUkRLZnZLUG9lanNxOWdHck5mUm9MT3oteFBmWHhzZG9pWnNqZzhlZGl4RHRueVRTM2dOem51b25nNWtOaDkxSVA1MnVF0gF0QVVfeXFMTmlYZElLRUhMZmp4Wk5JOXRDdU5iekc0bmRLQ2EweC15c0oydkw0MmZyRXhCR3lRcHkzWlFTRXlucTVBQlVfWk9ONkhneGdDNjdWMG41a3ZaakdVMXRxZHpScHZIdnJiZFpQcC1TV2xTR1pGVGI?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkMmF3aGhtS3dlVVdRR2ROaERaVzFtZlpkM3hXekZLSms3Mk1OTWFSU3RFTG1NOFQ1YktSR1A2WjJLRDkwcnUxMFN5NW8xdUhrQjloc29DTV9xeC1wV1JzRUFpSDJVdw?oc=5"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkMmF3aGhtS3dlVVdRR2ROaERaVzFtZlpkM3hXekZLSms3Mk1OTWFSU3RFTG1NOFQ1YktSR1A2WjJLRDkwcnUxMFN5NW8xdUhrQjloc29DTV9xeC1wV1JzRUFpSDJVdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoNU5NV0tZcGRIMUZVdjB1cU04NW1IN293Vm9temtEcjI0akc5Rzc4NXRNZ25QcEdwVENOTm1NcV9YMTJXbjZHNHEtZ2twVVFMTy1BRTc4NDVTNUtyZEpJVEFFUjJKd9IBakFVX3lxTFBZWTVrMzczVldDc2IxMExpbndfYVBoRzRNMVhSeDc0OHBHZ3YzMHk0S3hLdllKMW5ET0xZWl9WTEloRHNQZnU0RGEweWJ1bzNNVUdDQXFpdkhIN1h4elhsdTNQODFsSlMtcFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LSDBTd29uaFZHZXA3ZmsyQlZSZlNodW5ieDNURURrYVFtel9YVHlGM0UzQkNFdHRYZEVRbms1SlFncno1NDQtaDF3Y05lUGdt?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aNGVNZXpCN1hKRExjQk9sZFhLUE15aGlWNHZnTzk4U0VjdnBZMmQyU3FuQ0h2WUV2VkxYVlNPbHIwejF2Z1RhbXRYc0VwMXBxT2Y4dW5Fa0Vza3Z4OFpJRkVScDdhSDcwWE5mREIyOA?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1287,6 +1287,14 @@
     {
       "title": "가상자산 과세 2년 유예에도 거래 정보 국세청 제출은 예정대로 시작",
       "summary": "- 가상자산 과세 시행이 2년 유예되었으나 가상자산 사업자의 거래 내역 제출 의무는 예정대로 1일부터 시행됩니다.\n- 이번 조치는 과세 준비를 위한 인프라 구축의 일환으로 국세청이 시장의 투명성을 확보하려는 목적이 큽니다.\n- 투자자들은 과세가 유예되었더라도 거래 정보가 과세 당국에 공식적으로 기록되고 관리된다는 점을 인지하고 투자에 유의해야 합니다."
+    },
+    {
+      "title": "비트코인 선물 시장에서 1억 달러 규모 청산 발생, 롱 포지션 비중 압도적",
+      "summary": "- 비트코인 선물 시장에서 약 1억 938만 달러 규모의 강제 청산이 발생하며 시장 변동성이 커졌습니다.\n- 청산된 물량 중 롱 포지션의 비중이 83.6%를 차지해 매수세에 쏠린 투심이 큰 타격을 입었습니다.\n- 급격한 가격 조정으로 인해 레버리지를 활용한 투자자들의 위험 관리가 중요해진 상황입니다."
+    },
+    {
+      "title": "2027년 1월 비트코인과 이더리움 투자자를 위한 4가지 주목 포인트",
+      "summary": "- 2027년 1월 암호화폐 시장은 거시 경제 환경 변화와 규제 이슈가 맞물려 높은 변동성이 예상되므로 투자 전략 재정비가 필요합니다.\n- 비트코인은 기관 자금 유입과 채굴 보상 등 공급 측면의 변화가 가격 결정의 핵심 변수로 작용할 전망입니다.\n- 이더리움은 네트워크 확장성 업그레이드 및 생태계 내 탈중앙화 금융 활용도에 따라 자산 가치가 결정될 것으로 보입니다."
     }
   ],
   "last_briefing_slot": "2027-01-01-14"

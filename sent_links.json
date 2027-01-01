@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBPdmRMZDJiUEdnT0ZkaFhvTkY3eklyM2ZoYWRyTlJyUjdwVGEydkh5WTZoRktnYUNneG80enlFWFJLNnIycHoyS2xLY3pEcDdRZFdOcUMxMkFHV0V1Nm9VVmRzeEROVjZjNEdoVTV6eTVoUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ZWRqdFFTTGlrQzRpTVIzM2Itc0RkVFhVZmE3UnBpNDRzaEJsWnZtdnR4Mnlwci05SGpzQ2k3VG1tSWxoVjBBRERVX292Q2RZQlhQdXFvZVB1OUNycnluQ2FfcjVvYzdPX0ZjNi1EY0s?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vQ2hwcDRiRzZDSUdNVk1MWTk5aXNFaWJWUFMwSG1EYUxvblVBQUVMTEVWdi1CZlJ1ZGhSRjRfYzdNbUUzcGlrOVJRRXVENUtadzhVOXNuYS1CeFd5VHYySE5Ocm0xbkg5?oc=5",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pa0dMejlXdGVhLWdteEhmbm4zOWt5MXFQOG5fWTJtMFZQUDRuVWNhZF85RV9HaDV1dzd0emxxakRYWVRnT0tiZ0FEVENjT0JPVUZJb1NLdm5nSnduaU90TkZxb2lBNGFPa0h1RW4wcw?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRUVtWG1Sdi14dkxQVlFaZDFEU1pUcUNwYk5RZ3hfRDQwNUgwdlRnTkVmYTliSk02Z0lUckpwbG9KNkFnREk5VVg5c0xObW45dnZKcno3X3p1MExtN211OEFYR1U?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1QjR0ZWFCS0g1REhRZEJOTjBwR1ZXb0RuMDdYNHZxNTRIWWswZ2J1azQtM3FTQ1BuN0NYbUI2QkNqZjFGRl9lN3E1Qjl4TVJlZ0hidHppbnRKQQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tWTlRZjYzMjJMVnUzTllMS1lzX0xyNW5fQlZqbVc3TVpMUS13Nk9lSGU4WDJRRTI4bUFOS19zV2FmdkgtT09SbnRxeUN1QWkz?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zWXdNRVlkdUZFVHFNa053c2VfZ0NQODhHUkMwdm03VW5TN252b0k0bDJ5WHVETElZQTVrckJxSGkyOVlySVpHX0tUYXhIZmRLc1E?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tTkstVHpOUnRSU092REY1NUc2YlBuTU5HTTZfWU9oWmtMZWRIVi14LU9tVTVoVmxfRFBJOUVPX1prY0ZhMWFLQlpudy1QLTNr?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FY05MS0JmOGdMdUFoYzFwQjVMSEZxRFZKM3RIbEN4eklMdEJPOGtfV0hZdU82V0RsWVRISWI2QzNLSHk2OTAtV0hVVExWQktV?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FY05MS0JmOGdMdUFoYzFwQjVMSEZxRFZKM3RIbEN4eklMdEJPOGtfV0hZdU82V0RsWVRISWI2QzNLSHk2OTAtV0hVVExWQktV?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iQzN4NTM3SVRGeGd1c3NZLUhWRGtsMGxDenpYTHZmTmU1VVFOMVBlNThQN0t0cDU5cmw2cmMxRGJrUHZaaDZHbUVVQ3VhSXhudExnbmZlRlctZTFTNkg0bkx4VjlXMzZyeVFZcUlVSF8?oc=5",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BbTR1X2NXX216dHNuT29XZUxsbk15Y25aTnd0UnhVRDdMb3VxTmhWaUVHS1NHVzJNMkFwUmpnY2lpS09uWWx3cE9SNW1ySE05cHhTWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kQ010SEdHby1JZS1BX3pfcHp5VHFCTnhfbmNxMTg4eDFya3dyWXV5eVNERHNkel80SEVtS1p1Z09yQ24xR0VObnZhcVdKLS1C?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1303,6 +1303,14 @@
     {
       "title": "미국 비트코인 현물 ETF, 출시 후 첫 연간 순유출 발생…작년 약 80억 달러 이탈",
       "summary": "- 미국 비트코인 현물 ETF 시장이 출시 이후 처음으로 연간 기준 순유출을 기록하며 투자 심리가 다소 위축되었습니다.\n- 지난해 해당 상품들에서 총 80억 달러 규모의 자금이 빠져나가면서 자산 운용에 대한 주의가 필요한 시점입니다.\n- 투자자들은 자금 흐름의 변화를 면밀히 관찰하며 시장 변동성에 대응할 필요가 있습니다."
+    },
+    {
+      "title": "비트코인, 사상 첫 2년 연속 하락 이후 올해 가격 전망 6만~10만 달러로 분분",
+      "summary": "- 비트코인이 사상 처음으로 2년 연속 하락세를 기록하며 시장의 불확실성이 커진 상황입니다.\n- 전문가들 사이에서도 올해 가격 전망이 6만 달러에서 10만 달러까지 폭넓게 갈리며 의견이 엇갈리고 있습니다.\n- 투자자들은 향후 금리 정책과 시장 유동성 변화를 주시하며 비트코인의 반등 여부를 신중하게 지켜볼 필요가 있습니다."
+    },
+    {
+      "title": "사토시 시대 비트코인 지갑들, 2026년 잇따라 깨어났다…17년 만에 이동한 물량도",
+      "summary": "- 초기 채굴자가 보유했던 장기 미사용 비트코인 지갑들이 최근 잇달아 활성화되며 대규모 이동이 포착되고 있습니다.\n- 17년 이상 동결되어 있던 사토시 시대의 초기 물량이 시장에 나오면서 향후 공급 압력과 가격 변동성에 대한 우려가 제기됩니다.\n- 초기 보유자들의 대규모 매도 가능성은 시장 공급량 증가와 직결되는 만큼 투자자들은 해당 지갑들의 이동 경로를 예의주시해야 합니다."
     }
   ],
   "last_briefing_slot": "2027-01-01-20"

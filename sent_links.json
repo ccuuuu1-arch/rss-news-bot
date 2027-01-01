@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rVm9vQktZbV9mS19WUUlNby1oZVJ3emp4Vzk4bGZBVGNQZVZ6RUtZQ0tDQmRmSnh6N0M2dFZrTmQ3QjQxSHFfcjY5ZVlTT21NbW1nRi1BTXlYYWhla3ktVDI3emcybVhidTFJV1pjTUZ4dHc?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pb3ZNdUhHdm42aWJQaEJrX3pCWXpmSEVjV0s2LWdDWXUtM1Ezb3Awc2ViY2trc0lLMmJObmh0RDRHaFVJV2EwU0lkTlZ4MUZMT0E0VlRSYXl3cHJmTGJraUFGYkVKdk92WGNxQU9zQXU1UGZXS1HSAWZBVV95cUxPOGZzUndRNmVOTTJBVVRnYnFaS29xSWFnSWM5d1Q4NmQySkpuOEIwMWc1TTBhSVVtLWh4eG1wc2dncTF5aFJXamhkVE5GMGh3ZVE0NEdBd096c1NxekFFTVcyQ3pYWXc?oc=5",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uMjItcEViSWtXYVdTUWNud05KSWRzY0wxWVdYQWFnN2VMcjN5OGZ4dTFWV09OdmdkSEF0X2xvRmc1YnZKdlRCQmx0QXpaRTdQT1pmQkc1NzlfQ0J3NG5R?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zWXdNRVlkdUZFVHFNa053c2VfZ0NQODhHUkMwdm03VW5TN252b0k0bDJ5WHVETElZQTVrckJxSGkyOVlySVpHX0tUYXhIZmRLc1E?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jTHFSWXVscmplSVZENmpxQ0d1cmNXTnV6TWsyUmlWandIQkJELThHMkZWQjZxajhwS1NhalV0aEc4WXNFQjBtUVJ1czVRNDdfcFNHVUtPbkFfal9mZ0FoeDNVYXlpbmM?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzWEFESHhaZGhYd19udVRIRHdlNEhkVUhlNXdlNU1peTY5MjV6LThDZ3RwekhKRlFJMU9OamM5UWtpMzZQR0I3dFU3bTRvMi1aOXBLNjh6ZFBweldoUXhQeXQzY0Y?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ycHR4OXl0RzBYeGl2MFdPbWpHMzlfNW5PRkhXQ3k5Q1E1RmFZTjRNX3Q5N1Q1c1NzT184SUpPVGJYSUhEcjBRbjdtVXh4M3JlN3B5SHp1RF9hajA0RG5mSUd2Qm1HYmdsX0htRw?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkRG05WTFPLWxqWjYtT3BoR2Mzb1ZMZkJpcERZTEt5c3JEQkVzdlRhVXJqRElrbWx2dlhuOFpXa01uQ1F4eG1HMVhiMUlDd205?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ULW5MTGRGUWthbUZRQWpGdDd2Mm9hYWp2bnlnVnNReWdwOFppMHhBbEVzdTBTYXk1ZWhvUWFTdEVqazYweVhqak1Va2pEaWdRRTJyOGRIc3pQcDFxcDBzRNIBYEFVX3lxTE1ULW5MTGRGUWthbUZRQWpGdDd2Mm9hYWp2bnlnVnNReWdwOFppMHhBbEVzdTBTYXk1ZWhvUWFTdEVqazYweVhqak1Va2pEaWdRRTJyOGRIc3pQcDFxcDBzRA?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OSHlyTkR6ckNJb3VlVjcxS3l5Zk5nemlleE42cS0zTFNrbWRUYVhhZ3dnZ2RhLWNQenltNUJVYmxTZEw0NDFITzE4ZHl1ZFRV?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OSHlyTkR6ckNJb3VlVjcxS3l5Zk5nemlleE42cS0zTFNrbWRUYVhhZ3dnZ2RhLWNQenltNUJVYmxTZEw0NDFITzE4ZHl1ZFRV?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxRHBDaGRLc2l5bWhOOEEtODNQNGtlbmd2OF9xcFhsWFhDR1JnWXF1Szg2RjJlbS1PT2lCbHV0ZU1NYkpNYldQVTdoUzZUWTM3ZkVIREtrMWlVZ9IBX0FVX3lxTFA5OVhHeXI2RGZnWGNsVmxBeVlFX2tscUhFZzdaN2FpOS13T0NlUzgtYkROdHI2UVFsUmhzME1EN2dpOGU5Y21rTm9KOXJmRjh4WnVmRV9XY2t6N0NfVVNJ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MSXdVaU9faTR5UllGa0JGWWdUZjJ4ZWZQemR2NE9MRWZOdjE0N01ZOXVkcjZxU1lqZHprLXpDMU5hNVNyeVJCT0pSNW9DRWo3?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51bXZjZURveG1zOXFEaE9RaFRfVkk2VXU4Q0NuS3hYcnJ6SUtuejBlZlFqM2NXc0hma1lsUzFWa3ZDdWpJazZsczhpUFdlY3NB?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1279,6 +1279,14 @@
     {
       "title": "비트코인, 4만9000달러 선 밑으로 하락",
       "summary": "- 비트코인 가격이 4만9000달러를 하회하며 단기적인 가격 조정 국면을 맞이했습니다.\n- 시장 내 매도 압력이 지속되면서 투자 심리가 위축되고 변동성이 확대되는 모습입니다.\n- 주요 지지선 이탈에 따른 추가 하락 가능성을 경계하며 향후 시장 흐름을 신중히 지켜봐야 할 시점입니다."
+    },
+    {
+      "title": "전 세계 정부 비트코인 보유량 45만 개 돌파, 전년 대비 1만 743개 증가",
+      "summary": "- 각국 정부가 보유한 비트코인 규모가 45만 개를 넘어서며 자산으로서의 국가적 인정이 강화되고 있습니다.\n- 작년 한 해 동안 약 1만 743개의 비트코인이 정부 기관에 추가로 유입되며 매집 추세가 지속되고 있습니다.\n- 정부 차원의 대규모 비트코인 보유는 시장 유동성을 줄이고 장기적인 가격 안정성 및 가치 저장 수단으로서의 신뢰도를 높이는 요인으로 작용합니다."
+    },
+    {
+      "title": "2026년 가상자산 시장 혹한기 도래…거래소 4곳 폐쇄 및 프로젝트 531개 퇴출",
+      "summary": "- 가상자산 시장의 구조조정이 가속화되면서 4개의 거래소가 문을 닫고 531개에 달하는 프로젝트가 시장에서 퇴출당했습니다.\n- 시장 환경 악화로 인한 자산 가치 하락과 운영 부담 증가가 플랫폼 및 프로젝트의 생존을 위협하는 핵심 요인으로 작용했습니다.\n- 투자자들은 무분별한 투자를 지양하고 생존 가능성이 낮은 프로젝트에 대한 익스포저를 줄이는 등 리스크 관리를 강화해야 할 시점입니다."
     }
   ],
   "last_briefing_slot": "2027-01-01-20"

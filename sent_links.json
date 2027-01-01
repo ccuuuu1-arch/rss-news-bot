@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXdHF0MG1yUTJ4bmw4aWhTSkVyQWNDVHphdmVQU1pNTUdDZDNFdGg0RnRrLXZtZ0NISzlNU0FwSGJTNWhNbjhfdmpFRHg4YUdsc1E?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iOXBydzF0VEczLWxjMDYyNTlBNV9hV0xRNjRNTVlNc2lZd01wLWFQOFhxS0dDOVNYLVBHZEVtbUltZ1RvUk1Ka3FsZ2hjMjRXa2pPVHp2YW9VQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDMzdGdLSkpIeTdnWng5VWRiWEk0ZjFid1ZMTGI0cGt3TERFWWY1Z1hjR1Y0NDdqUEREZVdZZ1B0RnVaZVJHTVNUY0ZJb2tBSnN5Mnp3NDZjMzg2RVpYMVJwTzRTZGJhSktLQU1kNjkyMG9TQVBCLTZWLTdzczBpSQ?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10RUVCU0ljcDZEU2JMWjdHVndvY09OY3pLSVBzdTBKTEg1U01vTUg1Q2lvY0ZBLVRSSGRVWnFOUExROUdZYXEtX2ZJcjdtVmJS?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNMy05SVBzaUJ3aExYeXNiNXZKazUwNkVRNjY3eWdlckxNQ1lrLVU2ZFM0ZFBmck1LeTR0d2V4Zlp1UU1EVTZfX1RWb0xCT2NONDk0QnJrWXZVbVU?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE0xeGVSWTFILTQ3VjRFSWZESE9taHU5T25lYTVVT2Jla2E5X25NbUg5ZGRna0xBdmNTQnNQM2c5UTRHQzZSYVVEcE8wLVdnY1VCalQtZ1RNcFRLTUZ1Tk5QYjJUY2dBZG8wblpiWEUzanM4UQ?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmo4dTJweFB3Z3JLZVdDY285SEFjQnRPMUUtRjZVWUQ3Qk5ISF9qQ3JkeU54SF8tUHc1V0Z5bUtwRm5ULV9IS2NVaXVHSnBMZksycDFxcXM0d1owYTQySGtTSm83LXpHTkRUc3VZZWpuVWJkdF8xOFNUejBUV2lhdUUzX1ZJZzE4VDkzV0JodUFNMEdyNVhPNXFXSEk?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mUGdjTmQ2bDhWTUotdk51M3dUNGZSSi13bm9nblh5V1RnbnhOOU9mUV9mbjhMa2hWMGIxOV9nZ21sWFc2Uk5LcFNZTklHZ1ZaYUM3aWhNSmFxejFldG43anBKbWktdk1k?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KQ0N2RUUzUlVqTDZOWVp3SXlaQXFJZlVCb3VudE9CaTAwMGJWVHJaTjh5VHJxSVdaVlNrdzFMc1hPX1pGb2JxM1oxaDZlNHFPRnVKY05jSlJqdEk3cUdoWkgwV0k5S21XeWdGV3dTUGhIbDQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HUG5FVElvSkZSejUwYzFSQTExN1JtSXF1NHhLM2tqZVJaekd5ZDNlVXB0cHd5LXhHM2NpWW11VHczU2VRS0t5MGFQZUc5Z0RkSzhrU014bzhMazRleHJfMlhEVFF1QQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HUG5FVElvSkZSejUwYzFSQTExN1JtSXF1NHhLM2tqZVJaekd5ZDNlVXB0cHd5LXhHM2NpWW11VHczU2VRS0t5MGFQZUc5Z0RkSzhrU014bzhMazRleHJfMlhEVFF1QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPXzZjMzBSUkVDSVJyVTFsdGhiLUhuUEpyOENVc2JpOW5nV1lyOVFCcHJFcU5XdUs3NmRzemRMMlQ5YVpjTV9YcDdRYXhIWk8xclJWTFRhM3hfc2JYd2k4Wmh3a1NZN2FQVVp4MGZZRzZ3VE5UckttelkycVIwVUtVdtIBlAFBVV95cUxNTWQ5UjN2OXRiUGNHU0JUdDdqWGl5MmxEOTBNSWg5U3hGVl9yVy1hN0o4NFo2TjF1SjFlZy14cnpSSUtlOWlwQnZ3SjBmMWh0UzRQc1lxMENVQ2xKckpzTnY4RG44SXZaaHNfcTZYdjVRRUZiaTluWkxfWWYydi1MZkZCWHJTbHFUTVJrdjhQeURybzZH?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVVFZ5VjFnUEMxUjJWajBTU0t2cmVUVU1qWTZUQVU1VmRMSnZhcHprWkFwNDBaeks3bl91UUQxMFMzMFdJU2dDS0phdHM3b09FTEE?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XQUN6cHZ4RVBJejI5dXdNUUNtazdRLVFpblhYbnFkYm1Nb3JnTHN3SW9QT3JmZldsVmNmdXR2bjIxTkZJYWk2RmYyRDBWdVMxSVVrVDBHZDhOTmJCU3EyRTZGZS1VQVRw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1351,6 +1351,14 @@
     {
       "title": "비트코인 선물 베이시스 3.7% 기록, 미 10년물 국채 수익률에 밀려",
       "summary": "- 비트코인 선물 베이시스가 3.7% 수준에 머물며 무위험 자산인 미국 10년물 국채 수익률보다 낮은 수익성을 보이고 있습니다.\n- 최근 77%의 거래일 동안 비트코인 선물 베이시스가 국채 수익률을 하회함에 따라 투자 매력도가 상대적으로 감소했습니다.\n- 시장 참여자들은 암호화폐 시장의 레버리지 투자 효율이 저하된 상황을 고려하여 자산 배분 전략을 재점검할 필요가 있습니다."
+    },
+    {
+      "title": "지난해 43% 급락한 비트코인, 올해 1억원 재돌파 가능할까",
+      "summary": "- 비트코인은 지난해 고점 대비 43% 하락하며 투자 심리가 크게 위축되었으나, 올해 반등 가능성에 대한 기대감이 공존하고 있습니다.\n- 시장 전문가들은 주요 거시 경제 지표의 변화와 기관 투자자들의 유입 여부가 향후 가격 흐름을 결정할 핵심 변수가 될 것으로 분석합니다.\n- 투자자들은 변동성이 여전히 큰 만큼 금리 정책과 시장 유동성 등 외부 환경을 면밀히 살피며 신중하게 접근해야 합니다."
+    },
+    {
+      "title": "비트코인 4만 달러대 복귀에도 시장 약세 지속",
+      "summary": "- 비트코인 가격이 4만 달러 선을 회복했으나 전반적인 시장의 하락세는 여전히 이어지고 있습니다.\n- 시장 내 여러 논의와 절충안이 제시되고 있음에도 불구하고 투자 심리가 완전히 회복되지 못하는 모습입니다.\n- 단기적인 가격 반등에도 불구하고 추가적인 상승 모멘텀이 부족하여 투자자들의 신중한 접근이 요구됩니다."
     }
   ],
   "last_briefing_slot": "2026-12-31-20"

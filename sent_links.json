@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pa0dMejlXdGVhLWdteEhmbm4zOWt5MXFQOG5fWTJtMFZQUDRuVWNhZF85RV9HaDV1dzd0emxxakRYWVRnT0tiZ0FEVENjT0JPVUZJb1NLdm5nSnduaU90TkZxb2lBNGFPa0h1RW4wcw?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRUVtWG1Sdi14dkxQVlFaZDFEU1pUcUNwYk5RZ3hfRDQwNUgwdlRnTkVmYTliSk02Z0lUckpwbG9KNkFnREk5VVg5c0xObW45dnZKcno3X3p1MExtN211OEFYR1U?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1QjR0ZWFCS0g1REhRZEJOTjBwR1ZXb0RuMDdYNHZxNTRIWWswZ2J1azQtM3FTQ1BuN0NYbUI2QkNqZjFGRl9lN3E1Qjl4TVJlZ0hidHppbnRKQQ?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlZWtnTmoyc0J6eGYtb2FHR3EyRnZLM2xTRGNmajludW9UOXViQWtOZmFZX2pRb3VUSnQ0eERxREtEU3Z5eUdyeFBBRDBxcXFkOGlTY3VGUTdBdjJTU1YyNjhSdnhkeGx3TDFuMjdR0gFyQVVfeXFMTXU1ZF9BR1NEcDl2NUc5emJ6Q1pJR01YeUpiZjlZeEI4bmhqTU5BZEVFSTU4Ukc0ZkVJY2VtekhIREZuRTh0U05MNXp1cGt0ckR3RTVlTWYySXZ3VW1uYVV1d2w3TlgzNk9zckJuSEdaOVVn?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kOUYwdzVDdnlWM1Y0MkFJWmhVYnhuUDJ2bHctWVJxR0tjNG5XM0NvNGZwb012Q1Q2d1p0QjFfNDNUelhMRUpFeHBta05Cc1c2SnJPS1lXWlh6NDjSAWBBVV95cUxNMnZpdl9EbjQycTBJejFpQkZ4eW5ETzZyRmpZbnQwQ2VEVGxJUjF0Vk90Ry03RXBmS2RmUFdOemF4c1g4NGk3QnN3Rm1YRDJwWEsxblY0NDhjcUVzZDhNSVo?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOU9peFdmWmViMW9rZzkzT1BnYVNwSS10SjhlbGFDVzh4V25YYXRWWjltaUdzSEZnUzNLcVNHSmowWHJ6cHlmRGZOdWJheDY0bXRPVDhuSWlQSjZCYWc2WGNUTVNlNTJPTEZmRmtPc3JFS3RsYWVfTkd4RW5BYm1aLdIBlAFBVV95cUxQUFF4bjJCUEE0Y1BTclpobDlHTzFhMVRGOVVIaExjZjNXSTh2eWl2ZnRaSXJULTR6RE1HbjdndkJTTUlvemNJR1J1ZXJxd29PcXpPdk11ZXB6SEdtOHo5S0hja0g3TnlROVJjSzRtSUU4QWwzb2w2QmsyN29MNEtwZzM0UXhRaE9VWktqSGF6b3RJQWtX?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FY05MS0JmOGdMdUFoYzFwQjVMSEZxRFZKM3RIbEN4eklMdEJPOGtfV0hZdU82V0RsWVRISWI2QzNLSHk2OTAtV0hVVExWQktV?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iQzN4NTM3SVRGeGd1c3NZLUhWRGtsMGxDenpYTHZmTmU1VVFOMVBlNThQN0t0cDU5cmw2cmMxRGJrUHZaaDZHbUVVQ3VhSXhudExnbmZlRlctZTFTNkg0bkx4VjlXMzZyeVFZcUlVSF8?oc=5",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BbTR1X2NXX216dHNuT29XZUxsbk15Y25aTnd0UnhVRDdMb3VxTmhWaUVHS1NHVzJNMkFwUmpnY2lpS09uWWx3cE9SNW1ySE05cHhTWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kQ010SEdHby1JZS1BX3pfcHp5VHFCTnhfbmNxMTg4eDFya3dyWXV5eVNERHNkel80SEVtS1p1Z09yQ24xR0VObnZhcVdKLS1C?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kQ010SEdHby1JZS1BX3pfcHp5VHFCTnhfbmNxMTg4eDFya3dyWXV5eVNERHNkel80SEVtS1p1Z09yQ24xR0VObnZhcVdKLS1C?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWkhoODFFQkRuSjVvT3BSVkh4Q0pHeGpxQWlzc1hRMi1KbDRwTU9QQXZCeFdTV3VoOGtCV2EwRlN6NmRBSE0tN3E3S0V0RmM0dDcydjE3X0c2a0ZKMFpQTDRncUk1Qy1maTJjblFyQzZaUkJOZmlzTnJScG4xU293a9IBlAFBVV95cUxONThkWGNoMkZtOGh0eVlYcDBGVVRDTzA5cTRleDh6aXNGc1RhTVFkbXViczBZcVd0bF9nZUdSTVhhT1NDLUIwNDlvZ1hCci1jbURBdXpSOHhPZzA0ay1PZ1hHeUdLRDJNa0kzNlYxWDNMekFlM3dFbDJkVU9aX3hmTWlWU0hHVHlQS2wwM05HQVYxSFVn?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVmk0b2N5eGpoZmtycmh3eHJyYW1qYk42SVExVk5NNG11ckdPVUF1SGlHTUtxX3NVZ0w3Y2F2alBLSGtwTUVveHI0NUJPZE9rT3d2d0pPVEJNQlZNTzgtcGNxR3VoNUlsaXpBMXkza05jU0xnZjVXT08wQ0NBUUJBdjNqcTdLbmZ3ODVQVFN0U2pFclQ2OUZFRXdaSlNuMC1OOGdoR2JiQTluRVhudFNqUUV1bmpzQ0FUMEdYTEdvcnlzZHQyZkg3b1l6VkQxZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tNDZUQVRSVzVleXhac1JIT1oyOVlpdWltRWhOX0ZFXzR0WDhmNWVscnJrNnFPVmlYeFlrZDBEcHl0Mmp0WDJMOEZxaWtkUlFIQjZ4Vjh3RlY?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1311,6 +1311,14 @@
     {
       "title": "사토시 시대 비트코인 지갑들, 2026년 잇따라 깨어났다…17년 만에 이동한 물량도",
       "summary": "- 초기 채굴자가 보유했던 장기 미사용 비트코인 지갑들이 최근 잇달아 활성화되며 대규모 이동이 포착되고 있습니다.\n- 17년 이상 동결되어 있던 사토시 시대의 초기 물량이 시장에 나오면서 향후 공급 압력과 가격 변동성에 대한 우려가 제기됩니다.\n- 초기 보유자들의 대규모 매도 가능성은 시장 공급량 증가와 직결되는 만큼 투자자들은 해당 지갑들의 이동 경로를 예의주시해야 합니다."
+    },
+    {
+      "title": "미 상원 은행위원회의 변화와 가상자산 규제 입법 전망",
+      "summary": "- 11월 선거 결과에 따라 상원 은행위원회의 구성이 변화하면서 가상자산 관련 입법 환경에도 상당한 영향이 예상됩니다.\n- 위원회 내 주요 인물들의 가상자산에 대한 태도와 과거 행보가 향후 암호화폐 정책의 방향성과 규제 강도를 결정할 핵심 변수가 될 것입니다.\n- 투자자들은 차기 위원장 및 위원 구성이 친암호화폐 혹은 규제 강화 기조 중 어디에 무게를 둘지 면밀히 주시하며 시장 변동성에 대비해야 합니다."
+    },
+    {
+      "title": "비트코인 4월을 기대하라 MVRV가 가리키는 가격은?",
+      "summary": "- 비트코인 MVRV 지표가 역사적 저평가 구간을 벗어나 상승 신호를 보내며 추가적인 가격 상승 가능성을 시사하고 있습니다.\n- 과거 데이터 분석 결과 4월은 비트코인 시장에서 전통적으로 강세를 보인 시기인 만큼 이번에도 긍정적인 흐름이 기대됩니다.\n- 투자자들은 현재 지표상의 가격 괴리율을 고려할 때 비트코인의 본격적인 반등 국면이 다가오고 있다고 판단하고 있습니다."
     }
   ],
   "last_briefing_slot": "2027-01-01-20"

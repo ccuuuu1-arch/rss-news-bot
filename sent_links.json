@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aWkpiM3dlRmhwdVF3LTluLXdLM1lCVHJYeVh5TDNlWXF0c0VsUEdreHZMakg4aXQ3VkdWTVhkUExRYloxTXB1WVBBbDVDVmZXbW5nR2dJQ1RvYzdzc2dtV25iSWhKN25r?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10alo3U3Z1R2ZwYlRXekNZQ3hPVHE5emtKSmhYMlpua1lXV2w2NVdGRjYxalBBTzRPckdkclJRVjZNdkJ4LUs1Umc5OHk5ZkgxcXVV0gFYQVVfeXFMT3FMVUNrWUxsdzdmMFlnenpPUzhDRWdMN3NZMzNyZTBfWFl3Y0VYUmJoRUdyRHJZdGtXLWpBcFgxR1FvU1ByM2o3ZGhSY3pVZWpsWTU1amRpTw?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3N0tvTWFFc3V2R3lJczJmd1hGWFhNLUFCSm9LSU5oN3Mxb2h5TWd1dGdORXAwU3JyXzlDOVhlUnFJX2xiSV9sM01RTHkzeHhZUUhaejdpT3RSbXRkVGZlT2NtYXAyQzFremZ0Tg?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxRHBDaGRLc2l5bWhOOEEtODNQNGtlbmd2OF9xcFhsWFhDR1JnWXF1Szg2RjJlbS1PT2lCbHV0ZU1NYkpNYldQVTdoUzZUWTM3ZkVIREtrMWlVZ9IBX0FVX3lxTFA5OVhHeXI2RGZnWGNsVmxBeVlFX2tscUhFZzdaN2FpOS13T0NlUzgtYkROdHI2UVFsUmhzME1EN2dpOGU5Y21rTm9KOXJmRjh4WnVmRV9XY2t6N0NfVVNJ?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4M2NOcEhZckJsOUItWDB6SXVCVjBUQ0tiX0NJZkxVU3AxZmJ2OWdGa1RmWGhkY1BJbGowZUtHbUEwUmpBV1dBLWxFcHNtT2JMeGM4M1pRZFg0ZXNPRzJJeNIBZkFVX3lxTE9TY285RzhmNVVwUnB6MnBHMFpWaVVkb0F6Qzk3YlpLaHU5UU5vMTFaR3Y5SUFlZWwybWZjVDA4UHlrOW1way1oakZvQ2NPSmpwVENESG96VWZ0eHNIT3ZWU0JseHdZdw?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOb0J2cVVsVHNLNjM2MWt4V0xvWlZ3bVVNSmpRY3U0c1hWWDRXT094SkZuWGZUdW1DN2I2aFhkYUdPQU1zYXpmTkY3cmdNZTlqbEFwS3pYZ1ZSeTZPUDlGS1lZRWZkVlk1VWZCYXl5REE?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBsa1k3SnY4ZmpjS2tTZU1nNEpLMDJydHZVSWI4amt4cEhidkViOEMtcVpTSk9kTDZib2F0YzA2NmdjR1JyR3I2U3BwZTg5UlRQeVdwUUg0aGt1SVNHbXVlblNyd0VfQnV4X3V4bVA5cWw0UQ?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMEtab0w3ZUNDS3NoNFpSSWRVS3FqRG5NZ05iejNWcHdkOEtvUGYtZzZwUHdKU1B4LWRReDFORjY0Mm5qczBHRjg3bU5yaTRlOVdMMlc0VVBrQm9BYzVkbl9WWXp4Y0pONkVJanVwLV9RaGR5YjdodTh4dGpzYzhKZNIBlAFBVV95cUxQNHBKV0E3OVhwVGhZMTItOXFJSjFEcWJqNUN4Z3lhYWVhWUgzbGRybUlHXzBOSEI5blc4UXBReElEMDBWS0hvZDJVZV9OVjhLSEJFdC1uZnlYMGwzZGJmRkc3dWVNUmllU2dhWEFVM1JPZDNpY2Yxc1AtVk9fY1JGVGU4ek9Ja3A3dF9lWDNIaDFoTExB?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnTzlHNnhiUHRaUmdMVU5qOGEzdTJDLWVyRVhpNWdybWhyMVlINnJWdFN5VS00S3c1VWsxNEx4djJxelRCOTJLTUdqX0RIX01j?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vQURaelJQY3FVNkV5ZGs0RlFJSHFEUjFHTWxXTEVYUzZQbEFRbHRQdkczWWZpbWp6LUo2TmFyWmpnSF9HaGRpcnptYVhCQWI4?oc=5"
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vQURaelJQY3FVNkV5ZGs0RlFJSHFEUjFHTWxXTEVYUzZQbEFRbHRQdkczWWZpbWp6LUo2TmFyWmpnSF9HaGRpcnptYVhCQWI4?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54RFNvdlVPVlpwbG9pcFFNUHNVcEtma2NXc3NEcWJHTmpqbDR5cWFUNXo1U0o0QVotZ1ludmFidk5nR2FRR3BROXN2NUdXc2xo?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTm9OOS1VZlJzU1VwOF83REpZMjBnQUtTSVIzSVZsRFYwOHRUMUNSWm02bDZQTm5CenRINWU0ejFVM1hFeDNPUnpjRENUZkN0Y0dPSGwyWXFPaXRPbVlaMTkxb3IxdnJucEZwanQwQ0JqLWlZTlV2aF9iMVhGU1FLeXd3?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ycHR4OXl0RzBYeGl2MFdPbWpHMzlfNW5PRkhXQ3k5Q1E1RmFZTjRNX3Q5N1Q1c1NzT184SUpPVGJYSUhEcjBRbjdtVXh4M3JlN3B5SHp1RF9hajA0RG5mSUd2Qm1HYmdsX0htRw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1263,6 +1263,14 @@
     {
       "title": "마이클 터핀 \"비트코인, 올해 말 9만달러까지 반등 가능할 것\"",
       "summary": "- 암호화폐 투자 전문가 마이클 터핀이 비트코인 가격이 연말까지 9만 달러 수준으로 회복할 것으로 전망했다.\n- 최근의 시장 변동성에도 불구하고 비트코인의 장기적인 상승 추세와 자산 가치에 대한 긍정적인 시각을 유지했다.\n- 투자자들은 시장의 일시적인 하락보다는 향후 가격 반등 가능성에 주목하며 전략을 세울 필요가 있다."
+    },
+    {
+      "title": "2027년 1월 1일 비트코인 시황 및 주말 전망",
+      "summary": "- 새해 첫날 비트코인 시장은 연초 기대"
+    },
+    {
+      "title": "비트코인의 생존 시험: 양자컴퓨터의 위협과 디지털 금융 안보의 부상",
+      "summary": "- 양자컴퓨터의 비약적인 발전이 기존 암호화 알고리즘을 무력화할 수 있다는 우려가 커지면서 비트코인의 보안 체계에 대한 근본적인 검토가 요구되고 있습니다.\n- 현재의 암호화 방식은 양자 해독에 취약해 장기적으로 비트코인 자산의 안전성을 위협할 수 있으며 이는 투자자들에게 잠재적인 시스템 리스크로 작용할 전망입니다.\n- 향후 블록체인 업계는 양자 내성 암호 도입 등 기술적 대응에 나설 것이며 이 과정에서 발생하는 기술적 전환 비용과 보안 솔루션 관련 시장이 새로운 투자 지표로 부상할 것입니다."
     }
   ],
   "last_briefing_slot": "2027-01-01-20"

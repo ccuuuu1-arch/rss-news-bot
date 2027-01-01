@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ydm53bVRISktiX2ZLUkx6SXZwdW9vM25qMWRSMlpFckFUZUJYRDFGS2VZbExRdzlyWVJURHoyZVFNeXRZQjJUTnU2eUJrZDlNWjZRZmNndVV1bUdnTnlHSQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41YS1xY3hMSS1hdXB6eDk1NWpuZFRqN2hCbDkycXEtaHY0aGpqWUU3SkVWZmdrWU9DYnFuV2xPNkNfbWo4ZVlDZzlDNkd1NHljcGk5VTJ5a1Z2cUXSAWBBVV95cUxOaDZEQ2JQcmZfdmQycmZDaDdkR1hZcUZYenY1NHlLTWZVQnA4UmVjYWhIV01YWDZ5N21keFdvTFpoQWhNWWNCOHdXLWRHb0w4R2k3b1M4UjBQakhKNDNrNXA?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nRDkyVzZPYVc5ektlSzdVU1hnZGVIWXEwOFRVNFdMUjJQOW4tWE5mTHFINWFRODF6b1E3RkZURTIxcUY2cVhNVXJuaHJxRmZ6SnQ0XzVuY3hpZ28?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XeXRyaEpIRVFhQXhmTHZQb0ttNXFzWDFZclc2R01MQ1BLTUY2MElvNkh1UHhzUXU2OXFub2pJUUNmRGwwY2x3S0NEVUVOc1ZFa2EzLXNsV3d6XzBQSTNIV2tPbDNMdw?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGNG9ha1JNTU9KVkZrbElKTTlSZGU4bWtPY0hIbzdoS2JQSlg3c0tnMlFBRktRdzZRamgzbXNDR0QyZTduUm1aNXJ6WlMyS1ItWmZ5WmFCcVFoMXN2WDk2V0E1dVc?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxa0RIS2J1LUc5cEZ6X25LQ24xYkpPNEY0ZmNnMzRSSk1QcjQ2MnNNWkN1aHBqZzNhMDVoWnQ3aHd1V3I1OWh6UXdySFFsM3NUOUhiWGRpTGRPNHVRdG5FcHB1a2w2dw?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pZHBFQ1F5RnUxZ2pzYXR6VzFfNUU1anp5VmtGMlJROUFlN3hqeGdKcldERUR6Q0NCaGJ5dzVDOFJVbC1SYkY4ejdSUzU2RXFKMVp3WFM4c1Q4Nkd4aERSV2ZxQ2VldEFr?oc=5",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pbHhfLUhOS2pwcWVEY0V3eXNMamRObkctVktZUk5DZmVZb1JKbWhGZ29fakJ4T2IyNHdGcEdQSVZVSU05d1Q0bDUxTXFMWk9fbUxxUS13NnFHSjNfcWo2aTVGc2p1QXJjNDNidXk2WlNNNnVW?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSRmV4U0s5aktxWC1mV2NONU9EMGV1VDJBdElsYTJNWGRxRzhCYzRLUElucWdvRWdUTlZKZnVCMENnSk9DU2dSVHhTa1cxRXNW?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE81QU02X2pGb0tuc2p0M0xDclUyRlB1dU1tUFNGV2ZyeE1wQl9SS2luc1A0S0JDZ2g5SElyc0lENExacnFLZXJMalRJMEtkOXQ4TUtNZ2tLWUVYTG05TWd1WFo0djRnVGJvMV9sdnBoRGzSAXRBVV95cUxNa2J2cDVQbnNKOFI3Q2d3b1dxN0U3VGFrU0xMV2Q5Vm1udHlHMjRfSDg1SDVvbm1QaHNIZ3ZDM2d1MXJiX1NMenJpVHJfemRtY3hGbC1nNUd2eUZJb1lGT2YwTGkyRlBhVk92QWVrUUNYOUVtcw?oc=5"
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE81QU02X2pGb0tuc2p0M0xDclUyRlB1dU1tUFNGV2ZyeE1wQl9SS2luc1A0S0JDZ2g5SElyc0lENExacnFLZXJMalRJMEtkOXQ4TUtNZ2tLWUVYTG05TWd1WFo0djRnVGJvMV9sdnBoRGzSAXRBVV95cUxNa2J2cDVQbnNKOFI3Q2d3b1dxN0U3VGFrU0xMV2Q5Vm1udHlHMjRfSDg1SDVvbm1QaHNIZ3ZDM2d1MXJiX1NMenJpVHJfemRtY3hGbC1nNUd2eUZJb1lGT2YwTGkyRlBhVk92QWVrUUNYOUVtcw?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LN0RvWkF3Z0d0RzJOZkY2RW9CY1JFWVpnU1NwRm5LRkVYYTVsNGt1ZjJMOUstRWVFVWh2MFBqQWlWdGwtR3RmMXVYYmRBdU5WdGFwVjF1aTZIdzjSAWBBVV95cUxOR0xVS0xDNnpNRm9EeXFzaGg5dGNaSlpwNjE3V3lUbGdsOE9EVTRFeWZYX1hqeGhqeVc2QmZMeExlNkJNYUM5R3JNUWJiVFY1eFNmRFpySkdhemFIejMwa00?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10cmtvWUJpT0ZWTWtJSnlvOFM4TFpPbXZVRERfcVRVNW53YkRqYk5faVd1Z2RzQjhJYkVTdzZ4VzA5RWNOb19Da09n?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wNWtqaXZfUDM5RzNtSllzVGwzcnMyNGRLWkJ6R3pfRU5UYTdHUk9sZEFvMWFPX3o4dzR4RmxNbFBQbWU5ZnpWTDV3?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1343,6 +1343,14 @@
     {
       "title": "비트코인, 새해에도 6600만원선에서 횡보하며 고전",
       "summary": "- 비트코인이 새해 들어서도 뚜렷한 상승 동력을 찾지 못한 채 6600만원대에서 지지부진한 흐름을 이어가고 있습니다.\n- 시장 내 매수세가 위축되면서 가격 변동성이 제한된 가운데 투자자들의 관망세가 짙어지고 있는 상황입니다.\n- 단기적인 반등 계기가 부족한 만큼 주요 가격대의 방어 여부와 향후 시장 수급 변화를 면밀히 지켜볼 필요가 있습니다."
+    },
+    {
+      "title": "비트코인 종말론에 반박하는 전문가들, 강력한 반등 전망",
+      "summary": "- 최근 비트코인 하락세에도 불구하고 다수의 전문가들은 시장의 저점 매수 기회와 함께 반드시 반등이 올 것이라는 낙관론을 견지하고 있음\n- 시장을 지배하는 비관적인 투자 심리는 일시적인 현상이며, 장기적인 관점에서는 디지털 자산의 가치가 회복될 것으로 분석됨\n- 현재의 가격 조정이 우려스럽기는 하지만 거시 경제 환경 변화와 함께 기술적 반등이 조만간 가시화될 것이라는 기대감이 시장에 잔존함"
+    },
+    {
+      "title": "17년간 잠들었던 비트코인이 깨어났다…사토시 시대 채굴자들은 왜 움직였나",
+      "summary": "- 비트코인 초기 채굴자가 보유하던 약 250비트코인이 17년 만에 이동하며 시장의 주목을 받고 있습니다.\n- 사토시 나카모토 활동 시기에 채굴된 물량의 이동은 매도 가능성이나 자산 재배치 등에 대한 투자자들의 경계심을 자극합니다.\n- 이러한 고대 지갑의 활성화는 과거 채굴자들의 보유 자산이 시장 변동성에 미칠 잠재적 영향력을 재확인하는 계기가 되고 있습니다."
     }
   ],
   "last_briefing_slot": "2027-01-01-20"

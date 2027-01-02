@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93cW1zNWg5NHl2c0VkcEU5MDM1TWlNcVFpdEJNcW5NZ0hNclY1aUlUamk0UDRPT1lCVndaUjl3SkJfeldvRWk4bHNsXzZaZFZi?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PcWJFY20zYk5CX2hhNDA4OW1lZVZOX1pCeU1HVjNPWVR2cTRHdGhWdGlleXdNc1ZIeV9GcFZOZkpfaUM1U0F2alVFZFBETjZpVzV1U1daVHhnZ21uUnlVRlBDZnJlRDU1S3JadQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zbHdlOGlBaHAwVjM3QlhrTUlmeHNyc0NGMlZoVC1tT3JKUnpEWnV1aXBjZjRMZi0temlydDVFTEFpLUQ4OVYzdkdJR3Y4aXczeE1Gcg?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeXlGSHo0VmcxWFdIeFp2SXFNa1VxUkM5WDc3ODlrQ0FrV3VHcXJPdWd1NUtCRFpIQUdPWjE1X25FVl9wQWI3ZllPN1dOR0czeUxEbFhvRVZIRWVENkZQblFSYjFMUkNWNm82TllDWVRWYWZZNVFMSGV1eEVkaWxidw?oc=5",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfWm1pNUEyd0lsRXh1UnFFWVRHQ1lONDU1VDgwbjBFcE04TUZiN1RjZU43VFJ3a3RjdnZNMzBwbFg4YkNhU3hzN3RmSFNYVW1ySDJTSEpnS3J3OHZj?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sV3RzQ2xETnNmT0ZaZG95NlluVnVxeUVnOW1VWDRwOVBWS1dXMlRpT2ZrR3UzYWxJZTRzc1c2UG9UQ05qUUhDaGthd2tXckpwRjBJRWh1a0liRUJCendMMk1abU5nNDFadXd6YlA4eTI?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05Y1dhb1R6QWJJT1Q1UTJGRFVmRkcxSDFVQ0J6VTNQelBFSlNlYTdmSll1aV9EVV9mZUZZRmtzMVNMVTZ1dzN6VG9kRWhjc1hZazNNcjVoNTJsTllt?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zYUdCODJKWTdKZTJLelFvZGdIMk56dzdzazNDWkp1YUFvR2FWaDFXdnVCZDBHRzJRWTVSRnpaZ3c2UTNoVUVUX1pKT1FxV0JqN0Zxb0M0empuSjjSAWBBVV95cUxQaU1nTW9BWFRvLTBVdHpVaWQySlJQeF9wTTB0NWgwNWd0cjFWRVJnX09Ib0VGV3pBSjlSdzg5dW9HaWZwN2xFUENtWU5sMnRJWl9PUzNaQ0gtTWpNbTdvU2M?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zUDd0clVDTVd6clRTbnNIcjN5X0lMaG9sMTNBUzFlR2J0TzhQZExSZ3ppS1d5QlFDN21tTGJpQjRldkUyTDctVW1iZ0NBWXhsSlE?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxZHhYU3ZKODdHeDFoS0RtaE1HYWNPcTlYMW94VTdZekl3NEwtaS02Tjd1UDI4NHBJSnRTZHBBc1lRZ3ZnSi12TG01bVFzdmRTTU9McDZ4c1hPRFZWZ2JrbmdYY0d2OWdQb2lpS0JqUkNITUVyWlRUczM5WdIBgAFBVV95cUxNNlVSMzlmQWY0SkdQSThWZ09DZFhhTGhoTVR1MHNFQnVnQ212R0tOVWJ4bnFjSlNPeUliWDUyenpaOVd3OTIxcElfU2JSMFhaV0xQQlZCS1pQYk9Tek10d1I5cFE2VDBGMVRiU21uNUpLbTRObnhzN21FdEZkR3dHTw?oc=5"
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxZHhYU3ZKODdHeDFoS0RtaE1HYWNPcTlYMW94VTdZekl3NEwtaS02Tjd1UDI4NHBJSnRTZHBBc1lRZ3ZnSi12TG01bVFzdmRTTU9McDZ4c1hPRFZWZ2JrbmdYY0d2OWdQb2lpS0JqUkNITUVyWlRUczM5WdIBgAFBVV95cUxNNlVSMzlmQWY0SkdQSThWZ09DZFhhTGhoTVR1MHNFQnVnQ212R0tOVWJ4bnFjSlNPeUliWDUyenpaOVd3OTIxcElfU2JSMFhaV0xQQlZCS1pQYk9Tek10d1I5cFE2VDBGMVRiU21uNUpLbTRObnhzN21FdEZkR3dHTw?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjeUJWdXRveXRlaDVJOUFKd2ZHNUpqc3ZMUGh0eE9zQXJPYl9tZ3hjaUZOUkF4M2J0Vk9GOUhkSVI1R1RZdC1OblFHczNXZmcwdlRubnR3bWpNZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4weVc0M00zc2xaUko5LUhzWHozVnZPc01JNzV0eHhGdjE5SlVSVGN2U2hmNDRDaTBYV000V0tLbEYwTnlQRnEzQ01rZU90c3NjZGVVcm1jd9IBXEFVX3lxTE5RekdxeEFBMG1RcWtoeEVyRF9UWTlQVk5lVFBNNy1pZEw2OGRrUnYyd3lYTlhmOTBlbm9SVmtPQlpvT1dGTVlKRFJpRWNBWTRZTDRNN3YxTVFSajdk?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1heXFxQ1BJalU1aXczYkQ0aXJZOGJvdDNLRXdRbDVBazZrdEVmamdtc09mTkhhTmUzTzI4ZUdFMDN4UVVpMUZQOEdGclhBYnlHU3c?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1263,6 +1263,14 @@
     {
       "title": "전쟁 발발에 무너진 디지털 금 신화, 비트코인 4만 7000달러 선 붕괴",
       "summary": "- 지정학적 리스크가 고조되면서 안전 자산으로 주목받던 비트코인이 급락하며 4만 7000달러선 아래로 떨어졌습니다.\n- 위험 자산 회피 심리가 확산되면서 비트코인이 디지털 금 역할을 하지 못하고 오히려 주식 시장과 동조화되는 모습을 보이고 있습니다.\n- 시장 불안정이 심화됨에 따라 암호화폐 전반에 대한 투자자들의 경계감이 높아지며 변동성이 더욱 커질 것으로 예상됩니다."
+    },
+    {
+      "title": "서동주 비트코인 투자 수익으로 매수한 미국 부동산서 손실 발생",
+      "summary": "- 방송인 서동주가 과거 비트코인 투자로 얻은 수익을 미국 부동산에 재투자했으나 현재 손실을 보고 있다고 밝혔다.\n- 투자 자산의 변동성에 따른 결과로, 고수익을 기대했던 부동산 자산 가치가 하락하며 원금 회복이 쉽지 않은 상황이다.\n- 투자자 입장에서 고위험 자산인 가상화폐 수익을 다시 변동성이 있는 부동산에 투입하는 전략이 자산 분산 측면에서 리스크 관리에 어려움을 줄 수 있음을 시사한다."
+    },
+    {
+      "title": "거래도 상담도 멈췄다…개점휴업 상태인 코인 거래소들",
+      "summary": "- 가상자산 이용자 보호법 시행 이후 규제 준수 부담이 커지면서 중소형 거래소들이 정상적인 운영이 불가능한 개점휴업 상태에 빠졌습니다.\n- 거래량 급감과 함께 고객 응대 서비스까지 중단되는 사례가 늘고 있어 투자자들의 자산 인출이나 피해 보상이 우려되는 상황입니다.\n- 제도권 진입을 위한 요건을 갖추지 못한 부실 거래소들이 시장에서 퇴출당할 가능성이 높아 투자자들의 각별한 주의가 필요합니다."
     }
   ],
   "last_briefing_slot": "2027-01-02-11"

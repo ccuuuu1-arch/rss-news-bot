@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tOG5NakNBUUh4dUxqY0p2TFNRVXJ2ajY0ckJUQWRDbDFCcFRfeUVBcUN0cTU5TFFybTBIaVgxWnA2ZEhoLXBvNVhmSXpyVE1HMnlaYmdiMGtsSklqbmNsbDVsSjVBVGxodW5nSFprU1poODg?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81MTVZYnp6T1FaZlNkVkFfLWhIak9mZjJ0Wndxb25tckRFRnMxZ3B1UFdoTG5QUVdyTk55TkFraDlYTWlnckdmblBJWjFJUWZD?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vVjgwZGE1ZUF0THFReWdmMDVqRjRYaHBKWTI3YWR0a19UWFFrNE5VbXBIMkxSX28zLXVYUmJQb0JJc1RwN1VYOHFVZmlEa2xK?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51cTFZZ0d3TG9ocXlHajR3NEtVWFFxMXJIbWR0ZXBlQi01XzBqSXBNbkZNZ3lMeG9IaHMtZVhwdTJoZDZxQ29UTEVaaXZVN2d5N3oyZ0lMb2g?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82MlVRXzU3aGNVWm45RmFnalNlNUFVQ3o5ZTlUUGdIVEdpNy1VRTNuY3VkU2dIdHFvSENHWllxNUdFVzlzOXY5N3ktbHg2enFj?oc=5",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuWDhWZ01wWUtFRWI1d0ZtV1F3ekIzSzQ3bkRpWWxtVXg3YUhsX3RubGZERkVZd3F3S1cxYkIxS3ZQNVdSSW9pdFp5RENnZ1RoLTZnOTVlMHIyVVRRYzhhNnBn?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BOXFzcnF0YjgwbF9aVUpmbmJrdnBIVDVIWDR1ejNuSXJTc3ZacTZRSE83N2lGRVZFVFBQZzlxTkFDd25YMmN6S0daVUw0cFR4WXfSAVNBVV95cUxNcTg4WWNrS3FUR3RJaFIwX0dhUU5uWWRTSU1SQm9MVWhwRUV6djBJakh5ay1VVnA4ZVJHbjFPZGhGTEpUOUNWTHBXMzdBUFkwYnVmNA?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rVm9vQktZbV9mS19WUUlNby1oZVJ3emp4Vzk4bGZBVGNQZVZ6RUtZQ0tDQmRmSnh6N0M2dFZrTmQ3QjQxSHFfcjY5ZVlTT21NbW1nRi1BTXlYYWhla3ktVDI3emcybVhidTFJV1pjTUZ4dHc?oc=5",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XR01hdnhTQkJDMG05M2dBNVltcHlhSnJwNTVLNjd3OHBzWmMwdk8zSTNyeThwZFBHa1JNN05ET0g0dGdpakVLbWgwVm1GcnRjQTNn0gFYQVVfeXFMUEZ6bmFLbUtZXzB5VEVObkVEYnBDMGJ4d3FzcDh0R1lCUVZtWHhpSG1JSFhqTEo0RF9KODkwUHE0eUE4Ty1janl4UGozNzRlTWI5ZnZkNFQ1bw?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvOW9EV1E3QUxoc3pSQ0pUODVJS2xVWlRnbmktSlNiamo2WXEwZDJmQm92OUhMRkVIdU5CWXo2ZzVuMEh3RGMwdzUyaDE5Y0Q3SThsSGpZa1U4RURUTDJTSDlVNlJzc2VyVkdZ?oc=5"
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvOW9EV1E3QUxoc3pSQ0pUODVJS2xVWlRnbmktSlNiamo2WXEwZDJmQm92OUhMRkVIdU5CWXo2ZzVuMEh3RGMwdzUyaDE5Y0Q3SThsSGpZa1U4RURUTDJTSDlVNlJzc2VyVkdZ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tQTVXRE1GUlBwTC0xQW1VN184M3c0bzJJR2RCenFDNUF0aUtCSkZ4WjVxemlybmJVMUxKRFlJQmJZUEw2Ymt4MXJqMms1X01U?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrZnRVTEFYTzZYTFJxVF9LYk80M3pkZDVQMFkzYW9JcmpQRW5TMGdkbG1mMHpxbTNzZDFXRlJ4cDItX2I5aWdRQUR1b2I0d2VYcnhjM01EMkFHZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WM3lreVR5LXNGNEpkV0ZIaDBkMWd4SVlZTjI4UGNfNUxpcmlDSzh2MlEyQmdMeXlTb0ZhVDJMRjd3X3NIU2xLaWJQSEo0SGhZWkh3Wjd4ZC13bnfSAWBBVV95cUxQTXZmcUxPY094by1POFRmbUIxMFAwc2szd193eUk1NXVCUEtqZjJVYXhMZC1KVUw4RHdBSUJlREx4MzFOcWI4T0d0LWpWR2RrdGp6TG9PemhWbnFabE9jN1I?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1279,6 +1279,14 @@
     {
       "title": "지난해 43% 급락했던 비트코인, 올해 1억 원 선 회복 가능할까",
       "summary": "- 지난해 43%라는 큰 폭의 하락세를 보였던 비트코인이 올해 가격 회복과 함께 1억 원 고지를 탈환할 수 있을지에 대한 기대감이 시장에 감돌고 있습니다.\n- 가상자산 시장의 변동성이 여전히 높은 상황이지만, 주요 금융 기관의 도입과 거시 경제 흐름 변화가 가격 반등의 핵심 변수로 작용할 전망입니다.\n- 투자자들은 규제 환경 변화와 유동성 공급 여부를 면밀히 관찰하며 신중한 접근이 필요한 시점입니다."
+    },
+    {
+      "title": "비트코인 4% 급락으로 4만7000달러선 이탈 및 지정학적 리스크에 따른 국제유가 상승 우려",
+      "summary": "- 중동 지역의 긴장이 재점화되면서 안전 자산 선호 심리가 강해지고 비트코인 등 위험 자산 가격이 하락세를 보이고 있습니다.\n- 비트코인 가격이 4% 이상 급락하며 투자 심리가 위축된 가운데 주요 지지선인 4만7000달러선이 붕괴되었습니다.\n- 미국과 이란의 갈등이 심화함에 따라 공급망 불안이 커지며 국제유가 급등 가능성이 투자 시장의 핵심 변수로 떠올랐습니다."
+    },
+    {
+      "title": "가상자산 시장 침체 속 비트코인과 이더리움의 엇갈린 거래 흐름",
+      "summary": "- 암호화폐 시장의 전반적인 부진 속에서 비트코인은 상대적으로 견고한 점유율을 유지하며 방어력을 입증하고 있습니다.\n- 반면 이더리움은 투자자들의 관심 감소와 거래량 위축으로 인해 비트코인 대비 부진한 성과를 보이며 시장 지배력이 약화되는 추세입니다.\n- 전문가들은 시장 변동성이 커진 상황에서 자산의 안전성과 대장주로서의 위치를 고려한 포트폴리오 재편이 필요하다고 조언합니다."
     }
   ],
   "last_briefing_slot": "2027-01-02-14"

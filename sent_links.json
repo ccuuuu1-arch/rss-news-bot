@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51cTFZZ0d3TG9ocXlHajR3NEtVWFFxMXJIbWR0ZXBlQi01XzBqSXBNbkZNZ3lMeG9IaHMtZVhwdTJoZDZxQ29UTEVaaXZVN2d5N3oyZ0lMb2g?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82MlVRXzU3aGNVWm45RmFnalNlNUFVQ3o5ZTlUUGdIVEdpNy1VRTNuY3VkU2dIdHFvSENHWllxNUdFVzlzOXY5N3ktbHg2enFj?oc=5",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuWDhWZ01wWUtFRWI1d0ZtV1F3ekIzSzQ3bkRpWWxtVXg3YUhsX3RubGZERkVZd3F3S1cxYkIxS3ZQNVdSSW9pdFp5RENnZ1RoLTZnOTVlMHIyVVRRYzhhNnBn?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Vng0aHdnam9tNWptakdnb0VrUWExcjBBYmFnZUpLSkpMa3A5OVVwTEw5NmJlbG5EaXUtQk9ERE5CbW1RMW5NNFdNdUtPODYzcWJvQ2NITEliRDRLM19tb1prbUIwRkRxUXhiTA?oc=5",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9DbFByR1lBbWVZaE94LTJWdV92dV9PMm05Z203SWdoTkZXZV9hNnhoZUswdTBMWWU3eVNuVkRmbjlmekFQZGNLSF93?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yNnZfdjRkYkxsR1Awc0ZRTGFkd0FTSGRweWFxd2Y1SHkyZm5VcGxiQWt0Y2RNUnNCbThpUWZXQl9MZjFPM0Q4MmNxc0didkNUSFZuaThXOS1TUTBnbTVjdmFSX3E0aGltdXhxUHU1c2lPeWZOZVHSAWZBVV95cUxPeUtLM20zMlNxUVVCWFpwcDRRTnA3OExNTnVfNkhzZkZ2Sk1zX2c0SVNUeG9ZYkpkNV9ocGJ3UzlWRkNSTzlfWkdqNnpBbzFPdXlQMUtEc2N2c1RYSVJhVWRNMFhmWkE?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvOW9EV1E3QUxoc3pSQ0pUODVJS2xVWlRnbmktSlNiamo2WXEwZDJmQm92OUhMRkVIdU5CWXo2ZzVuMEh3RGMwdzUyaDE5Y0Q3SThsSGpZa1U4RURUTDJTSDlVNlJzc2VyVkdZ?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tQTVXRE1GUlBwTC0xQW1VN184M3c0bzJJR2RCenFDNUF0aUtCSkZ4WjVxemlybmJVMUxKRFlJQmJZUEw2Ymt4MXJqMms1X01U?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrZnRVTEFYTzZYTFJxVF9LYk80M3pkZDVQMFkzYW9JcmpQRW5TMGdkbG1mMHpxbTNzZDFXRlJ4cDItX2I5aWdRQUR1b2I0d2VYcnhjM01EMkFHZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WM3lreVR5LXNGNEpkV0ZIaDBkMWd4SVlZTjI4UGNfNUxpcmlDSzh2MlEyQmdMeXlTb0ZhVDJMRjd3X3NIU2xLaWJQSEo0SGhZWkh3Wjd4ZC13bnfSAWBBVV95cUxQTXZmcUxPY094by1POFRmbUIxMFAwc2szd193eUk1NXVCUEtqZjJVYXhMZC1KVUw4RHdBSUJlREx4MzFOcWI4T0d0LWpWR2RrdGp6TG9PemhWbnFabE9jN1I?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WM3lreVR5LXNGNEpkV0ZIaDBkMWd4SVlZTjI4UGNfNUxpcmlDSzh2MlEyQmdMeXlTb0ZhVDJMRjd3X3NIU2xLaWJQSEo0SGhZWkh3Wjd4ZC13bnfSAWBBVV95cUxQTXZmcUxPY094by1POFRmbUIxMFAwc2szd193eUk1NXVCUEtqZjJVYXhMZC1KVUw4RHdBSUJlREx4MzFOcWI4T0d0LWpWR2RrdGp6TG9PemhWbnFabE9jN1I?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tOG5NakNBUUh4dUxqY0p2TFNRVXJ2ajY0ckJUQWRDbDFCcFRfeUVBcUN0cTU5TFFybTBIaVgxWnA2ZEhoLXBvNVhmSXpyVE1HMnlaYmdiMGtsSklqbmNsbDVsSjVBVGxodW5nSFprU1poODg?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrdHJPRXZMUDlINEN3S2swT1YxN0swLWhaSm9ZcHRLc3FTM1VKR0NDbnBpV3pmSUdqSU9GUUhCcUZUSURBM0ZLaTBjMERGT3hIcmtTT3lvRlczNmVuZ2Y0SWJtR0h1NWRz0gFsQVVfeXFMTWdUWExrTklMM1UtdkM3Y1V2SFk2SFNSZ2NfRzhKeE1YVjNOSmlDcll3Tl90WTlCNk5reDNScEpZNGU1ejVKbDZzSTEzeVBPM1BPODAxTjdYX1l3OVgwWWZTN0lTLVZvZWctb2ky?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmX2lCekhRcUFfdHBfbkszdHZ0NkZIazNtOFNsbEdONkd0ekptV2JLeUxoVTVCYzBnWEsxcGJTYnNMN0hIV1N1UGtNQWxKT2YxOTE0U3M2UDRXZw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1255,39 +1255,6 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [
-    {
-      "title": "이란의 이스라엘 공습 여파로 비트코인 등 가상자산 시장 급락",
-      "summary": "- 이란의 이스라엘 공격이라는 지정학적 리스크가 고조되면서 안전 자산 선호 심리가 강해져 위험 자산인 비트코인 가격이 4% 이상 하락했습니다.\n- 중동 지역의 군사적 긴장이 최고조에 달하면서 투자자들의 불안 심리가 확산되었고, 이에 따라 가상자산 시장 전반에서 대규모 매도세가 이어졌습니다.\n- 향후 중동 정세의 변화가 가상자산 시장의 변동성을 키울 주요 변수가 될 것으로 보이며, 당분간 시장의 불확실성이 지속될 전망입니다."
-    },
-    {
-      "title": "미국 이란 공습에 가상자산 시장 급락",
-      "summary": "- 중동 지역의 지정학적 리스크가 고조되면서 비트코인을 비롯한 가상자산 가격이 민감하게 반응하며 하락세를 보이고 있습니다.\n- 전통 금융시장보다 24시간 거래되는 가상자산 시장이 전쟁 등 외부 충격에 대해 가장 먼저 위험 회피 심리를 반영하는 모습입니다.\n- 투자자들은 향후 중동 사태의 전개 상황에 따라 글로벌 금융시장의 변동성이 더욱 커질 수 있다는 점을 유의해야 합니다."
-    },
-    {
-      "title": "미국의 이란 공습 재개에 따른 비트코인 약세와 6300만원대 거래",
-      "summary": "- 중동 지역의 지정학적 리스크가 재점화되면서 안전자산 선호 심리가 확산되어 비트코인 가격이 하락세를 보이고 있습니다.\n- 미국이 이란을 상대로 공습을 재개했다는 소식이 시장의 불확실성을 키우며 투자 심리를 위축시켰습니다.\n- 위험자산 회피 현상이 강해짐에 따라 비트코인은 현재 6300만원대에서 거래되며 변동성을 나타내고 있습니다."
-    },
-    {
-      "title": "미국 이란 재공습에 비트코인 및 이더리움 급락, 국제 유가 최대 7% 급등",
-      "summary": "- 중동 지역의 지정학적 리스크 고조로 안전 자산 선호 심리가 확산하며 위험 자산인 가상자산 가격이 일제히 하락세를 보이고 있습니다.\n- 이란의 지정학적 불안감이 커짐에 따라 원유 공급 차질 우려가 반영되어 국제 유가가 단기간에 최대 7%까지 급등했습니다.\n- 시장 내 불확실성이 커지면서 투자자들은 변동성이 큰 자산을 매도하고 현금이나 안전 자산으로 대피하려는 움직임을 보이고 있습니다."
-    },
-    {
-      "title": "가상자산 시장 침체기 속 비트코인과 이더리움의 거래 흐름 변화",
-      "summary": "- 가상자산 시장의 전반적인 침체 국면에서 비트코인과 이더리움의 거래 양상이 서로 다른 방향으로 전개되고 있습니다.\n- 투자자들의 위험 회피 심리가 강해지면서 시장 내 자금의 이동과 거래 판도에 변화가 나타나고 있습니다.\n- 주요 자산 간의 희비가 엇갈리는 만큼 현재 시장 상황에서의 자산별 대응 전략이 중요해지고 있습니다."
-    },
-    {
-      "title": "지난해 43% 급락했던 비트코인, 올해 1억 원 선 회복 가능할까",
-      "summary": "- 지난해 43%라는 큰 폭의 하락세를 보였던 비트코인이 올해 가격 회복과 함께 1억 원 고지를 탈환할 수 있을지에 대한 기대감이 시장에 감돌고 있습니다.\n- 가상자산 시장의 변동성이 여전히 높은 상황이지만, 주요 금융 기관의 도입과 거시 경제 흐름 변화가 가격 반등의 핵심 변수로 작용할 전망입니다.\n- 투자자들은 규제 환경 변화와 유동성 공급 여부를 면밀히 관찰하며 신중한 접근이 필요한 시점입니다."
-    },
-    {
-      "title": "비트코인 4% 급락으로 4만7000달러선 이탈 및 지정학적 리스크에 따른 국제유가 상승 우려",
-      "summary": "- 중동 지역의 긴장이 재점화되면서 안전 자산 선호 심리가 강해지고 비트코인 등 위험 자산 가격이 하락세를 보이고 있습니다.\n- 비트코인 가격이 4% 이상 급락하며 투자 심리가 위축된 가운데 주요 지지선인 4만7000달러선이 붕괴되었습니다.\n- 미국과 이란의 갈등이 심화함에 따라 공급망 불안이 커지며 국제유가 급등 가능성이 투자 시장의 핵심 변수로 떠올랐습니다."
-    },
-    {
-      "title": "가상자산 시장 침체 속 비트코인과 이더리움의 엇갈린 거래 흐름",
-      "summary": "- 암호화폐 시장의 전반적인 부진 속에서 비트코인은 상대적으로 견고한 점유율을 유지하며 방어력을 입증하고 있습니다.\n- 반면 이더리움은 투자자들의 관심 감소와 거래량 위축으로 인해 비트코인 대비 부진한 성과를 보이며 시장 지배력이 약화되는 추세입니다.\n- 전문가들은 시장 변동성이 커진 상황에서 자산의 안전성과 대장주로서의 위치를 고려한 포트폴리오 재편이 필요하다고 조언합니다."
-    }
-  ],
-  "last_briefing_slot": "2027-01-02-14"
+  "recent_news": [],
+  "last_briefing_slot": "2027-01-02-20"
 }

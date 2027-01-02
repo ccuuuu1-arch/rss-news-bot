@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4TFNoQVJ3dmY3Wktwc0pPZzhUcmxhY0hRMjMxTmgzTEZRanVBVndPUmVTTU0yNE9TdmNReThLZlBCcXlHRGUwaFh6Zl82YnBYTDFqVWlydVM4VWZteDM3QQ?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE52WXZRclhlWW04UGw1TnBLZVRNY1U0bFEzdUtxaXM1WmUtdVBlQ3o0TE1tbUxhcVBveUNTMXRuTDVNZTdRVlBvTnZENXJqRktsZEp1YUE4dTl5M3J0Tlo5TjFjNTlZOHlaQzBTRnpaT3A?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uUmpjdHk2MXZ3T2ZRTkpKenN5YkF0d3pzMFY4YXliVjk4RzdBdUI0bmFRTUk0UFhTNlVwS3NsVVZHZTRfSjdTaF92SkE4aTJPcnBNWmNyTmpFZw?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93cW1zNWg5NHl2c0VkcEU5MDM1TWlNcVFpdEJNcW5NZ0hNclY1aUlUamk0UDRPT1lCVndaUjl3SkJfeldvRWk4bHNsXzZaZFZi?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PcWJFY20zYk5CX2hhNDA4OW1lZVZOX1pCeU1HVjNPWVR2cTRHdGhWdGlleXdNc1ZIeV9GcFZOZkpfaUM1U0F2alVFZFBETjZpVzV1U1daVHhnZ21uUnlVRlBDZnJlRDU1S3JadQ?oc=5",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zbHdlOGlBaHAwVjM3QlhrTUlmeHNyc0NGMlZoVC1tT3JKUnpEWnV1aXBjZjRMZi0temlydDVFTEFpLUQ4OVYzdkdJR3Y4aXczeE1Gcg?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03Nzg2SHRSbDlidDEzWXRsN3RGUFNRRlpFaElfNEdZblczMmJ5NVZhT2x5Vk9fdl9POFdyRG5JNXJfWGppbUEyVW1Jc1pjczM2NVBiV2tHclIyNlJaNzJXa3NGYjdoS00?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XeXRyaEpIRVFhQXhmTHZQb0ttNXFzWDFZclc2R01MQ1BLTUY2MElvNkh1UHhzUXU2OXFub2pJUUNmRGwwY2x3S0NEVUVOc1ZFa2EzLXNsV3d6XzBQSTNIV2tPbDNMdw?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5tWl90TGpLZ2Nma0xwenFGVEdKZjJtclFWMmpDVmZ2TXU4SzFlU2REbGNmMmdTcG1lTWFwd1ZvczJTeFloUVJIc3VnZ3RRdEtxMXBUVFBscEJ5QktzaDNURkFraEl4MnliT2R0YVlLMk16dw?oc=5",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05Y1dhb1R6QWJJT1Q1UTJGRFVmRkcxSDFVQ0J6VTNQelBFSlNlYTdmSll1aV9EVV9mZUZZRmtzMVNMVTZ1dzN6VG9kRWhjc1hZazNNcjVoNTJsTllt?oc=5"
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05Y1dhb1R6QWJJT1Q1UTJGRFVmRkcxSDFVQ0J6VTNQelBFSlNlYTdmSll1aV9EVV9mZUZZRmtzMVNMVTZ1dzN6VG9kRWhjc1hZazNNcjVoNTJsTllt?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zYUdCODJKWTdKZTJLelFvZGdIMk56dzdzazNDWkp1YUFvR2FWaDFXdnVCZDBHRzJRWTVSRnpaZ3c2UTNoVUVUX1pKT1FxV0JqN0Zxb0M0empuSjjSAWBBVV95cUxQaU1nTW9BWFRvLTBVdHpVaWQySlJQeF9wTTB0NWgwNWd0cjFWRVJnX09Ib0VGV3pBSjlSdzg5dW9HaWZwN2xFUENtWU5sMnRJWl9PUzNaQ0gtTWpNbTdvU2M?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zUDd0clVDTVd6clRTbnNIcjN5X0lMaG9sMTNBUzFlR2J0TzhQZExSZ3ppS1d5QlFDN21tTGJpQjRldkUyTDctVW1iZ0NBWXhsSlE?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxZHhYU3ZKODdHeDFoS0RtaE1HYWNPcTlYMW94VTdZekl3NEwtaS02Tjd1UDI4NHBJSnRTZHBBc1lRZ3ZnSi12TG01bVFzdmRTTU9McDZ4c1hPRFZWZ2JrbmdYY0d2OWdQb2lpS0JqUkNITUVyWlRUczM5WdIBgAFBVV95cUxNNlVSMzlmQWY0SkdQSThWZ09DZFhhTGhoTVR1MHNFQnVnQ212R0tOVWJ4bnFjSlNPeUliWDUyenpaOVd3OTIxcElfU2JSMFhaV0xQQlZCS1pQYk9Tek10d1I5cFE2VDBGMVRiU21uNUpLbTRObnhzN21FdEZkR3dHTw?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1255,6 +1255,15 @@
     "KRW-POLYX",
     "USDT-BREV"
   ],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "연말 반등했던 비트코인, 해킹 및 지정학적 리스크로 연초 급락",
+      "summary": "- 연말 상승세를 보였던 비트코인이 새해 들어 해킹 사고와 이란의 공습 등 지정학적 불안감이 겹치며 가격이 크게 하락했습니다.\n- 암호화폐 시장 내 보안 우려가 커지면서 투자 심리가 위축되었고, 중동 지역의 군사적 긴장감이 위험 자산 전반의 투자 매력도를 낮추는 요인이 되었습니다.\n- 단기적인 시장 변동성이 확대된 상황인 만큼 투자자들은 외부 변수에 따른 추가 하락 가능성과 리스크 관리의 필요성을 예의주시해야 합니다."
+    },
+    {
+      "title": "전쟁 발발에 무너진 디지털 금 신화, 비트코인 4만 7000달러 선 붕괴",
+      "summary": "- 지정학적 리스크가 고조되면서 안전 자산으로 주목받던 비트코인이 급락하며 4만 7000달러선 아래로 떨어졌습니다.\n- 위험 자산 회피 심리가 확산되면서 비트코인이 디지털 금 역할을 하지 못하고 오히려 주식 시장과 동조화되는 모습을 보이고 있습니다.\n- 시장 불안정이 심화됨에 따라 암호화폐 전반에 대한 투자자들의 경계감이 높아지며 변동성이 더욱 커질 것으로 예상됩니다."
+    }
+  ],
   "last_briefing_slot": "2027-01-02-11"
 }

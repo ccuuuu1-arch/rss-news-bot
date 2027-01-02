@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tTjgxeHpTMWdUcENGX0V6bDhOZ05xVy1hekJ3Y2pBaXZtdzRSYnFxRjgwOU1UMV9FREpZMHNDanczVEZON21MOVdCcUhfZWRNaUVQREY5QkZ6UVBjUkgtaHhqaFAzdEJIRTFpcGUxLWstRFFJaGttZG04c1B4ekU?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFI2X2liSW1rLWp6aFlhMGw2cTZBS3pmZVpINzFxb2hxSERQV1JHbFdma0E5dFFiS0llTWsyWVFYUUFUVFhPNDZnd1Rua2N0bGhLOF9ZNW1vNHdHb0NBeXktYzJadk5HN0NuYnNrczFPTkxKT3RoQ2Vabk1JODVqTA?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONUNNUTNEMkNMRVkwYU9HUlFYOVdEV084QUR3dFNJN29ZeUNoT05UdWI2QTJseWxlZW1fRERqcVdlVzQtOUQza3BKVE1fTm1PMnNkYXQteGxFcEdybnpyMWQ2TWFGY0JxMjRBWlVsWDZKS3dWSVJrelhZX1JLVHNvX1VqTlZUeTVrdXVUY2x3YkUxU0NJUGl2Z05yaExXSkladVMtZVBGNVg4NUxvN2NyajM0WkdSdjBNUnAybTQtdHpnNENRQ1F3Mw?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tOG5NakNBUUh4dUxqY0p2TFNRVXJ2ajY0ckJUQWRDbDFCcFRfeUVBcUN0cTU5TFFybTBIaVgxWnA2ZEhoLXBvNVhmSXpyVE1HMnlaYmdiMGtsSklqbmNsbDVsSjVBVGxodW5nSFprU1poODg?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81MTVZYnp6T1FaZlNkVkFfLWhIak9mZjJ0Wndxb25tckRFRnMxZ3B1UFdoTG5QUVdyTk55TkFraDlYTWlnckdmblBJWjFJUWZD?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vVjgwZGE1ZUF0THFReWdmMDVqRjRYaHBKWTI3YWR0a19UWFFrNE5VbXBIMkxSX28zLXVYUmJQb0JJc1RwN1VYOHFVZmlEa2xK?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sOVcxdWktWXg1d3VKY0EtaTl2dnRPRWRDdFlDM0wzem83X2VtaEJBWjBJLUsyYkVRSGxzWEo0ekhtYzFaVUZheVNwUEFrLW53bzRsZFdMX19BNVFjQXAwaWd4Ym5BZ0FXMXdN?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vZ3p1TWlKUzA2WWU2b2RJN2FYanp0UGZiZTJ2MDJHS04yN0wteW42T3lNTnNoaGxpbnpWUmkwU3FRa3ZVMTloalJwTGh4d1NxV0Z6RlVoSXhOekpKcEd6WmpuRU4?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pTzNJZjdHanF1YlpPSHVnOGRVQ1FBZ1FNYmlyT19MR1AyclMzNllpQ0RVVnozQ3dwXzF5Y0duZWZXcEsxVWxxVWRrdEh3M1gyLUJ5OU1IVlVjYTlBenRmVmZpVjU?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BOXFzcnF0YjgwbF9aVUpmbmJrdnBIVDVIWDR1ejNuSXJTc3ZacTZRSE83N2lGRVZFVFBQZzlxTkFDd25YMmN6S0daVUw0cFR4WXfSAVNBVV95cUxNcTg4WWNrS3FUR3RJaFIwX0dhUU5uWWRTSU1SQm9MVWhwRUV6djBJakh5ay1VVnA4ZVJHbjFPZGhGTEpUOUNWTHBXMzdBUFkwYnVmNA?oc=5"
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BOXFzcnF0YjgwbF9aVUpmbmJrdnBIVDVIWDR1ejNuSXJTc3ZacTZRSE83N2lGRVZFVFBQZzlxTkFDd25YMmN6S0daVUw0cFR4WXfSAVNBVV95cUxNcTg4WWNrS3FUR3RJaFIwX0dhUU5uWWRTSU1SQm9MVWhwRUV6djBJakh5ay1VVnA4ZVJHbjFPZGhGTEpUOUNWTHBXMzdBUFkwYnVmNA?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rVm9vQktZbV9mS19WUUlNby1oZVJ3emp4Vzk4bGZBVGNQZVZ6RUtZQ0tDQmRmSnh6N0M2dFZrTmQ3QjQxSHFfcjY5ZVlTT21NbW1nRi1BTXlYYWhla3ktVDI3emcybVhidTFJV1pjTUZ4dHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XR01hdnhTQkJDMG05M2dBNVltcHlhSnJwNTVLNjd3OHBzWmMwdk8zSTNyeThwZFBHa1JNN05ET0g0dGdpakVLbWgwVm1GcnRjQTNn0gFYQVVfeXFMUEZ6bmFLbUtZXzB5VEVObkVEYnBDMGJ4d3FzcDh0R1lCUVZtWHhpSG1JSFhqTEo0RF9KODkwUHE0eUE4Ty1janl4UGozNzRlTWI5ZnZkNFQ1bw?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvOW9EV1E3QUxoc3pSQ0pUODVJS2xVWlRnbmktSlNiamo2WXEwZDJmQm92OUhMRkVIdU5CWXo2ZzVuMEh3RGMwdzUyaDE5Y0Q3SThsSGpZa1U4RURUTDJTSDlVNlJzc2VyVkdZ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1271,6 +1271,14 @@
     {
       "title": "미국 이란 재공습에 비트코인 및 이더리움 급락, 국제 유가 최대 7% 급등",
       "summary": "- 중동 지역의 지정학적 리스크 고조로 안전 자산 선호 심리가 확산하며 위험 자산인 가상자산 가격이 일제히 하락세를 보이고 있습니다.\n- 이란의 지정학적 불안감이 커짐에 따라 원유 공급 차질 우려가 반영되어 국제 유가가 단기간에 최대 7%까지 급등했습니다.\n- 시장 내 불확실성이 커지면서 투자자들은 변동성이 큰 자산을 매도하고 현금이나 안전 자산으로 대피하려는 움직임을 보이고 있습니다."
+    },
+    {
+      "title": "가상자산 시장 침체기 속 비트코인과 이더리움의 거래 흐름 변화",
+      "summary": "- 가상자산 시장의 전반적인 침체 국면에서 비트코인과 이더리움의 거래 양상이 서로 다른 방향으로 전개되고 있습니다.\n- 투자자들의 위험 회피 심리가 강해지면서 시장 내 자금의 이동과 거래 판도에 변화가 나타나고 있습니다.\n- 주요 자산 간의 희비가 엇갈리는 만큼 현재 시장 상황에서의 자산별 대응 전략이 중요해지고 있습니다."
+    },
+    {
+      "title": "지난해 43% 급락했던 비트코인, 올해 1억 원 선 회복 가능할까",
+      "summary": "- 지난해 43%라는 큰 폭의 하락세를 보였던 비트코인이 올해 가격 회복과 함께 1억 원 고지를 탈환할 수 있을지에 대한 기대감이 시장에 감돌고 있습니다.\n- 가상자산 시장의 변동성이 여전히 높은 상황이지만, 주요 금융 기관의 도입과 거시 경제 흐름 변화가 가격 반등의 핵심 변수로 작용할 전망입니다.\n- 투자자들은 규제 환경 변화와 유동성 공급 여부를 면밀히 관찰하며 신중한 접근이 필요한 시점입니다."
     }
   ],
   "last_briefing_slot": "2027-01-02-14"

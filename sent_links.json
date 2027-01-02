@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BRVFENTlmc1dBUHVTdFY2Q2NYNXJ0T2ZNS2YyOTh3NmY0Tmhybl9faFZhcURQYTRLQ2Y1d1hNV01RYTVxV3lCcGM4N1V1dXVMeXVFU19nWGJ5Q21QMDVSb2hhYTQtT2J1V01KY3ZSa0JwcHfSAXdBVV95cUxQYjBMOEpKdUJXQk9sRi1NMzRQNzNKcTZ2c2dEMVQ1bC1TTlhMeHQySTlNTzJHb3ljWmpJc3NqQkFXMEl4XzFxNE1NcVN1TEplYjRGbkNZWVpZMU5JMktHMHJNRjFTbmVyaTdoU1A1bjZabGlVSVVPOA?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE84SDdsTFljaVllZF80UGJ6QnY5VjM1aDV4YXJGRGtZY3Q0eVZGY1NIY285YWh3MHBkSlFIOFBXVXBIRGpoY1BsYXNzajBwWjg0R1NHQ3F5ZU1KektnSVh5Y1hUSW5lV3BkamJqRy1ia2XSAXNBVV95cUxQbWdzc3VpVHp3N3pNUkluVEVtRjBTUWxscEw4SG9zYkN2OHp3S2NiMFowN0FfQzdiRndtRnZWY0RZVDZxekdtWmdTc1JETVpVNGF0YUd5OEdDT3RlV1ZERkhXRjhwOTEydVd0NUdNQjhyTGxj?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2YWM2dkJwNHJyWGJkU3JxZUFWY2U4bUp3bmU5WC1wb1dNczBYNmFMOUlCbnhhOTF0SVlaN0ZQdVluZ3VPUG5sZVVaMjEyZHdF?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jbTU4ZDFWampHSkhkYW43cF9sZ01fOXdoX0JuMjBtMXlGczZHZW9OX2NvSWpZQW9YcGUyU3VPV3JMOVRja05sQktrdEYyUGJDeWIwSW81amM0NGtBellPTtIBZkFVX3lxTE1oaDVfN0Q1czRiWGdELVJZSE1rX3EzQTFkd05SM19WNEtHWmxWdWVZb0ppSmtZVFhWaHNEU0NYSDF2dVZNSVluaUlqbFZJRG9BRU93MUNaQVQzR0FtanRUdmVWUlROdw?oc=5",
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcEZvaDJMeEpKVlkxWDBVZ2JBbmVkYTEyYTVmdmFpQW9BUkdnUHJ0dHpfZGJCQ0QwaFRsRVg0bWh3eEtlRVpKbHVVRzlkcFVVcHoxMTJxWEE4cmZxWDBHZ1YxUEJVeGhzekdJUXpPT1JSaURRS0tKWTQ4dUlrUGc3TW1ERTczSmNTZkFyM0tVeWNzM1J6ajhZZXNKMmlDdEVwd3NNQU5PSFZqMDREU1dpSjJrd0xBdkswQ2VHSENEMGNzdGYwaHlGNXo1MTRqZXVYSG4yVmVUOFlwUQ?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEZ5OUF0bVp5RlhrR2h0d0tBLWZyUlNEclk1QnhkQVl5MmNnWVlJWUthek82TDRHbzNvTUxHZjNBRFJiWjQ0dlBacDJRNVZvZ0tuSHRuUFdkc3BhcTVvUFF0dFNXSEI2bHdxUUN2UFk3TUFvdFREeG1CUkFsSjJmaNIBlAFBVV95cUxNNDl5dVRwTXhTMXd6U3k1NHg1cE5iUUp3NU44VzhrQWhxZ3VqNDZ5YmVUYS1pbGN3T0Y2Q3NxUXNOcGZaX21NZDI0dl9XdHFvcUdxWHpTMGdaV1EwTUNBYy1DQVpjWllhcjJXRzliOEpaa1RKZ1F0SGFQcGx2RjlLSFR0Ylk5ZGoyZlYzWDg1NjJ0Q2xC?oc=5",
@@ -299,7 +296,10 @@
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmX2lCekhRcUFfdHBfbkszdHZ0NkZIazNtOFNsbEdONkd0ekptV2JLeUxoVTVCYzBnWEsxcGJTYnNMN0hIV1N1UGtNQWxKT2YxOTE0U3M2UDRXZw?oc=5",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pa0dMejlXdGVhLWdteEhmbm4zOWt5MXFQOG5fWTJtMFZQUDRuVWNhZF85RV9HaDV1dzd0emxxakRYWVRnT0tiZ0FEVENjT0JPVUZJb1NLdm5nSnduaU90TkZxb2lBNGFPa0h1RW4wcw?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtV1ZpdF9ucXRjbk5rU0xJRXV3WXRPVUZKVmZ3d0VCWEQ5UzE3Yk96TDQtQVRNU3RVVmtoS05sSWZ0RVBnR0RuUmp5LUNNbWFqaXBnc2c1RmlLbHBKclE?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUdzYzSHl5OWpOWU82N3o0ak4yLUZWUnVjalJaMTE2VVA5R3ZnUTBiemxuYlhWNjBsaTFXbkl5OVN2aTNIRkZXd2t5clJJRmNQWVloYlVWaU1fQm5tZGprMnJQeXJLRVE?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUdzYzSHl5OWpOWU82N3o0ak4yLUZWUnVjalJaMTE2VVA5R3ZnUTBiemxuYlhWNjBsaTFXbkl5OVN2aTNIRkZXd2t5clJJRmNQWVloYlVWaU1fQm5tZGprMnJQeXJLRVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4TFNoQVJ3dmY3Wktwc0pPZzhUcmxhY0hRMjMxTmgzTEZRanVBVndPUmVTTU0yNE9TdmNReThLZlBCcXlHRGUwaFh6Zl82YnBYTDFqVWlydVM4VWZteDM3QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94WnA5RDJscGNJUWdaRGZobi15b2cwOGpQck5sejRDZUNYVHlFLUQwb01nTlVpakhTQzlIbUZuMjF1eUVzelNtOXZJODFNSUpyWmc?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NNmphdnhBV0pRNzFEeDlWZ2lwWjBldjloZTJOWFFXLUR1QzNVZ29TNU5mVWRRSlNQUlVrZUtDeWxWMnpSY2dJMEhRSFN3amN3b1ItRXhOM1lJUmfSAWBBVV95cUxQZXpDRDEzU09IOEFrS1hIa2VSenNCT0JIakhOV0xJR2tiS2xsaURLR3NVU2JtS3FBX3F1QU1iUGhCdGdpWW1pNkNGNkstTERoV3NlV0o1M0otNXQyekFiOEQ?oc=5"
   ],
   "upbit_markets": [
     "BTC-BERA",
@@ -1263,6 +1263,14 @@
     {
       "title": "비트코인 연말 종가 4만 9,331달러, 채굴업체 생산 단가보다 35% 낮은 수준 기록",
       "summary": "- 비트코인의 연말 가격이 채굴업체의 2분기 평균 생산 비용 대비 35% 낮게 형성되어 채굴 수익성이 크게 악화되었습니다.\n- 생산 비용보다 낮은 시세는 채굴업체들의 운영 부담을 가중하며 향후 매도 압력이나 채굴 환경 변화의 원인이 될 수 있습니다.\n- 투자자들은 채굴업체의 비용 구조와 비트코인 가격 간의 괴리를 통해 시장의 하방 압력을 주의 깊게 살펴야 합니다."
+    },
+    {
+      "title": "탄생 18주년을 맞은 비트코인, 월가 제도권 진입 및 금융 인프라로의 도약",
+      "summary": "- 비트코인이 등장 18년 만에 현물 상장지수펀드 승인 등을 통해 월스트리트의 핵심 자산으로 완전히 자리를 잡았습니다.\n- 단순한 투기 자산을 넘어 블록체인 기술이 기존 금융 시스템을 효율화하는 새로운 인프라로 평가받고 있습니다.\n- 제도권 금융으로의 편입이 가속화됨에 따라 비트코인의 가치 저장 수단으로서의 입지가 더욱 견고해질 전망입니다."
+    },
+    {
+      "title": "거래도 상담도 멈췄다…개점휴업 상태인 중소 가상자산 거래소들",
+      "summary": "- 가상자산 이용자 보호법 시행 이후 강화된 규제와 자금난으로 인해 영업을 사실상 중단한 중소형 거래소가 속출하고 있습니다.\n- 상당수 거래소는 거래량이 전무한 상태이며 고객센터 운영마저 중단해 투자자들의 자산 인출이나 피해 보상이 어려운 상황입니다.\n- 금융당국은 요건을 충족하지 못한 거래소에 대해 영업 종료를 유도하고 있어, 해당 거래소를 이용 중인 투자자들의 자산 보호를 위한 주의가 요구됩니다."
     }
   ],
   "last_briefing_slot": "2027-01-02-20"
